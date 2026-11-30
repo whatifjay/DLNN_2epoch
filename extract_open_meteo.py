@@ -678,12 +678,14 @@ def validate_config(config):
     ids = [model for group in config["candidate_models"].values() for model in group]
     if len(set(ids)) != len(ids) or any(model not in PRODUCTS for model in ids):
         raise ValueError("Use distinct documented candidate products; the six-product cap applies to selection")
-    if len(config["models"]) > 6 or not set(config["models"]).issubset(ids):
+    if len(config["models"]) > 7 or not set(config["models"]).issubset(ids):
         raise ValueError("Approved models must be a subset of tested candidates")
     if len(set(config["models"])) != len(config["models"]):
         raise ValueError("Approved model IDs must be unique")
-    if len({PRODUCTS[model]["family"] for model in config["models"]}) != len(config["models"]):
-        raise ValueError("Approved forecasts must use distinct model families")
+    # ICON Seamless is an explicitly requested extra product, not a new model family.
+    comparison_models = [model for model in config["models"] if model != "icon_seamless"]
+    if len({PRODUCTS[model]["family"] for model in comparison_models}) != len(comparison_models):
+        raise ValueError("Approved comparison forecasts must use distinct model families")
     if not set(config["historical_models"]).issubset(config["historical_candidate_models"]) or any(model not in HISTORICAL_PRODUCTS for model in config["historical_candidate_models"]):
         raise ValueError("Historical selections must be tested archive products")
     if len(config["historical_models"]) > 2 or len(set(config["historical_models"])) != len(config["historical_models"]):
@@ -809,7 +811,11 @@ def production(config, client, models, historical=False):
     if len(set(models)) != len(models):
         raise ValueError("Requested model IDs must be unique")
     selection = read_json(ROOT / ("reports/historical_selection.json" if historical else "reports/model_selection.json"))
-    if not set(models).issubset(selection["recommended_models"]):
+    eligible = set(selection["recommended_models"])
+    # Permit the additional ICON product only after its own complete pilot passes.
+    eligible.update(row["model"] for row in selection.get("products", [])
+                    if row.get("model") == "icon_seamless" and row.get("eligible") is True)
+    if not set(models).issubset(eligible):
         raise ValueError("Selected product failed or has not completed pilot eligibility")
     availability = pd.read_csv(ROOT / ("reports/historical_availability.csv" if historical else "reports/api_availability.csv"))
     pilot_ids = {str(station["uid"]) for station in [EVORA] + pilot_stations(load_stations(config))}

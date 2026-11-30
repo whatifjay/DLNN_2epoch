@@ -18,6 +18,15 @@
       5,
       6
     ],
+    "icon_seamless": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
     "meteofrance_arpege_world": [
       0,
       1,
@@ -189,6 +198,26 @@
       "statuses": [
         "insufficient"
       ]
+    },
+    {
+      "model": "icon_seamless",
+      "category": "seamless",
+      "family": "ICON",
+      "required_lead_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "pilot_locations_tested": 4,
+      "eligible": true,
+      "minimum_coverage_pct": 97.33980743691899,
+      "minimum_year_coverage_pct": 93.5792349726776,
+      "statuses": [
+        "eligible_partial"
+      ]
     }
   ],
   "recommended_models": [
@@ -201,6 +230,6 @@
   ],
   "target_met": true,
   "fewer_forecast_families_accepted_by_user": false,
-  "pilot_attempts_this_run": 9,
-  "estimated_equivalent_calls_this_run": 864
+  "pilot_attempts_this_run": 4,
+  "estimated_equivalent_calls_this_run": 404
 }
