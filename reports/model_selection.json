@@ -1,0 +1,206 @@
+{
+  "bulk_approved": false,
+  "dataset_type": "forecast",
+  "target_models": 6,
+  "elevation_policy": "station_catalogue_when_available",
+  "source_time_convention": "GMT+0 (fixed UTC+00:00; user confirmed)",
+  "start_date": "2024-01-01",
+  "end_date": "2026-09-30",
+  "threshold_overall_pct": 95,
+  "threshold_year_pct": 89,
+  "model_lead_days": {
+    "icon_global": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "meteofrance_arpege_world": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "products": [
+    {
+      "model": "jma_gsm",
+      "category": "global_comparison",
+      "family": "JMA GSM",
+      "required_lead_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pilot_locations_tested": 4,
+      "eligible": true,
+      "minimum_coverage_pct": 98.38147410358566,
+      "minimum_year_coverage_pct": 94.68864468864469,
+      "statuses": [
+        "eligible_partial",
+        "full"
+      ]
+    },
+    {
+      "model": "cmc_gem_gdps",
+      "category": "global_comparison",
+      "family": "GEM",
+      "required_lead_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pilot_locations_tested": 4,
+      "eligible": true,
+      "minimum_coverage_pct": 96.56374501992032,
+      "minimum_year_coverage_pct": 93.30601092896174,
+      "statuses": [
+        "eligible_partial"
+      ]
+    },
+    {
+      "model": "cma_grapes_global",
+      "category": "global_comparison",
+      "family": "GRAPES",
+      "required_lead_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pilot_locations_tested": 1,
+      "eligible": false,
+      "minimum_coverage_pct": 54.370019920318725,
+      "minimum_year_coverage_pct": 0.0,
+      "statuses": [
+        "insufficient"
+      ]
+    },
+    {
+      "model": "ncep_gfs_seamless",
+      "category": "seamless",
+      "family": "GFS",
+      "required_lead_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pilot_locations_tested": 4,
+      "eligible": true,
+      "minimum_coverage_pct": 97.5597609561753,
+      "minimum_year_coverage_pct": 93.30601092896174,
+      "statuses": [
+        "eligible_partial"
+      ]
+    },
+    {
+      "model": "ecmwf_ifs025",
+      "category": "portugal_suitability",
+      "family": "IFS",
+      "required_lead_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pilot_locations_tested": 4,
+      "eligible": true,
+      "minimum_coverage_pct": 95.48887782204515,
+      "minimum_year_coverage_pct": 89.07103825136612,
+      "statuses": [
+        "eligible_partial"
+      ]
+    },
+    {
+      "model": "icon_global",
+      "category": "portugal_suitability",
+      "family": "ICON",
+      "required_lead_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "pilot_locations_tested": 4,
+      "eligible": true,
+      "minimum_coverage_pct": 97.33980743691899,
+      "minimum_year_coverage_pct": 93.5792349726776,
+      "statuses": [
+        "eligible_partial"
+      ]
+    },
+    {
+      "model": "meteofrance_arpege_world",
+      "category": "portugal_suitability",
+      "family": "ARPEGE",
+      "required_lead_days": [
+        1,
+        2,
+        3
+      ],
+      "pilot_locations_tested": 4,
+      "eligible": true,
+      "minimum_coverage_pct": 97.56806108897742,
+      "minimum_year_coverage_pct": 94.39890710382514,
+      "statuses": [
+        "eligible_partial"
+      ]
+    },
+    {
+      "model": "ecmwf_aifs025_single",
+      "category": "archive_screening",
+      "family": "AIFS",
+      "required_lead_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pilot_locations_tested": 1,
+      "eligible": false,
+      "minimum_coverage_pct": 56.84760956175299,
+      "minimum_year_coverage_pct": 0.0,
+      "statuses": [
+        "insufficient"
+      ]
+    }
+  ],
+  "recommended_models": [
+    "jma_gsm",
+    "meteofrance_arpege_world",
+    "icon_global",
+    "ncep_gfs_seamless",
+    "cmc_gem_gdps",
+    "ecmwf_ifs025"
+  ],
+  "target_met": true,
+  "fewer_forecast_families_accepted_by_user": false,
+  "pilot_attempts_this_run": 9,
+  "estimated_equivalent_calls_this_run": 864
+}

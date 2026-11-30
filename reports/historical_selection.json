@@ -1,0 +1,52 @@
+{
+  "bulk_approved": false,
+  "dataset_type": "historical",
+  "target_models": 2,
+  "elevation_policy": "station_catalogue_when_available",
+  "source_time_convention": "GMT+0 (fixed UTC+00:00; user confirmed)",
+  "start_date": "2024-01-01",
+  "end_date": "2026-09-30",
+  "threshold_overall_pct": 95,
+  "threshold_year_pct": 89,
+  "model_lead_days": {},
+  "products": [
+    {
+      "model": "era5",
+      "category": "historical",
+      "family": "reanalysis",
+      "required_lead_days": [
+        0
+      ],
+      "pilot_locations_tested": 4,
+      "eligible": true,
+      "minimum_coverage_pct": 100.0,
+      "minimum_year_coverage_pct": 100.0,
+      "statuses": [
+        "full"
+      ]
+    },
+    {
+      "model": "ecmwf_ifs",
+      "category": "historical",
+      "family": "historical analysis",
+      "required_lead_days": [
+        0
+      ],
+      "pilot_locations_tested": 4,
+      "eligible": true,
+      "minimum_coverage_pct": 100.0,
+      "minimum_year_coverage_pct": 100.0,
+      "statuses": [
+        "full"
+      ]
+    }
+  ],
+  "recommended_models": [
+    "era5",
+    "ecmwf_ifs"
+  ],
+  "target_met": true,
+  "fewer_forecast_families_accepted_by_user": null,
+  "pilot_attempts_this_run": 0,
+  "estimated_equivalent_calls_this_run": 0
+}

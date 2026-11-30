@@ -1,0 +1,1788 @@
+[
+  {
+    "timestamp": 1795979858.6535864,
+    "retrieved_utc": "2026-11-29T19:17:38.653586+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795979860.7719278,
+    "retrieved_utc": "2026-11-29T19:17:40.771927+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795979864.8195014,
+    "retrieved_utc": "2026-11-29T19:17:44.819501+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795979910.4503367,
+    "retrieved_utc": "2026-11-29T19:18:30.450336+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795979912.6043339,
+    "retrieved_utc": "2026-11-29T19:18:32.604333+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795979916.6677556,
+    "retrieved_utc": "2026-11-29T19:18:36.667755+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795979940.248723,
+    "retrieved_utc": "2026-11-29T19:19:00.248723+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795979975.6010897,
+    "retrieved_utc": "2026-11-29T19:19:35.601089+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795979977.131942,
+    "retrieved_utc": "2026-11-29T19:19:37.131942+00:00",
+    "cost": 115,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795979980.0180166,
+    "retrieved_utc": "2026-11-29T19:19:40.018016+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795979980.2786212,
+    "retrieved_utc": "2026-11-29T19:19:40.278621+00:00",
+    "cost": 2,
+    "model": "ncep_gfs_seamless",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795979980.6069014,
+    "retrieved_utc": "2026-11-29T19:19:40.607928+00:00",
+    "cost": 2,
+    "model": "jma_gsm",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795979980.898469,
+    "retrieved_utc": "2026-11-29T19:19:40.899986+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795979980.9111402,
+    "retrieved_utc": "2026-11-29T19:19:40.912120+00:00",
+    "cost": 2,
+    "model": "ncep_gfs_seamless",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795979980.9278796,
+    "retrieved_utc": "2026-11-29T19:19:40.927879+00:00",
+    "cost": 2,
+    "model": "jma_gsm",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795979981.2598631,
+    "retrieved_utc": "2026-11-29T19:19:41.259863+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795979981.270397,
+    "retrieved_utc": "2026-11-29T19:19:41.270396+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795979981.2848885,
+    "retrieved_utc": "2026-11-29T19:19:41.284888+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795979982.9178984,
+    "retrieved_utc": "2026-11-29T19:19:42.917898+00:00",
+    "cost": 115,
+    "model": "jma_gsm",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980026.0441513,
+    "retrieved_utc": "2026-11-29T19:20:26.044151+00:00",
+    "cost": 115,
+    "model": "jma_gsm",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980119.511729,
+    "retrieved_utc": "2026-11-29T19:21:59.511729+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980120.1567934,
+    "retrieved_utc": "2026-11-29T19:22:00.156793+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980120.420222,
+    "retrieved_utc": "2026-11-29T19:22:00.420222+00:00",
+    "cost": 2,
+    "model": "ncep_gfs_seamless",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980120.6674094,
+    "retrieved_utc": "2026-11-29T19:22:00.668410+00:00",
+    "cost": 2,
+    "model": "jma_gsm",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980120.9099545,
+    "retrieved_utc": "2026-11-29T19:22:00.909954+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980120.917961,
+    "retrieved_utc": "2026-11-29T19:22:00.917960+00:00",
+    "cost": 2,
+    "model": "ncep_gfs_seamless",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980120.9335086,
+    "retrieved_utc": "2026-11-29T19:22:00.933508+00:00",
+    "cost": 2,
+    "model": "jma_gsm",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980121.6383157,
+    "retrieved_utc": "2026-11-29T19:22:01.638315+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980121.6480224,
+    "retrieved_utc": "2026-11-29T19:22:01.648022+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980121.6645176,
+    "retrieved_utc": "2026-11-29T19:22:01.665522+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980187.1880023,
+    "retrieved_utc": "2026-11-29T19:23:07.188002+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980187.7318304,
+    "retrieved_utc": "2026-11-29T19:23:07.731830+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980187.9937568,
+    "retrieved_utc": "2026-11-29T19:23:07.993756+00:00",
+    "cost": 2,
+    "model": "ncep_gfs_seamless",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980188.2472978,
+    "retrieved_utc": "2026-11-29T19:23:08.247297+00:00",
+    "cost": 2,
+    "model": "jma_gsm",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980188.5067618,
+    "retrieved_utc": "2026-11-29T19:23:08.506761+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980188.5165918,
+    "retrieved_utc": "2026-11-29T19:23:08.516591+00:00",
+    "cost": 2,
+    "model": "ncep_gfs_seamless",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980188.5334961,
+    "retrieved_utc": "2026-11-29T19:23:08.533496+00:00",
+    "cost": 2,
+    "model": "jma_gsm",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980188.8675542,
+    "retrieved_utc": "2026-11-29T19:23:08.867554+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980188.879704,
+    "retrieved_utc": "2026-11-29T19:23:08.879704+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980188.8930569,
+    "retrieved_utc": "2026-11-29T19:23:08.894540+00:00",
+    "cost": 2,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980191.4053102,
+    "retrieved_utc": "2026-11-29T19:23:11.405310+00:00",
+    "cost": 115,
+    "model": "jma_gsm",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980195.732385,
+    "retrieved_utc": "2026-11-29T19:23:15.732385+00:00",
+    "cost": 115,
+    "model": "jma_gsm",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980199.7300055,
+    "retrieved_utc": "2026-11-29T19:23:19.730005+00:00",
+    "cost": 115,
+    "model": "jma_gsm",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980204.0854275,
+    "retrieved_utc": "2026-11-29T19:23:24.085427+00:00",
+    "cost": 115,
+    "model": "cmc_gem_gdps",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980252.421958,
+    "retrieved_utc": "2026-11-29T19:24:12.421957+00:00",
+    "cost": 115,
+    "model": "cmc_gem_gdps",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980268.0552015,
+    "retrieved_utc": "2026-11-29T19:24:28.055201+00:00",
+    "cost": 115,
+    "model": "cmc_gem_gdps",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980282.9333417,
+    "retrieved_utc": "2026-11-29T19:24:42.933341+00:00",
+    "cost": 115,
+    "model": "cmc_gem_gdps",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980299.9007723,
+    "retrieved_utc": "2026-11-29T19:24:59.900772+00:00",
+    "cost": 115,
+    "model": "icon_seamless",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980321.4632115,
+    "retrieved_utc": "2026-11-29T19:25:21.463211+00:00",
+    "cost": 115,
+    "model": "icon_seamless",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980348.155662,
+    "retrieved_utc": "2026-11-29T19:25:48.155662+00:00",
+    "cost": 115,
+    "model": "icon_seamless",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980374.8744423,
+    "retrieved_utc": "2026-11-29T19:26:14.874442+00:00",
+    "cost": 115,
+    "model": "icon_seamless",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980391.6091611,
+    "retrieved_utc": "2026-11-29T19:26:31.609161+00:00",
+    "cost": 115,
+    "model": "ncep_gfs_seamless",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980397.7354882,
+    "retrieved_utc": "2026-11-29T19:26:37.735488+00:00",
+    "cost": 115,
+    "model": "ncep_gfs_seamless",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980409.172433,
+    "retrieved_utc": "2026-11-29T19:26:49.172432+00:00",
+    "cost": 115,
+    "model": "ncep_gfs_seamless",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980435.887873,
+    "retrieved_utc": "2026-11-29T19:27:15.887872+00:00",
+    "cost": 115,
+    "model": "ncep_gfs_seamless",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980452.6115766,
+    "retrieved_utc": "2026-11-29T19:27:32.611576+00:00",
+    "cost": 115,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980458.743535,
+    "retrieved_utc": "2026-11-29T19:27:38.743535+00:00",
+    "cost": 115,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980470.1742024,
+    "retrieved_utc": "2026-11-29T19:27:50.174202+00:00",
+    "cost": 115,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980496.9029074,
+    "retrieved_utc": "2026-11-29T19:28:16.902907+00:00",
+    "cost": 115,
+    "model": "ukmo_global_deterministic_10km",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980513.628932,
+    "retrieved_utc": "2026-11-29T19:28:33.628932+00:00",
+    "cost": 115,
+    "model": "ukmo_global_deterministic_10km",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980521.2820058,
+    "retrieved_utc": "2026-11-29T19:28:41.282005+00:00",
+    "cost": 115,
+    "model": "ukmo_global_deterministic_10km",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980531.1914468,
+    "retrieved_utc": "2026-11-29T19:28:51.191446+00:00",
+    "cost": 115,
+    "model": "ukmo_global_deterministic_10km",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795980537.8530629,
+    "retrieved_utc": "2026-11-29T19:28:57.853063+00:00",
+    "cost": 1,
+    "model": "era5",
+    "endpoint": "https://archive-api.open-meteo.com/v1/archive"
+  },
+  {
+    "timestamp": 1795980538.0857108,
+    "retrieved_utc": "2026-11-29T19:28:58.085710+00:00",
+    "cost": 1,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://archive-api.open-meteo.com/v1/archive"
+  },
+  {
+    "timestamp": 1795984908.5190108,
+    "retrieved_utc": "2026-11-29T20:41:48.519010+00:00",
+    "cost": 115,
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795984910.1234958,
+    "retrieved_utc": "2026-11-29T20:41:50.123496+00:00",
+    "cost": 115,
+    "model": "ecmwf_ifs04",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795984930.0692225,
+    "retrieved_utc": "2026-11-29T20:42:10.069222+00:00",
+    "cost": 115,
+    "model": "cma_grapes_global",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795984935.780333,
+    "retrieved_utc": "2026-11-29T20:42:15.780333+00:00",
+    "cost": 115,
+    "model": "icon_global",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795984968.5760448,
+    "retrieved_utc": "2026-11-29T20:42:48.576044+00:00",
+    "cost": 115,
+    "model": "ecmwf_aifs025_single",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795985329.6649022,
+    "retrieved_utc": "2026-11-29T20:48:49.664902+00:00",
+    "cost": 115,
+    "model": "jma_gsm",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795985331.3145194,
+    "retrieved_utc": "2026-11-29T20:48:51.314519+00:00",
+    "cost": 115,
+    "model": "jma_gsm",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795985332.850069,
+    "retrieved_utc": "2026-11-29T20:48:52.850069+00:00",
+    "cost": 115,
+    "model": "jma_gsm",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795985334.744524,
+    "retrieved_utc": "2026-11-29T20:48:54.744524+00:00",
+    "cost": 115,
+    "model": "cmc_gem_gdps",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795985390.6777534,
+    "retrieved_utc": "2026-11-29T20:49:50.677753+00:00",
+    "cost": 115,
+    "model": "cmc_gem_gdps",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795985392.582725,
+    "retrieved_utc": "2026-11-29T20:49:52.582725+00:00",
+    "cost": 115,
+    "model": "cmc_gem_gdps",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795985394.8738797,
+    "retrieved_utc": "2026-11-29T20:49:54.873879+00:00",
+    "cost": 115,
+    "model": "ncep_gfs_seamless",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795985396.5084026,
+    "retrieved_utc": "2026-11-29T20:49:56.508402+00:00",
+    "cost": 115,
+    "model": "ncep_gfs_seamless",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795985451.686433,
+    "retrieved_utc": "2026-11-29T20:50:51.686433+00:00",
+    "cost": 115,
+    "model": "ncep_gfs_seamless",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795985457.1262162,
+    "retrieved_utc": "2026-11-29T20:50:57.126216+00:00",
+    "cost": 72,
+    "model": "era5",
+    "endpoint": "https://archive-api.open-meteo.com/v1/archive"
+  },
+  {
+    "timestamp": 1795985457.8449044,
+    "retrieved_utc": "2026-11-29T20:50:57.844904+00:00",
+    "cost": 72,
+    "model": "era5",
+    "endpoint": "https://archive-api.open-meteo.com/v1/archive"
+  },
+  {
+    "timestamp": 1795985458.5420134,
+    "retrieved_utc": "2026-11-29T20:50:58.542013+00:00",
+    "cost": 72,
+    "model": "era5",
+    "endpoint": "https://archive-api.open-meteo.com/v1/archive"
+  },
+  {
+    "timestamp": 1795985459.219441,
+    "retrieved_utc": "2026-11-29T20:50:59.219441+00:00",
+    "cost": 72,
+    "model": "era5",
+    "endpoint": "https://archive-api.open-meteo.com/v1/archive"
+  },
+  {
+    "timestamp": 1795985459.9753382,
+    "retrieved_utc": "2026-11-29T20:50:59.975338+00:00",
+    "cost": 72,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://archive-api.open-meteo.com/v1/archive"
+  },
+  {
+    "timestamp": 1795985512.693117,
+    "retrieved_utc": "2026-11-29T20:51:52.693117+00:00",
+    "cost": 72,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://archive-api.open-meteo.com/v1/archive"
+  },
+  {
+    "timestamp": 1795985518.14124,
+    "retrieved_utc": "2026-11-29T20:51:58.141239+00:00",
+    "cost": 72,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://archive-api.open-meteo.com/v1/archive"
+  },
+  {
+    "timestamp": 1795985518.832256,
+    "retrieved_utc": "2026-11-29T20:51:58.832256+00:00",
+    "cost": 72,
+    "model": "ecmwf_ifs",
+    "endpoint": "https://archive-api.open-meteo.com/v1/archive"
+  },
+  {
+    "timestamp": 1795986061.025998,
+    "retrieved_utc": "2026-11-29T21:01:01.025998+00:00",
+    "cost": 115,
+    "model": "meteofrance_arpege_world",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795986189.0533543,
+    "retrieved_utc": "2026-11-29T21:03:09.053354+00:00",
+    "cost": 115,
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795986192.664978,
+    "retrieved_utc": "2026-11-29T21:03:12.664978+00:00",
+    "cost": 115,
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795986194.2566156,
+    "retrieved_utc": "2026-11-29T21:03:14.256615+00:00",
+    "cost": 115,
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795986199.349761,
+    "retrieved_utc": "2026-11-29T21:03:19.349761+00:00",
+    "cost": 101,
+    "model": "icon_global",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795986250.064324,
+    "retrieved_utc": "2026-11-29T21:04:10.064323+00:00",
+    "cost": 101,
+    "model": "icon_global",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795986253.8908503,
+    "retrieved_utc": "2026-11-29T21:04:13.890850+00:00",
+    "cost": 101,
+    "model": "icon_global",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795986256.5021963,
+    "retrieved_utc": "2026-11-29T21:04:16.502196+00:00",
+    "cost": 72,
+    "model": "meteofrance_arpege_world",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795986259.0386221,
+    "retrieved_utc": "2026-11-29T21:04:19.038622+00:00",
+    "cost": 72,
+    "model": "meteofrance_arpege_world",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795986260.4996157,
+    "retrieved_utc": "2026-11-29T21:04:20.499615+00:00",
+    "cost": 72,
+    "model": "meteofrance_arpege_world",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795987177.398185,
+    "retrieved_utc": "2026-11-29T21:19:37.398185+00:00",
+    "cost": 115,
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795987177.5146074,
+    "retrieved_utc": "2026-11-29T21:19:37.514607+00:00",
+    "cost": 115,
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795987177.5186048,
+    "retrieved_utc": "2026-11-29T21:19:37.518604+00:00",
+    "cost": 115,
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795987181.5031497,
+    "retrieved_utc": "2026-11-29T21:19:41.503149+00:00",
+    "cost": 115,
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795987238.4107432,
+    "retrieved_utc": "2026-11-29T21:20:38.410743+00:00",
+    "cost": 115,
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795987238.4157336,
+    "retrieved_utc": "2026-11-29T21:20:38.415733+00:00",
+    "cost": 115,
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795987238.4229765,
+    "retrieved_utc": "2026-11-29T21:20:38.422976+00:00",
+    "cost": 115,
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795988683.530314,
+    "retrieved_utc": "2026-11-29T21:44:43.530313+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988685.8390768,
+    "retrieved_utc": "2026-11-29T21:44:45.839076+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795988689.0,
+      60.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988688.109647,
+    "retrieved_utc": "2026-11-29T21:44:48.109647+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795988689.0,
+      60.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988691.6542277,
+    "retrieved_utc": "2026-11-29T21:44:51.654227+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988693.8622825,
+    "retrieved_utc": "2026-11-29T21:44:53.862282+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988696.0297024,
+    "retrieved_utc": "2026-11-29T21:44:56.029702+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988698.437929,
+    "retrieved_utc": "2026-11-29T21:44:58.437929+00:00",
+    "cost": 115,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795988759.0302267,
+    "retrieved_utc": "2026-11-29T21:45:59.030226+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988764.825249,
+    "retrieved_utc": "2026-11-29T21:46:04.825248+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988767.5719845,
+    "retrieved_utc": "2026-11-29T21:46:07.571984+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988769.8584056,
+    "retrieved_utc": "2026-11-29T21:46:09.858405+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988772.9324348,
+    "retrieved_utc": "2026-11-29T21:46:12.932434+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988775.5416205,
+    "retrieved_utc": "2026-11-29T21:46:15.541620+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988777.6340907,
+    "retrieved_utc": "2026-11-29T21:46:17.634090+00:00",
+    "cost": 115,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795988838.2946384,
+    "retrieved_utc": "2026-11-29T21:47:18.294638+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988840.2750797,
+    "retrieved_utc": "2026-11-29T21:47:20.275079+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988842.2615652,
+    "retrieved_utc": "2026-11-29T21:47:22.261565+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988844.1875942,
+    "retrieved_utc": "2026-11-29T21:47:24.187594+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795988869.0,
+      60.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988846.1648002,
+    "retrieved_utc": "2026-11-29T21:47:26.164800+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795988869.0,
+      60.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988848.0807385,
+    "retrieved_utc": "2026-11-29T21:47:28.080738+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795988869.0,
+      60.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988850.0379038,
+    "retrieved_utc": "2026-11-29T21:47:30.037903+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795988869.0,
+      60.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988870.0078018,
+    "retrieved_utc": "2026-11-29T21:47:50.007801+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988871.9440663,
+    "retrieved_utc": "2026-11-29T21:47:51.944066+00:00",
+    "cost": 115,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795988932.5253246,
+    "retrieved_utc": "2026-11-29T21:48:52.525324+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988934.4898262,
+    "retrieved_utc": "2026-11-29T21:48:54.489826+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988936.4544947,
+    "retrieved_utc": "2026-11-29T21:48:56.454494+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988938.4577093,
+    "retrieved_utc": "2026-11-29T21:48:58.457709+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988940.3897681,
+    "retrieved_utc": "2026-11-29T21:49:00.389768+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988942.3810244,
+    "retrieved_utc": "2026-11-29T21:49:02.381024+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795988944.4067626,
+    "retrieved_utc": "2026-11-29T21:49:04.407764+00:00",
+    "cost": 115,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795989005.0280843,
+    "retrieved_utc": "2026-11-29T21:50:05.028084+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795989007.190891,
+    "retrieved_utc": "2026-11-29T21:50:07.190891+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795989649.0,
+      3600.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795989009.9761617,
+    "retrieved_utc": "2026-11-29T21:50:09.976161+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795989649.0,
+      3600.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795989650.0097907,
+    "retrieved_utc": "2026-11-29T22:00:50.009790+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795989652.7525587,
+    "retrieved_utc": "2026-11-29T22:00:52.752558+00:00",
+    "cost": 115,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795989713.3463953,
+    "retrieved_utc": "2026-11-29T22:01:53.346395+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795989715.4089954,
+    "retrieved_utc": "2026-11-29T22:01:55.408995+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795996849.0,
+      86400.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795996850.001506,
+    "retrieved_utc": "2026-11-30T00:00:50.001506+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795996853.7643979,
+    "retrieved_utc": "2026-11-30T00:00:53.764397+00:00",
+    "cost": 115,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795996914.335231,
+    "retrieved_utc": "2026-11-30T00:01:54.335231+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795996917.7259874,
+    "retrieved_utc": "2026-11-30T00:01:57.725987+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795996942.0,
+      60.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795996920.7282426,
+    "retrieved_utc": "2026-11-30T00:02:00.728242+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795996942.0,
+      60.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795996923.089041,
+    "retrieved_utc": "2026-11-30T00:02:03.089040+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795996942.0,
+      60.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795996926.4385164,
+    "retrieved_utc": "2026-11-30T00:02:06.438516+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795996942.0,
+      60.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795996943.0024085,
+    "retrieved_utc": "2026-11-30T00:02:23.002408+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795996945.5300941,
+    "retrieved_utc": "2026-11-30T00:02:25.530094+00:00",
+    "cost": 115,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795997006.0974185,
+    "retrieved_utc": "2026-11-30T00:03:26.097418+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997008.4766839,
+    "retrieved_utc": "2026-11-30T00:03:28.476683+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997011.3087611,
+    "retrieved_utc": "2026-11-30T00:03:31.308761+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997014.2432914,
+    "retrieved_utc": "2026-11-30T00:03:34.243291+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997016.9115016,
+    "retrieved_utc": "2026-11-30T00:03:36.911501+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997019.2687278,
+    "retrieved_utc": "2026-11-30T00:03:39.268727+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997021.5587938,
+    "retrieved_utc": "2026-11-30T00:03:41.558793+00:00",
+    "cost": 115,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795997083.195647,
+    "retrieved_utc": "2026-11-30T00:04:43.195647+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997085.7001715,
+    "retrieved_utc": "2026-11-30T00:04:45.700171+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997087.7179687,
+    "retrieved_utc": "2026-11-30T00:04:47.717968+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997089.7473357,
+    "retrieved_utc": "2026-11-30T00:04:49.747335+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997091.80142,
+    "retrieved_utc": "2026-11-30T00:04:51.801420+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997094.1441662,
+    "retrieved_utc": "2026-11-30T00:04:54.144166+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997096.3019516,
+    "retrieved_utc": "2026-11-30T00:04:56.301951+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997098.2887328,
+    "retrieved_utc": "2026-11-30T00:04:58.288732+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795997122.0,
+      60.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997100.3784003,
+    "retrieved_utc": "2026-11-30T00:05:00.378400+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795997122.0,
+      60.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997103.5415363,
+    "retrieved_utc": "2026-11-30T00:05:03.541536+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795997122.0,
+      60.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997106.2350228,
+    "retrieved_utc": "2026-11-30T00:05:06.235022+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795997122.0,
+      60.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997123.0055475,
+    "retrieved_utc": "2026-11-30T00:05:23.005547+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997125.6543767,
+    "retrieved_utc": "2026-11-30T00:05:25.654376+00:00",
+    "cost": 115,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795997186.320625,
+    "retrieved_utc": "2026-11-30T00:06:26.320625+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997188.811567,
+    "retrieved_utc": "2026-11-30T00:06:28.811567+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997191.3222187,
+    "retrieved_utc": "2026-11-30T00:06:31.322218+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997194.614936,
+    "retrieved_utc": "2026-11-30T00:06:34.614936+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997197.7394903,
+    "retrieved_utc": "2026-11-30T00:06:37.739490+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997200.3121943,
+    "retrieved_utc": "2026-11-30T00:06:40.313195+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997203.9608827,
+    "retrieved_utc": "2026-11-30T00:06:43.960882+00:00",
+    "cost": 115,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795997264.546613,
+    "retrieved_utc": "2026-11-30T00:07:44.546613+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997266.733588,
+    "retrieved_utc": "2026-11-30T00:07:46.733588+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997268.780171,
+    "retrieved_utc": "2026-11-30T00:07:48.780170+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997270.9312031,
+    "retrieved_utc": "2026-11-30T00:07:50.931203+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997272.9719114,
+    "retrieved_utc": "2026-11-30T00:07:52.971911+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997275.5550103,
+    "retrieved_utc": "2026-11-30T00:07:55.555010+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997279.1619732,
+    "retrieved_utc": "2026-11-30T00:07:59.161973+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795997302.0,
+      60.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997281.826602,
+    "retrieved_utc": "2026-11-30T00:08:01.826602+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795997302.0,
+      60.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997284.046327,
+    "retrieved_utc": "2026-11-30T00:08:04.046327+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795997302.0,
+      60.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997286.4383512,
+    "retrieved_utc": "2026-11-30T00:08:06.438351+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1795997302.0,
+      60.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997303.0069351,
+    "retrieved_utc": "2026-11-30T00:08:23.006935+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997305.736316,
+    "retrieved_utc": "2026-11-30T00:08:25.736315+00:00",
+    "cost": 115,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1795997366.4476626,
+    "retrieved_utc": "2026-11-30T00:09:26.447662+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1795997368.7814896,
+    "retrieved_utc": "2026-11-30T00:09:28.781489+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_quota_key": [
+      1796000422.0,
+      3600.0
+    ],
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1796000423.0046458,
+    "retrieved_utc": "2026-11-30T01:00:23.004646+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1796000425.5069163,
+    "retrieved_utc": "2026-11-30T01:00:25.506916+00:00",
+    "cost": 115,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1796000486.1228397,
+    "retrieved_utc": "2026-11-30T01:01:26.122839+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1796000489.5766425,
+    "retrieved_utc": "2026-11-30T01:01:29.576642+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1796000492.2177827,
+    "retrieved_utc": "2026-11-30T01:01:32.217782+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1796000494.213231,
+    "retrieved_utc": "2026-11-30T01:01:34.213231+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1796000497.3730352,
+    "retrieved_utc": "2026-11-30T01:01:37.373035+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1796000499.4106195,
+    "retrieved_utc": "2026-11-30T01:01:39.410619+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1796000501.6360855,
+    "retrieved_utc": "2026-11-30T01:01:41.636085+00:00",
+    "cost": 115,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast"
+  },
+  {
+    "timestamp": 1796000562.2549605,
+    "retrieved_utc": "2026-11-30T01:02:42.254960+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1796000564.4418488,
+    "retrieved_utc": "2026-11-30T01:02:44.442850+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  },
+  {
+    "timestamp": 1796000567.2699971,
+    "retrieved_utc": "2026-11-30T01:02:47.269997+00:00",
+    "cost": 114.74286,
+    "estimated_cost": 115,
+    "quota_mode": "server",
+    "model": "ecmwf_ifs025",
+    "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+    "server_cost": 114.74286
+  }
+]
