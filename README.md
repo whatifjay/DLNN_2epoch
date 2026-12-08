@@ -27,9 +27,33 @@ For catalogue stations, every forecast and historical request sends the supplied
 
 ## Python and dependencies
 
-Run commands in the project directory from a persistent VS Code PowerShell terminal. Prefer an existing Python 3.9+ environment containing the packages listed in `requirements.txt`: `requests>=2.24` and `pandas>=1.5`. The extractor does not install packages or alter Python environments.
+The project runs on **macOS, Linux and Windows**. You need Python 3.9 or newer with the packages in `requirements.txt` (`requests>=2.24`, `pandas>=1.5`). The extractor never installs packages or changes your Python environment, so set one up first. Always run commands from the project folder (the one containing `extract_open_meteo.py`), in a terminal you can leave open during long downloads.
 
-On this machine, the usable fallback discovered during implementation was `C:\Program Files\QGIS 3.28.8\apps\Python39\python.exe`, containing requests 2.24.0 and pandas 2.0.2. It needs the QGIS `bin` DLL directory registered inside its Python process for SSL. The following wrapper applies only to the current invocation; it does not edit PATH, install packages, change certificate verification or modify QGIS:
+### macOS / Linux (Terminal, zsh or bash)
+
+```bash
+cd path/to/DLNN_2epoch
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+On macOS, use `python3` to create the environment: the system may not have a `python` command. Once `.venv` is activated, `python` points to the environment, so the commands below work unchanged. Run `source .venv/bin/activate` again in each new terminal. To stop the Mac sleeping during an unattended extraction, prefix the command with `caffeinate -i`, for example `caffeinate -i python extract_open_meteo.py extract --models ecmwf_ifs025`.
+
+### Windows (PowerShell, e.g. in VS Code)
+
+```powershell
+cd path\to\DLNN_2epoch
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+
+If PowerShell refuses to run `Activate.ps1`, allow local scripts for your user once with `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`. Use `py` if `python` is not on your PATH. In Command Prompt instead of PowerShell, activate with `.venv\Scripts\activate.bat`.
+
+#### Optional Windows fallback: QGIS's bundled Python
+
+On the original Windows machine, no standalone Python was available, and the Python bundled with QGIS 3.28.8 was used instead (`C:\Program Files\QGIS 3.28.8\apps\Python39\python.exe`, with requests 2.24.0 and pandas 2.0.2). It needs the QGIS `bin` DLL directory registered inside its Python process for SSL. The following wrapper applies only to the current invocation; it does not edit PATH, install packages, change certificate verification or modify QGIS. Adjust the path to your QGIS version:
 
 ```powershell
 $qgisPython = 'C:\Program Files\QGIS 3.28.8\apps\Python39\python.exe'
@@ -40,30 +64,35 @@ function Invoke-OpenMeteo {
 }
 ```
 
-For that fallback, replace `python extract_open_meteo.py ...` in the commands below with `Invoke-OpenMeteo -ExtractorArgs @('command', 'argument', ...)`. For example:
+With this fallback, replace `python extract_open_meteo.py ...` in the commands below with `Invoke-OpenMeteo -ExtractorArgs @('command', 'argument', ...)`. For example:
 
 ```powershell
 Invoke-OpenMeteo -ExtractorArgs @('dry-run')
-Invoke-OpenMeteo -ExtractorArgs @('acceptance')
-Invoke-OpenMeteo -ExtractorArgs @('test')
+Invoke-OpenMeteo -ExtractorArgs @('extract', '--models', 'ecmwf_ifs025', '--quota-mode', 'server')
 ```
+
+To run the offline tests with it:
+
+```powershell
+& $qgisPython -c "import os, runpy, sys; qgis_dlls = os.add_dll_directory(r'C:\Program Files\QGIS 3.28.8\bin'); sys.argv = ['unittest', '-v', 'test_open_meteo']; runpy.run_module('unittest', run_name='__main__')"
+```
+
+### Running the commands
+
+The commands in the rest of this README are identical on every platform once the environment is activated. They are written as `python ...`; if you skipped the virtual environment, use `python3` on macOS/Linux or `py` on Windows. Folder paths are shown with `/`; Windows accepts either `/` or `\`.
 
 ## Offline checks
 
 These commands make zero weather API requests:
 
-```powershell
+```shell
 python extract_open_meteo.py dry-run
 python -m unittest -v test_open_meteo
 ```
 
 Running `python extract_open_meteo.py` without a command also performs a dry run. It prints the enabled fields, catalogue size, selected pilot stations and estimated quota consumption.
 
-With the QGIS fallback, run the offline tests as follows:
-
-```powershell
-& $qgisPython -c "import os, runpy, sys; qgis_dlls = os.add_dll_directory(r'C:\Program Files\QGIS 3.28.8\bin'); sys.argv = ['unittest', '-v', 'test_open_meteo']; runpy.run_module('unittest', run_name='__main__')"
-```
+Note: `test_open_meteo.py` is not currently committed to this repository, so the `unittest` command fails until it is added back.
 
 The offline suite uses synthetic responses and temporary files to check request toggles, schema and units, expected timestamps, coverage rules, retry accounting, preservation of existing columns and independent restart/resume behavior. Passing it does not establish live archive availability.
 
@@ -71,7 +100,7 @@ The offline suite uses synthetic responses and temporary files to check request 
 
 The acceptance command requests Évora city at latitude 38.572157, longitude -7.908406, on 2026-05-01, using `ecmwf_ifs`, GMT and both variables at leads 0-7:
 
-```powershell
+```shell
 python extract_open_meteo.py acceptance
 ```
 
@@ -79,7 +108,7 @@ Expected structure is 24 rows and 17 CSV columns, including `timestamp_utc`. `Te
 
 Run full-period forecast screening for all configured candidates or a named subset:
 
-```powershell
+```shell
 python extract_open_meteo.py test
 python extract_open_meteo.py test --models ecmwf_ifs025,icon_global
 python extract_open_meteo.py test --models meteofrance_arpege_world
@@ -89,7 +118,7 @@ Each product is first tested over the full period at Évora city. If it passes t
 
 Test historical support separately, over the same full period and pilot locations:
 
-```powershell
+```shell
 python extract_open_meteo.py historical-test
 python extract_open_meteo.py historical-test --models era5,ecmwf_ifs
 ```
@@ -124,13 +153,13 @@ After explicit approval, populate `config.json`'s `models` list with the approve
 
 The current approved product can be started or resumed with:
 
-```powershell
+```shell
 python extract_open_meteo.py extract --models ecmwf_ifs025
 ```
 
 Repeating the command resumes its verified checkpoints. To gather useful remaining data while observing server limits instead of waiting for the local estimated budgets, use:
 
-```powershell
+```shell
 python extract_open_meteo.py extract --models ecmwf_ifs025 --quota-mode server
 ```
 
@@ -138,7 +167,7 @@ This diagnostic mode uses one worker and ordinary extraction requests; it does n
 
 These additional examples require the relevant products to be approved and added to their configuration lists first:
 
-```powershell
+```shell
 # All approved products, all 96 configured catalogue stations.
 python extract_open_meteo.py extract
 
@@ -151,19 +180,13 @@ python extract_open_meteo.py extract-historical --models era5
 python extract_open_meteo.py extract-historical --models era5,ecmwf_ifs
 ```
 
-Equivalent QGIS invocation for the currently approved product in server mode:
-
-```powershell
-Invoke-OpenMeteo -ExtractorArgs @('extract', '--models', 'ecmwf_ifs025', '--quota-mode', 'server')
-```
-
 Forecast products use `data/open_meteo/forecast/<model>/<uid>.csv`; historical products use `data/open_meteo/historical/<model>/<uid>.csv`. Every product has its own metadata sidecar, raw-response directory and completion state. CSV files have one row per expected UTC hour and exact API field names. The original station code remains in metadata; numeric UID filenames avoid slash collisions. Forecast and historical `ecmwf_ifs` outputs use different endpoints and directories and retain those identities.
 
 Saved identity, coordinates, endpoint, elevation/spatial settings, timestamps, units and content hash are checked before reuse. Completed requests containing genuine archive nulls are checkpoints, so restarting does not repeatedly download the same missing archive values. Newly enabled fields download only previously unrequested fields/intervals and join on the exact timestamp. Existing values and disabled columns are preserved. Changed variables or altitude settings require a fresh pilot before production. Valid matching pilot station downloads can be reused in production. Repeating either extraction command with a single product resumes that product without processing the others.
 
 New raw responses also receive a `raw/*.request.json` sidecar containing the query, endpoint and raw-file SHA-256 checksum before the CSV checkpoint is committed. If interrupted after both raw files are saved, the next run verifies and reuses that response without another API request. Older raw responses without this proof remain preserved; the extractor does not infer their query or overwrite them. Existing valid CSV/metadata checkpoints remain reusable. Responses not yet persisted with their proof may need to be requested again.
 
-Ctrl+C cancels queued stations and wakes workers waiting for quota, keeping completed chunks, metadata and usage accounting. The main thread checks worker completion every 0.5 seconds so Windows can process the interruption. An HTTP request already in progress may still need to finish or time out before shutdown completes. Repeat the relevant model/subset command to resume. A process lock prevents two extractors using this workspace ledger simultaneously. Keep the terminal open, the computer awake, and the network connected during unattended work.
+Ctrl+C cancels queued stations and wakes workers waiting for quota, keeping completed chunks, metadata and usage accounting. The main thread checks worker completion every 0.5 seconds so the interruption is handled promptly on every platform (this matters most on Windows). An HTTP request already in progress may still need to finish or time out before shutdown completes. Repeat the relevant model/subset command to resume. A process lock prevents two extractors using this workspace ledger simultaneously. Keep the terminal open, the computer awake, and the network connected during unattended work. On macOS, `caffeinate -i` (see above) keeps the computer awake; on Windows, adjust the power and sleep settings.
 
 ## Quota accounting and operation
 
@@ -193,6 +216,18 @@ Both modes record `quota_mode`, `server_equivalent_calls` and `rate_limit_header
 ```
 
 Keep the ledger, pause state, request log, CSVs, metadata and raw-response directories together. Restarting or changing quota mode verifies and reuses completed downloads; only outstanding fields/date chunks require requests. A request interrupted before its raw response and proof are saved may need to be repeated. Retries are bounded; invalid non-transient 4xx parameters stop. Long failed requests can fall back to smaller non-overlapping date chunks. Response metadata records wall-clock elapsed time and bytes; it also retains Open-Meteo's `generationtime_ms` in raw JSON, which measures a different thing.
+
+## Cleaning the ECMWF data
+
+`clean_ecmwf.py` turns the downloaded `ecmwf_ifs025` checkpoints into analysis-ready files without touching the originals. Run it from the project folder on any platform, with no API requests:
+
+```shell
+python clean_ecmwf.py
+```
+
+It writes `data/clean/ecmwf_ifs025/<uid>.csv` (one file per station, same layout as the source), `data/clean/ecmwf_ifs025_all_stations.csv.gz` (all 96 stations in one long table with `station_uid`, `station_code`, `station_name`, `latitude`, `longitude`, `altitude_m`; pandas reads the `.gz` directly) and `data/clean/ecmwf_ifs025_cleaning_report.json` (hours filled and still blank per station and column).
+
+Rules: the full 2024-01-01 to 2026-09-30 period is kept. The archive starts at 2024-02-02 22:00 and each lead starts one day later, so those early hours stay blank. Interior gaps at leads ≥ 1 are filled with the mean of the neighbouring leads (k−1 and k+1, never lead 0), rounded to 0.1, and marked in a `<column>_filled` flag column. In practice this fills lead-5 and lead-7 precipitation for 129 hours from 2026-04-17 13:00. Day-0 precipitation's 243-hour gap from 2024-02-19 22:00 stays blank, because lead 1 is a different forecast run. Nothing is clipped, dropped or interpolated in time.
 
 ## Inputs and remaining scope
 

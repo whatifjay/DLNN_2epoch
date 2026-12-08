@@ -1,0 +1,2504 @@
+{
+ "model": "ecmwf_ifs025",
+ "source": "data/open_meteo/forecast/ecmwf_ifs025",
+ "stations": 96,
+ "rows_per_station": 24096,
+ "per_station": {
+  "920684968": {
+   "code": "28K/02UG",
+   "name": "ÁLAMO",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920684970": {
+   "code": "21M/02UG",
+   "name": "ALANDROAL",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920684986": {
+   "code": "26J/04UG",
+   "name": "ALBERNOA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920684996": {
+   "code": "28J/01G",
+   "name": "ALCARIA LONGA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685006": {
+   "code": "18K/02UG",
+   "name": "ALDEIA DA MATA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685010": {
+   "code": "28H/01G",
+   "name": "ALDEIA DE PALHEIROS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685012": {
+   "code": "18N/02G",
+   "name": "ALEGRETE",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685022": {
+   "code": "27K/01UG",
+   "name": "ALGODÔR",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685038": {
+   "code": "28I/01UG",
+   "name": "ALMODÔVAR",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685040": {
+   "code": "17L/03UG",
+   "name": "ALPALHÃO",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685042": {
+   "code": "18L/01UG",
+   "name": "ALTER DO CHÃO",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685054": {
+   "code": "24N/01UG",
+   "name": "AMARELEJA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685068": {
+   "code": "21J/02UG",
+   "name": "ARRAIOLOS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685072": {
+   "code": "19N/01UG",
+   "name": "ARRONCHES",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685080": {
+   "code": "19J/03UG",
+   "name": "AVIS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685082": {
+   "code": "21K/01UG",
+   "name": "AZARUJA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685110": {
+   "code": "17M/03UG",
+   "name": "BEIRÃ",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685126": {
+   "code": "20I/02UG",
+   "name": "BROTAS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685132": {
+   "code": "18K/01C",
+   "name": "CAMPO EXPERIMENTAL CRATO (CHANÇA)",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685142": {
+   "code": "19L/01UG",
+   "name": "CABEÇO DE VIDE",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685148": {
+   "code": "20O/02UG",
+   "name": "CAIA (MONTE CALDEIRA)",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685170": {
+   "code": "21L/01UG",
+   "name": "CANAL",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685198": {
+   "code": "20K/02UG",
+   "name": "CASA BRANCA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685210": {
+   "code": "17M/01G",
+   "name": "CASTELO DE VIDE",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685218": {
+   "code": "27I/01G",
+   "name": "CASTRO VERDE",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685232": {
+   "code": "27E/01UG",
+   "name": "CERCAL DO ALENTEJO",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685262": {
+   "code": "17K/01UG",
+   "name": "COMENDA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685264": {
+   "code": "23E/01C",
+   "name": "COMPORTA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685268": {
+   "code": "27K/02UG",
+   "name": "CORTE DA VELHA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685280": {
+   "code": "19O/03UG",
+   "name": "DEGOLADOS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685300": {
+   "code": "19N/03UG",
+   "name": "ESPERANÇA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685310": {
+   "code": "20L/01G",
+   "name": "ESTREMOZ",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685312": {
+   "code": "21K/02UG",
+   "name": "ÉVORA-MONTE",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685386": {
+   "code": "29J/05UG",
+   "name": "GUEDELHAS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685398": {
+   "code": "21N/01UG",
+   "name": "JUROMENHA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685416": {
+   "code": "21G/02UG",
+   "name": "LAVRE",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685472": {
+   "code": "28L/01UG",
+   "name": "MÉRTOLA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685494": {
+   "code": "22F/03C",
+   "name": "MOINHOLA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685500": {
+   "code": "16L/01UG",
+   "name": "MONTALVÃO",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685508": {
+   "code": "25M/03C",
+   "name": "MONTE DA TORRE",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685512": {
+   "code": "22H/01UG",
+   "name": "MONTEMOR-O-NOVO",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685514": {
+   "code": "23F/01UG",
+   "name": "MONTEVIL",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685516": {
+   "code": "22L/03UG",
+   "name": "MONTOITO",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685558": {
+   "code": "27H/01CG",
+   "name": "PANÓIAS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685584": {
+   "code": "29K/04UG",
+   "name": "PENEDOS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685590": {
+   "code": "28J/02UG",
+   "name": "PENILHOS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685618": {
+   "code": "24K/01UG",
+   "name": "PORTEL",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685626": {
+   "code": "16L/04UG",
+   "name": "PÓVOA E MEADAS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685652": {
+   "code": "23L/01G",
+   "name": "REGUENGOS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685654": {
+   "code": "27G/01G",
+   "name": "RELÍQUIAS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685656": {
+   "code": "21I/01UG",
+   "name": "REPRESA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685668": {
+   "code": "22M/03UG",
+   "name": "ROSÁRIO (CAPELINS)",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685670": {
+   "code": "29I/01UG",
+   "name": "SÃO BARNABÉ",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685678": {
+   "code": "26F/01UG",
+   "name": "SÃO DOMINGOS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685680": {
+   "code": "21H/01UG",
+   "name": "SÃO GERALDO",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685684": {
+   "code": "18N/01UG",
+   "name": "SÃO JULIÃO",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685688": {
+   "code": "23K/01UG",
+   "name": "SÃO MANÇOS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685702": {
+   "code": "29G/01UG",
+   "name": "SABÓIA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685712": {
+   "code": "26K/01UG",
+   "name": "SALVADA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685720": {
+   "code": "28H/03UG",
+   "name": "SANTANA DA SERRA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685724": {
+   "code": "22H/02UG",
+   "name": "SANTIAGO DO ESCOURAL",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685730": {
+   "code": "21J/03C",
+   "name": "BARRAGEM DO DIVOR",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685732": {
+   "code": "24H/02C",
+   "name": "BARRAGEM DE VALE DO GAIO",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685738": {
+   "code": "25L/01UG",
+   "name": "PEDROGÃO DO ALENTEJO",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685770": {
+   "code": "22G/01UG",
+   "name": "SÃO MARTINHO DE CASEBRES",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685784": {
+   "code": "22M/01UG",
+   "name": "SANTIAGO MAIOR",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685804": {
+   "code": "26L/01UG",
+   "name": "SERPA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685816": {
+   "code": "25N/01UG",
+   "name": "SOBRAL DA ADIÇA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685824": {
+   "code": "20K/01UG",
+   "name": "SOUSEL",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685838": {
+   "code": "26L/02UG",
+   "name": "SANTA IRIA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685842": {
+   "code": "25O/01UG",
+   "name": "SANTO ALEIXO DA RESTAURAÇÃO",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685844": {
+   "code": "20M/01UG",
+   "name": "SANTO ALEIXO (SORRAIA)",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685870": {
+   "code": "24H/01UG",
+   "name": "TORRÃO",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685884": {
+   "code": "26J/01UG",
+   "name": "TRINDADE",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685902": {
+   "code": "27J/03C",
+   "name": "VALE DE CAMELOS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685908": {
+   "code": "21K/03UG",
+   "name": "VALE PEREIRO",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685910": {
+   "code": "17L/02UG",
+   "name": "VALE DO PESO",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685922": {
+   "code": "21G/01UG",
+   "name": "VENDAS NOVAS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685932": {
+   "code": "24K/02UG",
+   "name": "VIDIGUEIRA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685956": {
+   "code": "21M/01UG",
+   "name": "VILA VIÇOSA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685968": {
+   "code": "21J/01UG",
+   "name": "VIMIEIRO",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685986": {
+   "code": "26F/02C",
+   "name": "BARRAGEM DE CAMPILHAS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920685988": {
+   "code": "25G/01UG",
+   "name": "AZINHEIRA BARROS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920686038": {
+   "code": "19K/01UG",
+   "name": "SEDA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920686048": {
+   "code": "28J/03UG",
+   "name": "SANTA BARBARA DE PADRÕES",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920686050": {
+   "code": "29J/03UG",
+   "name": "SANTA CRUZ",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920686052": {
+   "code": "22L/02UG",
+   "name": "SANTA SUSANA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920686088": {
+   "code": "26I/01UG",
+   "name": "SANTA VITÓRIA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920686118": {
+   "code": "20I/01G",
+   "name": "PAVIA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920686120": {
+   "code": "28K/01UG",
+   "name": "SÃO JOÃO DOS CALDEIREIROS",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920686162": {
+   "code": "17J/02UG",
+   "name": "MARGEM",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920752474": {
+   "code": "19J/04C",
+   "name": "BARRAGEM DO MARANHÃO",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920752476": {
+   "code": "19O/02C",
+   "name": "BARRAGEM DO CAIA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920752492": {
+   "code": "23G/01C",
+   "name": "BARRAGEM DE PEGO DO ALTAR",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920752500": {
+   "code": "26I/02C",
+   "name": "BARRAGEM DO ROXO",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  },
+  "920752510": {
+   "code": "28G/01C",
+   "name": "BARRAGEM DE MIRA",
+   "hours_filled": {
+    "precipitation_previous_day5": 129,
+    "precipitation_previous_day7": 129
+   },
+   "hours_still_blank": {
+    "precipitation": 1033,
+    "precipitation_previous_day1": 814,
+    "precipitation_previous_day2": 838,
+    "precipitation_previous_day3": 862,
+    "precipitation_previous_day4": 886,
+    "precipitation_previous_day5": 910,
+    "precipitation_previous_day6": 934,
+    "precipitation_previous_day7": 958,
+    "temperature_2m": 792,
+    "temperature_2m_previous_day1": 816,
+    "temperature_2m_previous_day2": 840,
+    "temperature_2m_previous_day3": 864,
+    "temperature_2m_previous_day4": 888,
+    "temperature_2m_previous_day5": 912,
+    "temperature_2m_previous_day6": 936,
+    "temperature_2m_previous_day7": 960
+   }
+  }
+ }
+}
