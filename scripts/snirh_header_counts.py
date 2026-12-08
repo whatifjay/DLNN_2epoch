@@ -1,10 +1,10 @@
 """Count unique stations per measurement header in downloaded SNIRH CSVs.
 
-Run this file in VS Code, or: python snirh_header_counts.py
+Run: python scripts/snirh_header_counts.py
 The output has measurement headers in row 1 and station counts in row 2.
 Counts mean header presence, even when a measurement column is entirely empty.
 Yearly, combined and test exports of the same station count only once.
-Uses only Python's standard library; downloaded files are never modified.
+Needs only the standard library and dlnn.paths; downloaded files are never modified.
 """
 
 import argparse
@@ -13,8 +13,7 @@ import re
 from collections import Counter
 from pathlib import Path
 
-
-PROJECT = Path(__file__).resolve().parent
+from dlnn.paths import REPORTS, SNIRH_RAW
 
 
 def read_headers(path):
@@ -70,10 +69,10 @@ def collect_headers(folder, output):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--input', type=Path, default=PROJECT / 'snirh_downloads_v4',
+    parser.add_argument('--input', type=Path, default=SNIRH_RAW,
                         help='Folder to scan, including all subfolders')
     parser.add_argument('--output', type=Path,
-                        default=PROJECT / 'snirh_header_station_counts.csv',
+                        default=REPORTS / 'snirh_header_station_counts.csv',
                         help='Summary CSV to create or update')
     args = parser.parse_args()
     if not args.input.is_dir():

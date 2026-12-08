@@ -1,22 +1,24 @@
 """Parse the raw SNIRH exports into one tidy hourly table.
 
-Reads snirh_downloads_v4/CCDR-ALENTEJO/<period>/<year>/*.csv (never modified)
+Reads data/raw/snirh/CCDR-ALENTEJO/<period>/<year>/*.csv (never modified)
 and returns/writes one row per station and hour with:
   station_code, station_name, timestamp_utc, precip_mm, temp_c,
   precip_flag, temp_flag
 SNIRH timestamps are fixed GMT+0/UTC (user confirmed), so no timezone
 conversion is applied. Blank cells stay missing; nothing is filled.
 
-Usage (from the project folder):  python snirh_data.py
-writes data/clean/snirh_hourly.csv.gz
+Usage:  python scripts/parse_snirh.py
+writes data/interim/snirh_hourly.csv.gz
 """
 import re
 from pathlib import Path
 
 import pandas as pd
 
-SOURCE = Path('snirh_downloads_v4/CCDR-ALENTEJO')
-OUTPUT = Path('data/clean/snirh_hourly.csv.gz')
+from dlnn.paths import QUALITY_FLAGS
+from dlnn.paths import SNIRH_ALENTEJO as SOURCE
+from dlnn.paths import SNIRH_HOURLY as OUTPUT
+
 COLUMNS = {'Precipitação horária (mm)': 'precip_mm', 'Temperatura do ar horária (°C)': 'temp_c'}
 DATE = re.compile(r'\d\d/\d\d/\d{4} \d\d:\d\d')
 
@@ -57,8 +59,8 @@ def load_snirh(source=SOURCE):
     return df
 
 
-def apply_quality_flags(obs, flags_path='data/clean/snirh_quality_flags.csv', severities=('exclude',)):
-    """Set flagged observations to NaN (rows are kept). Flags come from eda_outliers.ipynb."""
+def apply_quality_flags(obs, flags_path=QUALITY_FLAGS, severities=('exclude',)):
+    """Set flagged observations to NaN (rows are kept). Flags come from notebooks/02_outliers.ipynb."""
     flags = pd.read_csv(flags_path, parse_dates=['start', 'end'])
     obs = obs.copy()
     for r in flags[flags.severity.isin(severities)].itertuples():
@@ -70,8 +72,12 @@ def apply_quality_flags(obs, flags_path='data/clean/snirh_quality_flags.csv', se
     return obs
 
 
-if __name__ == '__main__':
+def run():
     data = load_snirh()
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     data.to_csv(OUTPUT, index=False, compression='gzip')
     print(f'{len(data):,} station-hours from {data.station_code.nunique()} stations -> {OUTPUT}')
+
+
+if __name__ == '__main__':
+    run()

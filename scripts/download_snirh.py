@@ -14,17 +14,18 @@ import time
 import unicodedata
 from datetime import date, datetime
 from html import unescape
-from pathlib import Path
 
 import requests
+
+from dlnn.paths import SNIRH_RAW, STATIONS_ALL
 
 START = date(2024, 1, 1)
 END = date(2026, 11, 27)
 MIN_DELAY = 2
 MAX_DELAY = 4
 TIMEOUT = (30, 180)
-INVENTORY = Path('stations_meteorologica.csv')
-OUTPUT = Path('snirh_downloads_v4')
+INVENTORY = STATIONS_ALL   # national catalogue at the repository root
+OUTPUT = SNIRH_RAW         # data/raw/snirh
 # SNIRH Entidade -> Alentejo, matched to the local inventory metadata.
 STATION_FILTER = ('entidade_responsavel_convencional', 'CCDR-ALENTEJO')
 TEST_CODES = ['21M/02UG', '19L/02UG', '26J/04UG']  # Alandroal, Fronteira, Albernoa

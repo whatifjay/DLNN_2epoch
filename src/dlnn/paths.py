@@ -1,0 +1,43 @@
+"""Every file and folder the project uses, defined in one place.
+
+Import from here instead of writing paths by hand, e.g.
+    from dlnn.paths import ECMWF_COMBINED
+Paths are absolute, so code works from any working directory (notebooks/, scripts/, tests/).
+Requires the editable install (`pip install -e .`), which keeps this file inside the repository.
+"""
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+
+# --- data stages ---------------------------------------------------------------------------
+DATA = ROOT / 'data'
+RAW = DATA / 'raw'              # as downloaded; never edited
+INTERIM = DATA / 'interim'      # cleaned / parsed, still one row per station-hour
+PROCESSED = DATA / 'processed'  # model-ready features and quality flags
+EXTERNAL = DATA / 'external'    # third-party reference data (storm catalogue)
+
+# --- raw inputs ------------------------------------------------------------------------------
+SNIRH_RAW = RAW / 'snirh'                       # scripts/download_snirh.py writes here
+SNIRH_ALENTEJO = SNIRH_RAW / 'CCDR-ALENTEJO'
+OTHER_HISTORICAL = RAW / 'other_historical'
+# Owned by extract_open_meteo.py, which resolves its own paths relative to the repository root.
+OPEN_METEO_FORECAST = DATA / 'open_meteo' / 'forecast'
+# Station catalogues stay at the root because config.json ("station_file") and the extractor use them there.
+STATIONS_ALL = ROOT / 'stations_meteorologica.csv'
+STATIONS_IN_USE = ROOT / 'stations_meteorologica_in_use.csv'
+
+# --- interim -------------------------------------------------------------------------------
+ECMWF_CLEAN_DIR = INTERIM / 'ecmwf_ifs025'
+ECMWF_COMBINED = INTERIM / 'ecmwf_ifs025_all_stations.csv.gz'
+ECMWF_REPORT = INTERIM / 'ecmwf_ifs025_cleaning_report.json'
+SNIRH_HOURLY = INTERIM / 'snirh_hourly.csv.gz'
+
+# --- processed -----------------------------------------------------------------------------
+QUALITY_FLAGS = PROCESSED / 'snirh_quality_flags.csv'      # written by notebooks/02_outliers.ipynb
+RAIN_DAILY = PROCESSED / 'rain_daily_features.csv.gz'      # written by notebooks/03_forecast_vs_reality.ipynb
+RAIN_3H = PROCESSED / 'rain_3h_features.csv.gz'
+
+# --- external ------------------------------------------------------------------------------
+EVENTS = EXTERNAL / 'weather_events.csv'
+
+REPORTS = ROOT / 'reports'

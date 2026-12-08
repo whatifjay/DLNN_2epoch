@@ -1,9 +1,9 @@
 """Clean the downloaded ECMWF IFS 0.25 forecast checkpoints.
 
 Reads data/open_meteo/forecast/ecmwf_ifs025/*.csv (never modified) and writes:
-  data/clean/ecmwf_ifs025/<uid>.csv          one cleaned file per station
-  data/clean/ecmwf_ifs025_all_stations.csv.gz all stations in one long table
-  data/clean/ecmwf_ifs025_cleaning_report.json what was filled, per station
+  data/interim/ecmwf_ifs025/<uid>.csv           one cleaned file per station
+  data/interim/ecmwf_ifs025_all_stations.csv.gz all stations in one long table
+  data/interim/ecmwf_ifs025_cleaning_report.json what was filled, per station
 
 Cleaning rules (user decisions, 2026-12-08):
   * Keep the full period 2024-01-01 .. 2026-09-30. Hours before a column's first
@@ -15,19 +15,20 @@ Cleaning rules (user decisions, 2026-12-08):
   * Lead 0 is never filled: lead 1 is a different forecast run.
   * Nothing is clipped, dropped or interpolated in time.
 
-Usage (from the project folder):  python clean_ecmwf.py
+Usage:  python scripts/clean_ecmwf.py
 """
 import json
 import re
-from pathlib import Path
 
 import pandas as pd
 
+from dlnn.paths import ECMWF_CLEAN_DIR as OUT_DIR
+from dlnn.paths import ECMWF_COMBINED as COMBINED
+from dlnn.paths import ECMWF_REPORT as REPORT
+from dlnn.paths import OPEN_METEO_FORECAST, ROOT
+
 MODEL = 'ecmwf_ifs025'
-SOURCE = Path('data/open_meteo/forecast') / MODEL
-OUT_DIR = Path('data/clean') / MODEL
-COMBINED = Path('data/clean') / f'{MODEL}_all_stations.csv.gz'
-REPORT = Path('data/clean') / f'{MODEL}_cleaning_report.json'
+SOURCE = OPEN_METEO_FORECAST / MODEL
 VARIABLES = ('precipitation', 'temperature_2m')
 STATION_FIELDS = {'uid': 'station_uid', 'code': 'station_code', 'name': 'station_name',
                   'latitude': 'latitude', 'longitude': 'longitude', 'altitude': 'altitude_m'}
@@ -74,10 +75,10 @@ def clean_station(df):
     return df, filled
 
 
-def main():
+def run():
     files = sorted(SOURCE.glob('*.csv'))
     if not files:
-        raise SystemExit(f'No CSV files found in {SOURCE}; run this from the project folder.')
+        raise SystemExit(f'No CSV files found in {SOURCE}.')
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     report, combined = {}, []
     for path in files:
@@ -100,7 +101,7 @@ def main():
     flag_cols = [c for c in all_stations.columns if c.endswith('_filled')]
     all_stations[flag_cols] = all_stations[flag_cols].fillna(False).astype(bool)
     all_stations.to_csv(COMBINED, index=False, compression='gzip')
-    REPORT.write_text(json.dumps({'model': MODEL, 'source': str(SOURCE), 'stations': len(files),
+    REPORT.write_text(json.dumps({'model': MODEL, 'source': SOURCE.relative_to(ROOT).as_posix(), 'stations': len(files),
                                   'rows_per_station': len(df), 'per_station': report},
                                  indent=1, ensure_ascii=False), encoding='utf-8')
     total = {}
@@ -113,4 +114,4 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    run()
