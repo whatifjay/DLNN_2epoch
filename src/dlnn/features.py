@@ -5,6 +5,13 @@ Categories follow standard definitions:
 
 * Hourly rate (mm/h), AMS Glossary / UK Met Office intensity classes:
     dry 0 | light < 2.5 | moderate 2.5–7.6 | heavy 7.6–50 | violent >= 50
+* 3-hour total (mm/3h), for ECMWF's 3-hour blocks:
+    dry < 0.5 | light 0.5–2.5 | moderate 2.5–7.5 | heavy >= 7.5
+  The 0.5 mm floor treats one or two gauge tips (0.1–0.4 mm) as dry, because at
+  that level the gauge can't tell drizzle from noise; 2.5 and 7.5 mm mean at least one
+  hour's worth of rain at the AMS light/moderate boundary (2.5 mm/h) and a 3-hour
+  mean rate at that boundary. Classes are ~94 / 4 / 1.7 / 0.4 % of observed blocks.
+  (The hourly classes applied to total / 3 leave 'heavy' and 'violent' almost empty.)
 * Daily total (mm/day), ETCCDI climate-index thresholds (R1mm, R10mm, R20mm):
     dry < 1 | light 1–10 | heavy 10–20 | very_heavy >= 20
 
@@ -17,21 +24,25 @@ import numpy as np
 import pandas as pd
 
 HOURLY_LABELS = ['dry', 'light', 'moderate', 'heavy', 'violent']
+BLOCK_3H_BINS = [-np.inf, 0.5, 2.5, 7.5, np.inf]              # left-closed: [a, b)
+BLOCK_3H_LABELS = ['dry', 'light', 'moderate', 'heavy']
 DAILY_BINS = [-np.inf, 1.0, 10.0, 20.0, np.inf]               # left-closed: [a, b)
 DAILY_LABELS = ['dry', 'light', 'heavy', 'very_heavy']
 
 
 def rain_class(mm, scale='hourly'):
-    """Ordered categorical rain class. `scale` is 'hourly' (mm/h) or 'daily' (mm/day).
-    For 3-hour blocks pass the block's mean hourly rate (total / 3) with scale='hourly'."""
+    """Ordered categorical rain class.
+    `scale` is 'hourly' (mm in one hour), '3h' (mm in an ECMWF 3-hour block) or 'daily' (mm/day)."""
     mm = pd.Series(mm)
     if scale == 'hourly':
         # 0 -> dry; (0, 2.5) light; [2.5, 7.6) moderate; [7.6, 50) heavy; >= 50 violent
         cut = pd.cut(mm, [-np.inf, 0.0, 2.5 - 1e-9, 7.6 - 1e-9, 50.0 - 1e-9, np.inf], labels=HOURLY_LABELS)
+    elif scale == '3h':
+        cut = pd.cut(mm, BLOCK_3H_BINS, labels=BLOCK_3H_LABELS, right=False)
     elif scale == 'daily':
         cut = pd.cut(mm, DAILY_BINS, labels=DAILY_LABELS, right=False)
     else:
-        raise ValueError("scale must be 'hourly' or 'daily'")
+        raise ValueError("scale must be 'hourly', '3h' or 'daily'")
     return cut
 
 

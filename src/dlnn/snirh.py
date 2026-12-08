@@ -48,11 +48,15 @@ def parse_file(path):
 
 
 def load_snirh(source=SOURCE):
-    parts = [parse_file(p) for p in sorted(Path(source).glob('*/*/*.csv'))]
+    # <period>/<year>/<file>.csv; a later download (newer period folder) wins for hours present in both,
+    # so values SNIRH revised or published late replace the older copy.
+    files = sorted(Path(source).glob('*/*/*.csv'))
+    parts = [parse_file(p).assign(_period=p.parent.parent.name) for p in files]
     df = pd.concat(parts, ignore_index=True)
     df = df.dropna(subset=['precip_mm', 'temp_c'], how='all')  # hours with no hourly observation at all
-    df = (df.sort_values(['station_code', 'timestamp_utc'])
-            .drop_duplicates(['station_code', 'timestamp_utc'], keep='first')
+    df = (df.sort_values(['station_code', 'timestamp_utc', '_period'], kind='stable')
+            .drop_duplicates(['station_code', 'timestamp_utc'], keep='last')
+            .drop(columns='_period')
             .reset_index(drop=True))
     for flag in ('precip_flag', 'temp_flag'):
         df[flag] = df[flag].replace('', pd.NA)
@@ -75,7 +79,7 @@ def apply_quality_flags(obs, flags_path=QUALITY_FLAGS, severities=('exclude',)):
 def run():
     data = load_snirh()
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    data.to_csv(OUTPUT, index=False, compression='gzip')
+    data.to_csv(OUTPUT, index=False, compression={'method': 'gzip', 'mtime': 0})  # mtime 0: same data, same bytes
     print(f'{len(data):,} station-hours from {data.station_code.nunique()} stations -> {OUTPUT}')
 
 

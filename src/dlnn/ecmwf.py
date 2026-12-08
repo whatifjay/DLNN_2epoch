@@ -100,7 +100,7 @@ def run():
     all_stations = pd.concat(combined, ignore_index=True)
     flag_cols = [c for c in all_stations.columns if c.endswith('_filled')]
     all_stations[flag_cols] = all_stations[flag_cols].fillna(False).astype(bool)
-    all_stations.to_csv(COMBINED, index=False, compression='gzip')
+    all_stations.to_csv(COMBINED, index=False, compression={'method': 'gzip', 'mtime': 0})  # mtime 0: same data, same bytes
     REPORT.write_text(json.dumps({'model': MODEL, 'source': SOURCE.relative_to(ROOT).as_posix(), 'stations': len(files),
                                   'rows_per_station': len(df), 'per_station': report},
                                  indent=1, ensure_ascii=False), encoding='utf-8')

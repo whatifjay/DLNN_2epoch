@@ -87,7 +87,7 @@ def main():
     headers = sorted(counts, key=str.casefold)
     # UTF-8 BOM preserves Portuguese accents when the file is opened in Excel.
     with args.output.open('w', encoding='utf-8-sig', newline='') as stream:
-        writer = csv.writer(stream)
+        writer = csv.writer(stream, lineterminator='\n')
         writer.writerow(headers)
         writer.writerow([counts[header] for header in headers])
     print(f'{scanned} station CSVs; {station_count} unique stations; '

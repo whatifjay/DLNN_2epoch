@@ -1,6 +1,6 @@
 import pandas as pd
 
-from dlnn.snirh import apply_quality_flags, parse_file
+from dlnn.snirh import apply_quality_flags, load_snirh, parse_file
 
 HEADER = 'Precipitação horária (mm),FLAG,Temperatura do ar horária (°C),FLAG,'
 
@@ -27,6 +27,15 @@ def test_values_and_blanks(tmp_path):
     assert df.timestamp_utc.tolist() == list(pd.to_datetime(['2024-01-01 00:00', '2024-01-01 01:00']))
     assert df.precip_mm.iloc[0] == 0.2 and pd.isna(df.precip_mm.iloc[1])
     assert df.temp_c.tolist() == [11.5, 10.9]
+
+
+def test_newer_download_wins(tmp_path):
+    for period, value in (('2024-01-01_to_2025-01-01', '0.2'), ('2024-01-01_to_2026-01-01', '0.4')):
+        folder = tmp_path / period / '2024'
+        folder.mkdir(parents=True)
+        write_export(folder / 'A.csv', 'ALANDROAL (21M/02UG)', [f'01/01/2024 00:00,{value},,11.5,,'])
+    df = load_snirh(tmp_path)
+    assert len(df) == 1 and df.precip_mm.iloc[0] == 0.4
 
 
 def test_apply_quality_flags(tmp_path):

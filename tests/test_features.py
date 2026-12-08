@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-from dlnn.features import DAILY_LABELS, HOURLY_LABELS, block_3h, rain_class, rain_day, rain_dummies
+from dlnn.features import BLOCK_3H_LABELS, DAILY_LABELS, HOURLY_LABELS, block_3h, rain_class, rain_day, rain_dummies
 
 
 def test_hourly_thresholds():
@@ -14,6 +14,13 @@ def test_daily_thresholds():
     values = [0, 0.9, 1, 9.9, 10, 19.9, 20]
     expected = ['dry', 'dry', 'light', 'light', 'heavy', 'heavy', 'very_heavy']
     assert list(rain_class(values, 'daily')) == expected
+
+
+def test_3h_thresholds():
+    values = [0, 0.4, 0.5, 2.4, 2.5, 7.4, 7.5, 60]
+    expected = ['dry', 'dry', 'light', 'light', 'moderate', 'moderate', 'heavy', 'heavy']
+    assert list(rain_class(values, '3h')) == expected
+    assert list(rain_dummies([1], '3h', 'b').columns) == [f'b_{c}' for c in BLOCK_3H_LABELS]
 
 
 def test_missing_stays_missing():

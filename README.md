@@ -38,7 +38,7 @@ The extractor, `config.json`, `logs/`, `reports/`, `tests/output/`, `data/open_m
 
 ## Setup
 
-Python 3.9 or newer. Create a virtual environment and install the package in editable mode, so code, notebooks and scripts can `import dlnn`:
+Python 3.9 or newer (pandas ≥ 2.2 is installed automatically). Create a virtual environment and install the package in editable mode, so code, notebooks and scripts can `import dlnn`:
 
 **macOS / Linux**
 
@@ -46,6 +46,7 @@ Python 3.9 or newer. Create a virtual environment and install the package in edi
 cd path/to/DLNN_2epoch
 python3 -m venv .venv
 source .venv/bin/activate
+python -m pip install --upgrade pip
 python -m pip install -e ".[notebooks,dev]"
 ```
 
@@ -55,10 +56,11 @@ python -m pip install -e ".[notebooks,dev]"
 cd path\to\DLNN_2epoch
 py -m venv .venv
 .venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
 python -m pip install -e ".[notebooks,dev]"
 ```
 
-If PowerShell refuses to run `Activate.ps1`, run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once. The extras are optional: `notebooks` adds matplotlib and Jupyter, `dev` adds pytest and ruff. `pip install -e .` alone is enough for the scripts and the extractor. `requirements.txt` is kept for the extractor's original setup.
+If PowerShell refuses to run `Activate.ps1`, run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once. The extras are optional: `notebooks` adds matplotlib and Jupyter, `dev` adds pytest and ruff. `pip install -e .` alone is enough for the scripts and the extractor. `requirements.txt` is kept for the extractor's original setup. In VS Code or Jupyter, select the `.venv` interpreter as the notebook kernel, otherwise `import dlnn` fails.
 
 ## Pipeline
 
@@ -85,11 +87,12 @@ ruff check src scripts tests
 
 ## Data conventions
 
-- **Time:** everything is UTC. SNIRH stamps each value at the **end** of its hour, so SNIRH temperature at hour *T* is compared with the forecast at *T−1*.
-- **ECMWF resolution:** rain is a 3-hour total spread evenly over 3 hours (6-hourly at leads 6–7). Use `dlnn.features.block_3h` and `rain_day` to aggregate. Temperature is 3-hourly, interpolated to hourly.
+- **Time:** everything is UTC. SNIRH stamps each value at the **end** of its hour, so SNIRH temperature at hour *T* (an hourly mean) is compared with the forecast at *T−1*, or with the mean of the forecasts at *T−1* and *T*. Rain is joined on the same timestamp.
+- **ECMWF resolution:** rain is a 3-hour total spread evenly over 3 hours; at leads 6–7 the 01–06 and 13–18 UTC blocks are 6-hourly. Use `dlnn.features.block_3h` and `rain_day` to aggregate. Temperature is 3-hourly, interpolated to hourly.
 - **ECMWF cleaning (`dlnn.ecmwf`):** the full period is kept. Hours before the archive starts (2024-02-02 22:00, one day later per lead) stay blank. Interior gaps at leads ≥ 1 are filled with the mean of the neighbouring leads (k−1, k+1, never lead 0), rounded to 0.1, and marked in `<column>_filled`. In practice this covers lead-5/7 precipitation for 129 hours from 2026-04-17 13:00. Lead-0 precipitation's 243-hour gap from 2024-02-19 stays blank. Nothing is clipped, dropped or interpolated in time.
-- **Observation quality:** apply `dlnn.snirh.apply_quality_flags` before training. It removes the readings flagged `exclude` in `data/processed/snirh_quality_flags.csv`.
-- **Rain categories (`dlnn.features`):** hourly dry / light < 2.5 / moderate < 7.6 / heavy < 50 / violent ≥ 50 mm/h; daily dry < 1 / light < 10 / heavy < 20 / very_heavy ≥ 20 mm.
+- **Observation quality:** apply `dlnn.snirh.apply_quality_flags` before training. It removes the readings flagged `exclude` in `data/processed/snirh_quality_flags.csv` (5 temperature hours; about 25k rain hours, mostly dead-gauge months).
+- **Splits:** split by time (last 12 months as test, month-blocked validation with a gap of at least 8 days), hold out whole grid cells if holding out stations, and never use observations newer than the forecast's issue time as inputs. Details in `notebooks/01_eda.ipynb` §8.
+- **Rain categories (`dlnn.features`):** hourly dry / light < 2.5 / moderate < 7.6 / heavy < 50 / violent ≥ 50 mm/h; 3-hour block totals dry < 0.5 / light < 2.5 / moderate < 7.5 / heavy ≥ 7.5 mm; daily dry < 1 / light < 10 / heavy < 20 / very_heavy ≥ 20 mm.
 
 ## Documentation
 
