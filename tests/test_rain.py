@@ -81,3 +81,10 @@ def test_run_sequence_oldest_first_and_no_newer_runs():
     assert s.shape == (1, 6, 2)
     assert np.allclose(np.expm1(s[0, :, 0]), [7, 6, 5, 4, 3, 2])        # leads 7 -> 2, nothing newer than lead 2
     assert run_sequence(d, 2, detail=True).shape == (1, 6, 7)
+
+
+def test_decision_scores_counts_both_error_types():
+    from dlnn.rain import decision_scores
+    s = decision_scores(accept=[1, 1, 0, 0], observed=[0.0, 3.0, 0.2, 8.0], threshold=1.0)
+    assert s['rain-affected accepted'] == 1 and s['usable excluded'] == 1
+    assert s['% of accepted that were rain-affected'] == 50 and s['% of usable days excluded'] == 50

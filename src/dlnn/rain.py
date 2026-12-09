@@ -172,6 +172,19 @@ def amount_scores(obs_mm, pred_mm):
     return {'days': int(ok.sum()), 'mean error (obs - fc)': e.mean(), 'MAE': np.abs(e).mean(), 'RMSE': np.sqrt((e ** 2).mean())}
 
 
+def decision_scores(accept, observed, threshold):
+    """Dry-weather decisions (pitch workstream 4). `accept` marks the days (or windows) an operation was planned
+    for; a day is usable if `observed` rain is below `threshold`. Returns the pitch's two error types:
+    rain-affected accepted days and usable days excluded."""
+    accept = np.asarray(accept, bool)
+    usable = np.asarray(observed, float) < threshold
+    hit, missed = int((accept & ~usable).sum()), int((~accept & usable).sum())
+    return {'days': len(accept), 'accepted': int(accept.sum()), 'rain-affected accepted': hit, 'usable excluded': missed,
+            '% accepted': 100 * accept.mean(),
+            '% of accepted that were rain-affected': 100 * hit / max(int(accept.sum()), 1),
+            '% of usable days excluded': 100 * missed / max(int(usable.sum()), 1)}
+
+
 def category_scores(obs_class, pred_class):
     """Scores for ordered rain classes (DAILY_LABELS). For each wet threshold (>= light, >= heavy,
     >= very_heavy): POD, FAR, ETS and frequency bias of 'at least this class'. Plus accuracy and
