@@ -29,3 +29,30 @@ def test_logistic_recovers_a_clear_signal():
     beta = fit_logistic(X, y, l2=0.0)
     assert abs(beta[0] - 0.5) < 0.2 and abs(beta[1] - 2) < 0.3
     assert predict_logistic(beta, np.array([[3.0]]))[0] > 0.95
+
+
+def test_amount_scores_sign_is_observed_minus_forecast():
+    from dlnn.rain import amount_scores
+    s = amount_scores([0, 10], [2, 6])
+    assert s['mean error (obs - fc)'] == 1.0 and s['MAE'] == 3.0 and s['days'] == 2
+
+
+def test_forecast_features_ignore_newer_runs():
+    # a lead-3 model must not see runs issued 0-2 days ahead
+    import pandas as pd
+
+    from dlnn.rain import forecast_features
+    row = {f'rain_lead{k}': 1.0 for k in range(8)}
+    row.update({f'rain_lead{k}_b{j}': 0.125 for k in range(8) for j in range(8)})
+    row.update({f'rain_lead{k}_region': 1.0 for k in range(8)})
+    row.update({f'temp_lead{k}_{s}': 15.0 for k in range(8) for s in ('mean', 'max')})
+    row.update(doy_sin=0.0, doy_cos=1.0, latitude=38.5, longitude=-7.9, altitude_m=200.0)
+    a = pd.DataFrame([row])
+    b = a.copy()
+    for k in range(3):
+        b[f'rain_lead{k}'] = 50.0
+        b[f'rain_lead{k}_region'] = 50.0
+        b[f'temp_lead{k}_mean'] = 30.0
+        for j in range(8):
+            b[f'rain_lead{k}_b{j}'] = 6.0
+    pd.testing.assert_frame_equal(forecast_features(a, 3), forecast_features(b, 3))

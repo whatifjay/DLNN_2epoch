@@ -97,10 +97,41 @@ def build_rain_table():
 
 
 def load_rain_table(path=RAIN_TABLE):
-    return pd.read_csv(path, parse_dates=['day'])
+    return pd.read_csv(path, parse_dates=['day']).copy()     # .copy() consolidates the 117 columns into a few blocks
+
+
+SEASONS = {12: 'DJF', 1: 'DJF', 2: 'DJF', 3: 'MAM', 4: 'MAM', 5: 'MAM',
+           6: 'JJA', 7: 'JJA', 8: 'JJA', 9: 'SON', 10: 'SON', 11: 'SON'}
+
+
+def season(days):
+    return pd.to_datetime(pd.Series(days)).dt.month.map(SEASONS).to_numpy()
+
+
+def forecast_features(d, k):
+    """Inputs a lead-k model may use: only runs issued k or more days ahead (leads k..7) and no observations.
+    Rain enters as log1p because daily totals are highly skewed."""
+    runs = np.log1p(d[[f'rain_lead{j}' for j in range(k, 8)]])
+    blocks = d[[f'rain_lead{k}_b{j}' for j in range(8)]]
+    return pd.DataFrame({
+        'log_total': np.log1p(d[f'rain_lead{k}']), 'log_max3h': np.log1p(blocks.max(axis=1)),
+        'wet_blocks': (blocks >= 0.5).sum(axis=1), 'log_region': np.log1p(d[f'rain_lead{k}_region']),
+        'runs_mean': runs.mean(axis=1), 'runs_spread': runs.std(axis=1, ddof=0),
+        'temp_mean': d[f'temp_lead{k}_mean'], 'temp_range': d[f'temp_lead{k}_max'] - d[f'temp_lead{k}_mean'],
+        'doy_sin': d.doy_sin, 'doy_cos': d.doy_cos, 'lat': d.latitude, 'lon': d.longitude, 'alt': d.altitude_m},
+        index=d.index)
 
 
 # ---------------------------------------------------------------------------------------------- scoring
+def amount_scores(obs_mm, pred_mm):
+    """Daily amounts in mm. Signed error follows the project pitch: observed - forecast
+    (positive = the forecast had too little rain)."""
+    o, p = np.asarray(obs_mm, float), np.asarray(pred_mm, float)
+    ok = ~(np.isnan(o) | np.isnan(p))
+    e = o[ok] - p[ok]
+    return {'days': int(ok.sum()), 'mean error (obs - fc)': e.mean(), 'MAE': np.abs(e).mean(), 'RMSE': np.sqrt((e ** 2).mean())}
+
+
 def category_scores(obs_class, pred_class):
     """Scores for ordered rain classes (DAILY_LABELS). For each wet threshold (>= light, >= heavy,
     >= very_heavy): POD, FAR, ETS and frequency bias of 'at least this class'. Plus accuracy and

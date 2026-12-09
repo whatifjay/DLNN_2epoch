@@ -1,6 +1,6 @@
-# DLNN: weather forecasts vs observations in the Alentejo
+# AgroRain: can deep learning correct rainfall forecasts in the Alentejo?
 
-Deep Learning Neural Networks project. Archived **ECMWF IFS 0.25°** forecasts (Open-Meteo Previous Runs, leads 0–7 days, hourly precipitation and 2 m temperature) are compared with **SNIRH** station observations at 96 Alentejo stations, 2024-01-01 → 2026-09-30 (UTC). The goal is an MLP or simple RNN that corrects the forecast.
+Deep Learning Neural Networks project (NOVA IMS). Archived **ECMWF IFS 0.25°** forecasts (Open-Meteo Previous Runs, leads 0–7 days) are compared with **SNIRH** rain-gauge observations at 95 Alentejo stations, 2024-01-01 → 2026-09-30 (UTC). The project verifies the daily rainfall forecast, tests whether an **MLP** and a **SimpleRNN** (over the forecast's revision history) can correct its errors better than mean-bias correction and linear regression, and backtests dry-weather working-window decisions (< 1 mm/day, < 5 mm sensitivity). Temperature was explored but is outside the project scope (appendix).
 
 ## Project layout
 
@@ -12,21 +12,22 @@ DLNN_2epoch/
 │   ├── ecmwf.py              clean the downloaded ECMWF forecasts
 │   ├── snirh.py              parse raw SNIRH exports; apply quality flags
 │   ├── features.py           rain categories, dummy variables, ECMWF time helpers
-│   ├── temperature.py        model table for temperature correction; scoring metrics
-│   └── rain.py               model table for daily rain correction; class scores; logistic regression
+│   ├── rain.py               daily rain model table, leak-safe inputs, amount/class scores, logistic regression
+│   └── temperature.py        hourly temperature table and metrics (appendix, outside the project scope)
 ├── scripts/                  command-line entry points
 │   ├── download_snirh.py     download SNIRH station exports (network)
 │   ├── parse_snirh.py        raw SNIRH → data/interim/snirh_hourly.csv.gz
 │   ├── clean_ecmwf.py        Open-Meteo checkpoints → data/interim/ecmwf_ifs025*
-│   ├── build_temperature_table.py   → data/processed/temperature_hourly.csv.gz
 │   ├── build_rain_table.py          → data/processed/rain_daily_model.csv.gz
+│   ├── build_temperature_table.py   → data/processed/temperature_hourly.csv.gz (appendix)
 │   └── snirh_header_counts.py
 ├── notebooks/                analysis, run in order
 │   ├── 01_eda.ipynb
 │   ├── 02_outliers.ipynb     writes data/processed/snirh_quality_flags.csv
 │   ├── 03_forecast_vs_reality.ipynb   writes data/processed/rain_*_features.csv.gz
-│   ├── 04_temperature_baselines.ipynb  scores to beat; writes reports/temperature_baselines.csv
-│   └── 05_rain_baselines.ipynb         scores to beat; writes reports/rain_baselines.csv
+│   ├── 04_rain_verification.ipynb      error by lead, season, intensity, station; revision history
+│   ├── 05_rain_baselines.ipynb         amount + class baselines to beat; writes reports/rain_baselines.csv
+│   └── appendix/A1_temperature_baselines.ipynb   temperature correction (outside scope)
 ├── data/
 │   ├── raw/                  as downloaded, never edited (snirh/, other_historical/)
 │   ├── interim/              cleaned/parsed station-hour tables
@@ -81,12 +82,12 @@ All commands work from any folder once the environment is active, because paths 
 | 5. EDA | `notebooks/01_eda.ipynb` | analysis |
 | 6. Outliers and quality flags | `notebooks/02_outliers.ipynb` | `data/processed/snirh_quality_flags.csv` |
 | 7. Forecast vs observations, rain features | `notebooks/03_forecast_vs_reality.ipynb` | `data/processed/rain_daily_features.csv.gz`, `rain_3h_features.csv.gz` |
-| 8. Temperature model table | `python scripts/build_temperature_table.py` | `data/processed/temperature_hourly.csv.gz` |
-| 9. Temperature baselines | `notebooks/04_temperature_baselines.ipynb` | `reports/temperature_baselines.csv` |
-| 10. Rain model table | `python scripts/build_rain_table.py` | `data/processed/rain_daily_model.csv.gz` |
-| 11. Rain baselines | `notebooks/05_rain_baselines.ipynb` | `reports/rain_baselines.csv` |
+| 8. Rain model table | `python scripts/build_rain_table.py` | `data/processed/rain_daily_model.csv.gz` |
+| 9. Rain verification | `notebooks/04_rain_verification.ipynb` | analysis |
+| 10. Rain baselines | `notebooks/05_rain_baselines.ipynb` | `reports/rain_baselines.csv` |
+| Appendix | `python scripts/build_temperature_table.py`, `notebooks/appendix/A1_temperature_baselines.ipynb` | `data/processed/temperature_hourly.csv.gz`, `reports/temperature_baselines.csv` |
 
-Steps 3–11 make no network requests. All derived data is committed, so you can open the notebooks without running steps 1–4, 8 or 10. To re-run a notebook from the command line: `jupyter nbconvert --to notebook --execute --inplace notebooks/01_eda.ipynb`.
+Steps 3–10 make no network requests. All derived data is committed, so you can open the notebooks without running steps 1–4 or 8. To re-run a notebook from the command line: `jupyter nbconvert --to notebook --execute --inplace notebooks/01_eda.ipynb`.
 
 ## Tests and linting
 
@@ -103,8 +104,8 @@ ruff check src scripts tests
 - **Observation quality:** apply `dlnn.snirh.apply_quality_flags` before training. It removes the readings flagged `exclude` in `data/processed/snirh_quality_flags.csv` (5 temperature hours; about 25k rain hours, mostly dead-gauge months).
 - **Splits:** split by time (last 12 months as test, month-blocked validation with a gap of at least 8 days), hold out whole grid cells if holding out stations, and never use observations newer than the forecast's issue time as inputs. Details in `notebooks/01_eda.ipynb` §8.
 - **Rain categories (`dlnn.features`):** hourly dry / light < 2.5 / moderate < 7.6 / heavy < 50 / violent ≥ 50 mm/h; 3-hour block totals dry < 0.5 / light < 2.5 / moderate < 7.5 / heavy ≥ 7.5 mm; daily dry < 1 / light < 10 / heavy < 20 / very_heavy ≥ 20 mm.
-- **Temperature model table (`dlnn.temperature`):** one row per station-hour at the 13 forecast stations with a temperature sensor; target `temp_c`, inputs `temp_lead{k}_tm1` / `temp_lead{k}_t` / `precip_lead{k}` for leads 0–7, time harmonics, location; `grid_cell` for grouped splits; `split` = train (Feb 2024 – Sep 2025) / test (Oct 2025 – Sep 2026). Baselines to beat at lead 1 in the test year: raw forecast 1.05 °C, best linear correction 1.02 °C.
-- **Rain model table (`dlnn.rain`, the main task):** one row per station-day (00–24 UTC) at the 96 forecast stations; target `obs_class` (dry / light / heavy / very_heavy) and `obs_mm`; inputs per lead: daily total, eight 3-hour blocks, regional mean, forecast temperature; antecedent observations `obs_mm_d{j}`. A lead-*k* model may use runs *k*..7 and `obs_mm_d{j}` with *j* ≥ *k*+1 only. Baselines to beat at lead 1 in the test year: macro-F1 0.61 and ETS 0.48 for ≥ 10 mm (logistic regression).
+- **Temperature model table (`dlnn.temperature`, appendix):** one row per station-hour at the 13 forecast stations with a temperature sensor; target `temp_c`, inputs `temp_lead{k}_tm1` / `temp_lead{k}_t` / `precip_lead{k}` for leads 0–7, time harmonics, location; `grid_cell` for grouped splits; `split` = train (Feb 2024 – Sep 2025) / test (Oct 2025 – Sep 2026). Baselines to beat at lead 1 in the test year: raw forecast 1.05 °C, best linear correction 1.02 °C.
+- **Rain model table (`dlnn.rain`, the main task):** one row per station-day (00–24 UTC) at 95 stations; targets `obs_mm` (residual = observed − forecast) and `obs_class` (dry / light / heavy / very_heavy); inputs per lead: daily total, eight 3-hour blocks, regional mean, forecast temperature; antecedent observations `obs_mm_d{j}`. A lead-*k* model may use runs *k*..7 and `obs_mm_d{j}` with *j* ≥ *k*+1 only. `forecast_features(d, k)` returns exactly the inputs a lead-*k* model may use. Baselines to beat at lead 1 in the test year: amounts MAE 1.33 / RMSE 3.09 mm/day (linear regression on the residual); classes macro-F1 0.61 and ETS 0.48 for ≥ 10 mm (logistic regression). Errors use the pitch's sign: observed − forecast.
 
 ## Documentation
 
