@@ -36,6 +36,7 @@ SNIRH_HOURLY = INTERIM / 'snirh_hourly.csv.gz'
 QUALITY_FLAGS = PROCESSED / 'snirh_quality_flags.csv'      # written by notebooks/02_outliers.ipynb
 RAIN_DAILY = PROCESSED / 'rain_daily_features.csv.gz'      # written by notebooks/03_forecast_vs_reality.ipynb
 RAIN_3H = PROCESSED / 'rain_3h_features.csv.gz'
+TEMPERATURE_TABLE = PROCESSED / 'temperature_hourly.csv.gz'  # written by scripts/build_temperature_table.py
 
 # --- external ------------------------------------------------------------------------------
 EVENTS = EXTERNAL / 'weather_events.csv'

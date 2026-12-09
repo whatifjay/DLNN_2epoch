@@ -5,5 +5,6 @@ Modules:
     ecmwf     clean the downloaded ECMWF IFS 0.25 forecasts
     snirh     parse raw SNIRH exports; apply quality flags
     features  rain-intensity categories, dummy variables, ECMWF time helpers
+    temperature  model-ready hourly temperature table and scoring metrics
 """
 __version__ = '0.1.0'
