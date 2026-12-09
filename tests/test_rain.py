@@ -56,3 +56,12 @@ def test_forecast_features_ignore_newer_runs():
         for j in range(8):
             b[f'rain_lead{k}_b{j}'] = 6.0
     pd.testing.assert_frame_equal(forecast_features(a, 3), forecast_features(b, 3))
+
+
+def test_run_history_is_oldest_first_and_starts_at_lead_k():
+    import pandas as pd
+
+    from dlnn.rain import run_history
+    d = pd.DataFrame([{f'rain_lead{k}': float(k) for k in range(8)}])
+    h = run_history(d, 3)
+    assert list(h.columns) == [f'log_rain_lead{k}' for k in (7, 6, 5, 4, 3)]

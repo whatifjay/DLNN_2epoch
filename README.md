@@ -12,7 +12,9 @@ DLNN_2epoch/
 │   ├── ecmwf.py              clean the downloaded ECMWF forecasts
 │   ├── snirh.py              parse raw SNIRH exports; apply quality flags
 │   ├── features.py           rain categories, dummy variables, ECMWF time helpers
-│   ├── rain.py               daily rain model table, leak-safe inputs, amount/class scores, logistic regression
+│   ├── rain.py               daily rain model table, leak-safe inputs, baselines, amount/class scores
+│   ├── validation.py         month-blocked folds with an 8-day gap
+│   ├── nets.py               Keras MLP builder and early-stopping training (needs the dl extra)
 │   └── temperature.py        hourly temperature table and metrics (appendix, outside the project scope)
 ├── scripts/                  command-line entry points
 │   ├── download_snirh.py     download SNIRH station exports (network)
@@ -27,6 +29,7 @@ DLNN_2epoch/
 │   ├── 03_forecast_vs_reality.ipynb   writes data/processed/rain_*_features.csv.gz
 │   ├── 04_rain_verification.ipynb      error by lead, season, intensity, station; revision history
 │   ├── 05_rain_baselines.ipynb         amount + class baselines to beat; writes reports/rain_baselines.csv
+│   ├── 06_rain_mlp.ipynb               MLP on the rain residual; writes data/processed/rain_predictions_mlp.csv.gz
 │   └── appendix/A1_temperature_baselines.ipynb   temperature correction (outside scope)
 ├── data/
 │   ├── raw/                  as downloaded, never edited (snirh/, other_historical/)
@@ -54,7 +57,7 @@ cd path/to/DLNN_2epoch
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
-python -m pip install -e ".[notebooks,dev]"
+python -m pip install -e ".[notebooks,dev,dl]"
 ```
 
 **Windows (PowerShell)**
@@ -64,10 +67,10 @@ cd path\to\DLNN_2epoch
 py -m venv .venv
 .venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
-python -m pip install -e ".[notebooks,dev]"
+python -m pip install -e ".[notebooks,dev,dl]"
 ```
 
-If PowerShell refuses to run `Activate.ps1`, run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once. The extras are optional: `notebooks` adds matplotlib and Jupyter, `dev` adds pytest and ruff. `pip install -e .` alone is enough for the scripts and the extractor. `requirements.txt` is kept for the extractor's original setup. In VS Code or Jupyter, select the `.venv` interpreter as the notebook kernel, otherwise `import dlnn` fails.
+If PowerShell refuses to run `Activate.ps1`, run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once. The extras are optional: `notebooks` adds matplotlib and Jupyter, `dev` adds pytest and ruff, `dl` adds TensorFlow/Keras for the neural networks (notebook 06 onwards). `pip install -e .` alone is enough for the scripts and the extractor. `requirements.txt` is kept for the extractor's original setup. In VS Code or Jupyter, select the `.venv` interpreter as the notebook kernel, otherwise `import dlnn` fails.
 
 ## Pipeline
 
@@ -85,9 +88,10 @@ All commands work from any folder once the environment is active, because paths 
 | 8. Rain model table | `python scripts/build_rain_table.py` | `data/processed/rain_daily_model.csv.gz` |
 | 9. Rain verification | `notebooks/04_rain_verification.ipynb` | analysis |
 | 10. Rain baselines | `notebooks/05_rain_baselines.ipynb` | `reports/rain_baselines.csv` |
+| 11. Rain MLP | `notebooks/06_rain_mlp.ipynb` (set `RUN_TUNING = True` to redo the ~20-minute search) | `data/processed/rain_predictions_mlp.csv.gz`, `reports/rain_mlp_scores.csv`, `reports/rain_mlp_tuning.csv` |
 | Appendix | `python scripts/build_temperature_table.py`, `notebooks/appendix/A1_temperature_baselines.ipynb` | `data/processed/temperature_hourly.csv.gz`, `reports/temperature_baselines.csv` |
 
-Steps 3–10 make no network requests. All derived data is committed, so you can open the notebooks without running steps 1–4 or 8. To re-run a notebook from the command line: `jupyter nbconvert --to notebook --execute --inplace notebooks/01_eda.ipynb`.
+Steps 3–11 make no network requests. All derived data is committed, so you can open the notebooks without running steps 1–4 or 8. To re-run a notebook from the command line: `jupyter nbconvert --to notebook --execute --inplace notebooks/01_eda.ipynb`.
 
 ## Tests and linting
 
@@ -105,7 +109,7 @@ ruff check src scripts tests
 - **Splits:** split by time (last 12 months as test, month-blocked validation with a gap of at least 8 days), hold out whole grid cells if holding out stations, and never use observations newer than the forecast's issue time as inputs. Details in `notebooks/01_eda.ipynb` §8.
 - **Rain categories (`dlnn.features`):** hourly dry / light < 2.5 / moderate < 7.6 / heavy < 50 / violent ≥ 50 mm/h; 3-hour block totals dry < 0.5 / light < 2.5 / moderate < 7.5 / heavy ≥ 7.5 mm; daily dry < 1 / light < 10 / heavy < 20 / very_heavy ≥ 20 mm.
 - **Temperature model table (`dlnn.temperature`, appendix):** one row per station-hour at the 13 forecast stations with a temperature sensor; target `temp_c`, inputs `temp_lead{k}_tm1` / `temp_lead{k}_t` / `precip_lead{k}` for leads 0–7, time harmonics, location; `grid_cell` for grouped splits; `split` = train (Feb 2024 – Sep 2025) / test (Oct 2025 – Sep 2026). Baselines to beat at lead 1 in the test year: raw forecast 1.05 °C, best linear correction 1.02 °C.
-- **Rain model table (`dlnn.rain`, the main task):** one row per station-day (00–24 UTC) at 95 stations; targets `obs_mm` (residual = observed − forecast) and `obs_class` (dry / light / heavy / very_heavy); inputs per lead: daily total, eight 3-hour blocks, regional mean, forecast temperature; antecedent observations `obs_mm_d{j}`. A lead-*k* model may use runs *k*..7 and `obs_mm_d{j}` with *j* ≥ *k*+1 only. `forecast_features(d, k)` returns exactly the inputs a lead-*k* model may use. Baselines to beat at lead 1 in the test year: amounts MAE 1.33 / RMSE 3.09 mm/day (linear regression on the residual); classes macro-F1 0.61 and ETS 0.48 for ≥ 10 mm (logistic regression). Errors use the pitch's sign: observed − forecast.
+- **Rain model table (`dlnn.rain`, the main task):** one row per station-day (00–24 UTC) at 95 stations; targets `obs_mm` (residual = observed − forecast) and `obs_class` (dry / light / heavy / very_heavy); inputs per lead: daily total, eight 3-hour blocks, regional mean, forecast temperature; antecedent observations `obs_mm_d{j}`. A lead-*k* model may use runs *k*..7 and `obs_mm_d{j}` with *j* ≥ *k*+1 only. `forecast_features(d, k)` returns exactly the inputs a lead-*k* model may use. Baselines to beat at lead 1 in the test year: amounts MAE 1.33 / RMSE 3.09 mm/day (linear regression on the residual); classes macro-F1 0.61 and ETS 0.48 for ≥ 10 mm (logistic regression). Errors use the pitch's sign: observed − forecast. **MLP** (`06_rain_mlp.ipynb`, month-blocked folds, Huber loss): lead-1 test MAE 1.22 / RMSE 3.05, best MAE at every lead; very heavy days remain under-forecast.
 
 ## Documentation
 

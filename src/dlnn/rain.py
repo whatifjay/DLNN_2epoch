@@ -122,6 +122,31 @@ def forecast_features(d, k):
         index=d.index)
 
 
+def run_history(d, k):
+    """The revision history as separate inputs: log1p of each run's daily total, oldest (lead 7) to lead k."""
+    return np.log1p(d[[f'rain_lead{j}' for j in range(7, k - 1, -1)]]).add_prefix('log_')
+
+
+def linear_residual(X, resid, train):
+    """Least-squares fit of the residual on X (plus intercept) using `train` rows; returns predictions for all rows."""
+    X1 = np.column_stack([np.ones(len(X)), np.asarray(X, float)])
+    beta, *_ = np.linalg.lstsq(X1[train], np.asarray(resid, float)[train], rcond=None)
+    return X1 @ beta
+
+
+def amount_baselines(d, k, train):
+    """Corrected daily rain (mm, floored at 0) from the three pitch baselines for lead k, fitted on `train` rows:
+    A0 raw forecast, A1 mean-bias correction by season, A2 linear regression on the residual."""
+    f = d[f'rain_lead{k}'].to_numpy(float)
+    resid = d.obs_mm.to_numpy(float) - f
+    seasons = season(d.day)
+    mean_bias = pd.Series(resid[train]).groupby(seasons[train]).mean()
+    X = forecast_features(d, k).assign(forecast=f)
+    return {'A0 raw forecast': f,
+            'A1 mean-bias correction (lead × season)': np.clip(f + pd.Series(seasons).map(mean_bias).to_numpy(), 0, None),
+            'A2 linear regression on the residual': np.clip(f + linear_residual(X, resid, train), 0, None)}
+
+
 # ---------------------------------------------------------------------------------------------- scoring
 def amount_scores(obs_mm, pred_mm):
     """Daily amounts in mm. Signed error follows the project pitch: observed - forecast

@@ -38,6 +38,7 @@ RAIN_DAILY = PROCESSED / 'rain_daily_features.csv.gz'      # written by notebook
 RAIN_3H = PROCESSED / 'rain_3h_features.csv.gz'
 TEMPERATURE_TABLE = PROCESSED / 'temperature_hourly.csv.gz'  # written by scripts/build_temperature_table.py
 RAIN_TABLE = PROCESSED / 'rain_daily_model.csv.gz'           # written by scripts/build_rain_table.py
+RAIN_PRED_MLP = PROCESSED / 'rain_predictions_mlp.csv.gz'    # written by notebooks/06_rain_mlp.ipynb
 
 # --- external ------------------------------------------------------------------------------
 EVENTS = EXTERNAL / 'weather_events.csv'
