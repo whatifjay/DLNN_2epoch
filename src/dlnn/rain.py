@@ -127,6 +127,21 @@ def run_history(d, k):
     return np.log1p(d[[f'rain_lead{j}' for j in range(7, k - 1, -1)]]).add_prefix('log_')
 
 
+def run_sequence(d, k, detail=False):
+    """The revision history as a sequence for a recurrent network: array (rows, 8 - k, features), one step per
+    run from lead 7 (oldest) to lead k. Each step carries log1p of that run's daily total and its lead / 7;
+    with detail=True also the run's 3-hour shape, regional rain and temperature. Only runs k..7 are used."""
+    steps = []
+    for j in range(7, k - 1, -1):
+        f = [np.log1p(d[f'rain_lead{j}'].to_numpy(float)), np.full(len(d), j / 7)]
+        if detail:
+            blocks = d[[f'rain_lead{j}_b{b}' for b in range(8)]].to_numpy(float)
+            f += [np.log1p(blocks.max(axis=1)), (blocks >= 0.5).sum(axis=1), np.log1p(d[f'rain_lead{j}_region'].to_numpy(float)),
+                  d[f'temp_lead{j}_mean'].to_numpy(float), (d[f'temp_lead{j}_max'] - d[f'temp_lead{j}_mean']).to_numpy(float)]
+        steps.append(np.column_stack(f))
+    return np.stack(steps, axis=1)
+
+
 def linear_residual(X, resid, train):
     """Least-squares fit of the residual on X (plus intercept) using `train` rows; returns predictions for all rows."""
     X1 = np.column_stack([np.ones(len(X)), np.asarray(X, float)])

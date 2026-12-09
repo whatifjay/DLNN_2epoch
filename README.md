@@ -14,7 +14,7 @@ DLNN_2epoch/
 │   ├── features.py           rain categories, dummy variables, ECMWF time helpers
 │   ├── rain.py               daily rain model table, leak-safe inputs, baselines, amount/class scores
 │   ├── validation.py         month-blocked folds with an 8-day gap
-│   ├── nets.py               Keras MLP builder and early-stopping training (needs the dl extra)
+│   ├── nets.py               Keras MLP and SimpleRNN builders, early-stopping training (needs the dl extra)
 │   └── temperature.py        hourly temperature table and metrics (appendix, outside the project scope)
 ├── scripts/                  command-line entry points
 │   ├── download_snirh.py     download SNIRH station exports (network)
@@ -30,6 +30,7 @@ DLNN_2epoch/
 │   ├── 04_rain_verification.ipynb      error by lead, season, intensity, station; revision history
 │   ├── 05_rain_baselines.ipynb         amount + class baselines to beat; writes reports/rain_baselines.csv
 │   ├── 06_rain_mlp.ipynb               MLP on the rain residual; writes data/processed/rain_predictions_mlp.csv.gz
+│   ├── 07_rain_rnn.ipynb               SimpleRNN over the revision history; writes data/processed/rain_predictions_rnn.csv.gz
 │   └── appendix/A1_temperature_baselines.ipynb   temperature correction (outside scope)
 ├── data/
 │   ├── raw/                  as downloaded, never edited (snirh/, other_historical/)
@@ -89,9 +90,10 @@ All commands work from any folder once the environment is active, because paths 
 | 9. Rain verification | `notebooks/04_rain_verification.ipynb` | analysis |
 | 10. Rain baselines | `notebooks/05_rain_baselines.ipynb` | `reports/rain_baselines.csv` |
 | 11. Rain MLP | `notebooks/06_rain_mlp.ipynb` (set `RUN_TUNING = True` to redo the ~20-minute search) | `data/processed/rain_predictions_mlp.csv.gz`, `reports/rain_mlp_scores.csv`, `reports/rain_mlp_tuning.csv` |
+| 12. Rain SimpleRNN | `notebooks/07_rain_rnn.ipynb` (needs step 11's predictions; `RUN_TUNING = True` redoes the ~10-minute search) | `data/processed/rain_predictions_rnn.csv.gz`, `reports/rain_rnn_scores.csv`, `reports/rain_rnn_tuning.csv` |
 | Appendix | `python scripts/build_temperature_table.py`, `notebooks/appendix/A1_temperature_baselines.ipynb` | `data/processed/temperature_hourly.csv.gz`, `reports/temperature_baselines.csv` |
 
-Steps 3–11 make no network requests. All derived data is committed, so you can open the notebooks without running steps 1–4 or 8. To re-run a notebook from the command line: `jupyter nbconvert --to notebook --execute --inplace notebooks/01_eda.ipynb`.
+Steps 3–12 make no network requests. All derived data is committed, so you can open the notebooks without running steps 1–4 or 8. To re-run a notebook from the command line: `jupyter nbconvert --to notebook --execute --inplace notebooks/01_eda.ipynb`.
 
 ## Tests and linting
 
@@ -109,7 +111,7 @@ ruff check src scripts tests
 - **Splits:** split by time (last 12 months as test, month-blocked validation with a gap of at least 8 days), hold out whole grid cells if holding out stations, and never use observations newer than the forecast's issue time as inputs. Details in `notebooks/01_eda.ipynb` §8.
 - **Rain categories (`dlnn.features`):** hourly dry / light < 2.5 / moderate < 7.6 / heavy < 50 / violent ≥ 50 mm/h; 3-hour block totals dry < 0.5 / light < 2.5 / moderate < 7.5 / heavy ≥ 7.5 mm; daily dry < 1 / light < 10 / heavy < 20 / very_heavy ≥ 20 mm.
 - **Temperature model table (`dlnn.temperature`, appendix):** one row per station-hour at the 13 forecast stations with a temperature sensor; target `temp_c`, inputs `temp_lead{k}_tm1` / `temp_lead{k}_t` / `precip_lead{k}` for leads 0–7, time harmonics, location; `grid_cell` for grouped splits; `split` = train (Feb 2024 – Sep 2025) / test (Oct 2025 – Sep 2026). Baselines to beat at lead 1 in the test year: raw forecast 1.05 °C, best linear correction 1.02 °C.
-- **Rain model table (`dlnn.rain`, the main task):** one row per station-day (00–24 UTC) at 95 stations; targets `obs_mm` (residual = observed − forecast) and `obs_class` (dry / light / heavy / very_heavy); inputs per lead: daily total, eight 3-hour blocks, regional mean, forecast temperature; antecedent observations `obs_mm_d{j}`. A lead-*k* model may use runs *k*..7 and `obs_mm_d{j}` with *j* ≥ *k*+1 only. `forecast_features(d, k)` returns exactly the inputs a lead-*k* model may use. Baselines to beat at lead 1 in the test year: amounts MAE 1.33 / RMSE 3.09 mm/day (linear regression on the residual); classes macro-F1 0.61 and ETS 0.48 for ≥ 10 mm (logistic regression). Errors use the pitch's sign: observed − forecast. **MLP** (`06_rain_mlp.ipynb`, month-blocked folds, Huber loss): lead-1 test MAE 1.22 / RMSE 3.05, best MAE at every lead; very heavy days remain under-forecast.
+- **Rain model table (`dlnn.rain`, the main task):** one row per station-day (00–24 UTC) at 95 stations; targets `obs_mm` (residual = observed − forecast) and `obs_class` (dry / light / heavy / very_heavy); inputs per lead: daily total, eight 3-hour blocks, regional mean, forecast temperature; antecedent observations `obs_mm_d{j}`. A lead-*k* model may use runs *k*..7 and `obs_mm_d{j}` with *j* ≥ *k*+1 only. `forecast_features(d, k)` returns exactly the inputs a lead-*k* model may use. Baselines to beat at lead 1 in the test year: amounts MAE 1.33 / RMSE 3.09 mm/day (linear regression on the residual); classes macro-F1 0.61 and ETS 0.48 for ≥ 10 mm (logistic regression). Errors use the pitch's sign: observed − forecast. **MLP** (`06_rain_mlp.ipynb`, month-blocked folds, Huber loss): lead-1 test MAE 1.22 / RMSE 3.05, best MAE at every lead; very heavy days remain under-forecast. **SimpleRNN** over the revision sequence (`07_rain_rnn.ipynb`): lead-1 MAE 1.21 / RMSE 3.04, statistically tied with the MLP at lead 1 and slightly behind at longer leads.
 
 ## Documentation
 

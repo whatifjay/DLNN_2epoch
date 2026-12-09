@@ -1,0 +1,71 @@
+method,lead,days,mean error (obs - fc),MAE,RMSE,split
+A0 raw forecast,1,38379,-0.3092,0.9984,3.3655,validation
+A2 linear regression on the residual,1,38379,-0.1139,0.9194,2.903,validation
+MLP,1,38379,0.1034,0.7974,2.7912,validation
+A0 raw forecast,2,38379,-0.2456,1.0103,3.2715,validation
+A2 linear regression on the residual,2,38379,-0.1031,0.9499,2.8762,validation
+MLP,2,38379,0.146,0.8403,2.8914,validation
+A0 raw forecast,3,38379,-0.2854,1.1413,3.7814,validation
+A2 linear regression on the residual,3,38379,-0.1169,1.0233,2.9997,validation
+MLP,3,38379,0.1612,0.8641,2.9706,validation
+A0 raw forecast,4,38379,-0.2358,1.1781,3.9021,validation
+A2 linear regression on the residual,4,38379,-0.0845,1.0611,3.118,validation
+MLP,4,38379,0.1956,0.9137,3.064,validation
+A0 raw forecast,5,38379,-0.2336,1.2484,3.9579,validation
+A2 linear regression on the residual,5,38379,-0.0669,1.1009,3.1985,validation
+MLP,5,38379,0.1976,0.9812,3.1891,validation
+A0 raw forecast,6,38379,-0.2021,1.3181,4.0431,validation
+A2 linear regression on the residual,6,38379,-0.0758,1.2699,3.4621,validation
+MLP,6,38379,0.298,1.1195,3.5474,validation
+A0 raw forecast,7,38379,-0.1384,1.5015,4.5812,validation
+A2 linear regression on the residual,7,38379,-0.0165,1.5019,3.7928,validation
+MLP,7,38379,0.3814,1.294,3.8396,validation
+RNN,1,38379,0.0907,0.8125,2.8041,validation
+RNN + run detail,1,38379,0.0749,0.8397,2.8991,validation
+RNN,2,38379,0.1052,0.8453,2.8638,validation
+RNN + run detail,2,38379,0.0958,0.8513,2.8558,validation
+RNN,3,38379,0.1584,0.88,2.9705,validation
+RNN + run detail,3,38379,0.1197,0.907,2.9845,validation
+RNN,4,38379,0.145,0.9727,3.1215,validation
+RNN + run detail,4,38379,0.1434,0.9769,3.1205,validation
+RNN,5,38379,0.1665,1.0136,3.1961,validation
+RNN + run detail,5,38379,0.1653,1.0243,3.238,validation
+RNN,6,38379,0.2958,1.1619,3.5823,validation
+RNN + run detail,6,38379,0.2722,1.1475,3.56,validation
+RNN,7,38379,0.3902,1.3277,3.8837,validation
+RNN + run detail,7,38379,0.355,1.3311,3.8815,validation
+RNN,1,7790,-0.0158,1.2112,3.0427,test
+RNN + run detail,1,7790,-0.087,1.232,3.0488,test
+RNN,2,7790,-0.1113,1.3545,3.322,test
+RNN + run detail,2,7790,-0.1587,1.3645,3.3594,test
+RNN,3,7790,0.0082,1.416,3.4922,test
+RNN + run detail,3,7790,-0.0404,1.434,3.5352,test
+RNN,4,7790,0.0563,1.6326,3.8387,test
+RNN + run detail,4,7790,-0.0245,1.668,3.8821,test
+RNN,5,7790,0.1484,1.6839,3.8991,test
+RNN + run detail,5,7790,0.0793,1.6871,3.902,test
+RNN,6,7790,0.3304,1.7719,4.0291,test
+RNN + run detail,6,7790,0.2759,1.7605,4.011,test
+RNN,7,7790,0.6087,1.9287,4.3606,test
+RNN + run detail,7,7790,0.5837,1.9172,4.3268,test
+A0 raw forecast,1,7790,-0.6975,1.5865,4.0846,test
+A2 linear regression on the residual,1,7790,-0.2087,1.3299,3.0913,test
+MLP,1,7790,-0.0251,1.2177,3.0494,test
+A0 raw forecast,2,7790,-0.7702,1.7719,4.6112,test
+A2 linear regression on the residual,2,7790,-0.3185,1.4562,3.3651,test
+MLP,2,7790,-0.0688,1.3438,3.3503,test
+A0 raw forecast,3,7790,-0.7157,1.8771,4.9688,test
+A2 linear regression on the residual,3,7790,-0.2162,1.5292,3.4968,test
+MLP,3,7790,-0.0193,1.3911,3.459,test
+A0 raw forecast,4,7790,-0.8051,2.1331,5.3617,test
+A2 linear regression on the residual,4,7790,-0.2504,1.7452,3.7958,test
+MLP,4,7790,0.0476,1.6122,3.8117,test
+A0 raw forecast,5,7790,-0.5404,2.1396,5.1438,test
+A2 linear regression on the residual,5,7790,-0.1174,1.8151,3.9255,test
+MLP,5,7790,0.1418,1.6598,3.8828,test
+A0 raw forecast,6,7790,-0.6886,2.2451,5.2495,test
+A2 linear regression on the residual,6,7790,-0.1037,1.9466,4.0574,test
+MLP,6,7790,0.2622,1.7453,4.0013,test
+A0 raw forecast,7,7790,-0.3567,2.2923,5.3853,test
+A2 linear regression on the residual,7,7790,0.1077,2.1425,4.3102,test
+MLP,7,7790,0.5922,1.909,4.3227,test

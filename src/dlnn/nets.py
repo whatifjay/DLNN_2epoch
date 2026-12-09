@@ -31,16 +31,51 @@ def build_mlp(X_train, units=64, layers=2, dropout=0.1, l2=1e-4, loss='mse', lea
     return model
 
 
+def _f32(X):
+    """float32 array, or a list of them for models with several inputs."""
+    return [np.asarray(x, 'float32') for x in X] if isinstance(X, (list, tuple)) else np.asarray(X, 'float32')
+
+
+def build_rnn(seq_train, static_train, units=32, dense=32, dropout=0.2, l2=1e-4, loss='huber', learning_rate=1e-3):
+    """SimpleRNN over the revision sequence (runs from 7 days ahead down to lead k, one step per run),
+    joined with static inputs, predicting one number (the rain residual).
+
+    seq_train: (rows, steps, features); static_train: (rows, features). Both are standardised inside the
+    model with training-only statistics, like build_mlp."""
+    import keras
+    seq_train, static_train = _f32(seq_train), _f32(static_train)
+    seq_in = keras.Input(shape=seq_train.shape[1:], name='runs')
+    static_in = keras.Input(shape=static_train.shape[1:], name='static')
+    seq_norm = keras.layers.Normalization(axis=-1)
+    seq_norm.adapt(seq_train.reshape(-1, seq_train.shape[-1]))
+    static_norm = keras.layers.Normalization()
+    static_norm.adapt(static_train)
+    reg = keras.regularizers.l2(l2)
+    h = keras.layers.SimpleRNN(units, kernel_regularizer=reg, recurrent_regularizer=reg)(seq_norm(seq_in))
+    h = keras.layers.Concatenate()([h, static_norm(static_in)])
+    if dropout:
+        h = keras.layers.Dropout(dropout)(h)
+    if dense:
+        h = keras.layers.Dense(dense, activation='relu', kernel_regularizer=reg)(h)
+        if dropout:
+            h = keras.layers.Dropout(dropout)(h)
+    model = keras.Model([seq_in, static_in], keras.layers.Dense(1)(h))
+    model.compile(optimizer=keras.optimizers.Adam(learning_rate),
+                  loss=keras.losses.Huber(delta=5.0) if loss == 'huber' else 'mse')
+    return model
+
+
 def fit_early_stopping(model, X_train, y_train, X_val, y_val, max_epochs=300, patience=15, batch_size=512):
-    """Train until the validation loss stops improving; keep the best weights. Returns the best epoch."""
+    """Train until the validation loss stops improving; keep the best weights. Returns the best epoch.
+    X may be one array or a list of arrays (one per model input)."""
     import keras
     stop = keras.callbacks.EarlyStopping(monitor='val_loss', patience=patience, restore_best_weights=True)
-    hist = model.fit(np.asarray(X_train, 'float32'), np.asarray(y_train, 'float32'),
-                     validation_data=(np.asarray(X_val, 'float32'), np.asarray(y_val, 'float32')),
+    hist = model.fit(_f32(X_train), np.asarray(y_train, 'float32'),
+                     validation_data=(_f32(X_val), np.asarray(y_val, 'float32')),
                      epochs=max_epochs, batch_size=batch_size, callbacks=[stop], verbose=0)
     return int(np.argmin(hist.history['val_loss']) + 1)
 
 
 def predict(model, X):
     """Inference without dropout. A direct call avoids rebuilding a predict function for every model."""
-    return model(np.asarray(X, 'float32'), training=False).numpy().ravel()
+    return model(_f32(X), training=False).numpy().ravel()

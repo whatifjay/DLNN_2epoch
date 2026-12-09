@@ -65,3 +65,19 @@ def test_run_history_is_oldest_first_and_starts_at_lead_k():
     d = pd.DataFrame([{f'rain_lead{k}': float(k) for k in range(8)}])
     h = run_history(d, 3)
     assert list(h.columns) == [f'log_rain_lead{k}' for k in (7, 6, 5, 4, 3)]
+
+
+def test_run_sequence_oldest_first_and_no_newer_runs():
+    import numpy as np
+    import pandas as pd
+
+    from dlnn.rain import run_sequence
+    row = {f'rain_lead{k}': float(k) for k in range(8)}
+    row.update({f'rain_lead{k}_b{j}': 0.0 for k in range(8) for j in range(8)})
+    row.update({f'rain_lead{k}_region': 0.0 for k in range(8)})
+    row.update({f'temp_lead{k}_{s}': 10.0 for k in range(8) for s in ('mean', 'max')})
+    d = pd.DataFrame([row])
+    s = run_sequence(d, 2)
+    assert s.shape == (1, 6, 2)
+    assert np.allclose(np.expm1(s[0, :, 0]), [7, 6, 5, 4, 3, 2])        # leads 7 -> 2, nothing newer than lead 2
+    assert run_sequence(d, 2, detail=True).shape == (1, 6, 7)
