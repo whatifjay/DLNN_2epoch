@@ -1,0 +1,179 @@
+"""Model-ready table for daily rain correction, plus scoring and a small logistic regression.
+
+One row per forecast station and rain day D (00-24 UTC, SNIRH's end-of-hour stamps: dlnn.features.rain_day)
+with a complete observed day (24 hours after the exclude quality flags). Built from data/interim:
+
+  target     obs_mm, obs_class (dry < 1 | light < 10 | heavy < 20 | very_heavy >= 20 mm), wet (>= 1 mm)
+  inputs     rain_lead{k}             ECMWF lead-k daily total (only when all 24 hours exist)
+             rain_lead{k}_b{j}        the day's 8 three-hour blocks, j = 0..7 = 00-03 ... 21-24 UTC
+             rain_lead{k}_region      mean lead-k daily total over all 96 forecast stations (storm scale)
+             temp_lead{k}_mean/_max   lead-k 2 m temperature over the day (showery/convective hint)
+             obs_mm_d{j}              observed total j days before D (antecedent rain, see LEAKAGE below)
+             doy_sin/cos, latitude, longitude, altitude_m
+  grouping   station_code, grid_cell (stations in one cell get identical rain inputs), telemetry
+  split      'train' Feb 2024 - Sep 2025, 'test' Oct 2025 - Sep 2026
+
+LEAKAGE: lead k is the run issued about k days before D. A model for lead k may use runs k..7 only
+(newer runs don't exist yet) and observations obs_mm_d{j} with j >= k + 1 only. In practice the
+76 stations without telemetry publish months late, so antecedent observations are only realistic
+inputs at the 20 telemetry stations.
+
+Usage:  python scripts/build_rain_table.py   -> data/processed/rain_daily_model.csv.gz
+"""
+import numpy as np
+import pandas as pd
+
+from dlnn.features import DAILY_LABELS, rain_class, rain_day
+from dlnn.paths import ECMWF_COMBINED, RAIN_TABLE, SNIRH_HOURLY, STATIONS_IN_USE
+from dlnn.snirh import apply_quality_flags
+from dlnn.temperature import grid_cell
+
+LEADS = range(8)
+TEST_START = pd.Timestamp('2025-10-01')
+FIRST_DAY, LAST_DAY = pd.Timestamp('2024-01-01'), pd.Timestamp('2026-09-30')
+THRESHOLDS = {'light': 1.0, 'heavy': 10.0, 'very_heavy': 20.0}       # lower edge of each wet class (mm/day)
+
+
+def _col(var, k):
+    return var if k == 0 else f'{var}_previous_day{k}'
+
+
+def build_rain_table():
+    fc = pd.read_csv(ECMWF_COMBINED, parse_dates=['timestamp_utc'])
+    for flag in [c for c in fc.columns if c.endswith('_filled')]:
+        fc.loc[fc[flag], flag.removesuffix('_filled')] = np.nan
+    fc['day'] = rain_day(fc.timestamp_utc)
+    fc['block'] = (fc.timestamp_utc - pd.Timedelta('1h')).dt.hour // 3
+    fc = fc[fc.day.between(FIRST_DAY, LAST_DAY)]
+
+    # observed daily totals (complete days only)
+    obs = apply_quality_flags(pd.read_csv(SNIRH_HOURLY, parse_dates=['timestamp_utc'])).dropna(subset=['precip_mm'])
+    obs['day'] = rain_day(obs.timestamp_utc)
+    od = obs.groupby(['station_code', 'day']).precip_mm.agg(['size', 'sum'])
+    od = od[od['size'] == 24]['sum'].rename('obs_mm').reset_index()
+
+    key = ['station_code', 'day']
+    p_cols, t_cols = [_col('precipitation', k) for k in LEADS], [_col('temperature_2m', k) for k in LEADS]
+    g = fc.groupby(key)
+    daily = pd.DataFrame(index=g.size().index)
+    for k, (p, t) in enumerate(zip(p_cols, t_cols)):
+        daily[f'rain_lead{k}'] = g[p].sum().where(g[p].count() == 24)
+        daily[f'temp_lead{k}_mean'] = g[t].mean().where(g[t].count() == 24)
+        daily[f'temp_lead{k}_max'] = g[t].max().where(g[t].count() == 24)
+    gb = fc.groupby(key + ['block'])
+    blocks = gb[p_cols].sum().where(gb[p_cols].count() == 3).unstack('block')
+    blocks.columns = [f'rain_lead{p_cols.index(p)}_b{j}' for p, j in blocks.columns]
+    daily = daily.join(blocks[[f'rain_lead{k}_b{j}' for k in LEADS for j in range(8)]])
+    region = daily[[f'rain_lead{k}' for k in LEADS]].groupby('day').mean().add_suffix('_region')
+    daily = daily.reset_index().merge(region.reset_index(), on='day', how='left')
+
+    df = od.merge(daily, on=key, how='inner')
+    df = df.dropna(subset=[f'rain_lead{k}' for k in LEADS], how='all')     # before the forecast archive starts
+    lags = od.set_index(key).obs_mm
+    for j in range(1, 8):
+        prev = lags.rename(f'obs_mm_d{j}').reset_index().assign(day=lambda d, j=j: d.day + pd.Timedelta(days=j))
+        df = df.merge(prev, on=key, how='left')
+
+    st = pd.read_csv(STATIONS_IN_USE)[['code', 'latitude', 'longitude', 'altitude', 'telemetria']]
+    st = st.rename(columns={'code': 'station_code', 'altitude': 'altitude_m'}).drop_duplicates('station_code')
+    st['telemetry'] = (st.pop('telemetria') == 'SIM').astype(int)
+    names = obs.drop_duplicates('station_code').set_index('station_code').station_name
+    df = df.merge(st, on='station_code', how='left')
+    df.insert(1, 'station_name', df.station_code.map(names))
+    df['grid_cell'] = grid_cell(df.latitude, df.longitude)
+    df['obs_class'] = rain_class(df.obs_mm, 'daily').astype(str)
+    df['wet'] = (df.obs_mm >= 1).astype(int)
+    doy = df.day.dt.dayofyear - 1
+    year_len = np.where(df.day.dt.is_leap_year, 366, 365)
+    df['doy_sin'], df['doy_cos'] = np.sin(2 * np.pi * doy / year_len), np.cos(2 * np.pi * doy / year_len)
+    df['split'] = np.where(df.day >= TEST_START, 'test', 'train')
+
+    front = ['station_code', 'station_name', 'grid_cell', 'telemetry', 'day', 'split', 'obs_mm', 'obs_class', 'wet']
+    inputs = ([f'rain_lead{k}' for k in LEADS] + [f'rain_lead{k}_region' for k in LEADS]
+              + [f'rain_lead{k}_b{j}' for k in LEADS for j in range(8)]
+              + [f'temp_lead{k}_{s}' for k in LEADS for s in ('mean', 'max')]
+              + [f'obs_mm_d{j}' for j in range(1, 8)] + ['doy_sin', 'doy_cos', 'latitude', 'longitude', 'altitude_m'])
+    return df[front + inputs].sort_values(key).reset_index(drop=True)
+
+
+def load_rain_table(path=RAIN_TABLE):
+    return pd.read_csv(path, parse_dates=['day'])
+
+
+# ---------------------------------------------------------------------------------------------- scoring
+def category_scores(obs_class, pred_class):
+    """Scores for ordered rain classes (DAILY_LABELS). For each wet threshold (>= light, >= heavy,
+    >= very_heavy): POD, FAR, ETS and frequency bias of 'at least this class'. Plus accuracy and
+    macro-F1 over the four classes (each class weighs the same, so always-dry scores badly)."""
+    order = {c: i for i, c in enumerate(DAILY_LABELS)}
+    o = pd.Series(obs_class).astype(str).map(order).to_numpy()
+    f = pd.Series(pred_class).astype(str).map(order).to_numpy()
+    ok = ~(np.isnan(o) | np.isnan(f))
+    o, f = o[ok], f[ok]
+    out = {'days': int(ok.sum()), 'accuracy': float((o == f).mean())}
+    for i, name in enumerate(DAILY_LABELS[1:], start=1):
+        obs_yes, fc_yes = o >= i, f >= i
+        h, m, fa = (obs_yes & fc_yes).sum(), (obs_yes & ~fc_yes).sum(), (~obs_yes & fc_yes).sum()
+        rand = (h + m) * (h + fa) / len(o)
+        out[f'POD >= {name}'] = h / (h + m) if h + m else np.nan
+        out[f'FAR >= {name}'] = fa / (h + fa) if h + fa else np.nan
+        out[f'ETS >= {name}'] = (h - rand) / (h + m + fa - rand) if h + m + fa - rand else np.nan
+        out[f'bias >= {name}'] = (h + fa) / (h + m) if h + m else np.nan
+    f1 = []
+    for i in range(len(DAILY_LABELS)):
+        tp, fp, fn = ((o == i) & (f == i)).sum(), ((o != i) & (f == i)).sum(), ((o == i) & (f != i)).sum()
+        f1.append(2 * tp / (2 * tp + fp + fn) if tp + fp + fn else np.nan)
+    out['macro-F1'] = float(np.nanmean(f1))
+    return out
+
+
+def classes_from_exceedance(scores_by_threshold, cutoffs):
+    """Turn 'at least light / heavy / very_heavy' scores (amounts or probabilities, one array per class
+    in THRESHOLDS order) into classes; a higher class needs every lower one too."""
+    level = np.zeros(len(scores_by_threshold[0]), dtype=int)
+    above = np.ones(len(level), dtype=bool)
+    for i, (s, c) in enumerate(zip(scores_by_threshold, cutoffs), start=1):
+        above &= np.asarray(s) >= c
+        level[above] = i
+    return np.array(DAILY_LABELS, dtype=object)[level]
+
+
+def matching_cutoff(score, observed_rate):
+    """Cut-off on `score` above which the share of days equals `observed_rate` (frequency matching)."""
+    return float(np.quantile(np.asarray(score, float), 1 - observed_rate))
+
+
+# ---------------------------------------------------------------------------------------------- logistic regression
+def fit_logistic(X, y, l2=1.0, iterations=50):
+    """Binary logistic regression by Newton's method (IRLS) with an L2 penalty (intercept not penalised).
+    X: standardised features without intercept. Returns coefficients with the intercept first."""
+    X1 = np.column_stack([np.ones(len(X)), X])
+    beta = np.zeros(X1.shape[1])
+    pen = np.full(X1.shape[1], l2)
+    pen[0] = 0
+    for _ in range(iterations):
+        p = 1 / (1 + np.exp(-np.clip(X1 @ beta, -30, 30)))
+        grad = X1.T @ (p - y) + pen * beta
+        hess = (X1 * (p * (1 - p))[:, None]).T @ X1 + np.diag(pen)
+        step = np.linalg.solve(hess, grad)
+        beta -= step
+        if np.abs(step).max() < 1e-8:
+            break
+    return beta
+
+
+def predict_logistic(beta, X):
+    return 1 / (1 + np.exp(-np.clip(np.column_stack([np.ones(len(X)), X]) @ beta, -30, 30)))
+
+
+def run():
+    df = build_rain_table()
+    RAIN_TABLE.parent.mkdir(parents=True, exist_ok=True)
+    df.to_csv(RAIN_TABLE, index=False, compression={'method': 'gzip', 'mtime': 0})
+    print(f'{len(df):,} station-days at {df.station_code.nunique()} stations '
+          f'({df.grid_cell.nunique()} grid cells), {df.shape[1]} columns -> {RAIN_TABLE}')
+    print(pd.crosstab(df.obs_class, df.split, margins=True).reindex(DAILY_LABELS + ['All']).to_string())
+
+
+if __name__ == '__main__':
+    run()
