@@ -42,8 +42,11 @@ def _col(var, k):
     return var if k == 0 else f'{var}_previous_day{k}'
 
 
-def build_rain_table():
-    fc = pd.read_csv(ECMWF_COMBINED, parse_dates=['timestamp_utc'])
+def build_rain_table(apply_flags=True, fc=None, obs=None, stations=None):
+    """The model table. apply_flags=False keeps the observations notebook 02 flags 'exclude' (used to score the
+    test year without the flags, notebook 10). fc / obs / stations default to the interim ECMWF table, the parsed
+    SNIRH hours and the station catalogue; tests pass small frames instead."""
+    fc = pd.read_csv(ECMWF_COMBINED, parse_dates=['timestamp_utc']) if fc is None else fc.copy()
     for flag in [c for c in fc.columns if c.endswith('_filled')]:
         fc.loc[fc[flag], flag.removesuffix('_filled')] = np.nan
     fc['day'] = rain_day(fc.timestamp_utc)
@@ -51,7 +54,10 @@ def build_rain_table():
     fc = fc[fc.day.between(FIRST_DAY, LAST_DAY)]
 
     # observed daily totals (complete days only)
-    obs = apply_quality_flags(pd.read_csv(SNIRH_HOURLY, parse_dates=['timestamp_utc'])).dropna(subset=['precip_mm'])
+    obs = pd.read_csv(SNIRH_HOURLY, parse_dates=['timestamp_utc']) if obs is None else obs.copy()
+    if apply_flags:
+        obs = apply_quality_flags(obs)
+    obs = obs.dropna(subset=['precip_mm'])
     obs['day'] = rain_day(obs.timestamp_utc)
     od = obs.groupby(['station_code', 'day']).precip_mm.agg(['size', 'sum'])
     od = od[od['size'] == 24]['sum'].rename('obs_mm').reset_index()
@@ -82,7 +88,8 @@ def build_rain_table():
         prev = lags.rename(f'obs_mm_d{j}').reset_index().assign(day=lambda d, j=j: d.day + pd.Timedelta(days=j))
         df = df.merge(prev, on=key, how='left')
 
-    st = pd.read_csv(STATIONS_IN_USE)[['code', 'latitude', 'longitude', 'altitude', 'telemetria']]
+    st = pd.read_csv(STATIONS_IN_USE) if stations is None else stations
+    st = st[['code', 'latitude', 'longitude', 'altitude', 'telemetria']]
     st = st.rename(columns={'code': 'station_code', 'altitude': 'altitude_m'}).drop_duplicates('station_code')
     st['telemetry'] = (st.pop('telemetria') == 'SIM').astype(int)
     names = obs.drop_duplicates('station_code').set_index('station_code').station_name
@@ -91,7 +98,7 @@ def build_rain_table():
     df['grid_cell'] = grid_cell(df.latitude, df.longitude)
     df['obs_class'] = rain_class(df.obs_mm, 'daily').astype(str)
     df['wet'] = (df.obs_mm >= 1).astype(int)
-    doy = df.day.dt.dayofyear - 1
+    doy = df.day.dt.day_of_year - 1
     year_len = np.where(df.day.dt.is_leap_year, 366, 365)
     df['doy_sin'], df['doy_cos'] = np.sin(2 * np.pi * doy / year_len), np.cos(2 * np.pi * doy / year_len)
     df['split'] = np.select([df.day >= TEST_START, df.day >= TEST_START - pd.Timedelta(days=GAP_DAYS)], ['test', 'gap'], 'train')

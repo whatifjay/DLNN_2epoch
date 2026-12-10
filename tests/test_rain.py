@@ -132,3 +132,58 @@ def test_temperature_features_ignore_newer_runs():
     got = temperature_features(a, 3).iloc[0]
     assert got.temp_dtr == 10.0 and got.temp_change == 1.0 and got.temp_revision == -2.0
     assert list(temperature_features(a, 7).columns) == ['temp_dtr', 'temp_change']     # no newer-than-7 run to compare with
+
+
+def _tiny_inputs():
+    """Two stations, four rain days (2025-01-01..04). Forecast lead-k daily total = (day + 1) * (k + 1) at station A
+    and twice that at B; lead-k temperature = 10 + day + k; observed daily total = 24 * (day + 1) at A, 0 at B."""
+    import pandas as pd
+    hours = pd.date_range('2025-01-01 01:00', '2025-01-05 00:00', freq='h')      # end-of-hour stamps: 4 rain days
+    day = ((hours - pd.Timedelta('1h')).normalize() - pd.Timestamp('2025-01-01')).days.to_numpy()
+    fc, obs = [], []
+    for code, scale in (('A', 1), ('B', 2)):
+        f = pd.DataFrame({'station_code': code, 'timestamp_utc': hours})
+        for k in range(8):
+            f['precipitation' if k == 0 else f'precipitation_previous_day{k}'] = scale * (day + 1) * (k + 1) / 24
+            f['temperature_2m' if k == 0 else f'temperature_2m_previous_day{k}'] = 10.0 + day + k
+        fc.append(f)
+        obs.append(pd.DataFrame({'station_code': code, 'station_name': code, 'timestamp_utc': hours,
+                                 'precip_mm': (day + 1.0) if code == 'A' else 0.0}))
+    stations = pd.DataFrame({'code': ['A', 'B'], 'latitude': [38.5, 38.0], 'longitude': [-7.9, -8.0],
+                             'altitude': [200, 100], 'telemetria': ['SIM', 'NÃO']})
+    return pd.concat(fc, ignore_index=True), pd.concat(obs, ignore_index=True), stations
+
+
+def test_rain_table_regional_mean_uses_forecasts_only():
+    import numpy as np
+
+    from dlnn.rain import build_rain_table
+    fc, obs, st = _tiny_inputs()
+    t = build_rain_table(apply_flags=False, fc=fc, obs=obs, stations=st).set_index(['station_code', 'day'])
+    for k in (1, 7):
+        day_mean = t[f'rain_lead{k}'].groupby('day').mean()
+        np.testing.assert_allclose(t[f'rain_lead{k}_region'], day_mean.reindex(t.index.get_level_values('day')).to_numpy())
+    obs2 = obs.assign(precip_mm=obs.precip_mm * 10)       # observations must not move the regional mean
+    t2 = build_rain_table(apply_flags=False, fc=fc, obs=obs2, stations=st).set_index(['station_code', 'day'])
+    np.testing.assert_allclose(t2['rain_lead3_region'], t['rain_lead3_region'])
+
+
+def test_rain_table_previous_day_temperature_and_observation_lags():
+    import numpy as np
+    import pandas as pd
+
+    from dlnn.rain import build_rain_table
+    fc, obs, st = _tiny_inputs()
+    a = build_rain_table(apply_flags=False, fc=fc, obs=obs, stations=st).query("station_code == 'A'").set_index('day')
+    days = pd.date_range('2025-01-01', periods=4)
+    assert list(a.index) == list(days)
+    np.testing.assert_allclose(a.obs_mm, [24, 48, 72, 96])
+    np.testing.assert_allclose(a.rain_lead2, [3, 6, 9, 12])
+    # previous day's lead-k mean temperature comes from day D - 1 (not D + 1); the first day has none
+    np.testing.assert_allclose(a.temp_lead3_mean, [13, 14, 15, 16])
+    assert np.isnan(a.temp_lead3_prev_mean.iloc[0])
+    np.testing.assert_allclose(a.temp_lead3_prev_mean.iloc[1:], [13, 14, 15])
+    # observed lags look backwards: obs_mm_d{j} on day D is the total observed on D - j
+    assert np.isnan(a.obs_mm_d1.iloc[0])
+    np.testing.assert_allclose(a.obs_mm_d1.iloc[1:], [24, 48, 72])
+    np.testing.assert_allclose(a.obs_mm_d2.iloc[2:], [24, 48])
