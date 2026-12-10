@@ -65,15 +65,17 @@ def build_rnn(seq_train, static_train, units=32, dense=32, dropout=0.2, l2=1e-4,
     return model
 
 
-def fit_early_stopping(model, X_train, y_train, X_val, y_val, max_epochs=300, patience=15, batch_size=512):
-    """Train until the validation loss stops improving; keep the best weights. Returns the best epoch.
+def fit_early_stopping(model, X_train, y_train, X_val, y_val, max_epochs=300, patience=15, batch_size=512, return_history=False):
+    """Train until the validation loss stops improving; keep the best weights. Returns the best epoch, or
+    (best epoch, {'loss': [...], 'val_loss': [...]}) with return_history=True (for learning curves).
     X may be one array or a list of arrays (one per model input)."""
     import keras
     stop = keras.callbacks.EarlyStopping(monitor='val_loss', patience=patience, restore_best_weights=True)
     hist = model.fit(_f32(X_train), np.asarray(y_train, 'float32'),
                      validation_data=(_f32(X_val), np.asarray(y_val, 'float32')),
                      epochs=max_epochs, batch_size=batch_size, callbacks=[stop], verbose=0)
-    return int(np.argmin(hist.history['val_loss']) + 1)
+    best = int(np.argmin(hist.history['val_loss']) + 1)
+    return (best, {k: hist.history[k] for k in ('loss', 'val_loss')}) if return_history else best
 
 
 def predict(model, X):

@@ -1,15 +1,19 @@
 """Intervals for station-day statistics by resampling whole days.
 
 Stations on the same day share the weather, so station-days are not independent: resampling rows would give
-intervals that are far too narrow. Build one DayBootstrap per set of rows; every statistic computed from it then
-uses the same resamples, so differences between methods are compared on the same draws.
+intervals that are far too narrow. Weather also persists for several days (a storm spans 3-5), so resampling
+single days can still be too optimistic: `block_days=7` resamples whole calendar weeks instead. Build one
+DayBootstrap per set of rows; every statistic computed from it then uses the same resamples, so differences
+between methods are compared on the same draws.
 """
 import numpy as np
 
 
 class DayBootstrap:
-    def __init__(self, days, n=1000, seed=0):
-        codes, self.day_index = np.unique(np.asarray(days), return_inverse=True)
+    def __init__(self, days, n=1000, seed=0, block_days=1):
+        d = np.asarray(days, dtype='datetime64[D]').astype('int64')
+        units = (d - d.min()) // block_days               # consecutive days in fixed blocks of `block_days`
+        codes, self.day_index = np.unique(units, return_inverse=True)
         n_days = len(codes)
         rng = np.random.default_rng(seed)
         # times each day is drawn, per resample

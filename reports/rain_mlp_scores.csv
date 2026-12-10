@@ -3,69 +3,97 @@ A0 raw forecast,1,38116,-0.3109,1.001,3.3737,validation
 A1 mean-bias correction (lead × season),1,38116,-0.2092,0.9698,3.3465,validation
 A2 linear regression on the residual,1,38116,-0.1144,0.9205,2.906,validation
 "A3 linear regression, MLP inputs",1,38116,-0.1281,0.9341,2.9029,validation
+"A4 linear model, MLP inputs, Huber loss",1,38116,0.0631,0.8522,2.891,validation
+"MLP, squared-error loss",1,38116,-0.0656,0.8631,2.7964,validation
 MLP,1,38116,0.0862,0.8014,2.8175,validation
 A0 raw forecast,2,38116,-0.2414,1.0089,3.2705,validation
 A1 mean-bias correction (lead × season),2,38116,-0.1765,0.9931,3.2565,validation
 A2 linear regression on the residual,2,38116,-0.1072,0.9503,2.8754,validation
 "A3 linear regression, MLP inputs",2,38116,-0.1203,0.9568,2.8644,validation
+"A4 linear model, MLP inputs, Huber loss",2,38116,0.0034,0.9043,2.8991,validation
+"MLP, squared-error loss",2,38116,-0.0334,0.8826,2.835,validation
 MLP,2,38116,0.1112,0.833,2.8672,validation
 A0 raw forecast,3,38116,-0.2812,1.1381,3.7741,validation
 A1 mean-bias correction (lead × season),3,38116,-0.2222,1.1328,3.7479,validation
 A2 linear regression on the residual,3,38116,-0.1211,1.0245,2.999,validation
 "A3 linear regression, MLP inputs",3,38116,-0.1395,1.0187,2.9706,validation
+"A4 linear model, MLP inputs, Huber loss",3,38116,0.1309,0.9191,2.9948,validation
+"MLP, squared-error loss",3,38116,-0.0487,0.9393,2.9269,validation
 MLP,3,38116,0.1143,0.8661,2.9417,validation
 A0 raw forecast,4,38116,-0.2224,1.1674,3.8592,validation
 A1 mean-bias correction (lead × season),4,38116,-0.1858,1.1819,3.8311,validation
 A2 linear regression on the residual,4,38116,-0.0878,1.0595,3.1097,validation
 "A3 linear regression, MLP inputs",4,38116,-0.1061,1.0591,3.0867,validation
+"A4 linear model, MLP inputs, Huber loss",4,38116,0.1477,0.9632,3.1132,validation
+"MLP, squared-error loss",4,38116,0.0142,0.987,3.0573,validation
 MLP,4,38116,0.1578,0.9153,3.0694,validation
 A0 raw forecast,5,38116,-0.2342,1.2492,3.9607,validation
 A1 mean-bias correction (lead × season),5,38116,-0.1635,1.2284,3.9461,validation
 A2 linear regression on the residual,5,38116,-0.0669,1.1014,3.2024,validation
 "A3 linear regression, MLP inputs",5,38116,-0.0762,1.1024,3.1872,validation
+"A4 linear model, MLP inputs, Huber loss",5,38116,0.199,1.0089,3.2272,validation
+"MLP, squared-error loss",5,38116,0.0438,1.0409,3.1786,validation
 MLP,5,38116,0.1564,0.9848,3.1695,validation
 A0 raw forecast,6,38116,-0.2017,1.3175,4.0456,validation
 A1 mean-bias correction (lead × season),6,38116,-0.1279,1.2907,4.0339,validation
 A2 linear regression on the residual,6,38116,-0.076,1.2664,3.4593,validation
 "A3 linear regression, MLP inputs",6,38116,-0.076,1.2664,3.4593,validation
+"A4 linear model, MLP inputs, Huber loss",6,38116,0.2901,1.1201,3.4933,validation
+"MLP, squared-error loss",6,38116,-0.0279,1.2416,3.4685,validation
 MLP,6,38116,0.2944,1.1043,3.5225,validation
 A0 raw forecast,7,38116,-0.1136,1.4797,4.5122,validation
 A1 mean-bias correction (lead × season),7,38116,-0.1666,1.5417,4.5067,validation
 A2 linear regression on the residual,7,38116,-0.016,1.4996,3.7951,validation
 "A3 linear regression, MLP inputs",7,38116,-0.016,1.4996,3.7951,validation
+"A4 linear model, MLP inputs, Huber loss",7,38116,0.3773,1.2987,3.8084,validation
+"MLP, squared-error loss",7,38116,0.034,1.5049,3.8468,validation
 MLP,7,38116,0.3846,1.3039,3.8476,validation
 A0 raw forecast,1,7790,-0.6975,1.5865,4.0846,test
 A1 mean-bias correction (lead × season),1,7790,-0.5474,1.5341,4.0162,test
 A2 linear regression on the residual,1,7790,-0.2087,1.3297,3.0923,test
 "A3 linear regression, MLP inputs",1,7790,-0.2253,1.3524,3.1109,test
+"A4 linear model, MLP inputs, Huber loss",1,7790,0.0124,1.2704,3.0982,test
+"MLP, squared-error loss",1,7790,-0.192,1.2828,3.1329,test
 MLP,1,7790,-0.0565,1.217,3.0465,test
 A0 raw forecast,2,7790,-0.7702,1.7719,4.6112,test
 A1 mean-bias correction (lead × season),2,7790,-0.6511,1.7259,4.5594,test
 A2 linear regression on the residual,2,7790,-0.3253,1.458,3.3676,test
 "A3 linear regression, MLP inputs",2,7790,-0.3433,1.4919,3.3857,test
+"A4 linear model, MLP inputs, Huber loss",2,7790,-0.1819,1.415,3.5036,test
+"MLP, squared-error loss",2,7790,-0.3169,1.4259,3.403,test
 MLP,2,7790,-0.107,1.3443,3.3209,test
 A0 raw forecast,3,7790,-0.7157,1.8771,4.9688,test
 A1 mean-bias correction (lead × season),3,7790,-0.5905,1.8364,4.9273,test
 A2 linear regression on the residual,3,7790,-0.2235,1.5304,3.4985,test
 "A3 linear regression, MLP inputs",3,7790,-0.25,1.5724,3.5377,test
+"A4 linear model, MLP inputs, Huber loss",3,7790,0.0547,1.461,3.5863,test
+"MLP, squared-error loss",3,7790,-0.2797,1.5095,3.5706,test
 MLP,3,7790,-0.0939,1.4073,3.4725,test
 A0 raw forecast,4,7790,-0.8051,2.1331,5.3617,test
 A1 mean-bias correction (lead × season),4,7790,-0.7208,2.1262,5.3493,test
 A2 linear regression on the residual,4,7790,-0.2695,1.7519,3.8058,test
 "A3 linear regression, MLP inputs",4,7790,-0.2566,1.7711,3.8342,test
+"A4 linear model, MLP inputs, Huber loss",4,7790,0.1481,1.6397,3.8204,test
+"MLP, squared-error loss",4,7790,-0.2069,1.7439,3.9883,test
 MLP,4,7790,-0.0145,1.6301,3.838,test
 A0 raw forecast,5,7790,-0.5404,2.1396,5.1438,test
 A1 mean-bias correction (lead × season),5,7790,-0.4196,2.1058,5.1069,test
 A2 linear regression on the residual,5,7790,-0.1204,1.8149,3.9246,test
 "A3 linear regression, MLP inputs",5,7790,-0.1337,1.8244,3.9252,test
+"A4 linear model, MLP inputs, Huber loss",5,7790,0.3031,1.6777,3.9092,test
+"MLP, squared-error loss",5,7790,-0.0491,1.766,3.9841,test
 MLP,5,7790,0.1268,1.6654,3.8793,test
 A0 raw forecast,6,7790,-0.6886,2.2451,5.2495,test
 A1 mean-bias correction (lead × season),6,7790,-0.595,2.2048,5.2083,test
 A2 linear regression on the residual,6,7790,-0.1138,1.9498,4.0599,test
 "A3 linear regression, MLP inputs",6,7790,-0.1138,1.9498,4.0599,test
+"A4 linear model, MLP inputs, Huber loss",6,7790,0.3849,1.7811,4.0485,test
+"MLP, squared-error loss",6,7790,-0.1006,1.8735,4.0002,test
 MLP,6,7790,0.2743,1.7518,4.0143,test
 A0 raw forecast,7,7790,-0.3567,2.2923,5.3853,test
 A1 mean-bias correction (lead × season),7,7790,-0.3465,2.3353,5.4124,test
 A2 linear regression on the residual,7,7790,0.0927,2.1434,4.3032,test
 "A3 linear regression, MLP inputs",7,7790,0.0927,2.1434,4.3032,test
+"A4 linear model, MLP inputs, Huber loss",7,7790,0.7228,1.9491,4.4372,test
+"MLP, squared-error loss",7,7790,0.0344,2.12,4.2552,test
 MLP,7,7790,0.6052,1.9155,4.3393,test
