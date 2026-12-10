@@ -14,9 +14,23 @@ def set_seed(seed=0):
     tf.config.experimental.enable_op_determinism()
 
 
-def build_mlp(X_train, units=64, layers=2, dropout=0.1, l2=1e-4, loss='mse', learning_rate=1e-3):
+def make_loss(loss='mse', huber_delta=5.0, quantile=0.5):
+    """'mse', 'huber' (delta in mm/day; 5 is the project's fixed choice) or 'quantile' (pinball loss at `quantile`;
+    0.5 targets the median, like MAE)."""
+    import keras
+    if loss == 'huber':
+        return keras.losses.Huber(delta=huber_delta)
+    if loss == 'quantile':
+        def pinball(y, p):
+            e = y - keras.ops.reshape(p, keras.ops.shape(y))
+            return keras.ops.mean(keras.ops.maximum(quantile * e, (quantile - 1) * e))
+        return pinball
+    return 'mse'
+
+
+def build_mlp(X_train, units=64, layers=2, dropout=0.1, l2=1e-4, loss='mse', learning_rate=1e-3, huber_delta=5.0, quantile=0.5):
     """MLP that predicts one number (the rain residual). The first layer standardises the inputs with
-    statistics from X_train only (training-only scaling travels with the model)."""
+    statistics from X_train only (training-only scaling travels with the model). layers=0 gives a linear model."""
     import keras
     norm = keras.layers.Normalization()
     norm.adapt(np.asarray(X_train, 'float32'))
@@ -26,8 +40,7 @@ def build_mlp(X_train, units=64, layers=2, dropout=0.1, l2=1e-4, loss='mse', lea
         if dropout:
             model.add(keras.layers.Dropout(dropout))
     model.add(keras.layers.Dense(1))
-    model.compile(optimizer=keras.optimizers.Adam(learning_rate),
-                  loss=keras.losses.Huber(delta=5.0) if loss == 'huber' else 'mse')
+    model.compile(optimizer=keras.optimizers.Adam(learning_rate), loss=make_loss(loss, huber_delta, quantile))
     return model
 
 
@@ -36,7 +49,8 @@ def _f32(X):
     return [np.asarray(x, 'float32') for x in X] if isinstance(X, (list, tuple)) else np.asarray(X, 'float32')
 
 
-def build_rnn(seq_train, static_train, units=32, dense=32, dropout=0.2, l2=1e-4, loss='huber', learning_rate=1e-3):
+def build_rnn(seq_train, static_train, units=32, dense=32, dropout=0.2, l2=1e-4, loss='huber', learning_rate=1e-3,
+              huber_delta=5.0):
     """SimpleRNN over the revision sequence (runs from 7 days ahead down to lead k, one step per run),
     joined with static inputs, predicting one number (the rain residual).
 
@@ -60,8 +74,7 @@ def build_rnn(seq_train, static_train, units=32, dense=32, dropout=0.2, l2=1e-4,
         if dropout:
             h = keras.layers.Dropout(dropout)(h)
     model = keras.Model([seq_in, static_in], keras.layers.Dense(1)(h))
-    model.compile(optimizer=keras.optimizers.Adam(learning_rate),
-                  loss=keras.losses.Huber(delta=5.0) if loss == 'huber' else 'mse')
+    model.compile(optimizer=keras.optimizers.Adam(learning_rate), loss=make_loss(loss, huber_delta))
     return model
 
 
@@ -81,3 +94,26 @@ def fit_early_stopping(model, X_train, y_train, X_val, y_val, max_epochs=300, pa
 def predict(model, X):
     """Inference without dropout. A direct call avoids rebuilding a predict function for every model."""
     return model(_f32(X), training=False).numpy().ravel()
+
+
+def measure_efficiency(build, X_train, y_train, X_val, y_val, X_infer, seed=0, repeats=5):
+    """Cost of one model: trainable parameters, training time with early stopping (seconds), best epoch and
+    inference time per 1,000 rows (median of `repeats` timed calls, after one warm-up). `build` is a function
+    of no arguments returning a compiled Keras model; X may be one array or a list (multi-input models), so a
+    GRU or LSTM built like build_rnn can be measured the same way."""
+    import time
+    set_seed(seed)
+    model = build()
+    start = time.perf_counter()
+    best = fit_early_stopping(model, X_train, y_train, X_val, y_val)
+    train_s = time.perf_counter() - start
+    rows = len(X_infer[0]) if isinstance(X_infer, (list, tuple)) else len(X_infer)
+    predict(model, X_infer)                          # warm-up: the first call traces the graph
+    times = []
+    for _ in range(repeats):
+        start = time.perf_counter()
+        predict(model, X_infer)
+        times.append(time.perf_counter() - start)
+    params = int(sum(np.prod(w.shape) for w in model.trainable_weights))
+    return {'trainable parameters': params, 'training time (s)': train_s, 'best epoch': best,
+            'inference per 1,000 rows (ms)': 1000 * float(np.median(times)) / rows * 1000}
