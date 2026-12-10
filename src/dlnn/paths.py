@@ -40,6 +40,8 @@ TEMPERATURE_TABLE = PROCESSED / 'temperature_hourly.csv.gz'  # written by script
 RAIN_TABLE = PROCESSED / 'rain_daily_model.csv.gz'           # written by scripts/build_rain_table.py
 RAIN_PRED_MLP = PROCESSED / 'rain_predictions_mlp.csv.gz'    # written by notebooks/06_rain_mlp.ipynb
 RAIN_PRED_RNN = PROCESSED / 'rain_predictions_rnn.csv.gz'    # written by notebooks/07_rain_rnn.ipynb
+RAIN_VAL_MLP = PROCESSED / 'rain_validation_mlp.csv.gz'     # out-of-fold predictions on the training period, notebook 06
+RAIN_VAL_RNN = PROCESSED / 'rain_validation_rnn.csv.gz'     # out-of-fold predictions on the training period, notebook 07
 
 # --- external ------------------------------------------------------------------------------
 EVENTS = EXTERNAL / 'weather_events.csv'
@@ -50,6 +52,7 @@ RAIN_BASELINES = REPORTS / 'rain_baselines.csv'                   # notebooks/05
 RAIN_MLP_TUNING = REPORTS / 'rain_mlp_tuning.csv'                 # notebooks/06_rain_mlp.ipynb
 RAIN_MLP_SCORES = REPORTS / 'rain_mlp_scores.csv'                 # notebooks/06_rain_mlp.ipynb
 RAIN_MLP_SEEDS = REPORTS / 'rain_mlp_seeds.csv'                   # notebooks/06_rain_mlp.ipynb
+RAIN_MLP_COMPARISONS = REPORTS / 'rain_mlp_comparisons.csv'       # notebooks/06_rain_mlp.ipynb
 RAIN_RNN_TUNING = REPORTS / 'rain_rnn_tuning.csv'                 # notebooks/07_rain_rnn.ipynb
 RAIN_RNN_SCORES = REPORTS / 'rain_rnn_scores.csv'                 # notebooks/07_rain_rnn.ipynb
 RAIN_RNN_SEEDS = REPORTS / 'rain_rnn_seeds.csv'                   # notebooks/07_rain_rnn.ipynb
