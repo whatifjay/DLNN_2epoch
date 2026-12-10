@@ -62,3 +62,4 @@ RAIN_TEMP_COMPARISONS = REPORTS / 'rain_temperature_comparisons.csv'  # notebook
 ROBUSTNESS = REPORTS / 'robustness.csv'                            # notebooks/10_robustness.ipynb
 RAIN_QUANTILE_SCORES = REPORTS / 'rain_quantile_scores.csv'      # notebooks/11_quantile_mlp.ipynb
 RAIN_PRED_QUANTILE = PROCESSED / 'rain_predictions_quantile.csv.gz'  # test-year quantiles, notebooks/11_quantile_mlp.ipynb
+RAIN_VAL_QUANTILE = PROCESSED / 'rain_validation_quantile.csv.gz'  # out-of-fold P(>= 1 mm), P(>= 5 mm), notebook 11
