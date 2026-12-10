@@ -134,12 +134,13 @@ def test_temperature_features_ignore_newer_runs():
     assert list(temperature_features(a, 7).columns) == ['temp_dtr', 'temp_change']     # no newer-than-7 run to compare with
 
 
-def _tiny_inputs():
-    """Two stations, four rain days (2025-01-01..04). Forecast lead-k daily total = (day + 1) * (k + 1) at station A
+def _tiny_inputs(start='2025-01-01', n_days=4):
+    """Two stations, `n_days` rain days from `start`. Forecast lead-k daily total = (day + 1) * (k + 1) at station A
     and twice that at B; lead-k temperature = 10 + day + k; observed daily total = 24 * (day + 1) at A, 0 at B."""
     import pandas as pd
-    hours = pd.date_range('2025-01-01 01:00', '2025-01-05 00:00', freq='h')      # end-of-hour stamps: 4 rain days
-    day = ((hours - pd.Timedelta('1h')).normalize() - pd.Timestamp('2025-01-01')).days.to_numpy()
+    first = pd.Timestamp(start)
+    hours = pd.date_range(first + pd.Timedelta('1h'), first + pd.Timedelta(days=n_days), freq='h')   # end-of-hour stamps
+    day = ((hours - pd.Timedelta('1h')).normalize() - first).days.to_numpy()
     fc, obs = [], []
     for code, scale in (('A', 1), ('B', 2)):
         f = pd.DataFrame({'station_code': code, 'timestamp_utc': hours})
@@ -187,3 +188,50 @@ def test_rain_table_previous_day_temperature_and_observation_lags():
     assert np.isnan(a.obs_mm_d1.iloc[0])
     np.testing.assert_allclose(a.obs_mm_d1.iloc[1:], [24, 48, 72])
     np.testing.assert_allclose(a.obs_mm_d2.iloc[2:], [24, 48])
+
+
+def test_rain_table_blanks_gap_filled_forecasts():
+    # dlnn.ecmwf fills gaps from leads k-1 and k+1, and k-1 is a NEWER run: filled values must never reach a model
+    import numpy as np
+
+    from dlnn.rain import build_rain_table
+    fc, obs, st = _tiny_inputs()
+    filled = (fc.station_code == 'A') & (fc.timestamp_utc.between('2025-01-02 01:00', '2025-01-02 03:00'))
+    fc['precipitation_previous_day3_filled'] = filled
+    t = build_rain_table(apply_flags=False, fc=fc, obs=obs, stations=st).set_index(['station_code', 'day'])
+    assert np.isnan(t.loc[('A', '2025-01-02'), 'rain_lead3'])           # the day total needs all 24 real hours
+    assert np.isnan(t.loc[('A', '2025-01-02'), 'rain_lead3_b0'])        # and the 3-hour block that was filled
+    assert t.loc[('A', '2025-01-02'), 'rain_lead3_b1'] == 1.0           # other blocks are untouched: 2 * 4 / 24 * 3
+    assert t.loc[('A', '2025-01-01'), 'rain_lead3'] == 4.0 and t.loc[('B', '2025-01-02'), 'rain_lead3'] == 16.0
+
+
+def test_rain_table_split_leaves_an_8_day_gap_before_the_test_year():
+    import pandas as pd
+
+    from dlnn.rain import build_rain_table
+    fc, obs, st = _tiny_inputs('2025-09-20', 14)                       # 20 Sep .. 3 Oct 2025
+    t = build_rain_table(apply_flags=False, fc=fc, obs=obs, stations=st).query("station_code == 'A'").set_index('day')
+    assert set(t.index[t.split == 'train']) == set(pd.date_range('2025-09-20', '2025-09-22'))
+    assert set(t.index[t.split == 'gap']) == set(pd.date_range('2025-09-23', '2025-09-30'))
+    assert set(t.index[t.split == 'test']) == set(pd.date_range('2025-10-01', '2025-10-03'))
+
+
+def test_seeps_known_values():
+    import numpy as np
+
+    from dlnn.rain import seeps
+    p1, t2 = np.full(4, 0.5), np.full(4, 10.0)
+    obs = np.array([0.0, 5.0, 0.0, 20.0])
+    assert np.allclose(seeps(obs, obs, p1, t2), 0)                          # perfect
+    got = seeps(obs, np.array([5.0, 0.0, 20.0, 5.0]), p1, t2)               # light/dry, dry/light, heavy/dry, light/heavy
+    assert np.allclose(got, [0.5 * 2, 0.5 * 1 / 0.5, 0.5 * (2 + 3 / 2.5), 0.5 * 3 / 0.5])
+    assert np.isnan(seeps([0.0], [0.0], [0.95], [10.0])[0])                 # climate too dry: undefined
+
+
+def test_seeps_climate_splits_wet_days_two_to_one():
+    import numpy as np
+
+    from dlnn.rain import seeps_climate
+    obs = np.r_[np.zeros(4), np.arange(1.0, 7.0)]                           # 4 dry, 6 wet days
+    c = seeps_climate(['A'] * 10, ['DJF'] * 10, obs).loc[('A', 'DJF')]
+    assert c.p1 == 0.4 and c.t2 == np.quantile(np.arange(1.0, 7.0), 2 / 3)

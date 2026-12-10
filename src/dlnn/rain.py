@@ -227,6 +227,39 @@ def decision_scores(accept, observed, threshold):
             '% of usable days excluded': 100 * missed / max(int(usable.sum()), 1)}
 
 
+SEEPS_DRY = 0.2      # mm/day: SEEPS's dry category (Rodwell et al. 2010)
+
+
+def seeps_climate(station, season_, observed, min_wet=5):
+    """SEEPS climatology per station x season from (training) observations: p1 = share of dry days (<= 0.2 mm) and
+    t2 = the 2/3 quantile of wet days, which splits wet days into 'light' and 'heavy' in the ratio 2 : 1."""
+    d = pd.DataFrame({'station_code': np.asarray(station), 'season': np.asarray(season_), 'obs': np.asarray(observed, float)})
+    wet = d[d.obs > SEEPS_DRY]
+    out = pd.DataFrame({'p1': d.groupby(['station_code', 'season']).obs.apply(lambda x: (x <= SEEPS_DRY).mean()),
+                        't2': wet.groupby(['station_code', 'season']).obs.quantile(2 / 3),
+                        'wet days': wet.groupby(['station_code', 'season']).size()})
+    out.loc[out['wet days'].fillna(0) < min_wet, 't2'] = np.nan
+    return out
+
+
+def seeps(observed, forecast, p1, t2):
+    """Stable Equitable Error in Probability Space (Rodwell et al. 2010), one value per row; 0 = perfect, lower is
+    better, and a forecast with no skill scores about 1. Categories: dry (<= 0.2 mm), light (<= t2), heavy (> t2).
+    NaN where the climate is too dry or too wet for the score (p1 outside 0.10-0.85) or t2 is unknown."""
+    o, f = np.asarray(observed, float), np.asarray(forecast, float)
+    p1, t2 = np.asarray(p1, float), np.asarray(t2, float)
+    co, cf = (np.where(x <= SEEPS_DRY, 0, np.where(x <= t2, 1, 2)) for x in (o, f))
+    with np.errstate(divide='ignore', invalid='ignore'):
+        penalty = {(0, 1): 1 / (1 - p1), (0, 2): 4 / (1 - p1), (1, 0): 1 / p1, (1, 2): 3 / (1 - p1),   # (forecast, observed)
+                   (2, 0): 1 / p1 + 3 / (2 + p1), (2, 1): 3 / (2 + p1)}
+    score = np.zeros(len(o))
+    for (fc, ob), pen in penalty.items():
+        hit = (cf == fc) & (co == ob)
+        score[hit] = 0.5 * pen[hit]
+    score[~((p1 >= 0.10) & (p1 <= 0.85)) | np.isnan(t2)] = np.nan
+    return score
+
+
 def category_scores(obs_class, pred_class):
     """Scores for ordered rain classes (DAILY_LABELS). For each wet threshold (>= light, >= heavy,
     >= very_heavy): POD, FAR, ETS and frequency bias of 'at least this class'. Plus accuracy and

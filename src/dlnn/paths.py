@@ -60,3 +60,5 @@ DRY_WINDOW_BACKTEST = REPORTS / 'dry_window_backtest.csv'         # notebooks/08
 RAIN_TEMP_SCORES = REPORTS / 'rain_temperature_scores.csv'        # notebooks/09_temperature_inputs.ipynb
 RAIN_TEMP_COMPARISONS = REPORTS / 'rain_temperature_comparisons.csv'  # notebooks/09_temperature_inputs.ipynb
 ROBUSTNESS = REPORTS / 'robustness.csv'                            # notebooks/10_robustness.ipynb
+RAIN_QUANTILE_SCORES = REPORTS / 'rain_quantile_scores.csv'      # notebooks/11_quantile_mlp.ipynb
+RAIN_PRED_QUANTILE = PROCESSED / 'rain_predictions_quantile.csv.gz'  # test-year quantiles, notebooks/11_quantile_mlp.ipynb

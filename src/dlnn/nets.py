@@ -117,3 +117,42 @@ def measure_efficiency(build, X_train, y_train, X_val, y_val, X_infer, seed=0, r
     params = int(sum(np.prod(w.shape) for w in model.trainable_weights))
     return {'trainable parameters': params, 'training time (s)': train_s, 'best epoch': best,
             'inference per 1,000 rows (ms)': 1000 * float(np.median(times)) / rows * 1000}
+
+
+QUANTILES = tuple(np.round(np.arange(1, 20) / 20, 2))     # 0.05, 0.10, ..., 0.95
+
+
+def multi_pinball(quantiles=QUANTILES):
+    """Mean pinball loss over several quantiles. Twice this, averaged over evenly spaced levels, approximates the CRPS."""
+    import keras
+    tau = np.asarray(quantiles, 'float32')[None, :]
+
+    def loss(y, q):
+        e = keras.ops.reshape(y, (-1, 1)) - q
+        return keras.ops.mean(keras.ops.maximum(tau * e, (tau - 1) * e))
+    return loss
+
+
+def build_quantile_mlp(X_train, quantiles=QUANTILES, units=32, layers=2, dropout=0.2, l2=1e-4, learning_rate=1e-3):
+    """MLP with one output per quantile level. Outputs cannot cross: the lowest quantile is a free output and each
+    higher one adds a non-negative (softplus) step. Inputs are standardised with training-only statistics."""
+    import keras
+    norm = keras.layers.Normalization()
+    norm.adapt(np.asarray(X_train, 'float32'))
+    inp = keras.Input(shape=(X_train.shape[1],))
+    h = norm(inp)
+    for _ in range(layers):
+        h = keras.layers.Dense(units, activation='relu', kernel_regularizer=keras.regularizers.l2(l2))(h)
+        if dropout:
+            h = keras.layers.Dropout(dropout)(h)
+    base = keras.layers.Dense(1)(h)
+    steps = keras.layers.Dense(len(quantiles) - 1, activation='softplus')(h)
+    out = keras.layers.Concatenate()([base, base + keras.ops.cumsum(steps, axis=1)])
+    model = keras.Model(inp, out)
+    model.compile(optimizer=keras.optimizers.Adam(learning_rate), loss=multi_pinball(quantiles))
+    return model
+
+
+def predict_quantiles(model, X):
+    """(rows, quantile levels) array, inference without dropout."""
+    return np.asarray(model(_f32(X), training=False))
