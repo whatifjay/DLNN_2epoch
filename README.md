@@ -20,6 +20,7 @@ DLNN_2epoch/
 │   ├── features.py           rain categories, dummy variables, ECMWF time helpers
 │   ├── rain.py               daily rain model table, leak-safe inputs, baselines, amount/class scores
 │   ├── validation.py         month-blocked folds with an 8-day gap
+│   ├── bootstrap.py          intervals by resampling whole days (stations on one day share the weather)
 │   ├── nets.py               Keras MLP and SimpleRNN builders, early-stopping training (needs the dl extra)
 │   └── temperature.py        hourly temperature table and metrics (appendix, outside the project scope)
 ├── scripts/                  command-line entry points

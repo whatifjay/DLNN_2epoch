@@ -98,3 +98,18 @@ def test_gap_days_sit_between_train_and_test():
     assert d.loc[d.split == 'train', 'day'].max() < TEST_START - pd.Timedelta(days=GAP_DAYS - 1)
     assert d.loc[d.split == 'test', 'day'].min() >= TEST_START
     assert set(d.loc[d.split == 'gap', 'day'].dt.strftime('%Y-%m-%d')) <= {f'2025-09-{x}' for x in range(23, 31)}
+
+
+def test_model_inputs_extend_static_inputs_with_the_run_history():
+    import pandas as pd
+
+    from dlnn.rain import model_inputs, run_history, static_inputs
+    row = {f'rain_lead{k}': float(k) for k in range(8)}
+    row.update({f'rain_lead{k}_b{j}': 0.0 for k in range(8) for j in range(8)})
+    row.update({f'rain_lead{k}_region': 0.0 for k in range(8)})
+    row.update({f'temp_lead{k}_{s}': 10.0 for k in range(8) for s in ('mean', 'max')})
+    row.update(doy_sin=0.0, doy_cos=1.0, latitude=38.5, longitude=-7.9, altitude_m=200.0)
+    d = pd.DataFrame([row])
+    s, m = static_inputs(d, 2), model_inputs(d, 2)
+    assert s.forecast.iloc[0] == 2.0
+    assert list(m.columns) == list(s.columns) + list(run_history(d, 2).columns)

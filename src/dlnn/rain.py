@@ -124,6 +124,18 @@ def forecast_features(d, k):
         index=d.index)
 
 
+def static_inputs(d, k):
+    """forecast_features plus the raw lead-k forecast in mm: the linear regression's inputs (A2) and the
+    SimpleRNN's non-sequence input."""
+    return forecast_features(d, k).assign(forecast=d[f'rain_lead{k}'])
+
+
+def model_inputs(d, k):
+    """The MLP's inputs: static_inputs plus the revision history as columns. Also used by the linear regression
+    with the MLP's inputs (A3) and the probability classifier in the backtest, so all see the same information."""
+    return pd.concat([static_inputs(d, k), run_history(d, k)], axis=1)
+
+
 def run_history(d, k):
     """The revision history as separate inputs: log1p of each run's daily total, oldest (lead 7) to lead k."""
     return np.log1p(d[[f'rain_lead{j}' for j in range(7, k - 1, -1)]]).add_prefix('log_')
@@ -158,7 +170,7 @@ def amount_baselines(d, k, train):
     resid = d.obs_mm.to_numpy(float) - f
     seasons = season(d.day)
     mean_bias = pd.Series(resid[train]).groupby(seasons[train]).mean()
-    X = forecast_features(d, k).assign(forecast=f)
+    X = static_inputs(d, k)
     return {'A0 raw forecast': f,
             'A1 mean-bias correction (lead × season)': np.clip(f + pd.Series(seasons).map(mean_bias).to_numpy(), 0, None),
             'A2 linear regression on the residual': np.clip(f + linear_residual(X, resid, train), 0, None)}
