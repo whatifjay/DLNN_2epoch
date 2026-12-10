@@ -57,3 +57,5 @@ RAIN_RNN_TUNING = REPORTS / 'rain_rnn_tuning.csv'                 # notebooks/07
 RAIN_RNN_SCORES = REPORTS / 'rain_rnn_scores.csv'                 # notebooks/07_rain_rnn.ipynb
 RAIN_RNN_SEEDS = REPORTS / 'rain_rnn_seeds.csv'                   # notebooks/07_rain_rnn.ipynb
 DRY_WINDOW_BACKTEST = REPORTS / 'dry_window_backtest.csv'         # notebooks/08_dry_window_backtest.ipynb
+RAIN_TEMP_SCORES = REPORTS / 'rain_temperature_scores.csv'        # notebooks/09_temperature_inputs.ipynb
+RAIN_TEMP_COMPARISONS = REPORTS / 'rain_temperature_comparisons.csv'  # notebooks/09_temperature_inputs.ipynb

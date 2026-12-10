@@ -113,3 +113,22 @@ def test_model_inputs_extend_static_inputs_with_the_run_history():
     s, m = static_inputs(d, 2), model_inputs(d, 2)
     assert s.forecast.iloc[0] == 2.0
     assert list(m.columns) == list(s.columns) + list(run_history(d, 2).columns)
+
+
+def test_temperature_features_ignore_newer_runs():
+    # a lead-3 model's temperature inputs must not change when runs issued 0-2 days ahead change
+    import pandas as pd
+
+    from dlnn.rain import temperature_features
+    values = (('mean', 15.0), ('max', 20.0), ('min', 10.0), ('prev_mean', 14.0))
+    row = {f'temp_lead{k}_{s}': v for k in range(8) for s, v in values}
+    row['temp_lead4_mean'] = 17.0
+    a = pd.DataFrame([row])
+    b = a.copy()
+    for k in range(3):
+        for s in ('mean', 'max', 'min', 'prev_mean'):
+            b[f'temp_lead{k}_{s}'] = 30.0
+    pd.testing.assert_frame_equal(temperature_features(a, 3), temperature_features(b, 3))
+    got = temperature_features(a, 3).iloc[0]
+    assert got.temp_dtr == 10.0 and got.temp_change == 1.0 and got.temp_revision == -2.0
+    assert list(temperature_features(a, 7).columns) == ['temp_dtr', 'temp_change']     # no newer-than-7 run to compare with

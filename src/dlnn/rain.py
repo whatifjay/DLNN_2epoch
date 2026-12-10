@@ -8,6 +8,8 @@ with a complete observed day (24 hours after the exclude quality flags). Built f
              rain_lead{k}_b{j}        the day's 8 three-hour blocks, j = 0..7 = 00-03 ... 21-24 UTC
              rain_lead{k}_region      mean lead-k daily total over all 96 forecast stations (storm scale)
              temp_lead{k}_mean/_max   lead-k 2 m temperature over the day (showery/convective hint)
+             temp_lead{k}_min         lead-k minimum 2 m temperature over the day
+             temp_lead{k}_prev_mean   lead-k mean temperature of the day before D (an older run, so leak-free)
              obs_mm_d{j}              observed total j days before D (antecedent rain, see LEAKAGE below)
              doy_sin/cos, latitude, longitude, altitude_m
   grouping   station_code, grid_cell (stations in one cell get identical rain inputs), telemetry
@@ -62,12 +64,16 @@ def build_rain_table():
         daily[f'rain_lead{k}'] = g[p].sum().where(g[p].count() == 24)
         daily[f'temp_lead{k}_mean'] = g[t].mean().where(g[t].count() == 24)
         daily[f'temp_lead{k}_max'] = g[t].max().where(g[t].count() == 24)
+        daily[f'temp_lead{k}_min'] = g[t].min().where(g[t].count() == 24)
     gb = fc.groupby(key + ['block'])
     blocks = gb[p_cols].sum().where(gb[p_cols].count() == 3).unstack('block')
     blocks.columns = [f'rain_lead{p_cols.index(p)}_b{j}' for p, j in blocks.columns]
     daily = daily.join(blocks[[f'rain_lead{k}_b{j}' for k in LEADS for j in range(8)]])
     region = daily[[f'rain_lead{k}' for k in LEADS]].groupby('day').mean().add_suffix('_region')
     daily = daily.reset_index().merge(region.reset_index(), on='day', how='left')
+    # lead-k mean temperature of the previous day: issued a day before the lead-k run for D, so no newer information
+    prev = daily[key + [f'temp_lead{k}_mean' for k in LEADS]].assign(day=lambda d: d.day + pd.Timedelta(days=1))
+    daily = daily.merge(prev.rename(columns={f'temp_lead{k}_mean': f'temp_lead{k}_prev_mean' for k in LEADS}), on=key, how='left')
 
     df = od.merge(daily, on=key, how='inner')
     df = df.dropna(subset=[f'rain_lead{k}' for k in LEADS], how='all')     # before the forecast archive starts
@@ -93,13 +99,13 @@ def build_rain_table():
     front = ['station_code', 'station_name', 'grid_cell', 'telemetry', 'day', 'split', 'obs_mm', 'obs_class', 'wet']
     inputs = ([f'rain_lead{k}' for k in LEADS] + [f'rain_lead{k}_region' for k in LEADS]
               + [f'rain_lead{k}_b{j}' for k in LEADS for j in range(8)]
-              + [f'temp_lead{k}_{s}' for k in LEADS for s in ('mean', 'max')]
+              + [f'temp_lead{k}_{s}' for k in LEADS for s in ('mean', 'max', 'min', 'prev_mean')]
               + [f'obs_mm_d{j}' for j in range(1, 8)] + ['doy_sin', 'doy_cos', 'latitude', 'longitude', 'altitude_m'])
     return df[front + inputs].sort_values(key).reset_index(drop=True)
 
 
 def load_rain_table(path=RAIN_TABLE):
-    return pd.read_csv(path, parse_dates=['day']).copy()     # .copy() consolidates the 117 columns into a few blocks
+    return pd.read_csv(path, parse_dates=['day']).copy()     # .copy() consolidates the 133 columns into a few blocks
 
 
 SEASONS = {12: 'DJF', 1: 'DJF', 2: 'DJF', 3: 'MAM', 4: 'MAM', 5: 'MAM',
@@ -122,6 +128,21 @@ def forecast_features(d, k):
         'temp_mean': d[f'temp_lead{k}_mean'], 'temp_range': d[f'temp_lead{k}_max'] - d[f'temp_lead{k}_mean'],
         'doy_sin': d.doy_sin, 'doy_cos': d.doy_cos, 'lat': d.latitude, 'lon': d.longitude, 'alt': d.altitude_m},
         index=d.index)
+
+
+def temperature_features(d, k):
+    """Extra forecast-temperature inputs for a lead-k model (notebook 09), from runs k..7 only:
+      temp_dtr          daily range, max - min (clear, sunny days have a large range; cloudy, rainy days a small one)
+      temp_change       mean minus the previous day's mean at the same lead (a sharp drop often marks a front)
+      temp_revision     lead k minus lead k + 1: how the newest run changed the temperature (k <= 6 only)
+      temp_runs_spread  spread of the daily mean over runs k..7 (k <= 6 only)
+    A missing previous day (the first archive day, or a gap) gives temp_change = 0 (no change known)."""
+    out = pd.DataFrame({'temp_dtr': d[f'temp_lead{k}_max'] - d[f'temp_lead{k}_min'],
+                        'temp_change': (d[f'temp_lead{k}_mean'] - d[f'temp_lead{k}_prev_mean']).fillna(0.0)}, index=d.index)
+    if k < 7:
+        out['temp_revision'] = d[f'temp_lead{k}_mean'] - d[f'temp_lead{k + 1}_mean']
+        out['temp_runs_spread'] = d[[f'temp_lead{j}_mean' for j in range(k, 8)]].std(axis=1, ddof=0)
+    return out
 
 
 def static_inputs(d, k):
