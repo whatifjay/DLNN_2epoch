@@ -11,7 +11,7 @@ with a complete observed day (24 hours after the exclude quality flags). Built f
              obs_mm_d{j}              observed total j days before D (antecedent rain, see LEAKAGE below)
              doy_sin/cos, latitude, longitude, altitude_m
   grouping   station_code, grid_cell (stations in one cell get identical rain inputs), telemetry
-  split      'train' Feb 2024 - Sep 2025, 'test' Oct 2025 - Sep 2026
+  split      'train' Feb 2024 - 22 Sep 2025, 'gap' 23-30 Sep 2025 (used by neither), 'test' Oct 2025 - Sep 2026
 
 LEAKAGE: lead k is the run issued about k days before D. A model for lead k may use runs k..7 only
 (newer runs don't exist yet) and observations obs_mm_d{j} with j >= k + 1 only. In practice the
@@ -30,6 +30,8 @@ from dlnn.temperature import grid_cell
 
 LEADS = range(8)
 TEST_START = pd.Timestamp('2025-10-01')
+GAP_DAYS = 8      # training days dropped before the test year: a lead-7 test input is issued up to 7 days before its day,
+                  # so no training target may be observed after the earliest test input was issued
 FIRST_DAY, LAST_DAY = pd.Timestamp('2024-01-01'), pd.Timestamp('2026-09-30')
 THRESHOLDS = {'light': 1.0, 'heavy': 10.0, 'very_heavy': 20.0}       # lower edge of each wet class (mm/day)
 
@@ -86,7 +88,7 @@ def build_rain_table():
     doy = df.day.dt.dayofyear - 1
     year_len = np.where(df.day.dt.is_leap_year, 366, 365)
     df['doy_sin'], df['doy_cos'] = np.sin(2 * np.pi * doy / year_len), np.cos(2 * np.pi * doy / year_len)
-    df['split'] = np.where(df.day >= TEST_START, 'test', 'train')
+    df['split'] = np.select([df.day >= TEST_START, df.day >= TEST_START - pd.Timedelta(days=GAP_DAYS)], ['test', 'gap'], 'train')
 
     front = ['station_code', 'station_name', 'grid_cell', 'telemetry', 'day', 'split', 'obs_mm', 'obs_class', 'wet']
     inputs = ([f'rain_lead{k}' for k in LEADS] + [f'rain_lead{k}_region' for k in LEADS]

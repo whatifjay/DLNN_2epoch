@@ -45,3 +45,10 @@ RAIN_PRED_RNN = PROCESSED / 'rain_predictions_rnn.csv.gz'    # written by notebo
 EVENTS = EXTERNAL / 'weather_events.csv'
 
 REPORTS = ROOT / 'reports'
+TEMPERATURE_BASELINES = REPORTS / 'temperature_baselines.csv'     # notebooks/appendix/A1_temperature_baselines.ipynb
+RAIN_BASELINES = REPORTS / 'rain_baselines.csv'                   # notebooks/05_rain_baselines.ipynb
+RAIN_MLP_TUNING = REPORTS / 'rain_mlp_tuning.csv'                 # notebooks/06_rain_mlp.ipynb
+RAIN_MLP_SCORES = REPORTS / 'rain_mlp_scores.csv'                 # notebooks/06_rain_mlp.ipynb
+RAIN_RNN_TUNING = REPORTS / 'rain_rnn_tuning.csv'                 # notebooks/07_rain_rnn.ipynb
+RAIN_RNN_SCORES = REPORTS / 'rain_rnn_scores.csv'                 # notebooks/07_rain_rnn.ipynb
+DRY_WINDOW_BACKTEST = REPORTS / 'dry_window_backtest.csv'         # notebooks/08_dry_window_backtest.ipynb
