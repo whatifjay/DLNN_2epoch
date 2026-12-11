@@ -9,7 +9,6 @@
 
 Read these existing project files (locate them in the VS Code workspace; do not assume an absolute path):
 
-- `Master Reference Index.txt`: §11–12 establish dataset acquisition, benchmarking, methodological correctness and error analysis; §5.2–5.3 cover chronological validation and leakage prevention. The final prediction target is not specified.
 - `alentejo_station_coordinates_all.csv`: 96 station IDs and coordinate pairs (92 active, 2 suspended, 2 deactivated). Use all 96 for historical extraction unless explicitly filtered. Use `stations_meteorologica_in_use.csv` as original source if necessary.
 - `snirh_header_station_counts.csv`: 102 stations with hourly precipitation and 19 with hourly air temperature. Reconcile the 102 vs 96 discrepancy with the actual SNIRH station IDs when available; the summary alone cannot identify unmatched stations. Do not invent coordinates or assume that temperature is observed at all locations.
 - `open-meteo-52.51N13.42E38m.csv`: reference wide-format export, with 24,096 hourly timestamps and variable-specific day 0–7 columns. Day 7 temperature and precipitation each have 588 missing hours. Its model identity is unknown; do not treat it as a numerical reference for Évora.

@@ -192,7 +192,7 @@ def linear_residual(X, resid, train):
 
 
 def amount_baselines(d, k, train):
-    """Corrected daily rain (mm, floored at 0) from the three pitch baselines for lead k, fitted on `train` rows:
+    """Corrected daily rain (mm, floored at 0) from the three baselines for lead k, fitted on `train` rows:
     A0 raw forecast, A1 mean-bias correction by season, A2 linear regression on the residual."""
     f = d[f'rain_lead{k}'].to_numpy(float)
     resid = d.obs_mm.to_numpy(float) - f
@@ -206,7 +206,7 @@ def amount_baselines(d, k, train):
 
 # ---------------------------------------------------------------------------------------------- scoring
 def amount_scores(obs_mm, pred_mm):
-    """Daily amounts in mm. Signed error follows the project pitch: observed - forecast
+    """Daily amounts in mm. Signed error is observed - forecast
     (positive = the forecast had too little rain)."""
     o, p = np.asarray(obs_mm, float), np.asarray(pred_mm, float)
     ok = ~(np.isnan(o) | np.isnan(p))
@@ -215,8 +215,8 @@ def amount_scores(obs_mm, pred_mm):
 
 
 def decision_scores(accept, observed, threshold):
-    """Dry-weather decisions (pitch workstream 4). `accept` marks the days (or windows) an operation was planned
-    for; a day is usable if `observed` rain is below `threshold`. Returns the pitch's two error types:
+    """Dry-weather decisions. `accept` marks the days (or windows) an operation was planned
+    for; a day is usable if `observed` rain is below `threshold`. Returns the two error types:
     rain-affected accepted days and usable days excluded."""
     accept = np.asarray(accept, bool)
     usable = np.asarray(observed, float) < threshold
