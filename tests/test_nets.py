@@ -46,3 +46,15 @@ def test_multi_pinball_of_a_point_forecast_is_half_the_mae():
     y = np.array([0.0, 3.0, 10.0], 'float32')
     p = np.repeat(np.array([[1.0], [3.0], [4.0]], 'float32'), len(QUANTILES), axis=1)
     assert float(multi_pinball()(y, p)) == pytest.approx(0.5 * np.mean(np.abs(y - p[:, 0])), rel=1e-5)
+
+
+def test_exceedance_probability_interpolates_and_has_a_tail():
+    from dlnn.nets import exceedance_probability
+    taus = np.array([0.25, 0.5, 0.75])
+    q = np.array([[1.0, 2.0, 4.0]] * 6)
+    p = np.array([exceedance_probability(q[:1], t, taus)[0] for t in (0.5, 1.0, 1.5, 2.0, 4.0, 6.0)])
+    assert np.allclose(p[:5], [1 - 0.125, 0.75, 1 - 0.375, 0.5, 0.25])      # 0 mm .. q25 linear, then between knots
+    assert np.isclose(p[5], 0.25 * 0.5)                                    # 2 mm past q75 = one tail scale: halves
+    dry = exceedance_probability(np.zeros((1, 3)), 1.0, taus)[0]
+    assert 0 <= dry < 1e-3                                                 # all quantiles 0: tiny, not exactly 0
+    assert np.all(np.diff([exceedance_probability(q[:1], t, taus)[0] for t in np.linspace(0.1, 20, 50)]) <= 1e-12)

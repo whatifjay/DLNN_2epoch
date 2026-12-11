@@ -78,15 +78,17 @@ def build_rnn(seq_train, static_train, units=32, dense=32, dropout=0.2, l2=1e-4,
     return model
 
 
-def fit_early_stopping(model, X_train, y_train, X_val, y_val, max_epochs=300, patience=15, batch_size=512, return_history=False):
+def fit_early_stopping(model, X_train, y_train, X_val, y_val, max_epochs=300, patience=15, batch_size=512, return_history=False,
+                       extra_callbacks=()):
     """Train until the validation loss stops improving; keep the best weights. Returns the best epoch, or
     (best epoch, {'loss': [...], 'val_loss': [...]}) with return_history=True (for learning curves).
-    X may be one array or a list of arrays (one per model input)."""
+    X may be one array or a list of arrays (one per model input). extra_callbacks: more Keras callbacks,
+    e.g. ReduceLROnPlateau (pass new instances for every model: callbacks keep state)."""
     import keras
     stop = keras.callbacks.EarlyStopping(monitor='val_loss', patience=patience, restore_best_weights=True)
     hist = model.fit(_f32(X_train), np.asarray(y_train, 'float32'),
                      validation_data=(_f32(X_val), np.asarray(y_val, 'float32')),
-                     epochs=max_epochs, batch_size=batch_size, callbacks=[stop], verbose=0)
+                     epochs=max_epochs, batch_size=batch_size, callbacks=[stop, *extra_callbacks], verbose=0)
     best = int(np.argmin(hist.history['val_loss']) + 1)
     return (best, {k: hist.history[k] for k in ('loss', 'val_loss')}) if return_history else best
 
@@ -156,3 +158,21 @@ def build_quantile_mlp(X_train, quantiles=QUANTILES, units=32, layers=2, dropout
 def predict_quantiles(model, X):
     """(rows, quantile levels) array, inference without dropout."""
     return np.asarray(model(_f32(X), training=False))
+
+
+def exceedance_probability(q, threshold, quantiles=QUANTILES):
+    """P(Y >= threshold) for a non-negative Y from predicted quantiles (rows x levels), reading an interpolated CDF:
+    linear between the quantiles, linear from 0 at 0 mm up to the lowest quantile, and above the highest quantile an
+    exponential tail through the top two (so P can fall below 1 - the top level instead of jumping to 0)."""
+    q = np.maximum.accumulate(np.asarray(q, float), axis=1)
+    tau, t = np.asarray(quantiles, float), float(threshold)
+    n = (q < t).sum(axis=1)                         # quantiles strictly below the threshold
+    rows = np.arange(len(q))
+    above, below = np.minimum(n, len(tau) - 1), np.maximum(n - 1, 0)
+    hi, lo = q[rows, above], q[rows, below]
+    with np.errstate(divide='ignore', invalid='ignore'):
+        cdf = np.where(n == 0, tau[0] * np.minimum(t / np.where(q[:, 0] > 0, q[:, 0], np.inf), 1.0),
+                       tau[below] + (tau[above] - tau[below]) * (t - lo) / (hi - lo))
+        scale = np.maximum(q[:, -1] - q[:, -2], 0.1)      # mm over which the tail falls by (1 - tau[-1]) / (1 - tau[-2])
+        tail = (1 - tau[-1]) * ((1 - tau[-1]) / (1 - tau[-2])) ** ((t - q[:, -1]) / scale)
+    return np.where(n == len(tau), tail, 1 - cdf)
