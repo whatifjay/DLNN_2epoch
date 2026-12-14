@@ -1,0 +1,36 @@
+{
+  "retrieved_utc": "2026-12-01T00:10:59.873129+00:00",
+  "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+  "query": {
+    "latitude": 37.886,
+    "longitude": -7.893,
+    "start_date": "2024-01-01",
+    "end_date": "2026-09-30",
+    "models": "icon_seamless",
+    "timezone": "GMT",
+    "temperature_unit": "celsius",
+    "precipitation_unit": "mm",
+    "wind_speed_unit": "ms",
+    "cell_selection": "land",
+    "hourly": "precipitation,precipitation_previous_day1,precipitation_previous_day2,precipitation_previous_day3,precipitation_previous_day4,precipitation_previous_day5,precipitation_previous_day6,temperature_2m,temperature_2m_previous_day1,temperature_2m_previous_day2,temperature_2m_previous_day3,temperature_2m_previous_day4,temperature_2m_previous_day5,temperature_2m_previous_day6",
+    "elevation": 172.0
+  },
+  "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=37.886&longitude=-7.893&start_date=2024-01-01&end_date=2026-09-30&models=icon_seamless&timezone=GMT&temperature_unit=celsius&precipitation_unit=mm&wind_speed_unit=ms&cell_selection=land&hourly=precipitation%2Cprecipitation_previous_day1%2Cprecipitation_previous_day2%2Cprecipitation_previous_day3%2Cprecipitation_previous_day4%2Cprecipitation_previous_day5%2Cprecipitation_previous_day6%2Ctemperature_2m%2Ctemperature_2m_previous_day1%2Ctemperature_2m_previous_day2%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day4%2Ctemperature_2m_previous_day5%2Ctemperature_2m_previous_day6&elevation=172.0",
+  "status_code": 200,
+  "elapsed_seconds": 1.3454,
+  "response_bytes": 2123880,
+  "attempt": 1,
+  "estimated_equivalent_calls": 101,
+  "error": "",
+  "quota_mode": "server",
+  "server_equivalent_calls": 100.4,
+  "rate_limit_headers": {
+    "X-RateLimit-Cost": "100.4",
+    "X-RateLimit-Limit": "5000.0",
+    "X-RateLimit-Remaining": "180.80225",
+    "X-RateLimit-Reset": "1796086822",
+    "X-RateLimit-Window": "3600"
+  },
+  "raw_file": "C:\\Workstation\\EDSA\\Deep Learning Neural Network\\Projecto_2\\DLNN_2epoch\\data\\open_meteo\\forecast\\icon_seamless\\raw\\920685884_2024-01-01_2026-09-30_000.json",
+  "raw_sha256": "9571afaf92b0c1f2fe50a8892a2a74950b35bfca11380d56a21dabc05c6f6164"
+}
