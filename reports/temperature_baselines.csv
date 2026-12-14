@@ -1,0 +1,71 @@
+method,lead,split,MAE,RMSE,bias,hours
+B0 raw T−1,1,train,1.159,1.5703,0.3622,163154
+B0 raw T−1,1,test,1.0509,1.4242,0.0994,38492
+B1 raw mean T−1/T,1,train,1.1216,1.5325,0.3624,163154
+B1 raw mean T−1/T,1,test,1.0866,1.4756,0.0998,38492
+B2 − bias hour×month,1,train,1.0496,1.4056,0.0,163154
+B2 − bias hour×month,1,test,1.0949,1.4408,-0.1257,38492
+B3 − bias station×hour×season,1,train,0.9932,1.3295,-0.0,163154
+B3 − bias station×hour×season,1,test,1.0232,1.3309,-0.1555,38492
+B4 linear regression,1,train,1.038,1.3902,-0.0,163154
+B4 linear regression,1,test,1.0313,1.3471,-0.125,38492
+B0 raw T−1,2,train,1.2136,1.6337,0.3661,163154
+B0 raw T−1,2,test,1.1277,1.5136,0.0905,38492
+B1 raw mean T−1/T,2,train,1.1764,1.5953,0.3663,163154
+B1 raw mean T−1/T,2,test,1.1553,1.5532,0.0909,38492
+B2 − bias hour×month,2,train,1.1084,1.4741,0.0,163154
+B2 − bias hour×month,2,test,1.1522,1.5116,-0.1209,38492
+B3 − bias station×hour×season,2,train,1.0552,1.403,0.0,163154
+B3 − bias station×hour×season,2,test,1.0945,1.4199,-0.1537,38492
+B4 linear regression,2,train,1.0957,1.4586,0.0,163154
+B4 linear regression,2,test,1.0913,1.4234,-0.1242,38492
+B0 raw T−1,3,train,1.2996,1.7364,0.3511,163154
+B0 raw T−1,3,test,1.2218,1.622,0.0831,38492
+B1 raw mean T−1/T,3,train,1.2569,1.6946,0.3513,163154
+B1 raw mean T−1/T,3,test,1.2478,1.6548,0.0835,38492
+B2 − bias hour×month,3,train,1.191,1.5819,-0.0,163154
+B2 − bias hour×month,3,test,1.2361,1.6146,-0.1128,38492
+B3 − bias station×hour×season,3,train,1.1447,1.5202,-0.0,163154
+B3 − bias station×hour×season,3,test,1.1782,1.5308,-0.1504,38492
+B4 linear regression,3,train,1.1787,1.5649,-0.0,163154
+B4 linear regression,3,test,1.1803,1.5322,-0.129,38492
+B0 raw T−1,4,train,1.4432,1.9333,0.3382,163154
+B0 raw T−1,4,test,1.3666,1.8117,0.0192,38492
+B1 raw mean T−1/T,4,train,1.4025,1.8933,0.3384,163154
+B1 raw mean T−1/T,4,test,1.3889,1.8402,0.0195,38492
+B2 − bias hour×month,4,train,1.342,1.7881,0.0,163154
+B2 − bias hour×month,4,test,1.3824,1.8089,-0.1503,38492
+B3 − bias station×hour×season,4,train,1.3018,1.7373,-0.0,163154
+B3 − bias station×hour×season,4,test,1.3201,1.7331,-0.1875,38492
+B4 linear regression,4,train,1.3285,1.7661,-0.0,163154
+B4 linear regression,4,test,1.312,1.717,-0.1757,38492
+B0 raw T−1,5,train,1.6589,2.2114,0.2889,163154
+B0 raw T−1,5,test,1.5641,2.0652,-0.0149,38492
+B1 raw mean T−1/T,5,train,1.6133,2.1668,0.2891,163154
+B1 raw mean T−1/T,5,test,1.5777,2.078,-0.0143,38492
+B2 − bias hour×month,5,train,1.56,2.0746,0.0,163154
+B2 − bias hour×month,5,test,1.5601,2.049,-0.0867,38492
+B3 − bias station×hour×season,5,train,1.525,2.0335,-0.0,163154
+B3 − bias station×hour×season,5,test,1.5014,1.9777,-0.1227,38492
+B4 linear regression,5,train,1.5335,2.0279,-0.0,163154
+B4 linear regression,5,test,1.4808,1.9379,-0.1071,38492
+B0 raw T−1,6,train,1.9432,2.5654,0.2756,163154
+B0 raw T−1,6,test,1.877,2.4357,-0.1178,38492
+B1 raw mean T−1/T,6,train,1.9067,2.5227,0.2758,163154
+B1 raw mean T−1/T,6,test,1.909,2.469,-0.1173,38492
+B2 − bias hour×month,6,train,1.748,2.3201,0.0,163154
+B2 − bias hour×month,6,test,1.7999,2.3342,-0.1224,38492
+B3 − bias station×hour×season,6,train,1.7312,2.2973,0.0,163154
+B3 − bias station×hour×season,6,test,1.7525,2.2858,-0.171,38492
+B4 linear regression,6,train,1.7283,2.2603,-0.0,163154
+B4 linear regression,6,test,1.7014,2.1936,-0.1465,38492
+B0 raw T−1,7,train,2.27,2.9687,0.2454,163154
+B0 raw T−1,7,test,2.2184,2.8647,-0.1811,38492
+B1 raw mean T−1/T,7,train,2.2339,2.9189,0.2457,163154
+B1 raw mean T−1/T,7,test,2.2446,2.89,-0.1809,38492
+B2 − bias hour×month,7,train,2.0776,2.7273,-0.0,163154
+B2 − bias hour×month,7,test,2.1406,2.7676,-0.0604,38492
+B3 − bias station×hour×season,7,train,2.067,2.7221,0.0,163154
+B3 − bias station×hour×season,7,test,2.1153,2.7346,-0.1921,38492
+B4 linear regression,7,train,1.9903,2.5867,-0.0,163154
+B4 linear regression,7,test,2.0083,2.5298,-0.1361,38492

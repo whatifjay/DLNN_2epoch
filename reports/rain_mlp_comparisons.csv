@@ -1,0 +1,127 @@
+split,comparison,lead,MAE difference,low (days),high (days),low (weeks),high (weeks),beyond chance (weeks)
+validation,MLP vs the best baseline (A2),1,-0.1191,-0.147,-0.0918,-0.1474,-0.0911,True
+validation,MLP vs the best baseline (A2),2,-0.1172,-0.1485,-0.089,-0.1522,-0.0836,True
+validation,MLP vs the best baseline (A2),3,-0.1584,-0.1955,-0.1241,-0.2084,-0.1065,True
+validation,MLP vs the best baseline (A2),4,-0.1442,-0.1815,-0.1082,-0.1891,-0.0998,True
+validation,MLP vs the best baseline (A2),5,-0.1166,-0.1544,-0.0827,-0.1601,-0.0728,True
+validation,MLP vs the best baseline (A2),6,-0.1622,-0.2121,-0.1176,-0.2223,-0.1024,True
+validation,MLP vs the best baseline (A2),7,-0.1957,-0.245,-0.1478,-0.2565,-0.1331,True
+validation,"MLP vs linear regression, same inputs (A3)",1,-0.1327,-0.1623,-0.1051,-0.164,-0.1017,True
+validation,"MLP vs linear regression, same inputs (A3)",2,-0.1238,-0.1548,-0.0959,-0.1565,-0.0942,True
+validation,"MLP vs linear regression, same inputs (A3)",3,-0.1526,-0.1877,-0.1189,-0.199,-0.1104,True
+validation,"MLP vs linear regression, same inputs (A3)",4,-0.1438,-0.1765,-0.1116,-0.1826,-0.1026,True
+validation,"MLP vs linear regression, same inputs (A3)",5,-0.1176,-0.1508,-0.0882,-0.1557,-0.0785,True
+validation,"MLP vs linear regression, same inputs (A3)",6,-0.1622,-0.2121,-0.1176,-0.2223,-0.1024,True
+validation,"MLP vs linear regression, same inputs (A3)",7,-0.1957,-0.245,-0.1478,-0.2565,-0.1331,True
+validation,"  pipeline: linear squared error, Keras folds vs one least-squares fit",1,-0.0211,-0.0335,-0.0081,-0.037,-0.0055,True
+validation,"  pipeline: linear squared error, Keras folds vs one least-squares fit",2,-0.0205,-0.0331,-0.0086,-0.0364,-0.0058,True
+validation,"  pipeline: linear squared error, Keras folds vs one least-squares fit",3,-0.0227,-0.044,-0.0029,-0.0492,0.0002,False
+validation,"  pipeline: linear squared error, Keras folds vs one least-squares fit",4,-0.0061,-0.0159,0.0044,-0.0168,0.0044,False
+validation,"  pipeline: linear squared error, Keras folds vs one least-squares fit",5,-0.0054,-0.0136,0.0029,-0.0154,0.0049,False
+validation,"  pipeline: linear squared error, Keras folds vs one least-squares fit",6,-0.0219,-0.0436,-0.0022,-0.0531,0.0068,False
+validation,"  pipeline: linear squared error, Keras folds vs one least-squares fit",7,-0.0023,-0.0162,0.0088,-0.0161,0.011,False
+validation,"  loss, linear: Huber vs squared error",1,-0.0608,-0.0781,-0.0444,-0.0795,-0.0419,True
+validation,"  loss, linear: Huber vs squared error",2,-0.0321,-0.0544,-0.0069,-0.0593,0.0007,False
+validation,"  loss, linear: Huber vs squared error",3,-0.0769,-0.1002,-0.0544,-0.1045,-0.0495,True
+validation,"  loss, linear: Huber vs squared error",4,-0.0898,-0.1166,-0.0649,-0.1215,-0.0593,True
+validation,"  loss, linear: Huber vs squared error",5,-0.0881,-0.1169,-0.0628,-0.118,-0.057,True
+validation,"  loss, linear: Huber vs squared error",6,-0.1245,-0.155,-0.097,-0.1667,-0.0804,True
+validation,"  loss, linear: Huber vs squared error",7,-0.1987,-0.2443,-0.1594,-0.2614,-0.1381,True
+validation,"  loss, MLP: Huber vs squared error",1,-0.0487,-0.0662,-0.033,-0.0709,-0.0299,True
+validation,"  loss, MLP: Huber vs squared error",2,-0.0544,-0.0763,-0.0359,-0.0784,-0.034,True
+validation,"  loss, MLP: Huber vs squared error",3,-0.0824,-0.1097,-0.0587,-0.1187,-0.0514,True
+validation,"  loss, MLP: Huber vs squared error",4,-0.0597,-0.0861,-0.0368,-0.0859,-0.0341,True
+validation,"  loss, MLP: Huber vs squared error",5,-0.0629,-0.0887,-0.0402,-0.0927,-0.0364,True
+validation,"  loss, MLP: Huber vs squared error",6,-0.1004,-0.1339,-0.0726,-0.1413,-0.0616,True
+validation,"  loss, MLP: Huber vs squared error",7,-0.1782,-0.2169,-0.1416,-0.2391,-0.1187,True
+validation,"  architecture, squared error: MLP vs linear",1,-0.0629,-0.0855,-0.0414,-0.0859,-0.0386,True
+validation,"  architecture, squared error: MLP vs linear",2,-0.0489,-0.0697,-0.0291,-0.0695,-0.028,True
+validation,"  architecture, squared error: MLP vs linear",3,-0.0475,-0.075,-0.0189,-0.0758,-0.0177,True
+validation,"  architecture, squared error: MLP vs linear",4,-0.078,-0.1071,-0.0487,-0.1133,-0.0395,True
+validation,"  architecture, squared error: MLP vs linear",5,-0.0493,-0.0702,-0.0284,-0.0758,-0.0232,True
+validation,"  architecture, squared error: MLP vs linear",6,-0.0399,-0.0697,-0.0054,-0.0775,-0.0015,True
+validation,"  architecture, squared error: MLP vs linear",7,-0.0151,-0.0461,0.0188,-0.0537,0.0195,False
+validation,"  architecture, Huber: MLP vs linear",1,-0.0508,-0.0734,-0.0319,-0.0729,-0.0311,True
+validation,"  architecture, Huber: MLP vs linear",2,-0.0712,-0.099,-0.0436,-0.1011,-0.044,True
+validation,"  architecture, Huber: MLP vs linear",3,-0.053,-0.08,-0.0261,-0.0818,-0.0258,True
+validation,"  architecture, Huber: MLP vs linear",4,-0.0479,-0.0703,-0.0255,-0.0728,-0.0205,True
+validation,"  architecture, Huber: MLP vs linear",5,-0.0241,-0.0437,-0.0062,-0.0463,-0.0032,True
+validation,"  architecture, Huber: MLP vs linear",6,-0.0158,-0.037,0.0098,-0.0392,0.01,False
+validation,"  architecture, Huber: MLP vs linear",7,0.0053,-0.0204,0.0336,-0.0246,0.0371,False
+validation,A4 + keep zero vs MLP,1,0.0037,-0.0137,0.0239,-0.0122,0.0204,False
+validation,A4 + keep zero vs MLP,2,0.0137,-0.0126,0.0406,-0.0083,0.0388,False
+validation,A4 + keep zero vs MLP,3,-0.0034,-0.0263,0.0191,-0.0271,0.019,False
+validation,A4 + keep zero vs MLP,4,-0.0068,-0.027,0.0129,-0.03,0.0177,False
+validation,A4 + keep zero vs MLP,5,-0.0229,-0.0411,-0.004,-0.0442,-0.0014,True
+validation,A4 + keep zero vs MLP,6,-0.0551,-0.0797,-0.0342,-0.0804,-0.033,True
+validation,A4 + keep zero vs MLP,7,-0.1081,-0.1396,-0.0787,-0.1554,-0.0666,True
+validation,MLP + keep zero vs MLP,1,-0.0054,-0.0069,-0.0039,-0.0076,-0.0033,True
+validation,MLP + keep zero vs MLP,2,-0.0072,-0.0091,-0.0053,-0.0102,-0.0044,True
+validation,MLP + keep zero vs MLP,3,-0.0079,-0.0108,-0.0049,-0.012,-0.0039,True
+validation,MLP + keep zero vs MLP,4,-0.0094,-0.0139,-0.0052,-0.0138,-0.0052,True
+validation,MLP + keep zero vs MLP,5,-0.0285,-0.0333,-0.0235,-0.0365,-0.021,True
+validation,MLP + keep zero vs MLP,6,-0.036,-0.0417,-0.0298,-0.0471,-0.0255,True
+validation,MLP + keep zero vs MLP,7,-0.0843,-0.1001,-0.0701,-0.114,-0.0572,True
+test,MLP vs the best baseline (A2),1,-0.1127,-0.1507,-0.0738,-0.153,-0.0765,True
+test,MLP vs the best baseline (A2),2,-0.1137,-0.1557,-0.074,-0.1671,-0.0609,True
+test,MLP vs the best baseline (A2),3,-0.1231,-0.1743,-0.0749,-0.1834,-0.0661,True
+test,MLP vs the best baseline (A2),4,-0.1218,-0.1881,-0.0583,-0.1902,-0.0501,True
+test,MLP vs the best baseline (A2),5,-0.1495,-0.1957,-0.1005,-0.2104,-0.0935,True
+test,MLP vs the best baseline (A2),6,-0.198,-0.2603,-0.1421,-0.2681,-0.128,True
+test,MLP vs the best baseline (A2),7,-0.2279,-0.3039,-0.1555,-0.3051,-0.1477,True
+test,"MLP vs linear regression, same inputs (A3)",1,-0.1354,-0.173,-0.0979,-0.1727,-0.1014,True
+test,"MLP vs linear regression, same inputs (A3)",2,-0.1476,-0.1906,-0.1107,-0.2042,-0.0958,True
+test,"MLP vs linear regression, same inputs (A3)",3,-0.1651,-0.2094,-0.1221,-0.2262,-0.1059,True
+test,"MLP vs linear regression, same inputs (A3)",4,-0.141,-0.1912,-0.098,-0.2011,-0.0846,True
+test,"MLP vs linear regression, same inputs (A3)",5,-0.159,-0.203,-0.1149,-0.2201,-0.1006,True
+test,"MLP vs linear regression, same inputs (A3)",6,-0.198,-0.2603,-0.1421,-0.2681,-0.128,True
+test,"MLP vs linear regression, same inputs (A3)",7,-0.2279,-0.3039,-0.1555,-0.3051,-0.1477,True
+test,"  pipeline: linear squared error, Keras folds vs one least-squares fit",1,0.0121,-0.0061,0.0333,-0.0115,0.0356,False
+test,"  pipeline: linear squared error, Keras folds vs one least-squares fit",2,0.0246,-0.0005,0.0561,-0.0002,0.0551,False
+test,"  pipeline: linear squared error, Keras folds vs one least-squares fit",3,0.0191,-0.0096,0.052,-0.016,0.0605,False
+test,"  pipeline: linear squared error, Keras folds vs one least-squares fit",4,0.0241,0.009,0.041,0.0053,0.0467,True
+test,"  pipeline: linear squared error, Keras folds vs one least-squares fit",5,-0.0018,-0.019,0.017,-0.0185,0.0162,False
+test,"  pipeline: linear squared error, Keras folds vs one least-squares fit",6,-0.0066,-0.044,0.0308,-0.045,0.0298,False
+test,"  pipeline: linear squared error, Keras folds vs one least-squares fit",7,-0.0033,-0.0324,0.023,-0.0441,0.0276,False
+test,"  loss, linear: Huber vs squared error",1,-0.094,-0.1298,-0.0633,-0.1342,-0.0554,True
+test,"  loss, linear: Huber vs squared error",2,-0.1014,-0.1351,-0.0717,-0.1374,-0.0671,True
+test,"  loss, linear: Huber vs squared error",3,-0.1304,-0.1753,-0.094,-0.1868,-0.0801,True
+test,"  loss, linear: Huber vs squared error",4,-0.1555,-0.2122,-0.102,-0.2316,-0.0833,True
+test,"  loss, linear: Huber vs squared error",5,-0.1448,-0.2,-0.0891,-0.2185,-0.0761,True
+test,"  loss, linear: Huber vs squared error",6,-0.1622,-0.2258,-0.0969,-0.2442,-0.0765,True
+test,"  loss, linear: Huber vs squared error",7,-0.191,-0.2706,-0.1089,-0.3018,-0.0803,True
+test,"  loss, MLP: Huber vs squared error",1,-0.066,-0.0963,-0.0409,-0.0972,-0.0336,True
+test,"  loss, MLP: Huber vs squared error",2,-0.0997,-0.1391,-0.0674,-0.1461,-0.0553,True
+test,"  loss, MLP: Huber vs squared error",3,-0.1282,-0.1795,-0.0845,-0.1976,-0.0703,True
+test,"  loss, MLP: Huber vs squared error",4,-0.118,-0.1712,-0.0719,-0.1876,-0.055,True
+test,"  loss, MLP: Huber vs squared error",5,-0.125,-0.1841,-0.0677,-0.1905,-0.0635,True
+test,"  loss, MLP: Huber vs squared error",6,-0.1322,-0.1924,-0.0731,-0.2056,-0.0643,True
+test,"  loss, MLP: Huber vs squared error",7,-0.1834,-0.2517,-0.112,-0.2591,-0.1101,True
+test,"  architecture, squared error: MLP vs linear",1,-0.0814,-0.1193,-0.0438,-0.1272,-0.0354,True
+test,"  architecture, squared error: MLP vs linear",2,-0.0725,-0.1136,-0.0326,-0.124,-0.0223,True
+test,"  architecture, squared error: MLP vs linear",3,-0.056,-0.1045,-0.006,-0.1176,-0.0022,True
+test,"  architecture, squared error: MLP vs linear",4,-0.0471,-0.1049,0.0144,-0.1031,0.0083,False
+test,"  architecture, squared error: MLP vs linear",5,-0.0321,-0.085,0.0209,-0.081,0.0234,False
+test,"  architecture, squared error: MLP vs linear",6,-0.0593,-0.099,-0.0153,-0.1045,-0.0166,True
+test,"  architecture, squared error: MLP vs linear",7,-0.0412,-0.0783,-0.0007,-0.0803,-0.0017,True
+test,"  architecture, Huber: MLP vs linear",1,-0.0534,-0.0875,-0.019,-0.0867,-0.0215,True
+test,"  architecture, Huber: MLP vs linear",2,-0.0707,-0.1216,-0.0273,-0.1226,-0.0247,True
+test,"  architecture, Huber: MLP vs linear",3,-0.0537,-0.1065,-0.0042,-0.1126,-0.0022,True
+test,"  architecture, Huber: MLP vs linear",4,-0.0096,-0.0615,0.0398,-0.056,0.0339,False
+test,"  architecture, Huber: MLP vs linear",5,-0.0123,-0.0571,0.0329,-0.0492,0.0266,False
+test,"  architecture, Huber: MLP vs linear",6,-0.0293,-0.0673,0.0113,-0.0677,0.0127,False
+test,"  architecture, Huber: MLP vs linear",7,-0.0336,-0.0777,0.0071,-0.0994,0.0206,False
+test,A4 + keep zero vs MLP,1,-0.0012,-0.034,0.0316,-0.0316,0.0273,False
+test,A4 + keep zero vs MLP,2,0.0259,-0.0166,0.0757,-0.0187,0.0778,False
+test,A4 + keep zero vs MLP,3,-0.02,-0.0705,0.0328,-0.0619,0.0283,False
+test,A4 + keep zero vs MLP,4,-0.0382,-0.091,0.0127,-0.094,0.0187,False
+test,A4 + keep zero vs MLP,5,-0.0409,-0.0891,0.002,-0.0817,-0.0005,True
+test,A4 + keep zero vs MLP,6,-0.0457,-0.0868,-0.0068,-0.0893,-0.0013,True
+test,A4 + keep zero vs MLP,7,-0.0574,-0.0983,-0.0115,-0.1159,0.0135,False
+test,MLP + keep zero vs MLP,1,-0.0024,-0.0049,0.0001,-0.0058,0.001,False
+test,MLP + keep zero vs MLP,2,-0.0098,-0.0162,-0.0051,-0.017,-0.0035,True
+test,MLP + keep zero vs MLP,3,-0.0202,-0.0382,-0.0057,-0.0361,-0.0071,True
+test,MLP + keep zero vs MLP,4,-0.0061,-0.0186,0.0089,-0.021,0.0138,False
+test,MLP + keep zero vs MLP,5,-0.0232,-0.0329,-0.0145,-0.0322,-0.0139,True
+test,MLP + keep zero vs MLP,6,-0.0254,-0.0349,-0.0161,-0.0362,-0.0145,True
+test,MLP + keep zero vs MLP,7,-0.0611,-0.0759,-0.0474,-0.0845,-0.0412,True

@@ -1,203 +1,144 @@
-# Open-Meteo acquisition
+# AgroRain: can deep learning correct rainfall forecasts in the Alentejo?
 
-Read [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) for the latest user decisions alongside [open_meteo_extraction_plan_v2.md](open_meteo_extraction_plan_v2.md). This implementation gathers forecast and historical gridded model data and validates their structure and completeness. Comparison against SNIRH, forecast accuracy assessment, modelling and feature engineering are outside this workload. Production is currently approved for `ecmwf_ifs025` only. Other forecast products and historical extraction remain disabled until separately approved and added to their corresponding configuration lists.
+Deep Learning Neural Networks project (NOVA IMS). Archived **ECMWF IFS 0.25°** forecasts (Open-Meteo Previous Runs, leads 0–7 days; the correction models cover leads 1–7) are compared with **SNIRH** rain-gauge observations at 95 Alentejo stations, 2024-01-01 → 2026-09-30 (UTC). All 95 are in training; the test year (Oct 2025 – Sep 2026) has data at 40 of them (23 grid cells, 58% of test days at telemetry stations). The project verifies the daily rainfall forecast, tests whether an **MLP** and a **SimpleRNN** (over the forecast's revision history) can correct its errors better than mean-bias correction and linear regression, and backtests dry-weather working-window decisions (< 1 mm/day, < 5 mm sensitivity). Temperature was explored but is outside the project scope (appendix).
 
-The configured period is 2024-01-01 through 2026-09-30 in GMT: 1,004 days and 24,096 expected hours per location/product. Only `precipitation` and `temperature_2m` are enabled. Forecast horizons depend on the product, as listed below; historical requests use the two base variables without lead suffixes. SNIRH station data are the historical observations; Open-Meteo historical products and day 0 are model output.
+## Dataset
 
-The user confirmed that SNIRH uses fixed GMT+0/UTC. No Portugal daylight-saving conversion is applied. Whether SNIRH measurements are instantaneous or hourly averages will be confirmed later and does not block gathering.
+- **Dataset link for the report: TODO.** Add the public link before submission: a Zenodo or Drive copy of `data/`, or this repository's `data/` folder if the repository is public.
+- Everything the notebooks need is committed under `data/`: raw downloads, interim files, the processed model table `data/processed/rain_daily_model.csv.gz`, and the model predictions.
+- Sources: SNIRH rain-gauge observations (<https://snirh.apambiente.pt>), ECMWF IFS 0.25° forecasts from the Open-Meteo Previous Runs API (<https://open-meteo.com/en/docs/previous-runs-api>).
 
-The user prioritises **six distinct viable forecast families** and permits different horizons by product. The original period is retained, overall completeness stays at **95%**, and the yearly threshold is **89%**, a one-percentage-point relaxation from 90% that allows IFS 0.25° to retain day 7. Category allocation is flexible. **All six products below passed the full-period pilot at Évora and three catalogue stations**, using their configured horizons and explicit catalogue altitudes. This establishes pilot availability, not coverage at all 96 stations or production approval. The candidate list may contain more than six documented products supported by the script; the approved selection is capped at six distinct families. Aliases and discontinued legacy products cannot fill slots.
+## Project layout
 
-| Forecast product | Family | Requested leads | Requested weather fields |
-| --- | --- | --- | ---: |
-| `jma_gsm` | JMA GSM | 0-7 | 16 |
-| `cmc_gem_gdps` | GEM | 0-7 | 16 |
-| `ncep_gfs_seamless` | GFS | 0-7 | 16 |
-| `ecmwf_ifs025` | IFS | 0-7 | 16 |
-| `icon_global` | ICON | 0-6 | 14 |
-| `meteofrance_arpege_world` | ARPEGE | 0-3 | 8 |
+```
+DLNN_2epoch/
+├── pyproject.toml            package definition, dependencies, pytest and ruff settings
+├── src/dlnn/                 importable package (`import dlnn`)
+│   ├── paths.py              every file and folder location; import paths from here
+│   ├── ecmwf.py              clean the downloaded ECMWF forecasts
+│   ├── snirh.py              parse raw SNIRH exports; apply quality flags
+│   ├── features.py           rain categories, dummy variables, ECMWF time helpers
+│   ├── rain.py               daily rain model table, leak-safe inputs, baselines, amount/class scores
+│   ├── validation.py         month-blocked folds with an 8-day gap
+│   ├── bootstrap.py          intervals by resampling whole days (stations on one day share the weather)
+│   ├── nets.py               Keras MLP, quantile MLP and SimpleRNN builders, early-stopping training (needs the dl extra)
+│   └── temperature.py        hourly temperature table and metrics (appendix, outside the project scope)
+├── scripts/                  command-line entry points
+│   ├── download_snirh.py     download SNIRH station exports (network)
+│   ├── parse_snirh.py        raw SNIRH → data/interim/snirh_hourly.csv.gz
+│   ├── clean_ecmwf.py        Open-Meteo checkpoints → data/interim/ecmwf_ifs025*
+│   ├── build_rain_table.py          → data/processed/rain_daily_model.csv.gz
+│   ├── build_temperature_table.py   → data/processed/temperature_hourly.csv.gz (appendix)
+│   └── snirh_header_counts.py
+├── notebooks/                analysis, run in order
+│   ├── 01_eda.ipynb
+│   ├── 02_outliers.ipynb     writes data/processed/snirh_quality_flags.csv
+│   ├── 03_forecast_vs_reality.ipynb   writes data/processed/rain_*_features.csv.gz
+│   ├── 04_rain_verification.ipynb      error by lead, season, intensity, station; revision history
+│   ├── 05_rain_baselines.ipynb         amount + class baselines to beat; writes reports/rain_baselines.csv
+│   ├── 06_rain_mlp.ipynb               MLP on the rain residual; writes data/processed/rain_predictions_mlp.csv.gz
+│   ├── 07_rain_rnn.ipynb               SimpleRNN over the revision history; writes data/processed/rain_predictions_rnn.csv.gz
+│   ├── 08_dry_window_backtest.ipynb    dry-day and 3-day-window decisions, two probability rules, confirm-later policy; writes reports/dry_window_backtest.csv
+│   ├── 09_temperature_inputs.ipynb     does forecast temperature help predict rain? current and new temperature inputs, validation first
+│   ├── 10_robustness.ipynb             reference rows, dry / wet split, quality flags on/off, loss sweep, honest early stopping, cost, learning curves, SEEPS, season / station mix, learning-rate schedule
+│   ├── 11_quantile_mlp.ipynb           19 quantiles from one network (pinball loss): CRPS, reliability, P(≥ 1 mm), validation first
+│   └── appendix/A1_temperature_baselines.ipynb   temperature correction (outside scope)
+├── data/
+│   ├── raw/                  as downloaded, never edited (snirh/, other_historical/)
+│   ├── interim/              cleaned/parsed station-hour tables
+│   ├── processed/            model-ready features and quality flags
+│   ├── external/             third-party reference data (weather_events.csv)
+│   └── open_meteo/           Open-Meteo downloads, managed by the extractor
+├── tests/                    unit tests (pytest); tests/output/ holds extractor pilot evidence
+├── docs/                     extractor manual, extraction plan, project decisions
+├── reports/                  extractor validation reports and summary tables
+├── extract_open_meteo.py     Open-Meteo extractor (with config.json and logs/)
+└── stations_meteorologica*.csv   station catalogues (national / 96 in use)
+```
 
-`lead_days` supplies the default 0-7 range; `model_lead_days` overrides ICON and ARPEGE. A shorter-horizon product is assessed only on its configured leads; unsupported extra leads are not added as mandatory null columns. Day 0 is supplementary, and every configured positive lead must pass both completeness thresholds.
+The extractor, `config.json`, `logs/`, `reports/`, `tests/output/`, `data/open_meteo/`, `Test_Évora.csv` and the station catalogues stay at the repository root because the extractor resolves its paths from there. Its manual is [docs/open_meteo_extraction.md](docs/open_meteo_extraction.md).
 
-Earlier diagnostic checkpoints may retain additional columns from wider requests. Those preserved columns do not expand the configured eligibility range or trigger another download.
+## Setup
 
-A model's physical forecast length is different from the offsets retained by Previous Runs. ICON forecasts can extend to 180 hours and ARPEGE to 102/114 hours, but current Previous Runs storage retains days 1-6 and 1-3 respectively; the city API probes confirmed the next offset is absent. Some other products forecast up to 15 or 16 days, which does not establish that those horizons are archived or available through this endpoint. Extended Single Runs gathering remains disabled and requires separate testing and approval. See [replacement research](reports/replacement_model_research.md) for sources.
+Python 3.9 or newer for the package (pandas ≥ 2.2 is installed automatically); the results were produced with Python 3.13, which `requirements-lock.txt` needs. Create a virtual environment and install the package in editable mode, so code, notebooks and scripts can `import dlnn`:
 
-For catalogue stations, every forecast and historical request sends the supplied station altitude explicitly as `elevation`, using land-cell selection. Metadata retains station coordinates/altitude, requested elevation, returned coordinates/elevation and exact product identity. Évora city is a separate acceptance/pilot point without a supplied station altitude and uses the API's terrain elevation.
+**macOS / Linux**
 
-## Python and dependencies
+```bash
+cd path/to/DLNN_2epoch
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -e ".[notebooks,dev,dl]"
+```
 
-Run commands in the project directory from a persistent VS Code PowerShell terminal. Prefer an existing Python 3.9+ environment containing the packages listed in `requirements.txt`: `requests>=2.24` and `pandas>=1.5`. The extractor does not install packages or alter Python environments.
-
-On this machine, the usable fallback discovered during implementation was `C:\Program Files\QGIS 3.28.8\apps\Python39\python.exe`, containing requests 2.24.0 and pandas 2.0.2. It needs the QGIS `bin` DLL directory registered inside its Python process for SSL. The following wrapper applies only to the current invocation; it does not edit PATH, install packages, change certificate verification or modify QGIS:
+**Windows (PowerShell)**
 
 ```powershell
-$qgisPython = 'C:\Program Files\QGIS 3.28.8\apps\Python39\python.exe'
-
-function Invoke-OpenMeteo {
-    param([string[]]$ExtractorArgs = @('dry-run'))
-    & $qgisPython -c "import os, runpy, sys; qgis_dlls = os.add_dll_directory(r'C:\Program Files\QGIS 3.28.8\bin'); sys.argv = ['extract_open_meteo.py'] + sys.argv[1:]; runpy.run_path('extract_open_meteo.py', run_name='__main__')" @ExtractorArgs
-}
+cd path\to\DLNN_2epoch
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -e ".[notebooks,dev,dl]"
 ```
 
-For that fallback, replace `python extract_open_meteo.py ...` in the commands below with `Invoke-OpenMeteo -ExtractorArgs @('command', 'argument', ...)`. For example:
+If PowerShell refuses to run `Activate.ps1`, run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once. The extras are optional: `notebooks` adds matplotlib and Jupyter, `dev` adds pytest and ruff, `dl` adds TensorFlow/Keras for the neural networks (notebook 06 onwards). `pip install -e .` alone is enough for the scripts and the extractor. `requirements.txt` is kept for the extractor's original setup. `requirements-lock.txt` pins the exact versions the results were produced with (Python 3.13, TensorFlow 2.22, Keras 3.16, numpy 2.5.5, pandas 3.1.2); install it with `pip install -r requirements-lock.txt` followed by `pip install -e . --no-deps` to reproduce them exactly. In VS Code or Jupyter, select the `.venv` interpreter as the notebook kernel, otherwise `import dlnn` fails.
 
-```powershell
-Invoke-OpenMeteo -ExtractorArgs @('dry-run')
-Invoke-OpenMeteo -ExtractorArgs @('acceptance')
-Invoke-OpenMeteo -ExtractorArgs @('test')
+## Pipeline
+
+All commands work from any folder once the environment is active, because paths come from `dlnn.paths`.
+
+| Step | Command | Output |
+|---|---|---|
+| 1. Download SNIRH observations (network) | `python scripts/download_snirh.py` | `data/raw/snirh/` |
+| 2. Download Open-Meteo forecasts (network, quota) | `python extract_open_meteo.py extract --models ecmwf_ifs025` | `data/open_meteo/forecast/` (see the [extractor manual](docs/open_meteo_extraction.md)) |
+| 3. Parse SNIRH | `python scripts/parse_snirh.py` | `data/interim/snirh_hourly.csv.gz` |
+| 4. Clean ECMWF | `python scripts/clean_ecmwf.py` | `data/interim/ecmwf_ifs025*` |
+| 5. EDA | `notebooks/01_eda.ipynb` | analysis |
+| 6. Outliers and quality flags | `notebooks/02_outliers.ipynb` | `data/processed/snirh_quality_flags.csv` |
+| 7. Forecast vs observations, rain features | `notebooks/03_forecast_vs_reality.ipynb` | `data/processed/rain_daily_features.csv.gz`, `rain_3h_features.csv.gz` |
+| 8. Rain model table | `python scripts/build_rain_table.py` | `data/processed/rain_daily_model.csv.gz` |
+| 9. Rain verification | `notebooks/04_rain_verification.ipynb` | analysis |
+| 10. Rain baselines | `notebooks/05_rain_baselines.ipynb` | `reports/rain_baselines.csv` |
+| 11. Rain MLP | `notebooks/06_rain_mlp.ipynb` (set `RUN_TUNING = True` to redo the ~20-minute search) | `data/processed/rain_predictions_mlp.csv.gz` (test), `data/processed/rain_validation_mlp.csv.gz` (out-of-fold), `reports/rain_mlp_scores.csv`, `reports/rain_mlp_comparisons.csv`, `reports/rain_mlp_seeds.csv`, `reports/rain_mlp_tuning.csv` |
+| 12. Rain SimpleRNN | `notebooks/07_rain_rnn.ipynb` (needs step 11's predictions; `RUN_TUNING = True` redoes the ~10-minute search) | `data/processed/rain_predictions_rnn.csv.gz` (test), `data/processed/rain_validation_rnn.csv.gz` (out-of-fold), `reports/rain_rnn_scores.csv`, `reports/rain_rnn_seeds.csv`, `reports/rain_rnn_tuning.csv` |
+| 13. Dry-window backtest | `notebooks/08_dry_window_backtest.ipynb` (needs steps 11–12 and 16, including the out-of-fold MLP and quantile-MLP predictions) | `reports/dry_window_backtest.csv` |
+| 14. Temperature inputs | `notebooks/09_temperature_inputs.ipynb` (~15 minutes; needs step 11's `reports/rain_mlp_tuning.csv`) | `reports/rain_temperature_scores.csv`, `reports/rain_temperature_comparisons.csv` |
+| 15. Robustness checks | `notebooks/10_robustness.ipynb` (~15 minutes; needs steps 11–12's predictions and tuning files) | `reports/robustness.csv` |
+| 16. Quantile MLP | `notebooks/11_quantile_mlp.ipynb` (~10 minutes; needs step 11's predictions and tuning file) | `reports/rain_quantile_scores.csv`, `data/processed/rain_predictions_quantile.csv.gz` (test quantiles), `data/processed/rain_validation_quantile.csv.gz` (out-of-fold probabilities) |
+| Appendix | `python scripts/build_temperature_table.py`, `notebooks/appendix/A1_temperature_baselines.ipynb` | `data/processed/temperature_hourly.csv.gz`, `reports/temperature_baselines.csv` |
+
+Steps 3–16 make no network requests. All derived data is committed, so you can open the notebooks without running steps 1–4 or 8. To re-run a notebook from the command line: `jupyter nbconvert --to notebook --execute --inplace notebooks/01_eda.ipynb`.
+
+## Tests and linting
+
+```bash
+pytest          # unit tests for rain categories, SNIRH parsing and quality flags
+ruff check src scripts tests
 ```
 
-## Offline checks
+## Data conventions
 
-These commands make zero weather API requests:
+- **Time:** everything is UTC. SNIRH stamps each value at the **end** of its hour, so SNIRH temperature at hour *T* (an hourly mean) is compared with the forecast at *T−1*; the model table also carries the forecast at *T*. Rain is joined on the same timestamp.
+- **ECMWF resolution:** rain is a 3-hour total spread evenly over 3 hours; at leads 6–7 the 01–06 and 13–18 UTC blocks are 6-hourly. Use `dlnn.features.block_3h` and `rain_day` to aggregate. Temperature is 3-hourly, interpolated to hourly.
+- **ECMWF cleaning (`dlnn.ecmwf`):** the full period is kept. Hours before the archive starts (2024-02-02 22:00, one day later per lead) stay blank. Interior gaps at leads ≥ 1 are filled with the mean of the neighbouring leads (k−1, k+1, never lead 0), rounded to 0.1, and marked in `<column>_filled`. In practice this covers lead-5/7 precipitation for 129 hours from 2026-04-17 13:00. Lead-0 precipitation's 243-hour gap from 2024-02-19 stays blank. Nothing is clipped, dropped or interpolated in time.
+- **Observation quality:** apply `dlnn.snirh.apply_quality_flags` before training. It removes the readings flagged `exclude` in `data/processed/snirh_quality_flags.csv` (5 temperature hours; about 25k rain hours, mostly dead-gauge months).
+- **Splits:** split by time (last 12 months as test; the 8 days before it, 23–30 Sep 2025, are `split = 'gap'` and used by neither side; month-blocked validation with a gap of at least 8 days), hold out whole grid cells if holding out stations, and never use observations newer than the forecast's issue time as inputs. Details in `notebooks/01_eda.ipynb` §8. Validation folds are whole months spread across the training period rather than one late block, so every fold mixes seasons; the test year is strictly later than all training data.
+- **Test-set use (disclosed):** the test year was scored more than once during development. (1) The MLP's inputs were changed once after a test evaluation (the raw forecast in mm was added so the linear comparison A3 is fair), then the setting was re-tuned on validation only. (2) The 8-day train/test gap was added later, and all models were re-tuned and re-scored. (3) Further diagnostics were then scored on the test year: the linear Huber model (A4) and the 2 × 2 loss × architecture design, "keep zero" variants, per-season tables, seed repeats, total-rain and wet-day frequency, and the confirm-later triggers. The "keep zero" idea itself came from a test-year diagnostic. (4) Notebook 09 (temperature inputs) fixed its decision rule on validation before scoring the test year once. (5) Notebook 10 scores the test year for reference rows, with and without the quality flags, and for the MLP with inner early stopping; its loss sweep uses validation only, and nothing is chosen from the test year. (6) Notebook 11 (quantile MLP) reuses notebook 06's architecture without new tuning, shows validation first and scores the test year once; notebook 08 then uses its probability as one more decision rule, with the rule (P < 0.5) fixed in advance. Notebook 11 was then scored on the test year a second time, after its early stopping was moved to an inner block of training months and the dressed-MLP and lagged-ensemble references were added; both changes came from a review of the method, not from the test scores, and the probability was switched from the share of quantiles to an interpolated CDF. Each of these is therefore shown first on out-of-fold validation predictions (notebooks 06–07) or on the training period (notebook 08), and a conclusion is drawn only where validation and test agree. No setting or threshold was ever chosen on test.
+- **Intervals:** `dlnn.bootstrap.DayBootstrap` resamples whole days (stations on one day share the weather) or, with `block_days=7`, whole weeks (storms last several days; more cautious). Notebooks 04 and 06–08 report both.
+- **Rain categories (`dlnn.features`):** hourly dry / light < 2.5 / moderate < 7.6 / heavy < 50 / violent ≥ 50 mm/h; 3-hour block totals dry < 0.5 / light < 2.5 / moderate < 7.5 / heavy ≥ 7.5 mm; daily dry < 1 / light < 10 / heavy < 20 / very_heavy ≥ 20 mm.
+- **Temperature model table (`dlnn.temperature`, appendix):** one row per station-hour at the 13 forecast stations with a temperature sensor; target `temp_c`, inputs `temp_lead{k}_tm1` / `temp_lead{k}_t` / `precip_lead{k}` for leads 0–7, time harmonics, location; `grid_cell` for grouped splits; `split` = train (Feb 2024 – Sep 2025) / test (Oct 2025 – Sep 2026). Baselines to beat at lead 1 in the test year: raw forecast 1.05 °C, best linear correction 1.02 °C.
+- **Rain model table (`dlnn.rain`, the main task):** one row per station-day (00–24 UTC) at 95 stations; targets `obs_mm` (residual = observed − forecast) and `obs_class` (dry / light / heavy / very_heavy); inputs per lead: daily total, eight 3-hour blocks, regional mean, forecast temperature (mean, max, min, previous day's mean); antecedent observations `obs_mm_d{j}` (built and leak-safe, but used by no model: the 76 stations without telemetry publish them months late). A lead-*k* model may use runs *k*..7 and `obs_mm_d{j}` with *j* ≥ *k*+1 only. `forecast_features(d, k)` returns exactly the inputs a lead-*k* model may use. Baselines to beat at lead 1 in the test year: amounts MAE 1.33 / RMSE 3.09 mm/day (linear regression on the residual); classes macro-F1 0.60 and ETS 0.49 for ≥ 10 mm (logistic regression). Errors are signed observed − forecast.
+  - **MLP** (`06_rain_mlp.ipynb`, month-blocked folds, Huber loss): lead-1 test MAE 1.22 / RMSE 3.05; beats linear regression on MAE at every lead on validation and test (intervals exclude zero; seed spread ≤ 0.02 mm/day); on RMSE it is better at short leads but worse at leads 6–7 on validation and leads 4 and 7 on test. In a 2 × 2 design, the Huber loss is the largest factor; the hidden layers add 0.05–0.07 mm/day at leads 1–3 only. A linear Huber model that keeps 0 mm forecasts at 0 matches the MLP's MAE (the MLP keeps a lower RMSE at leads 1–3). Huber-trained models under-forecast total rain at long leads (MLP 0.70 of observed at lead 7); level with linear regression in winter; very heavy days remain under-forecast.
+  - **SimpleRNN** over the revision sequence (`07_rain_rnn.ipynb`): lead-1 MAE 1.24 / RMSE 3.07; slightly behind the MLP at every lead on validation and test (about 0.02 mm/day over 5 seeds); an RNN gain above 0.05 mm/day is ruled out at every lead.
+  - **Dry-window backtest** (`08_dry_window_backtest.ipynb`, < 1 mm/day and < 5 mm): networks plan slightly better days, but individual gains are mostly within chance; re-checking doubtful dry forecasts at lead 1 cuts rain-affected planned days against an equally cautious lead-3 rule in both the test year (179 vs 207) and the training period (537 vs 692); revision history, the MLP's corrected amount, the classifier and regional rain pick the days to re-check about equally well, the raw amount alone less reliably. The quantile MLP's P(≥ 1 mm) decides about as well as a logistic classifier on the same inputs, and is the best trigger for choosing which days to re-check (test year 155 vs 179 rain-affected planned days for the revision history, beyond chance; training period 520 vs 537, within chance). Decisions use the Previous Runs archive, so a lead-*k* day is assembled from runs issued during day D − *k*, not from one issue-time run.
+  - **Temperature inputs** (`09_temperature_inputs.ipynb`): forecast temperature is strongly related to rain (the share of forecast-wet days that verify drops from 82% on the coolest days to 48% on the warmest), but the current inputs (daily mean, max − mean) improve the MLP by at most about 0.01 mm/day at leads 1–3 and do not help the linear regression; four further features (daily range, day-to-day change, run-to-run revision and spread; `dlnn.rain.temperature_features`) made validation worse and were not adopted.
+  - **Robustness** (`10_robustness.ipynb`): a lookup table of the median observed rain by forecast amount × regional rain beats linear regression on MAE but predicts only 29–80% of the rain; the MLP beats it at leads 1–5 on validation and loses at lead 7. Observed-dry days account for about all of the MLP's MAE gain over linear regression (94–137%): the MLP removes false rain, it does not forecast wet-day amounts better. Scored without the quality flags (479 more test days), every method is worse (raw lead-1 MAE 1.59 → 1.70) but every comparison holds. The loss sets a trade-off: a smaller Huber δ or the pinball (median) loss lowers the MAE but keeps less rain (lead-7 total-rain ratio 0.69 at δ = 5, 0.48 at δ = 1); δ = 5 is kept (validation only, reported). With early stopping on an inner block of each fold's training months, notebook 06's validation MAE was optimistic by up to 0.04 mm/day at leads 1–4, and the MLP still beats linear regression at every lead on validation and test. Cost: the MLP has 1,793 parameters and trains in about 2 s per fold on a laptop CPU (linear regression: 15 parameters, 3 ms); the SimpleRNN 1,329 parameters, 2.3 s. On **SEEPS** (a categorical rain score, dry / light / heavy), no correction beats the raw forecast: the MLP is within ±0.035 of it at leads 1–5 and clearly worse at leads 6–7 (validation 0.81 vs 0.56 at lead 7), because it forecasts a little rain on days that stay dry (≤ 0.2 mm on 30% of days at lead 7 vs 69% observed); keeping 0 mm forecasts at 0 halves the gap. The corrections improve amounts, not the rain category. The test year scores worse than validation mainly because of its weather: 24% wet days against 16%, and a winter twice as wet; re-weighted to the training season mix, the raw lead-1 test MAE falls from 1.59 to 1.23 (validation 1.00), while telemetry and other stations show the same MLP gain. A `ReduceLROnPlateau` learning-rate schedule changes validation MAE by at most 0.004 mm/day, so the fixed rate is kept.
+  - **Quantile MLP** (`11_quantile_mlp.ipynb`): the same network predicts 19 quantiles of the day's rain (pinball loss, outputs that cannot cross), with early stopping on an inner block of training months. As a probabilistic forecast it adds nothing over **notebook 06's MLP dressed with a lookup of its errors**: validation quantile-approximated CRPS 0.640 vs 0.630 at lead 1 (worse at every lead, beyond chance at leads 3, 4 and 7), level on test. Both beat the lookup table on the raw forecast and the lagged raw ensemble, and their CRPS is about 20–25% below the best one-number forecast. The quantile MLP's intervals are calibrated (88–93% of test days inside the central 90% interval), but its rain probabilities are too low (validation P(≥ 5 mm) 0.04–0.06 against 0.08 observed). A first version stopped early on the scored fold, which made validation CRPS optimistic by 0.03–0.06. So the probabilistic forecast to report is the dressed MLP; the quantile MLP is a tested alternative that did not add skill.
 
-```powershell
-python extract_open_meteo.py dry-run
-python -m unittest -v test_open_meteo
-```
+## Documentation
 
-Running `python extract_open_meteo.py` without a command also performs a dry run. It prints the enabled fields, catalogue size, selected pilot stations and estimated quota consumption.
-
-With the QGIS fallback, run the offline tests as follows:
-
-```powershell
-& $qgisPython -c "import os, runpy, sys; qgis_dlls = os.add_dll_directory(r'C:\Program Files\QGIS 3.28.8\bin'); sys.argv = ['unittest', '-v', 'test_open_meteo']; runpy.run_module('unittest', run_name='__main__')"
-```
-
-The offline suite uses synthetic responses and temporary files to check request toggles, schema and units, expected timestamps, coverage rules, retry accounting, preservation of existing columns and independent restart/resume behavior. Passing it does not establish live archive availability.
-
-## Bounded live tests
-
-The acceptance command requests Évora city at latitude 38.572157, longitude -7.908406, on 2026-05-01, using `ecmwf_ifs`, GMT and both variables at leads 0-7:
-
-```powershell
-python extract_open_meteo.py acceptance
-```
-
-Expected structure is 24 rows and 17 CSV columns, including `timestamp_utc`. `Test_Évora.csv` is used only to check the weather-field schema; its dates, returned coordinates and unknown model prevent numerical reference comparison. The command saves raw JSON, CSV, URL/status, returned coordinates/elevation, units and missing-value checks under `tests/output/evora_acceptance*`. A null fails strict acceptance; inspect the saved metadata and report it.
-
-Run full-period forecast screening for all configured candidates or a named subset:
-
-```powershell
-python extract_open_meteo.py test
-python extract_open_meteo.py test --models ecmwf_ifs025,icon_global
-python extract_open_meteo.py test --models meteofrance_arpege_world
-```
-
-Each product is first tested over the full period at Évora city. If it passes the completeness thresholds, the test continues at three catalogue stations: the northernmost, westernmost/coastal and southernmost locations. A failed city screen stops additional station requests for that product and records the failure. Unexpected API or parsing errors stop the test with coverage recorded as unknown. This is a bounded pilot, covering at most four locations per product, not all 96 catalogue stations. Repeat the command to reuse verified checkpoints and continue independent products.
-
-Test historical support separately, over the same full period and pilot locations:
-
-```powershell
-python extract_open_meteo.py historical-test
-python extract_open_meteo.py historical-test --models era5,ecmwf_ifs
-```
-
-This uses `era5` and `ecmwf_ifs` on the Historical Weather archive endpoint, with precipitation and temperature and no forecast-lead suffixes. It screens the city before continuing to the three catalogue stations. These are two historical gridded model products, separate from the forecast-family selection and from SNIRH observations. Historical production remains blocked by the empty `historical_models` list. Extended leads and Single Runs extraction remain disabled.
-
-The altitude-aware pilots use `tests/output/station_altitude/forecast/<model>/` and `tests/output/station_altitude/historical/<model>/`. Original default-elevation pilot outputs remain in `tests/output/full_period/`; they are retained as evidence rather than overwritten. Catalogue downloads made without explicit station altitude cannot be reused under the new policy. City downloads using the same API terrain-elevation settings may be reused after identity, query and checksum validation. Prior acceptance and sequential/three-concurrent request evidence remains under `tests/output/` and is discussed in the validation report; `test` and `historical-test` now run the full-period coverage pilots only.
-
-## Review and approval
-
-Read these files before approving bulk work:
-
-- [reports/validation_report.md](reports/validation_report.md): actual results, failures, timings, consumption and the recommended eligible selection.
-- [reports/model_comparison.csv](reports/model_comparison.csv): current coverage aggregates by product, variable and configured lead.
-- `reports/api_availability.csv`: one row per product/location/field/lead, including valid/null/invalid counts, yearly coverage and longest missing runs.
-- `reports/model_selection.json`: completed pilot eligibility and recommended products, when the pilot finishes.
-- `reports/historical_availability.csv` and `reports/historical_selection.json`: independent historical-product coverage and selection.
-- [reports/model_documentation.md](reports/model_documentation.md): product identity, composite constituents/overlap, source documentation and limitations.
-- [reports/replacement_model_research.md](reports/replacement_model_research.md): replacement search and source-backed reasons for exclusions.
-- [reports/station_reconciliation.csv](reports/station_reconciliation.csv): the 96 target codes against 102 codes in existing SNIRH exports.
-- `tests/output/`: raw responses, request metadata, acceptance checks, concurrency comparisons and restart evidence.
-
-Every enabled variable at every configured positive lead for that product must meet at least **95% overall coverage and 89% in each requested year segment** at every pilot location. The 2026 segment ends on September 30. Day 0 is reported separately. Missing timestamps and absent requested fields count as missing, and a failed request means unknown coverage. Negative precipitation-family values are retained as supplied in full-period CSV/raw data, flagged and excluded from valid coverage; they are not clipped to zero. Strict short acceptance checks reject negative precipitation. Zero precipitation is valid.
-
-Historical products must meet the same completeness thresholds for each enabled base variable at every pilot location, without forecast leads.
-
-Geography/resolution do not establish forecast accuracy. A seamless product remains a composite and is not independent evidence of its component models. Detailed findings belong in the completed test report; the configured candidate list is not an approved production selection.
-
-After explicit approval, populate `config.json`'s `models` list with the approved forecast IDs that passed the pilot, and `historical_models` with the approved archive IDs. Keep at most six distinct forecast families and at most two historical products. Experimental legacy AIFS and legacy IFS 0.4° are excluded; an accepted API ID does not demonstrate an active product. The extractor additionally checks the corresponding completed pilot, tested period, enabled fields, altitude policy and coverage thresholds before production. A successful pilot alone does not grant approval.
-
-## Production and independent resumption
-
-The current approved product can be started or resumed with:
-
-```powershell
-python extract_open_meteo.py extract --models ecmwf_ifs025
-```
-
-Repeating the command resumes its verified checkpoints. To gather useful remaining data while observing server limits instead of waiting for the local estimated budgets, use:
-
-```powershell
-python extract_open_meteo.py extract --models ecmwf_ifs025 --quota-mode server
-```
-
-This diagnostic mode uses one worker and ordinary extraction requests; it does not send dummy requests or redownload completed data to find a limit. It still honours server quota/reset information and HTTP 429 cooldowns. See the quota section below before choosing the mode. Changing quota mode does not change the requested dataset or checkpoint identity.
-
-These additional examples require the relevant products to be approved and added to their configuration lists first:
-
-```powershell
-# All approved products, all 96 configured catalogue stations.
-python extract_open_meteo.py extract
-
-# Any approved subset; no other model outputs are processed.
-python extract_open_meteo.py extract --models jma_gsm,ncep_gfs_seamless
-
-# Historical products have their own approved list and independent checkpoints.
-python extract_open_meteo.py extract-historical
-python extract_open_meteo.py extract-historical --models era5
-python extract_open_meteo.py extract-historical --models era5,ecmwf_ifs
-```
-
-Equivalent QGIS invocation for the currently approved product in server mode:
-
-```powershell
-Invoke-OpenMeteo -ExtractorArgs @('extract', '--models', 'ecmwf_ifs025', '--quota-mode', 'server')
-```
-
-Forecast products use `data/open_meteo/forecast/<model>/<uid>.csv`; historical products use `data/open_meteo/historical/<model>/<uid>.csv`. Every product has its own metadata sidecar, raw-response directory and completion state. CSV files have one row per expected UTC hour and exact API field names. The original station code remains in metadata; numeric UID filenames avoid slash collisions. Forecast and historical `ecmwf_ifs` outputs use different endpoints and directories and retain those identities.
-
-Saved identity, coordinates, endpoint, elevation/spatial settings, timestamps, units and content hash are checked before reuse. Completed requests containing genuine archive nulls are checkpoints, so restarting does not repeatedly download the same missing archive values. Newly enabled fields download only previously unrequested fields/intervals and join on the exact timestamp. Existing values and disabled columns are preserved. Changed variables or altitude settings require a fresh pilot before production. Valid matching pilot station downloads can be reused in production. Repeating either extraction command with a single product resumes that product without processing the others.
-
-New raw responses also receive a `raw/*.request.json` sidecar containing the query, endpoint and raw-file SHA-256 checksum before the CSV checkpoint is committed. If interrupted after both raw files are saved, the next run verifies and reuses that response without another API request. Older raw responses without this proof remain preserved; the extractor does not infer their query or overwrite them. Existing valid CSV/metadata checkpoints remain reusable. Responses not yet persisted with their proof may need to be requested again.
-
-Ctrl+C cancels queued stations and wakes workers waiting for quota, keeping completed chunks, metadata and usage accounting. The main thread checks worker completion every 0.5 seconds so Windows can process the interruption. An HTTP request already in progress may still need to finish or time out before shutdown completes. Repeat the relevant model/subset command to resume. A process lock prevents two extractors using this workspace ledger simultaneously. Keep the terminal open, the computer awake, and the network connected during unattended work.
-
-## Quota accounting and operation
-
-The default `--quota-mode local` uses 1-3 workers sharing conservative budgets of 480 equivalent calls/minute, 4,000/hour, 8,000/day and 240,000 per rolling 31 days. These budgets may be lowered. The limiter reserves estimated weighted cost before every attempt, including retries, and retains the ledger across restarts. It waits automatically when a local budget or a server cooldown is active. The interactive terminal displays one quota/cooldown line and refreshes it every ten seconds, including the reason and remaining wait, instead of appending repeated messages. Ctrl+C still interrupts waits.
-
-The corrected reservation is `ceil(max(1, (fields / 10) * max(1, days / 14)))` for one location/product. Each variable at each requested forecast lead counts as a field. For the configured 1,004 days:
-
-| Request | Public-source fractional weight | Conservative reservation |
-| --- | ---: | ---: |
-| 16-field forecast, including IFS | 114.743 | 115 |
-| ICON, 14 fields | 100.400 | 101 |
-| ARPEGE, 8 fields | 57.371 | 58 |
-| Historical product, 2 fields | 14.343 | 15 |
-
-The previous formula applied a minimum to `fields / 10` before multiplying by days, so it reserved 72 for both ARPEGE and historical requests. That overestimated those requests; older totals in validation reports describe that earlier accounting and are not current download estimates. Existing ledger entries are retained rather than retroactively reduced without server evidence. The IFS estimate remains 115. Splitting requests does not remove the weighted data cost and rounding can increase the local reservation. See the [public server weighting implementation](https://github.com/open-meteo/open-meteo/blob/main/Sources/App/Helper/Writer/ForecastApiResult.swift) and [Open-Meteo pricing](https://open-meteo.com/en/pricing).
-
-With `--quota-mode server`, the extractor skips the configured local estimated caps and forces one worker. It records server responses during the remaining approved extraction. This can encounter HTTP 429; it honours `Retry-After` and valid server rate-limit/reset information, shares and persists cooldowns, and uses bounded retries. Repeated HTTP 429 responses stop dispatch after the retry limit. Server mode does not bypass approval, the process lock, checkpoint checks or server cooldowns. Returning to local mode uses the same preserved usage ledger. Both modes wait for a supplied server reset when the reported remaining allowance cannot cover the next request.
-
-Both modes record `quota_mode`, `server_equivalent_calls` and `rate_limit_headers` in `logs/api_requests.jsonl`. Captured headers include `X-RateLimit-Cost`, `X-RateLimit-Limit`, `X-RateLimit-Remaining`, `X-RateLimit-Reset`, `X-RateLimit-Window` and `Retry-After` when supplied. A valid server-reported cost reconciles that attempt's reservation; absent or invalid cost headers leave the estimate in place. These records allow comparison between predicted and reported costs and the observed limit/reset behaviour without discarding existing outputs. Existing station metadata is not rewritten merely to add logging; new requests retain their own response details.
-
-`logs/api_usage.json` holds persistent usage. `logs/api_pause.json` separately holds the server cooldown and the latest supplied server quota/reset snapshot, preserving these across restarts. These files are a record of this extractor's requests; they do not establish a complete provider counter or discover other tools, computers or processes sharing the access IP. Add known external consumption to `known_external_usage` as objects containing a numeric UTC Unix timestamp in seconds and a numeric equivalent-call cost. For example, the following entry represents 250 equivalent calls at 2026-11-29 10:00 UTC; use the actual external request time and cost:
-
-```json
-"known_external_usage": [
-  {"timestamp": 1795946400.0, "cost": 250}
-]
-```
-
-Keep the ledger, pause state, request log, CSVs, metadata and raw-response directories together. Restarting or changing quota mode verifies and reuses completed downloads; only outstanding fields/date chunks require requests. A request interrupted before its raw response and proof are saved may need to be repeated. Retries are bounded; invalid non-transient 4xx parameters stop. Long failed requests can fall back to smaller non-overlapping date chunks. Response metadata records wall-clock elapsed time and bytes; it also retains Open-Meteo's `generationtime_ms` in raw JSON, which measures a different thing.
-
-## Inputs and remaining scope
-
-`stations_meteorologica_in_use.csv` is the verified supplied source of 96 station identities/coordinates: 92 active, two suspended and two deactivated. `active_only` defaults to false. The plan's `alentejo_station_coordinates_all.csv` was absent at inspection, so its existing source was reused without changing either catalogue. The six additional downloaded SNIRH station codes have supplied coordinates in `stations_meteorologica.csv`, documented separately; they were not added to the extraction target. Only 13 of the 96 target locations have hourly air-temperature headers, and header presence alone does not demonstrate observations.
-
-`Master Reference Index.txt`, project `AGENTS.md` and the plan's Berlin example `open-meteo-52.51N13.42E38m.csv` were absent at initial inspection. No content from those files was assumed. `PROJECT_CONTEXT.md` now records the user's subsequent decisions. Preserve provider and Open-Meteo attribution, including any product-specific licence requirements documented in the model report.
-
-Production is approved for `ecmwf_ifs025` only; the user starts it from their terminal. Other products remain unapproved. A completed dataset can only be claimed after extraction and review of `reports/data_quality.csv` for forecasts and `reports/historical_data_quality.csv` for historical products at every production station/product.
+- [docs/open_meteo_extraction.md](docs/open_meteo_extraction.md): extractor manual (setup, tests, quotas, approval state)
+- [docs/PROJECT_CONTEXT.md](docs/PROJECT_CONTEXT.md): latest decisions for the Open-Meteo data gathering
+- [docs/open_meteo_extraction_plan_v2.md](docs/open_meteo_extraction_plan_v2.md): original extraction plan
+- [reports/](reports/): extractor validation reports
