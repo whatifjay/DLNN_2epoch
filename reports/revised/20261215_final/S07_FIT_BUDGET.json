@@ -1,0 +1,17 @@
+{
+  "profile": "proof_of_concept",
+  "quantile_oof_jobs": 105,
+  "quantile_final_jobs": 21,
+  "robustness_jobs": 315,
+  "compatible_s06_robustness_jobs": 90,
+  "new_jobs": 351,
+  "new_model_fit_calls": 681,
+  "quantile_repeats": 1,
+  "robustness_repeats": 1,
+  "workers": 2,
+  "s05_median_probe_refit_seconds": 18.647581800003536,
+  "rough_hours_at_observed_s05_rate": 0.8818752226251673,
+  "estimate_limit": "S05 point timing is only a scale reference; quantile/schedule fits and diagnostics may take longer",
+  "scope": "all original quantile/reference/agricultural analyses and nine robustness sections; historical scored-fold stopping comparison explicitly not applicable; no temperature rerun",
+  "numerical_execution_started": false
+}

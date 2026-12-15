@@ -551,6 +551,9 @@ def split_stage(config, reports, processed):
 
 
 def run_stage(stage, config):
+    if stage == 'S07':
+        from dlnn.evaluation import run_verified
+        return run_verified(config)
     reports, processed = revision_paths(config['run_id'])
     marker_reports, marker_name = reports, f'{stage}_verified.json'
     reports.mkdir(parents=True, exist_ok=True)

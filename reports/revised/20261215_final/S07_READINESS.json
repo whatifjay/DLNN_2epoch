@@ -1,0 +1,70 @@
+{
+  "recorded_utc": "2026-12-15T20:59:33.177963+00:00",
+  "status": "implementation_ready_for_user_execution",
+  "scientific_acceptance": false,
+  "production_execution_started": false,
+  "resumed_from": "315a1e0",
+  "provisional_s06_artifact_commit": "9060a11",
+  "tests": {
+    "passed": 109,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 111.93,
+    "warnings": 19,
+    "log": "S07_tests_full.log"
+  },
+  "lint": "ruff check src scripts tests passed",
+  "notebooks": {
+    "executed": false,
+    "schema_and_compile": "passed",
+    "hashes": {
+      "notebooks/revised/20261215_final/11_quantile_mlp.ipynb": "3207e421fb158bc9152d5ace233271a55a525889352cd2675ca58edfd564a507",
+      "notebooks/revised/20261215_final/08_dry_window_backtest.ipynb": "33fb455526182ed46da7735acd6a3cee5f701f1f5831216a0b6072b9480235c6",
+      "notebooks/revised/20261215_final/10_robustness.ipynb": "c87c322cb8899d9c188a896c0c9a8d2cf3f0111dc4ab01e2bb14e37ae48897fb"
+    }
+  },
+  "original_working_outputs": {
+    "files": 1690,
+    "unchanged_byte_for_byte": true,
+    "user_backup_unstaged": true
+  },
+  "s01_s06_compatible_reuse": true,
+  "s06_notebook_compatible_reuse": true,
+  "original_input_inventory_and_environment_verified": true,
+  "source_sha256": {
+    "src/dlnn/evaluation.py": "e4916b44c2adc514d2d9906dd1d8e66aef63554283ac8d3525615a2d18a3a46c",
+    "src/dlnn/revision.py": "7dcc1fb6ffa307596a8ccc09dde93de2771c2bd37d2f6694e41b1f326b260403",
+    "scripts/run_final.py": "de52eb43d52ed3f420feaca26e1dbd2ed0e4242067a6c2daa8af14fcc87793c9",
+    "tests/test_evaluation.py": "a96b7222025f1b6de2c11d09fd845ac236bf881a3cbcb890caf42f45e5902ee0",
+    "configs/agro_rain_final.json": "766339d2bb0eb78d9bf995dcf77cb84f92ce6f6a81422471f62a76ec130232e2",
+    "reports/revised/20261215_final/TRAINING_CONTRACT.md": "6d9a54b709483014a331487f43e810435ee61809d61738c4e494ea2492572272"
+  },
+  "budget": {
+    "profile": "proof_of_concept",
+    "quantile_oof_jobs": 105,
+    "quantile_final_jobs": 21,
+    "robustness_jobs": 315,
+    "compatible_s06_robustness_jobs": 90,
+    "new_jobs": 351,
+    "new_model_fit_calls": 681,
+    "quantile_repeats": 1,
+    "robustness_repeats": 1,
+    "workers": 2,
+    "s05_median_probe_refit_seconds": 18.647581800003536,
+    "rough_hours_at_observed_s05_rate": 0.8818752226251673,
+    "estimate_limit": "S05 point timing is only a scale reference; quantile/schedule fits and diagnostics may take longer",
+    "scope": "all original quantile/reference/agricultural analyses and nine robustness sections; historical scored-fold stopping comparison explicitly not applicable; no temperature rerun",
+    "numerical_execution_started": false
+  },
+  "command_from_repository_root": "& .\\.venv\\Scripts\\python.exe -u .\\scripts\\run_final.py --config .\\configs\\agro_rain_final.json --through S07",
+  "retained_warnings": [
+    "existing CDF helper evaluates an unused exponential-tail branch that may overflow; returned probabilities are checked finite and within [0,1]; nets.py preserved for cache compatibility",
+    "existing inference-only Keras optimizer-slot reload warning; prediction equality checked"
+  ],
+  "pending": [
+    "user-only provisional S07 numerical execution and notebook presentation",
+    "independent provisional S07 scientific artifact audit/commit",
+    "full S06/S07 budget and acceptance",
+    "S08 handover and S09 delivery"
+  ]
+}

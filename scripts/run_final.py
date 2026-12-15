@@ -48,21 +48,32 @@ def verify_environment(reports):
 
 
 def execute_point_notebooks(reports, config):
+    execute_notebooks(reports, config, 'S06', s06_marker(config),
+                      ('05_rain_baselines', '06_rain_mlp', '07_rain_rnn'))
+
+
+def execute_evaluation_notebooks(reports, config):
+    from dlnn.evaluation import stage_marker
+    execute_notebooks(reports, config, 'S07', stage_marker(config),
+                      ('11_quantile_mlp', '08_dry_window_backtest', '10_robustness'))
+
+
+def execute_notebooks(reports, config, stage, checkpoint_name, names):
     source_reports = reports
     reports, _ = s06_outputs(config, reports, revision_paths(config['run_id'])[1])
     paths = [ROOT / 'notebooks/revised' / source_reports.name / f'{name}.ipynb'
-             for name in ('05_rain_baselines', '06_rain_mlp', '07_rain_rnn')]
-    marker = reports / 'S06_notebooks.json'
-    checkpoint = sha256(reports / s06_marker(config))
+             for name in names]
+    marker = reports / f'{stage}_notebooks.json'
+    checkpoint = sha256(reports / checkpoint_name)
     if marker.exists():
         saved = json.loads(marker.read_text(encoding='utf-8'))
         if saved['computational_checkpoint'] == checkpoint and all(
                 saved['notebooks'].get(p.relative_to(ROOT).as_posix()) == sha256(p) for p in paths):
-            print('S06: reused executed compatible notebooks', flush=True)
+            print(f'{stage}: reused executed compatible notebooks', flush=True)
             return
     for path in paths:
-        print(f'Executing {path.name} from verified S06 outputs', flush=True)
-        with (reports / f'S06_{path.stem}.log').open('a', encoding='utf-8') as log:
+        print(f'Executing {path.name} from verified {stage} outputs', flush=True)
+        with (reports / f'{stage}_{path.stem}.log').open('a', encoding='utf-8') as log:
             subprocess.run([sys.executable, '-m', 'nbconvert', '--to', 'notebook', '--execute', '--inplace',
                             '--ExecutePreprocessor.timeout=1800', '--ExecutePreprocessor.kernel_name=agro-rain-final',
                             str(path)], cwd=ROOT, stdout=log, stderr=subprocess.STDOUT, check=True)
@@ -93,13 +104,18 @@ def verify_inputs(reports, root=ROOT):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--config', default=ROOT / 'configs/agro_rain_final.json')
-    parser.add_argument('--through', choices=[f'S{i:02}' for i in range(1, 7)], default='S06')
+    parser.add_argument('--through', choices=[f'S{i:02}' for i in range(1, 8)], default='S06')
+    parser.add_argument('--plan-s07', action='store_true', help='Read-only fit inventory; no training or inference')
     args = parser.parse_args()
     config_path = Path(args.config).resolve()
     with config_path.open(encoding='utf-8') as stream:
         config = json.load(stream)
     reports, processed = revision_paths(config['run_id'])
-    execution_reports = s06_outputs(config, reports, processed)[0] if args.through == 'S06' else reports
+    if args.plan_s07:
+        from dlnn.evaluation import fit_plan
+        print(json.dumps(fit_plan(config), indent=2))
+        return
+    execution_reports = s06_outputs(config, reports, processed)[0] if args.through >= 'S06' else reports
     execution_reports.mkdir(parents=True, exist_ok=True)
     os.chdir(ROOT)
     os.environ.update(TF_NUM_INTRAOP_THREADS='2', TF_NUM_INTEROP_THREADS='1', OMP_NUM_THREADS='2')
@@ -117,8 +133,10 @@ def main():
                     state['stage'] = f'S{i:02}'
                     atomic_json(execution_reports / 'runner_state.json', state)
                     run_stage(state['stage'], config)
-                if args.through == 'S06':
+                if args.through >= 'S06':
                     execute_point_notebooks(reports, config)
+                if args.through == 'S07':
+                    execute_evaluation_notebooks(reports, config)
                 state.update(state='complete', finished_utc=stamp())
                 print('Requested stages and notebook execution completed.', flush=True)
             except BaseException as exc:
