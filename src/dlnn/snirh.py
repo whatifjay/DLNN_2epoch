@@ -124,6 +124,53 @@ def observation_calendar(obs, station_codes, first_day, last_day, flags_path=QUA
     return out
 
 
+def impute_dry_hours(rain, eligible_missing, context_hours=3, max_missing=1, require_dry_day=True):
+    """Fill eligible NaN groups surrounded by observed zeros, for one station's complete hourly calendar.
+
+    Eligible NaNs at most `context_hours` apart join transitively. Every decision uses the original
+    observations; filled values never provide context. Results retain the input index, order and name.
+    """
+    if not isinstance(rain.index, pd.DatetimeIndex) or rain.index.has_duplicates or rain.index.hasnans:
+        raise ValueError('rain must have a unique hourly DatetimeIndex without NaT.')
+    if not rain.index.equals(rain.index.floor('h')):
+        raise ValueError('rain timestamps must fall on whole UTC hours.')
+    for name, value in (('context_hours', context_hours), ('max_missing', max_missing)):
+        if not isinstance(value, (int, np.integer)) or value < 1:
+            raise ValueError(f'{name} must be a positive integer.')
+    order = np.argsort(rain.index.asi8)
+    ordered = rain.iloc[order]
+    if len(ordered) > 1 and not ((ordered.index[1:] - ordered.index[:-1]) == pd.Timedelta(hours=1)).all():
+        raise ValueError('rain must contain every hour of its calendar, including missing observations.')
+    if len(eligible_missing) != len(rain):
+        raise ValueError('eligible_missing must match the rain calendar.')
+    eligible = pd.Series(eligible_missing, index=rain.index)
+    if eligible.isna().any() or not eligible.isin([True, False]).all():
+        raise ValueError('eligible_missing must be a complete boolean mask on the rain calendar.')
+    values = ordered.to_numpy(dtype=float, na_value=np.nan)
+    eligible = eligible.iloc[order].to_numpy(bool)
+    if np.any(eligible & ~np.isnan(values)):
+        raise ValueError('Only original NaN observations can be eligible for imputation.')
+    positions = np.flatnonzero(eligible)
+    groups = np.split(positions, np.flatnonzero(np.diff(positions) > context_hours) + 1)
+    days = rain_day(pd.Series(ordered.index)).to_numpy()
+    nonzero_days = np.unique(days[~np.isnan(values) & (values != 0)])
+    filled = rain.copy()
+    imputed = pd.Series(False, index=rain.index, name=rain.name)
+    for group in groups:
+        if not len(group) or len(group) > max_missing:
+            continue
+        first, stop = group[0] - context_hours, group[-1] + context_hours + 1
+        if first < 0 or stop > len(values):
+            continue
+        zero_context = values[first:stop] == 0
+        zero_context[group - first] = True  # only this group's original eligible NaNs may be absent
+        if not zero_context.all() or (require_dry_day and np.isin(days[group], nonzero_days).any()):
+            continue
+        filled.iloc[order[group]] = 0.0
+        imputed.iloc[order[group]] = True
+    return filled, imputed
+
+
 def run():
     data = load_snirh()
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)

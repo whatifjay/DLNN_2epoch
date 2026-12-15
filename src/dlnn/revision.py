@@ -6,6 +6,7 @@ import inspect
 import json
 import re
 from datetime import datetime, timezone
+from itertools import product
 from pathlib import Path
 
 import numpy as np
@@ -13,7 +14,8 @@ import pandas as pd
 
 from dlnn.features import rain_class, rain_day
 from dlnn.paths import QUALITY_FLAGS, ROOT, SNIRH_ALENTEJO, SNIRH_HOURLY, STATIONS_IN_USE, revision_paths
-from dlnn.snirh import load_snirh, observation_calendar, parse_file
+from dlnn.snirh import impute_dry_hours, load_snirh, observation_calendar, parse_file
+from dlnn.temperature import grid_cell
 
 
 def write_csv(frame, path):
@@ -160,17 +162,149 @@ def coverage_stage(config, reports, processed):
     print(json.dumps(audit), flush=True)
 
 
+def imputation_stage(config, reports, processed):
+    hours = pd.read_csv(processed / 'observation_calendar.csv.gz', parse_dates=['timestamp_utc', 'day'])
+    original = hours.precip_mm.copy()
+    daily_qc = pd.read_csv(processed / 'daily_obs_qc.csv.gz', parse_dates=['day'])
+    baseline = pd.read_csv(reports / 'coverage.csv').set_index('station_code')
+    stations = pd.read_csv(STATIONS_IN_USE, keep_default_na=False)
+    st = stations[['code', 'name', 'latitude', 'longitude', 'altitude', 'uid']].rename(columns={'code': 'station_code'})
+    st['grid_cell'] = grid_cell(st.latitude, st.longitude)
+    groups = [(code, group.index.to_numpy(), pd.Series(group.precip_mm.to_numpy(),
+               index=pd.DatetimeIndex(group.timestamp_utc), name='precip_mm'), group.eligible_missing.to_numpy(bool))
+              for code, group in hours.groupby('station_code', sort=True)]
+    grid, details, flags_by_id = [], [], {}
+    for context, limit, dry in product(*[config['imputation_grid'][k]
+                                      for k in ('context_hours', 'max_missing', 'require_dry_day')]):
+        candidate = f'h{context:02}_n{limit}_dry{int(dry)}'
+        filled = np.zeros(len(hours), dtype=bool)
+        for code, positions, series, eligible in groups:
+            _, flag = impute_dry_hours(series, eligible, context_hours=context, max_missing=limit, require_dry_day=dry)
+            filled[positions] = flag.to_numpy()
+        values = original.to_numpy().copy()
+        values[filled] = 0.0
+        audit = pd.DataFrame({'station_code': hours.station_code, 'day': hours.day,
+                              'valid': np.isfinite(values), 'imputed': filled})
+        day = audit.groupby(['station_code', 'day'], sort=True).agg(valid_hours=('valid', 'sum'),
+                                                                    imputed_hours=('imputed', 'sum'))
+        day['complete'] = day.valid_hours.eq(24)
+        cov = day.groupby('station_code').agg(complete_days=('complete', 'sum'), imputed_hours=('imputed_hours', 'sum'))
+        cov['complete_day_coverage'] = cov.complete_days / baseline.expected_days
+        cov['recovered_complete_days'] = cov.complete_days - baseline.post_qc_complete_days
+        cov['qualifies'] = (cov.complete_day_coverage >= config['coverage_threshold']) & cov.index.isin(st.station_code)
+        cov['candidate_id'] = candidate
+        cov['raw_complete_days'] = baseline.raw_complete_days
+        cov['post_qc_complete_days'] = baseline.post_qc_complete_days
+        cov['expected_days'] = baseline.expected_days
+        cov['raw_daily_coverage'] = baseline.raw_daily_coverage
+        cov['post_qc_daily_coverage'] = baseline.post_qc_daily_coverage
+        cov['post_imputation_hourly_coverage'] = (baseline.post_qc_valid_hours + cov.imputed_hours) / baseline.expected_hours
+        qualifying = cov.index[cov.qualifies]
+        usable_day = day[day.index.get_level_values('station_code').isin(qualifying) & day.complete]
+        row = {'candidate_id': candidate, 'context_hours': context, 'max_missing': limit, 'require_dry_day': dry,
+            'imputed_hours_all_stations': int(filled.sum()),
+            'recovered_complete_days_all': int(cov.recovered_complete_days.sum()),
+            'qualifying_stations': int(cov.qualifies.sum()),
+            'qualifying_grid_cells': int(st.loc[st.station_code.isin(qualifying), 'grid_cell'].nunique()),
+            'selected_complete_days': int(cov.loc[qualifying, 'complete_days'].sum()),
+            'selected_imputed_hours': int(cov.loc[qualifying, 'imputed_hours'].sum()),
+            'selected_imputed_complete_days': int((usable_day.imputed_hours > 0).sum()),
+            'imputed_target_hour_fraction': float(usable_day.imputed_hours.sum() / max(len(usable_day) * 24, 1)),
+            'imputed_target_day_fraction': float((usable_day.imputed_hours > 0).sum() / max(len(usable_day), 1))}
+        grid.append(row)
+        details.append(cov.reset_index())
+        flags_by_id[candidate] = filled
+        print(f'{candidate}: {row["qualifying_stations"]} qualifying stations; '
+              f'{row["imputed_hours_all_stations"]} hours imputed', flush=True)
+    grid = pd.DataFrame(grid)
+    assert len(grid) == 24 and grid.candidate_id.is_unique
+    primary = grid[grid.require_dry_day & (grid.context_hours >= 3)].sort_values(
+        ['qualifying_stations', 'imputed_hours_all_stations', 'context_hours', 'max_missing'],
+        ascending=[False, True, False, True], kind='stable')
+    winner = primary.iloc[0]
+    flags = flags_by_id[winner.candidate_id]
+    hours['post_qc_precip_mm'] = original
+    hours['imputed'] = flags
+    hours.loc[flags, 'precip_mm'] = 0.0
+    np.testing.assert_array_equal(hours.loc[~flags, 'precip_mm'], original.loc[~flags])
+    assert not (flags & ~hours.eligible_missing.to_numpy()).any()
+    daily = hours.groupby(['station_code', 'day'], sort=True).agg(
+        valid_hours=('precip_mm', 'count'), obs_mm=('precip_mm', 'sum'), imputed_hours=('imputed', 'sum'))
+    daily.loc[daily.valid_hours != 24, 'obs_mm'] = np.nan
+    daily['imputed_day'] = daily.imputed_hours > 0
+    daily['observed_only'] = daily.obs_mm.notna() & ~daily.imputed_day
+    daily['extreme'] = daily.obs_mm >= config['extreme_cutoff_mm']
+    daily['legacy_class'] = rain_class(daily.obs_mm.to_numpy(), 'daily').to_numpy()
+    daily = daily.reset_index().merge(daily_qc.rename(columns={'obs_mm': 'post_qc_obs_mm'}).drop(
+        columns=['extreme', 'legacy_class']), on=['station_code', 'day'], validate='one_to_one')
+    all_coverage = pd.concat(details, ignore_index=True)
+    selected_cov = all_coverage.loc[all_coverage.candidate_id.eq(winner.candidate_id)].drop(columns='candidate_id')
+    selection = selected_cov.merge(st, on='station_code', how='left', validate='one_to_one')
+    selection['selected'] = selection.qualifies
+    selection['reason'] = np.select([selection.selected, ~selection.station_code.isin(st.station_code)],
+        ['at least90percent complete rain days after approved imputation', 'no existing forecast catalogue mapping'],
+        default='below90percent complete rain days')
+    selected_codes = selection.loc[selection.selected, 'station_code']
+    selected_hours = hours[hours.station_code.isin(selected_codes)]
+    write_csv(selected_hours, processed / 'selected_observations.csv.gz')
+    write_csv(daily, processed / 'daily_obs_imputed.csv.gz')
+    write_csv(hours.loc[flags, ['station_code', 'timestamp_utc', 'day', 'raw_precip_mm', 'post_qc_precip_mm', 'precip_mm']],
+              processed / 'imputed_hours.csv.gz')
+    write_csv(grid, reports / 'imputation_grid.csv')
+    write_csv(pd.concat(details, ignore_index=True), reports / 'imputation_coverage.csv')
+    write_csv(selection, reports / 'station_selection.csv')
+    daily['period'] = np.select([daily.day >= pd.Timestamp(config['protocol_b']['test_start']),
+        daily.day > pd.Timestamp(config['protocol_b']['development_end'])], ['test', 'gap'], default='development')
+    periods = daily.groupby(['station_code', 'period']).agg(expected_days=('day', 'size'),
+        raw_complete_days=('raw_obs_mm', 'count'), post_qc_complete_days=('post_qc_obs_mm', 'count'),
+        final_complete_days=('obs_mm', 'count'), imputed_hours=('imputed_hours', 'sum'), imputed_days=('imputed_day', 'sum'))
+    periods['final_coverage'] = periods.final_complete_days / periods.expected_days
+    write_csv(periods.reset_index(), reports / 'coverage_periods.csv')
+    reference = config['imputation_reference']
+    reference_id = f'h{reference["context_hours"]:02}_n{reference["max_missing"]}_dry{int(reference["require_dry_day"])}'
+    effective = {'context_hours': int(winner.context_hours), 'max_missing': int(winner.max_missing), 'require_dry_day': True}
+    result = {'candidate_id': winner.candidate_id, 'configuration': effective, 'reference_id': reference_id,
+        'reference_qualifying_stations': int(grid.loc[grid.candidate_id.eq(reference_id), 'qualifying_stations'].iloc[0]),
+        'selected_stations': len(selected_codes),
+        'selected_grid_cells': int(selection.loc[selection.selected, 'grid_cell'].nunique()),
+        'selected_complete_station_days': int(winner.selected_complete_days),
+        'selected_imputed_complete_days': int(winner.selected_imputed_complete_days),
+        'selected_imputed_hours': int(winner.selected_imputed_hours), 'cutoff_mm': config['extreme_cutoff_mm'],
+        'selection_used_predictive_scores': False,
+        'rule': 'Primary full-day-zero context>=3h; maximize additional qualifying stations, then minimize imputed hours, '
+                'prefer longer context/lower missing cap.1h/no-full-day remain diagnostics.',
+        'limitation': 'Station eligibility uses all-period availability and is retrospective; same population forA/B/C.'}
+    (reports / 'imputation_selection.json').write_text(json.dumps(result, indent=2) + '\n', encoding='utf-8')
+    print(json.dumps(result), flush=True)
+
+
 def run_stage(stage, config):
     reports, processed = revision_paths(config['run_id'])
     reports.mkdir(parents=True, exist_ok=True)
     processed.mkdir(parents=True, exist_ok=True)
-    if stage != 'S01':
+    if stage == 'S01':
+        execute = coverage_stage
+        config_part = {k: config[k] for k in ('calendar', 'coverage_threshold', 'extreme_cutoff_mm')}
+        functions = (coverage_stage, raw_variable_audit, observation_calendar, load_snirh, parse_file, write_csv)
+        paths = [reports / f for f in ('coverage.csv', 'coverage_annual.csv', 'raw_header_inventory.csv',
+            'other_variable_coverage.csv', 'quality_decisions.csv', 'extreme_days.csv', 'calendar_audit.json')]
+        paths += [processed / 'daily_obs_qc.csv.gz', processed / 'observation_calendar.csv.gz']
+    elif stage == 'S02':
+        execute = imputation_stage
+        config_part = {k: config[k] for k in ('calendar', 'coverage_threshold', 'extreme_cutoff_mm',
+                                             'imputation_grid', 'imputation_reference', 'protocol_b')}
+        functions = (imputation_stage, impute_dry_hours, grid_cell, write_csv)
+        paths = [reports / f for f in ('imputation_grid.csv', 'imputation_coverage.csv',
+                                      'station_selection.csv', 'coverage_periods.csv', 'imputation_selection.json')]
+        paths += [processed / f for f in ('selected_observations.csv.gz', 'daily_obs_imputed.csv.gz', 'imputed_hours.csv.gz')]
+    else:
         raise RuntimeError(f'{stage} has not yet been implemented and verified')
-    config_part = {k: config[k] for k in ('calendar', 'coverage_threshold', 'extreme_cutoff_mm')}
     source = ''.join(ast.dump(ast.parse(inspect.getsource(f)), include_attributes=False)
-                     for f in (coverage_stage, raw_variable_audit, observation_calendar, load_snirh, parse_file, write_csv))
+                     for f in functions)
     source += sha256(ROOT / 'src/dlnn/features.py')  # include UTC/category helpers and their constants
     payload = json.dumps(config_part, sort_keys=True) + source + sha256(reports / 'input_hashes.json')
+    if stage != 'S01':
+        payload += sha256(reports / f'S{int(stage[1:]) - 1:02}_verified.json')
     fingerprint = hashlib.sha256(payload.encode()).hexdigest()
     marker = reports / f'{stage}_verified.json'
     if marker.exists():
@@ -181,10 +315,7 @@ def run_stage(stage, config):
             return
         raise RuntimeError(f'{stage} artifacts or inputs changed; inspect checkpoint before rerunning')
     start = datetime.now(timezone.utc)
-    coverage_stage(config, reports, processed)
-    paths = [reports / f for f in ('coverage.csv', 'coverage_annual.csv', 'raw_header_inventory.csv',
-        'other_variable_coverage.csv', 'quality_decisions.csv', 'extreme_days.csv', 'calendar_audit.json')]
-    paths += [processed / 'daily_obs_qc.csv.gz', processed / 'observation_calendar.csv.gz']
+    execute(config, reports, processed)
     result = {'slice': stage, 'fingerprint': fingerprint, 'config': config_part,
         'started_utc': start.isoformat(), 'finished_utc': datetime.now(timezone.utc).isoformat(),
         'artifacts': {p.relative_to(ROOT).as_posix(): sha256(p) for p in paths}}

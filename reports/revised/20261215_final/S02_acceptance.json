@@ -1,0 +1,20 @@
+{
+  "slice": "S02",
+  "state": "verified",
+  "configurations": 24,
+  "stations": 9,
+  "cells": 8,
+  "complete_days": 8456,
+  "winner": "h12_n1_dry1",
+  "selected_imputed_hours": 0,
+  "selected_imputed_complete_days": 0,
+  "all_configuration_qualifying_stations": [
+    9
+  ],
+  "tests": "49 passed in1.44s",
+  "lint": "passed",
+  "notebook01_executed_code_cells": 8,
+  "restart": "S01/S02 compatible artifacts reused; original1086 inputs unchanged",
+  "burden_denominators": "tie-break all102 auditedstations;selected_imputed_hours includes incomplete selecteddays;imputed_target_* fractions use complete selecteddays",
+  "acceptance_probe_note": "First local acceptance probe used Windows default decoding for the UTF8 notebook and failed; corrected explicit UTF8 only. No scientific processing repeated."
+}

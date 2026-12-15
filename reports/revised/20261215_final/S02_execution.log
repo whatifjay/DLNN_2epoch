@@ -1,0 +1,26 @@
+S01: reused verified compatible artifacts
+h01_n1_dry0: 9 qualifying stations; 7 hours imputed
+h01_n1_dry1: 9 qualifying stations; 5 hours imputed
+h01_n2_dry0: 9 qualifying stations; 93 hours imputed
+h01_n2_dry1: 9 qualifying stations; 63 hours imputed
+h01_n4_dry0: 9 qualifying stations; 243 hours imputed
+h01_n4_dry1: 9 qualifying stations; 173 hours imputed
+h03_n1_dry0: 9 qualifying stations; 7 hours imputed
+h03_n1_dry1: 9 qualifying stations; 5 hours imputed
+h03_n2_dry0: 9 qualifying stations; 43 hours imputed
+h03_n2_dry1: 9 qualifying stations; 29 hours imputed
+h03_n4_dry0: 9 qualifying stations; 158 hours imputed
+h03_n4_dry1: 9 qualifying stations; 118 hours imputed
+h06_n1_dry0: 9 qualifying stations; 6 hours imputed
+h06_n1_dry1: 9 qualifying stations; 5 hours imputed
+h06_n2_dry0: 9 qualifying stations; 26 hours imputed
+h06_n2_dry1: 9 qualifying stations; 19 hours imputed
+h06_n4_dry0: 9 qualifying stations; 108 hours imputed
+h06_n4_dry1: 9 qualifying stations; 94 hours imputed
+h12_n1_dry0: 9 qualifying stations; 5 hours imputed
+h12_n1_dry1: 9 qualifying stations; 5 hours imputed
+h12_n2_dry0: 9 qualifying stations; 17 hours imputed
+h12_n2_dry1: 9 qualifying stations; 15 hours imputed
+h12_n4_dry0: 9 qualifying stations; 91 hours imputed
+h12_n4_dry1: 9 qualifying stations; 86 hours imputed
+{"candidate_id": "h12_n1_dry1", "configuration": {"context_hours": 12, "max_missing": 1, "require_dry_day": true}, "reference_id": "h03_n1_dry1", "reference_qualifying_stations": 9, "selected_stations": 9, "selected_grid_cells": 8, "selected_complete_station_days": 8456, "selected_imputed_complete_days": 0, "selected_imputed_hours": 0, "cutoff_mm": 50.0, "selection_used_predictive_scores": false, "rule": "Primary full-day-zero context>=3h; maximize additional qualifying stations, then minimize imputed hours, prefer longer context/lower missing cap.1h/no-full-day remain diagnostics.", "limitation": "Station eligibility uses all-period availability and is retrospective; same population forA/B/C."}

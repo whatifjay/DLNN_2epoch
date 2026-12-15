@@ -15,8 +15,8 @@ Approved specification: [AgroRain_Master_Implementation_Plan.md](AgroRain_Master
 | Slice | State | Acceptance evidence / remaining work | Commit |
 |---|---|---|---|
 | S00 | Verified | Isolated branch/environment; TensorFlow 2.22 / Keras 3.16 CPU fits passed (MLP 1.524s, RNN 3.018s / 3 epochs). Baseline **41 tests passed in 27.00s, no skips**; ruff and pip check passed. Explicit kernel installed. 1,086 input hashes and resolved versions recorded in run manifest. | `82d1dfb` |
-| S01 | Verified | 102 stations × 970 days, 2,374,560 distinct hours; raw parser matches interim. Coverage/annual/header/other-variable/QC/extreme evidence saved. 25 focused tests and ruff passed; revised notebooks 01/02 fully executed without errors. Input tamper/inventory guard and compatible-restart check passed. | Pending slice commit |
-| S02 | Pending | All 24 imputation configurations, conservative selection, provenance and tests. | — |
+| S01 | Verified | 102 stations × 970 days, 2,374,560 distinct hours; raw parser matches interim. Coverage/annual/header/other-variable/QC/extreme evidence saved. 25 focused tests and ruff passed; revised notebooks 01/02 fully executed without errors. Input tamper/inventory guard and compatible-restart check passed. | `e94a0d4` |
+| S02 | Verified | All 24 configurations executed. Winner `h12_n1_dry1`: 12h context / 1 NaN / dry day. Nine stations, eight cells, 8,456 complete days; no selected targets imputed. 49 focused tests, ruff, revised EDA execution and compatible restart passed. | Pending slice commit |
 | S03 | Pending | Aligned full audit calendar, rain-only feature contract and eligibility. | — |
 | S04 | Pending | Freeze and verify A/B/C splits, inner stopping and manifests. | — |
 | S05 | Pending | All 16 A validation screens and B/C controls; freeze A selection. | — |
@@ -37,6 +37,8 @@ Approved specification: [AgroRain_Master_Implementation_Plan.md](AgroRain_Master
 - S01: full calendar retained, 24 hours per station-day. All 60 original quality decisions reviewed; existing severities retained with inferred-fault wording and limited spatial replication disclosed. Two additional uncertain periods are review-only. 24,723 observed precipitation hours excluded across 102 stations (23,283 in the 96-station forecast catalogue); overlapping rule counts are not additive. 23 post-QC extreme station-days on five dates across all SNIRH stations; these are not final selected-population results.
 - Before S02 imputation, nine catalogue stations have >=90% complete days (8,456 station-days). This count is diagnostic, not a selection target. Other-variable coverage and raw header presence are diagnostic only. `absent_rows` refers to parsed interim absence, which includes completely blank raw rows removed by the historical parser.
 - S01 notebook attempt 1 failed before executing cells because `python -m jupyter nbconvert` dispatched the global Jupyter executable. Retained both failure logs; corrected to `.venv/Scripts/python -m nbconvert` and both notebooks executed successfully with the isolated kernel. No successful scientific experiment was repeated.
+- S02: all 24 configurations retain the same nine qualifying stations. Conservative tie-break selected 12h context / maximum one eligible NaN / full dry day. Five hours filled across all 102 audited stations; zero fills in the selected nine. No predictive scores used. Coverage-only selection is retrospective. The stage evidence distinguishes all-station imputation burden from complete-target-day fractions.
+- S02 validation caught a pandas 3 timestamp-resolution assumption during helper development and corrected it to compare Timedeltas. All 32 SNIRH tests passed afterwards (49 focused tests including calendar/features/input guards). The actual 24-grid execution completed once; restart reused its compatible artifacts.
 
 ## Outstanding blockers
 

@@ -1,0 +1,55 @@
+{
+  "slice": "S02",
+  "fingerprint": "f3d9a55883b7872669238ce9ad0e10afa1f4de00c44edc73fce751b3367fe536",
+  "config": {
+    "calendar": {
+      "first_day": "2024-02-03",
+      "last_day": "2026-09-29",
+      "timezone": "UTC",
+      "end_of_hour": true
+    },
+    "coverage_threshold": 0.9,
+    "extreme_cutoff_mm": 50.0,
+    "imputation_grid": {
+      "context_hours": [
+        1,
+        3,
+        6,
+        12
+      ],
+      "max_missing": [
+        1,
+        2,
+        4
+      ],
+      "require_dry_day": [
+        false,
+        true
+      ]
+    },
+    "imputation_reference": {
+      "context_hours": 3,
+      "max_missing": 1,
+      "require_dry_day": true
+    },
+    "protocol_b": {
+      "development_end": "2025-09-22",
+      "test_start": "2025-10-01",
+      "initial_months": 12,
+      "folds": 5,
+      "gap_days": 8
+    }
+  },
+  "started_utc": "2026-12-15T01:21:30.627185+00:00",
+  "finished_utc": "2026-12-15T01:21:57.259366+00:00",
+  "artifacts": {
+    "reports/revised/20261215_final/imputation_grid.csv": "ca9b4562a47409cf20e8b7341760dbe7e7c4fc4ca7ebbd7f47c0e09a1cf635b9",
+    "reports/revised/20261215_final/imputation_coverage.csv": "3f8a48b0253e8714ea894e6b8ef8829fad08ee6b7f5869e438f55ce7ad0adc2f",
+    "reports/revised/20261215_final/station_selection.csv": "40416fd7c84cdac39bca9c6b9541485a1aac4b997c2e950a8eec56851d7f9fe4",
+    "reports/revised/20261215_final/coverage_periods.csv": "4f01ef9f45e274672f6d793b3262fb13870924280fab59c143758b57fe2e1ddf",
+    "reports/revised/20261215_final/imputation_selection.json": "b14ff6fb89b45b442999a557082cb84d64d74b65626d0abc54f2c42a9e6638fd",
+    "data/processed/revised/20261215_final/selected_observations.csv.gz": "030f307cad9a3bd60083f0575ed9459f60a8e27911f965595c947a60a7c2f55e",
+    "data/processed/revised/20261215_final/daily_obs_imputed.csv.gz": "c24107e4a067e02b10804bbf11024441ae52c01a2d99d55931d5df089cba812f",
+    "data/processed/revised/20261215_final/imputed_hours.csv.gz": "644ca021e54d058412dfd6d061638538c7da731068fcf39e518b9d6b4795a198"
+  }
+}

@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from dlnn.snirh import apply_quality_flags, load_snirh, observation_calendar, parse_file
+from dlnn.snirh import apply_quality_flags, impute_dry_hours, load_snirh, observation_calendar, parse_file
 
 HEADER = 'Precipitação horária (mm),FLAG,Temperatura do ar horária (°C),FLAG,'
 
@@ -118,3 +118,109 @@ def test_observation_calendar_rejects_duplicate_or_nonhourly_keys(tmp_path, time
                         'precip_mm': [0., 0.], 'temp_c': [10., 10.]})
     with pytest.raises(ValueError):
         observation_calendar(obs, ['A'], '2024-01-01', '2024-01-01', tmp_path / 'unused.csv')
+
+
+@pytest.mark.parametrize(('context', 'cap', 'missing', 'expected'), [
+    (1, 1, [20], 1),
+    (12, 1, [20], 1),
+    (3, 1, [20, 22], 0),
+    (3, 2, [20, 22], 2),
+    (3, 2, [20, 23, 26], 0),  # recursive group has three NaNs, not two local pairs
+    (3, 4, [20, 23, 26, 29], 4),
+    (3, 4, [20, 23, 26, 29, 32], 0),
+    (12, 4, [13, 25, 37, 49], 4),
+    (1, 2, [20, 21], 2),
+    (3, 1, [20, 24], 2),  # separate groups can share observed zero context
+    (3, 1, [2], 0),
+    (3, 1, [70], 0),
+])
+def test_dry_imputation_context_recursive_groups_and_nan_caps(context, cap, missing, expected):
+    rain = pd.Series(0., index=pd.date_range('2024-01-01 01:00', periods=72, freq='h'), name='precip_mm')
+    rain.iloc[missing] = np.nan
+    original = rain.copy(deep=True)
+    eligible = rain.isna()
+    original_eligible = eligible.copy(deep=True)
+    filled, flags = impute_dry_hours(rain, eligible, context, cap)
+    assert flags.sum() == expected and flags.dtype == bool
+    assert flags.index.equals(rain.index) and flags.name == rain.name and filled.name == rain.name
+    assert filled[flags].eq(0).all()
+    pd.testing.assert_series_equal(filled[~flags], rain[~flags])
+    pd.testing.assert_series_equal(rain, original)
+    pd.testing.assert_series_equal(eligible, original_eligible)
+
+
+@pytest.mark.parametrize('bad_value', [0.2, -1., np.inf, -np.inf, np.nan])
+def test_dry_imputation_blocks_rain_invalid_values_and_nonimputable_outages(bad_value):
+    rain = pd.Series(0., index=pd.date_range('2024-01-01 01:00', periods=48, freq='h'))
+    rain.iloc[20] = np.nan
+    eligible = rain.isna()
+    rain.iloc[18] = bad_value  # outside the eligible mask, including a non-imputable NaN
+    filled, flags = impute_dry_hours(rain, eligible, require_dry_day=False)
+    assert not flags.any()
+    pd.testing.assert_series_equal(filled, rain)
+
+
+def test_dry_imputation_requires_zero_observed_interior_and_does_not_propagate():
+    rain = pd.Series(0., index=pd.date_range('2024-01-01 01:00', periods=48, freq='h'))
+    rain.iloc[[20, 23, 26]] = np.nan
+    filled, flags = impute_dry_hours(rain, rain.isna(), max_missing=2, require_dry_day=False)
+    assert not flags.any() and filled.iloc[[20, 23, 26]].isna().all()
+    rain.iloc[21] = 0.1  # inside a recursively expanded group
+    _, flags = impute_dry_hours(rain, rain.isna(), max_missing=4, require_dry_day=False)
+    assert not flags.any()
+
+
+def test_dry_day_rule_checks_all_observed_target_day_hours_but_leaves_other_missing_values():
+    rain = pd.Series(0., index=pd.date_range('2024-01-01 01:00', periods=48, freq='h'))
+    rain.iloc[[5, 20]] = np.nan
+    eligible = rain.isna()
+    eligible.iloc[5] = False  # an outage outside the local context stays missing
+    filled, flags = impute_dry_hours(rain, eligible)
+    assert flags.sum() == 1 and flags.iloc[20] and pd.isna(filled.iloc[5])
+    rain.iloc[0] = 0.1  # beyond local context, but on the same UTC rain day
+    _, strict = impute_dry_hours(rain, eligible, require_dry_day=True)
+    _, local = impute_dry_hours(rain, eligible, require_dry_day=False)
+    assert not strict.any() and local.sum() == 1
+
+
+def test_dry_imputation_crosses_midnight_using_end_of_hour_rain_days():
+    rain = pd.Series(0., index=pd.date_range('2024-01-01 01:00', periods=72, freq='h'))
+    rain.iloc[[23, 24]] = np.nan  # 00:00 belongs to Jan 1; 01:00 belongs to Jan 2
+    filled, flags = impute_dry_hours(rain, rain.isna(), max_missing=2)
+    assert flags.sum() == 2 and filled.iloc[[23, 24]].eq(0).all()
+    rain.iloc[30] = 0.2  # outside context, but on the second touched rain day
+    _, flags = impute_dry_hours(rain, rain.isna(), max_missing=2)
+    assert not flags.any()
+    rain.iloc[24] = 0.
+    rain.iloc[30] = 0.
+    rain.iloc[25] = 0.2  # next rain day, beyond N=1 context of midnight
+    _, flags = impute_dry_hours(rain, rain.isna(), context_hours=1)
+    assert flags.sum() == 1 and flags.iloc[23]
+
+
+def test_dry_imputation_is_order_independent_and_recovers_complete_days():
+    rain = pd.Series(0., index=pd.date_range('2024-01-01 01:00', periods=72, freq='h'), name='rain')
+    rain.iloc[[5, 30, 31, 60]] = np.nan
+    days = (rain.index - pd.Timedelta(hours=1)).normalize()
+    assert rain.groupby(days).count().eq(24).sum() == 0
+    filled, flags = impute_dry_hours(rain, rain.isna(), max_missing=2)
+    assert flags.sum() == 4 and filled.groupby(days).count().eq(24).sum() == 3
+    shuffled = rain.sample(frac=1, random_state=42)
+    actual, actual_flags = impute_dry_hours(shuffled, rain.isna(), max_missing=2)
+    assert actual.index.equals(shuffled.index) and actual_flags.index.equals(shuffled.index)
+    pd.testing.assert_series_equal(actual, filled.reindex(shuffled.index))
+    pd.testing.assert_series_equal(actual_flags, flags.reindex(shuffled.index))
+
+
+@pytest.mark.parametrize('kind', ['missing_hour', 'duplicate', 'off_hour'])
+def test_dry_imputation_rejects_incomplete_or_duplicate_hour_calendars(kind):
+    index = pd.date_range('2024-01-01 01:00', periods=48, freq='h')
+    if kind == 'missing_hour':
+        index = index.delete(10)
+    elif kind == 'duplicate':
+        index = index.insert(10, index[10])
+    else:
+        index = index + pd.Timedelta(minutes=30)
+    rain = pd.Series(0., index=index)
+    with pytest.raises(ValueError):
+        impute_dry_hours(rain, rain.isna())

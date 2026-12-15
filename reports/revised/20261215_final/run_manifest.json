@@ -159,7 +159,32 @@
     "S01": {
       "state": "verified",
       "checkpoint": "S01_verified.json",
-      "acceptance": "S01_acceptance.json"
+      "acceptance": "S01_acceptance.json",
+      "commit": "e94a0d48694daeab67c50fa460111fe7f692c7c6"
+    },
+    "S02": {
+      "state": "verified",
+      "checkpoint": "S02_verified.json",
+      "acceptance": "S02_acceptance.json"
     }
+  },
+  "selected_imputation": {
+    "candidate_id": "h12_n1_dry1",
+    "configuration": {
+      "context_hours": 12,
+      "max_missing": 1,
+      "require_dry_day": true
+    },
+    "reference_id": "h03_n1_dry1",
+    "reference_qualifying_stations": 9,
+    "selected_stations": 9,
+    "selected_grid_cells": 8,
+    "selected_complete_station_days": 8456,
+    "selected_imputed_complete_days": 0,
+    "selected_imputed_hours": 0,
+    "cutoff_mm": 50.0,
+    "selection_used_predictive_scores": false,
+    "rule": "Primary full-day-zero context>=3h; maximize additional qualifying stations, then minimize imputed hours, prefer longer context/lower missing cap.1h/no-full-day remain diagnostics.",
+    "limitation": "Station eligibility uses all-period availability and is retrospective; same population forA/B/C."
   }
 }
