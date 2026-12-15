@@ -1,0 +1,631 @@
+protocol,partition,method,lead,rows,dates
+A,test,A0 raw forecast,1,1280,146
+A,test,A0 raw forecast,2,1280,146
+A,test,A0 raw forecast,3,1280,146
+A,test,A0 raw forecast,4,1280,146
+A,test,A0 raw forecast,5,1280,146
+A,test,A0 raw forecast,6,1280,146
+A,test,A0 raw forecast,7,1280,146
+A,test,A1 mean-bias correction (lead × season),1,1280,146
+A,test,A1 mean-bias correction (lead × season),2,1280,146
+A,test,A1 mean-bias correction (lead × season),3,1280,146
+A,test,A1 mean-bias correction (lead × season),4,1280,146
+A,test,A1 mean-bias correction (lead × season),5,1280,146
+A,test,A1 mean-bias correction (lead × season),6,1280,146
+A,test,A1 mean-bias correction (lead × season),7,1280,146
+A,test,A2 linear regression on the residual,1,1280,146
+A,test,A2 linear regression on the residual,2,1280,146
+A,test,A2 linear regression on the residual,3,1280,146
+A,test,A2 linear regression on the residual,4,1280,146
+A,test,A2 linear regression on the residual,5,1280,146
+A,test,A2 linear regression on the residual,6,1280,146
+A,test,A2 linear regression on the residual,7,1280,146
+A,test,"A3 linear regression, MLP inputs",1,1280,146
+A,test,"A3 linear regression, MLP inputs",2,1280,146
+A,test,"A3 linear regression, MLP inputs",3,1280,146
+A,test,"A3 linear regression, MLP inputs",4,1280,146
+A,test,"A3 linear regression, MLP inputs",5,1280,146
+A,test,"A3 linear regression, MLP inputs",6,1280,146
+A,test,"A3 linear regression, MLP inputs",7,1280,146
+A,test,A4,1,1280,146
+A,test,A4,2,1280,146
+A,test,A4,3,1280,146
+A,test,A4,4,1280,146
+A,test,A4,5,1280,146
+A,test,A4,6,1280,146
+A,test,A4,7,1280,146
+A,test,A4 + keep zero,1,1280,146
+A,test,A4 + keep zero,2,1280,146
+A,test,A4 + keep zero,3,1280,146
+A,test,A4 + keep zero,4,1280,146
+A,test,A4 + keep zero,5,1280,146
+A,test,A4 + keep zero,6,1280,146
+A,test,A4 + keep zero,7,1280,146
+A,test,A5,1,1280,146
+A,test,A5,2,1280,146
+A,test,A5,3,1280,146
+A,test,A5,4,1280,146
+A,test,A5,5,1280,146
+A,test,A5,6,1280,146
+A,test,A5,7,1280,146
+A,test,MLP,1,1280,146
+A,test,MLP,2,1280,146
+A,test,MLP,3,1280,146
+A,test,MLP,4,1280,146
+A,test,MLP,5,1280,146
+A,test,MLP,6,1280,146
+A,test,MLP,7,1280,146
+A,test,MLP + keep zero,1,1280,146
+A,test,MLP + keep zero,2,1280,146
+A,test,MLP + keep zero,3,1280,146
+A,test,MLP + keep zero,4,1280,146
+A,test,MLP + keep zero,5,1280,146
+A,test,MLP + keep zero,6,1280,146
+A,test,MLP + keep zero,7,1280,146
+A,test,MLP_huber,1,1280,146
+A,test,MLP_huber,2,1280,146
+A,test,MLP_huber,3,1280,146
+A,test,MLP_huber,4,1280,146
+A,test,MLP_huber,5,1280,146
+A,test,MLP_huber,6,1280,146
+A,test,MLP_huber,7,1280,146
+A,test,MLP_mse,1,1280,146
+A,test,MLP_mse,2,1280,146
+A,test,MLP_mse,3,1280,146
+A,test,MLP_mse,4,1280,146
+A,test,MLP_mse,5,1280,146
+A,test,MLP_mse,6,1280,146
+A,test,MLP_mse,7,1280,146
+A,test,RNN,1,1280,146
+A,test,RNN,2,1280,146
+A,test,RNN,3,1280,146
+A,test,RNN,4,1280,146
+A,test,RNN,5,1280,146
+A,test,RNN,6,1280,146
+A,test,RNN,7,1280,146
+A,test,RNN_detail,1,1280,146
+A,test,RNN_detail,2,1280,146
+A,test,RNN_detail,3,1280,146
+A,test,RNN_detail,4,1280,146
+A,test,RNN_detail,5,1280,146
+A,test,RNN_detail,6,1280,146
+A,test,RNN_detail,7,1280,146
+A,test,T0 always 0 mm,1,1280,146
+A,test,T0 always 0 mm,2,1280,146
+A,test,T0 always 0 mm,3,1280,146
+A,test,T0 always 0 mm,4,1280,146
+A,test,T0 always 0 mm,5,1280,146
+A,test,T0 always 0 mm,6,1280,146
+A,test,T0 always 0 mm,7,1280,146
+A,test,lookup_median,1,1280,146
+A,test,lookup_median,2,1280,146
+A,test,lookup_median,3,1280,146
+A,test,lookup_median,4,1280,146
+A,test,lookup_median,5,1280,146
+A,test,lookup_median,6,1280,146
+A,test,lookup_median,7,1280,146
+A,validation,A0 raw forecast,1,7059,811
+A,validation,A0 raw forecast,2,7059,811
+A,validation,A0 raw forecast,3,7059,811
+A,validation,A0 raw forecast,4,7059,811
+A,validation,A0 raw forecast,5,7059,811
+A,validation,A0 raw forecast,6,7059,811
+A,validation,A0 raw forecast,7,7059,811
+A,validation,A1 mean-bias correction (lead × season),1,7059,811
+A,validation,A1 mean-bias correction (lead × season),2,7059,811
+A,validation,A1 mean-bias correction (lead × season),3,7059,811
+A,validation,A1 mean-bias correction (lead × season),4,7059,811
+A,validation,A1 mean-bias correction (lead × season),5,7059,811
+A,validation,A1 mean-bias correction (lead × season),6,7059,811
+A,validation,A1 mean-bias correction (lead × season),7,7059,811
+A,validation,A2 linear regression on the residual,1,7059,811
+A,validation,A2 linear regression on the residual,2,7059,811
+A,validation,A2 linear regression on the residual,3,7059,811
+A,validation,A2 linear regression on the residual,4,7059,811
+A,validation,A2 linear regression on the residual,5,7059,811
+A,validation,A2 linear regression on the residual,6,7059,811
+A,validation,A2 linear regression on the residual,7,7059,811
+A,validation,"A3 linear regression, MLP inputs",1,7059,811
+A,validation,"A3 linear regression, MLP inputs",2,7059,811
+A,validation,"A3 linear regression, MLP inputs",3,7059,811
+A,validation,"A3 linear regression, MLP inputs",4,7059,811
+A,validation,"A3 linear regression, MLP inputs",5,7059,811
+A,validation,"A3 linear regression, MLP inputs",6,7059,811
+A,validation,"A3 linear regression, MLP inputs",7,7059,811
+A,validation,A4,1,7059,811
+A,validation,A4,2,7059,811
+A,validation,A4,3,7059,811
+A,validation,A4,4,7059,811
+A,validation,A4,5,7059,811
+A,validation,A4,6,7059,811
+A,validation,A4,7,7059,811
+A,validation,A4 + keep zero,1,7059,811
+A,validation,A4 + keep zero,2,7059,811
+A,validation,A4 + keep zero,3,7059,811
+A,validation,A4 + keep zero,4,7059,811
+A,validation,A4 + keep zero,5,7059,811
+A,validation,A4 + keep zero,6,7059,811
+A,validation,A4 + keep zero,7,7059,811
+A,validation,A5,1,7059,811
+A,validation,A5,2,7059,811
+A,validation,A5,3,7059,811
+A,validation,A5,4,7059,811
+A,validation,A5,5,7059,811
+A,validation,A5,6,7059,811
+A,validation,A5,7,7059,811
+A,validation,MLP,1,7059,811
+A,validation,MLP,2,7059,811
+A,validation,MLP,3,7059,811
+A,validation,MLP,4,7059,811
+A,validation,MLP,5,7059,811
+A,validation,MLP,6,7059,811
+A,validation,MLP,7,7059,811
+A,validation,MLP + keep zero,1,7059,811
+A,validation,MLP + keep zero,2,7059,811
+A,validation,MLP + keep zero,3,7059,811
+A,validation,MLP + keep zero,4,7059,811
+A,validation,MLP + keep zero,5,7059,811
+A,validation,MLP + keep zero,6,7059,811
+A,validation,MLP + keep zero,7,7059,811
+A,validation,MLP_huber,1,7059,811
+A,validation,MLP_huber,2,7059,811
+A,validation,MLP_huber,3,7059,811
+A,validation,MLP_huber,4,7059,811
+A,validation,MLP_huber,5,7059,811
+A,validation,MLP_huber,6,7059,811
+A,validation,MLP_huber,7,7059,811
+A,validation,MLP_mse,1,7059,811
+A,validation,MLP_mse,2,7059,811
+A,validation,MLP_mse,3,7059,811
+A,validation,MLP_mse,4,7059,811
+A,validation,MLP_mse,5,7059,811
+A,validation,MLP_mse,6,7059,811
+A,validation,MLP_mse,7,7059,811
+A,validation,RNN,1,7059,811
+A,validation,RNN,2,7059,811
+A,validation,RNN,3,7059,811
+A,validation,RNN,4,7059,811
+A,validation,RNN,5,7059,811
+A,validation,RNN,6,7059,811
+A,validation,RNN,7,7059,811
+A,validation,RNN_detail,1,7059,811
+A,validation,RNN_detail,2,7059,811
+A,validation,RNN_detail,3,7059,811
+A,validation,RNN_detail,4,7059,811
+A,validation,RNN_detail,5,7059,811
+A,validation,RNN_detail,6,7059,811
+A,validation,RNN_detail,7,7059,811
+A,validation,T0 always 0 mm,1,7059,811
+A,validation,T0 always 0 mm,2,7059,811
+A,validation,T0 always 0 mm,3,7059,811
+A,validation,T0 always 0 mm,4,7059,811
+A,validation,T0 always 0 mm,5,7059,811
+A,validation,T0 always 0 mm,6,7059,811
+A,validation,T0 always 0 mm,7,7059,811
+A,validation,lookup_median,1,7059,811
+A,validation,lookup_median,2,7059,811
+A,validation,lookup_median,3,7059,811
+A,validation,lookup_median,4,7059,811
+A,validation,lookup_median,5,7059,811
+A,validation,lookup_median,6,7059,811
+A,validation,lookup_median,7,7059,811
+B,test,A0 raw forecast,1,3100,358
+B,test,A0 raw forecast,2,3100,358
+B,test,A0 raw forecast,3,3100,358
+B,test,A0 raw forecast,4,3100,358
+B,test,A0 raw forecast,5,3100,358
+B,test,A0 raw forecast,6,3100,358
+B,test,A0 raw forecast,7,3100,358
+B,test,A1 mean-bias correction (lead × season),1,3100,358
+B,test,A1 mean-bias correction (lead × season),2,3100,358
+B,test,A1 mean-bias correction (lead × season),3,3100,358
+B,test,A1 mean-bias correction (lead × season),4,3100,358
+B,test,A1 mean-bias correction (lead × season),5,3100,358
+B,test,A1 mean-bias correction (lead × season),6,3100,358
+B,test,A1 mean-bias correction (lead × season),7,3100,358
+B,test,A2 linear regression on the residual,1,3100,358
+B,test,A2 linear regression on the residual,2,3100,358
+B,test,A2 linear regression on the residual,3,3100,358
+B,test,A2 linear regression on the residual,4,3100,358
+B,test,A2 linear regression on the residual,5,3100,358
+B,test,A2 linear regression on the residual,6,3100,358
+B,test,A2 linear regression on the residual,7,3100,358
+B,test,"A3 linear regression, MLP inputs",1,3100,358
+B,test,"A3 linear regression, MLP inputs",2,3100,358
+B,test,"A3 linear regression, MLP inputs",3,3100,358
+B,test,"A3 linear regression, MLP inputs",4,3100,358
+B,test,"A3 linear regression, MLP inputs",5,3100,358
+B,test,"A3 linear regression, MLP inputs",6,3100,358
+B,test,"A3 linear regression, MLP inputs",7,3100,358
+B,test,A4,1,3100,358
+B,test,A4,2,3100,358
+B,test,A4,3,3100,358
+B,test,A4,4,3100,358
+B,test,A4,5,3100,358
+B,test,A4,6,3100,358
+B,test,A4,7,3100,358
+B,test,A4 + keep zero,1,3100,358
+B,test,A4 + keep zero,2,3100,358
+B,test,A4 + keep zero,3,3100,358
+B,test,A4 + keep zero,4,3100,358
+B,test,A4 + keep zero,5,3100,358
+B,test,A4 + keep zero,6,3100,358
+B,test,A4 + keep zero,7,3100,358
+B,test,A5,1,3100,358
+B,test,A5,2,3100,358
+B,test,A5,3,3100,358
+B,test,A5,4,3100,358
+B,test,A5,5,3100,358
+B,test,A5,6,3100,358
+B,test,A5,7,3100,358
+B,test,MLP,1,3100,358
+B,test,MLP,2,3100,358
+B,test,MLP,3,3100,358
+B,test,MLP,4,3100,358
+B,test,MLP,5,3100,358
+B,test,MLP,6,3100,358
+B,test,MLP,7,3100,358
+B,test,MLP + keep zero,1,3100,358
+B,test,MLP + keep zero,2,3100,358
+B,test,MLP + keep zero,3,3100,358
+B,test,MLP + keep zero,4,3100,358
+B,test,MLP + keep zero,5,3100,358
+B,test,MLP + keep zero,6,3100,358
+B,test,MLP + keep zero,7,3100,358
+B,test,MLP_huber,1,3100,358
+B,test,MLP_huber,2,3100,358
+B,test,MLP_huber,3,3100,358
+B,test,MLP_huber,4,3100,358
+B,test,MLP_huber,5,3100,358
+B,test,MLP_huber,6,3100,358
+B,test,MLP_huber,7,3100,358
+B,test,MLP_mse,1,3100,358
+B,test,MLP_mse,2,3100,358
+B,test,MLP_mse,3,3100,358
+B,test,MLP_mse,4,3100,358
+B,test,MLP_mse,5,3100,358
+B,test,MLP_mse,6,3100,358
+B,test,MLP_mse,7,3100,358
+B,test,RNN,1,3100,358
+B,test,RNN,2,3100,358
+B,test,RNN,3,3100,358
+B,test,RNN,4,3100,358
+B,test,RNN,5,3100,358
+B,test,RNN,6,3100,358
+B,test,RNN,7,3100,358
+B,test,RNN_detail,1,3100,358
+B,test,RNN_detail,2,3100,358
+B,test,RNN_detail,3,3100,358
+B,test,RNN_detail,4,3100,358
+B,test,RNN_detail,5,3100,358
+B,test,RNN_detail,6,3100,358
+B,test,RNN_detail,7,3100,358
+B,test,T0 always 0 mm,1,3100,358
+B,test,T0 always 0 mm,2,3100,358
+B,test,T0 always 0 mm,3,3100,358
+B,test,T0 always 0 mm,4,3100,358
+B,test,T0 always 0 mm,5,3100,358
+B,test,T0 always 0 mm,6,3100,358
+B,test,T0 always 0 mm,7,3100,358
+B,test,lookup_median,1,3100,358
+B,test,lookup_median,2,3100,358
+B,test,lookup_median,3,3100,358
+B,test,lookup_median,4,3100,358
+B,test,lookup_median,5,3100,358
+B,test,lookup_median,6,3100,358
+B,test,lookup_median,7,3100,358
+B,validation,A0 raw forecast,1,1901,224
+B,validation,A0 raw forecast,2,1901,224
+B,validation,A0 raw forecast,3,1901,224
+B,validation,A0 raw forecast,4,1901,224
+B,validation,A0 raw forecast,5,1901,224
+B,validation,A0 raw forecast,6,1901,224
+B,validation,A0 raw forecast,7,1901,224
+B,validation,A1 mean-bias correction (lead × season),1,1901,224
+B,validation,A1 mean-bias correction (lead × season),2,1901,224
+B,validation,A1 mean-bias correction (lead × season),3,1901,224
+B,validation,A1 mean-bias correction (lead × season),4,1901,224
+B,validation,A1 mean-bias correction (lead × season),5,1901,224
+B,validation,A1 mean-bias correction (lead × season),6,1901,224
+B,validation,A1 mean-bias correction (lead × season),7,1901,224
+B,validation,A2 linear regression on the residual,1,1901,224
+B,validation,A2 linear regression on the residual,2,1901,224
+B,validation,A2 linear regression on the residual,3,1901,224
+B,validation,A2 linear regression on the residual,4,1901,224
+B,validation,A2 linear regression on the residual,5,1901,224
+B,validation,A2 linear regression on the residual,6,1901,224
+B,validation,A2 linear regression on the residual,7,1901,224
+B,validation,"A3 linear regression, MLP inputs",1,1901,224
+B,validation,"A3 linear regression, MLP inputs",2,1901,224
+B,validation,"A3 linear regression, MLP inputs",3,1901,224
+B,validation,"A3 linear regression, MLP inputs",4,1901,224
+B,validation,"A3 linear regression, MLP inputs",5,1901,224
+B,validation,"A3 linear regression, MLP inputs",6,1901,224
+B,validation,"A3 linear regression, MLP inputs",7,1901,224
+B,validation,A4,1,1901,224
+B,validation,A4,2,1901,224
+B,validation,A4,3,1901,224
+B,validation,A4,4,1901,224
+B,validation,A4,5,1901,224
+B,validation,A4,6,1901,224
+B,validation,A4,7,1901,224
+B,validation,A4 + keep zero,1,1901,224
+B,validation,A4 + keep zero,2,1901,224
+B,validation,A4 + keep zero,3,1901,224
+B,validation,A4 + keep zero,4,1901,224
+B,validation,A4 + keep zero,5,1901,224
+B,validation,A4 + keep zero,6,1901,224
+B,validation,A4 + keep zero,7,1901,224
+B,validation,A5,1,1901,224
+B,validation,A5,2,1901,224
+B,validation,A5,3,1901,224
+B,validation,A5,4,1901,224
+B,validation,A5,5,1901,224
+B,validation,A5,6,1901,224
+B,validation,A5,7,1901,224
+B,validation,MLP,1,1901,224
+B,validation,MLP,2,1901,224
+B,validation,MLP,3,1901,224
+B,validation,MLP,4,1901,224
+B,validation,MLP,5,1901,224
+B,validation,MLP,6,1901,224
+B,validation,MLP,7,1901,224
+B,validation,MLP + keep zero,1,1901,224
+B,validation,MLP + keep zero,2,1901,224
+B,validation,MLP + keep zero,3,1901,224
+B,validation,MLP + keep zero,4,1901,224
+B,validation,MLP + keep zero,5,1901,224
+B,validation,MLP + keep zero,6,1901,224
+B,validation,MLP + keep zero,7,1901,224
+B,validation,MLP_huber,1,1901,224
+B,validation,MLP_huber,2,1901,224
+B,validation,MLP_huber,3,1901,224
+B,validation,MLP_huber,4,1901,224
+B,validation,MLP_huber,5,1901,224
+B,validation,MLP_huber,6,1901,224
+B,validation,MLP_huber,7,1901,224
+B,validation,MLP_mse,1,1901,224
+B,validation,MLP_mse,2,1901,224
+B,validation,MLP_mse,3,1901,224
+B,validation,MLP_mse,4,1901,224
+B,validation,MLP_mse,5,1901,224
+B,validation,MLP_mse,6,1901,224
+B,validation,MLP_mse,7,1901,224
+B,validation,RNN,1,1901,224
+B,validation,RNN,2,1901,224
+B,validation,RNN,3,1901,224
+B,validation,RNN,4,1901,224
+B,validation,RNN,5,1901,224
+B,validation,RNN,6,1901,224
+B,validation,RNN,7,1901,224
+B,validation,RNN_detail,1,1901,224
+B,validation,RNN_detail,2,1901,224
+B,validation,RNN_detail,3,1901,224
+B,validation,RNN_detail,4,1901,224
+B,validation,RNN_detail,5,1901,224
+B,validation,RNN_detail,6,1901,224
+B,validation,RNN_detail,7,1901,224
+B,validation,T0 always 0 mm,1,1901,224
+B,validation,T0 always 0 mm,2,1901,224
+B,validation,T0 always 0 mm,3,1901,224
+B,validation,T0 always 0 mm,4,1901,224
+B,validation,T0 always 0 mm,5,1901,224
+B,validation,T0 always 0 mm,6,1901,224
+B,validation,T0 always 0 mm,7,1901,224
+B,validation,lookup_median,1,1901,224
+B,validation,lookup_median,2,1901,224
+B,validation,lookup_median,3,1901,224
+B,validation,lookup_median,4,1901,224
+B,validation,lookup_median,5,1901,224
+B,validation,lookup_median,6,1901,224
+B,validation,lookup_median,7,1901,224
+C,test,A0 raw forecast,1,3100,358
+C,test,A0 raw forecast,2,3100,358
+C,test,A0 raw forecast,3,3100,358
+C,test,A0 raw forecast,4,3100,358
+C,test,A0 raw forecast,5,3100,358
+C,test,A0 raw forecast,6,3100,358
+C,test,A0 raw forecast,7,3100,358
+C,test,A1 mean-bias correction (lead × season),1,3100,358
+C,test,A1 mean-bias correction (lead × season),2,3100,358
+C,test,A1 mean-bias correction (lead × season),3,3100,358
+C,test,A1 mean-bias correction (lead × season),4,3100,358
+C,test,A1 mean-bias correction (lead × season),5,3100,358
+C,test,A1 mean-bias correction (lead × season),6,3100,358
+C,test,A1 mean-bias correction (lead × season),7,3100,358
+C,test,A2 linear regression on the residual,1,3100,358
+C,test,A2 linear regression on the residual,2,3100,358
+C,test,A2 linear regression on the residual,3,3100,358
+C,test,A2 linear regression on the residual,4,3100,358
+C,test,A2 linear regression on the residual,5,3100,358
+C,test,A2 linear regression on the residual,6,3100,358
+C,test,A2 linear regression on the residual,7,3100,358
+C,test,"A3 linear regression, MLP inputs",1,3100,358
+C,test,"A3 linear regression, MLP inputs",2,3100,358
+C,test,"A3 linear regression, MLP inputs",3,3100,358
+C,test,"A3 linear regression, MLP inputs",4,3100,358
+C,test,"A3 linear regression, MLP inputs",5,3100,358
+C,test,"A3 linear regression, MLP inputs",6,3100,358
+C,test,"A3 linear regression, MLP inputs",7,3100,358
+C,test,A4,1,3100,358
+C,test,A4,2,3100,358
+C,test,A4,3,3100,358
+C,test,A4,4,3100,358
+C,test,A4,5,3100,358
+C,test,A4,6,3100,358
+C,test,A4,7,3100,358
+C,test,A4 + keep zero,1,3100,358
+C,test,A4 + keep zero,2,3100,358
+C,test,A4 + keep zero,3,3100,358
+C,test,A4 + keep zero,4,3100,358
+C,test,A4 + keep zero,5,3100,358
+C,test,A4 + keep zero,6,3100,358
+C,test,A4 + keep zero,7,3100,358
+C,test,A5,1,3100,358
+C,test,A5,2,3100,358
+C,test,A5,3,3100,358
+C,test,A5,4,3100,358
+C,test,A5,5,3100,358
+C,test,A5,6,3100,358
+C,test,A5,7,3100,358
+C,test,MLP,1,3100,358
+C,test,MLP,2,3100,358
+C,test,MLP,3,3100,358
+C,test,MLP,4,3100,358
+C,test,MLP,5,3100,358
+C,test,MLP,6,3100,358
+C,test,MLP,7,3100,358
+C,test,MLP + keep zero,1,3100,358
+C,test,MLP + keep zero,2,3100,358
+C,test,MLP + keep zero,3,3100,358
+C,test,MLP + keep zero,4,3100,358
+C,test,MLP + keep zero,5,3100,358
+C,test,MLP + keep zero,6,3100,358
+C,test,MLP + keep zero,7,3100,358
+C,test,MLP_huber,1,3100,358
+C,test,MLP_huber,2,3100,358
+C,test,MLP_huber,3,3100,358
+C,test,MLP_huber,4,3100,358
+C,test,MLP_huber,5,3100,358
+C,test,MLP_huber,6,3100,358
+C,test,MLP_huber,7,3100,358
+C,test,MLP_mse,1,3100,358
+C,test,MLP_mse,2,3100,358
+C,test,MLP_mse,3,3100,358
+C,test,MLP_mse,4,3100,358
+C,test,MLP_mse,5,3100,358
+C,test,MLP_mse,6,3100,358
+C,test,MLP_mse,7,3100,358
+C,test,RNN,1,3100,358
+C,test,RNN,2,3100,358
+C,test,RNN,3,3100,358
+C,test,RNN,4,3100,358
+C,test,RNN,5,3100,358
+C,test,RNN,6,3100,358
+C,test,RNN,7,3100,358
+C,test,RNN_detail,1,3100,358
+C,test,RNN_detail,2,3100,358
+C,test,RNN_detail,3,3100,358
+C,test,RNN_detail,4,3100,358
+C,test,RNN_detail,5,3100,358
+C,test,RNN_detail,6,3100,358
+C,test,RNN_detail,7,3100,358
+C,test,T0 always 0 mm,1,3100,358
+C,test,T0 always 0 mm,2,3100,358
+C,test,T0 always 0 mm,3,3100,358
+C,test,T0 always 0 mm,4,3100,358
+C,test,T0 always 0 mm,5,3100,358
+C,test,T0 always 0 mm,6,3100,358
+C,test,T0 always 0 mm,7,3100,358
+C,test,lookup_median,1,3100,358
+C,test,lookup_median,2,3100,358
+C,test,lookup_median,3,3100,358
+C,test,lookup_median,4,3100,358
+C,test,lookup_median,5,3100,358
+C,test,lookup_median,6,3100,358
+C,test,lookup_median,7,3100,358
+C,validation,A0 raw forecast,1,5168,591
+C,validation,A0 raw forecast,2,5168,591
+C,validation,A0 raw forecast,3,5168,591
+C,validation,A0 raw forecast,4,5168,591
+C,validation,A0 raw forecast,5,5168,591
+C,validation,A0 raw forecast,6,5168,591
+C,validation,A0 raw forecast,7,5168,591
+C,validation,A1 mean-bias correction (lead × season),1,5168,591
+C,validation,A1 mean-bias correction (lead × season),2,5168,591
+C,validation,A1 mean-bias correction (lead × season),3,5168,591
+C,validation,A1 mean-bias correction (lead × season),4,5168,591
+C,validation,A1 mean-bias correction (lead × season),5,5168,591
+C,validation,A1 mean-bias correction (lead × season),6,5168,591
+C,validation,A1 mean-bias correction (lead × season),7,5168,591
+C,validation,A2 linear regression on the residual,1,5168,591
+C,validation,A2 linear regression on the residual,2,5168,591
+C,validation,A2 linear regression on the residual,3,5168,591
+C,validation,A2 linear regression on the residual,4,5168,591
+C,validation,A2 linear regression on the residual,5,5168,591
+C,validation,A2 linear regression on the residual,6,5168,591
+C,validation,A2 linear regression on the residual,7,5168,591
+C,validation,"A3 linear regression, MLP inputs",1,5168,591
+C,validation,"A3 linear regression, MLP inputs",2,5168,591
+C,validation,"A3 linear regression, MLP inputs",3,5168,591
+C,validation,"A3 linear regression, MLP inputs",4,5168,591
+C,validation,"A3 linear regression, MLP inputs",5,5168,591
+C,validation,"A3 linear regression, MLP inputs",6,5168,591
+C,validation,"A3 linear regression, MLP inputs",7,5168,591
+C,validation,A4,1,5168,591
+C,validation,A4,2,5168,591
+C,validation,A4,3,5168,591
+C,validation,A4,4,5168,591
+C,validation,A4,5,5168,591
+C,validation,A4,6,5168,591
+C,validation,A4,7,5168,591
+C,validation,A4 + keep zero,1,5168,591
+C,validation,A4 + keep zero,2,5168,591
+C,validation,A4 + keep zero,3,5168,591
+C,validation,A4 + keep zero,4,5168,591
+C,validation,A4 + keep zero,5,5168,591
+C,validation,A4 + keep zero,6,5168,591
+C,validation,A4 + keep zero,7,5168,591
+C,validation,A5,1,5168,591
+C,validation,A5,2,5168,591
+C,validation,A5,3,5168,591
+C,validation,A5,4,5168,591
+C,validation,A5,5,5168,591
+C,validation,A5,6,5168,591
+C,validation,A5,7,5168,591
+C,validation,MLP,1,5168,591
+C,validation,MLP,2,5168,591
+C,validation,MLP,3,5168,591
+C,validation,MLP,4,5168,591
+C,validation,MLP,5,5168,591
+C,validation,MLP,6,5168,591
+C,validation,MLP,7,5168,591
+C,validation,MLP + keep zero,1,5168,591
+C,validation,MLP + keep zero,2,5168,591
+C,validation,MLP + keep zero,3,5168,591
+C,validation,MLP + keep zero,4,5168,591
+C,validation,MLP + keep zero,5,5168,591
+C,validation,MLP + keep zero,6,5168,591
+C,validation,MLP + keep zero,7,5168,591
+C,validation,MLP_huber,1,5168,591
+C,validation,MLP_huber,2,5168,591
+C,validation,MLP_huber,3,5168,591
+C,validation,MLP_huber,4,5168,591
+C,validation,MLP_huber,5,5168,591
+C,validation,MLP_huber,6,5168,591
+C,validation,MLP_huber,7,5168,591
+C,validation,MLP_mse,1,5168,591
+C,validation,MLP_mse,2,5168,591
+C,validation,MLP_mse,3,5168,591
+C,validation,MLP_mse,4,5168,591
+C,validation,MLP_mse,5,5168,591
+C,validation,MLP_mse,6,5168,591
+C,validation,MLP_mse,7,5168,591
+C,validation,RNN,1,5168,591
+C,validation,RNN,2,5168,591
+C,validation,RNN,3,5168,591
+C,validation,RNN,4,5168,591
+C,validation,RNN,5,5168,591
+C,validation,RNN,6,5168,591
+C,validation,RNN,7,5168,591
+C,validation,RNN_detail,1,5168,591
+C,validation,RNN_detail,2,5168,591
+C,validation,RNN_detail,3,5168,591
+C,validation,RNN_detail,4,5168,591
+C,validation,RNN_detail,5,5168,591
+C,validation,RNN_detail,6,5168,591
+C,validation,RNN_detail,7,5168,591
+C,validation,T0 always 0 mm,1,5168,591
+C,validation,T0 always 0 mm,2,5168,591
+C,validation,T0 always 0 mm,3,5168,591
+C,validation,T0 always 0 mm,4,5168,591
+C,validation,T0 always 0 mm,5,5168,591
+C,validation,T0 always 0 mm,6,5168,591
+C,validation,T0 always 0 mm,7,5168,591
+C,validation,lookup_median,1,5168,591
+C,validation,lookup_median,2,5168,591
+C,validation,lookup_median,3,5168,591
+C,validation,lookup_median,4,5168,591
+C,validation,lookup_median,5,5168,591
+C,validation,lookup_median,6,5168,591
+C,validation,lookup_median,7,5168,591

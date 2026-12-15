@@ -1,0 +1,61 @@
+{
+  "context": {
+    "config_id": "B_expanding",
+    "protocol": "B",
+    "family": "SimpleRNN_detail",
+    "architecture": {
+      "dense": 32,
+      "dropout": 0.0,
+      "loss": "huber",
+      "units": 16
+    },
+    "method": "RNN_detail",
+    "lead": 4,
+    "fold": 0,
+    "seed": 400,
+    "repeat": 0,
+    "phase": "final",
+    "training": {
+      "max_epochs": 300,
+      "patience": 15,
+      "batch_size": 512,
+      "learning_rate": 0.001,
+      "l2": 0.0001,
+      "huber_delta": 5.0,
+      "inner_fraction": 0.15,
+      "refit_after_inner": true,
+      "final_members": 5,
+      "point_repeats": 5,
+      "quantile_repeats": 3
+    },
+    "exclude_extremes": false,
+    "cutoff": 50.0,
+    "identity": {
+      "data_sha256": "6d700c1065a023f18422493f2c0558b061ee447c8249aef24963f014bea88a3a",
+      "split_sha256": "211a15ce251830d412c42f0f99791f04d6005e97f612f31906f814d223d3dc5c"
+    },
+    "epochs": 26,
+    "save_weights": false,
+    "code_sha256": "687f5adf96827c2ef4738ce0d470a7a6fdfadf9b2feedf368451dc3f890767ab",
+    "fit_code_sha256": "4834d1a7127a1fec1f4c7af13fd91e09f3f63d5e95612285823dae20a5176e09",
+    "nets_sha256": "ed30e0be987ccda148fdfa448511f1c4a95d66bc69a87ba2f201c64253fcc528",
+    "rain_sha256": "dcaf6b1e57fd3e6fb98fafd2f66f5397eb7f20a4e2beccce653c80a355ecdf7c",
+    "environment_sha256": "297c57892e7173941d74ebd3ab590a4bd16a3a243fceb1ecf208134c6b4c45d3",
+    "sample_ids_sha256": "dc28b9840bc2461e592ddb25b7a83b593919b3cc73b2a17440886a2e2c43140b",
+    "masks": {
+      "train": "67672262c8593bb18370e5e9154088bbe3d11bdf861f5d7c08e4a93ed8282b64",
+      "score": "a6a359be80a8260c626abddf4a1171509ef8cdf5ffce4caefb40bf1e282e9caf"
+    }
+  },
+  "fit": {
+    "refit_seconds": 6.217924900003709,
+    "inference_seconds": 0.07048570000915788,
+    "best_epoch": 26,
+    "trainable_parameters": 1313,
+    "train_rows": 5168,
+    "score_rows": 3100,
+    "wall_seconds": 6.573235200019553
+  },
+  "prediction_sha256": "dc540437196bc495f2432d5b5feb50aefc64182d8bb0bd7879897fd1c4016670",
+  "creation_selection_freeze_sha256": "75ca809b150b3747381daaf4becd3a9bcec728d6418135e25a3619ccd59932c6"
+}

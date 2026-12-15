@@ -1,0 +1,112 @@
+{
+  "context": {
+    "config_id": "B_expanding",
+    "protocol": "B",
+    "family": "SimpleRNN",
+    "architecture": {
+      "dense": 32,
+      "dropout": 0.0,
+      "loss": "huber",
+      "units": 16
+    },
+    "method": "RNN",
+    "lead": 3,
+    "fold": 4,
+    "seed": 304,
+    "repeat": 0,
+    "phase": "oof",
+    "training": {
+      "max_epochs": 300,
+      "patience": 15,
+      "batch_size": 512,
+      "learning_rate": 0.001,
+      "l2": 0.0001,
+      "huber_delta": 5.0,
+      "inner_fraction": 0.15,
+      "refit_after_inner": true,
+      "final_members": 5,
+      "point_repeats": 5,
+      "quantile_repeats": 3
+    },
+    "exclude_extremes": false,
+    "cutoff": 50.0,
+    "identity": {
+      "data_sha256": "6d700c1065a023f18422493f2c0558b061ee447c8249aef24963f014bea88a3a",
+      "split_sha256": "211a15ce251830d412c42f0f99791f04d6005e97f612f31906f814d223d3dc5c"
+    },
+    "code_sha256": "687f5adf96827c2ef4738ce0d470a7a6fdfadf9b2feedf368451dc3f890767ab",
+    "fit_code_sha256": "4834d1a7127a1fec1f4c7af13fd91e09f3f63d5e95612285823dae20a5176e09",
+    "nets_sha256": "ed30e0be987ccda148fdfa448511f1c4a95d66bc69a87ba2f201c64253fcc528",
+    "rain_sha256": "dcaf6b1e57fd3e6fb98fafd2f66f5397eb7f20a4e2beccce653c80a355ecdf7c",
+    "environment_sha256": "297c57892e7173941d74ebd3ab590a4bd16a3a243fceb1ecf208134c6b4c45d3",
+    "sample_ids_sha256": "2008eba71755ac75b97dcc4a91f42134a6ca4849820fc3f7a0d8c27de42a6a9b",
+    "masks": {
+      "train": "8f7bae55b0182a7670484720136cb0dccf84ea121e64b703b731e027f207a861",
+      "inner_fit": "3860d18a3a9f0c670b62f10715adf54f2196b1864f80e61dfab7e2dc9c46e547",
+      "inner_stop": "819f5357f577d1b1cf36c848b651a6ed03c5a06791568f40d42dd674c316597a",
+      "score": "201a8b2a8316663440aefbfa97426e52ab368eff8a45e2170243ed3ad420f9a9"
+    }
+  },
+  "fit": {
+    "history": {
+      "loss": [
+        4.769751071929932,
+        4.5792317390441895,
+        4.432785987854004,
+        4.310811519622803,
+        4.2066497802734375,
+        4.11538553237915,
+        4.0345258712768555,
+        3.9613964557647705,
+        3.895092248916626,
+        3.834671974182129,
+        3.7785494327545166,
+        3.725508689880371,
+        3.6749448776245117,
+        3.6273036003112793,
+        3.582444429397583,
+        3.5402979850769043,
+        3.500843048095703,
+        3.464266777038574,
+        3.4304566383361816,
+        3.39961576461792,
+        3.3716115951538086
+      ],
+      "val_loss": [
+        0.06947287917137146,
+        0.061747729778289795,
+        0.058202482759952545,
+        0.0555797815322876,
+        0.05292106047272682,
+        0.05120318382978439,
+        0.051677118986845016,
+        0.05354434624314308,
+        0.0562940277159214,
+        0.05924774706363678,
+        0.06163164600729942,
+        0.06329971551895142,
+        0.06435133516788483,
+        0.06470723450183868,
+        0.06455502659082413,
+        0.06417792290449142,
+        0.06363862752914429,
+        0.0629892572760582,
+        0.062383461743593216,
+        0.06158493086695671,
+        0.060756705701351166
+      ]
+    },
+    "epochs_run": 21,
+    "probe_seconds": 6.405715199973201,
+    "refit_seconds": 2.9332310000027064,
+    "inference_seconds": 0.05819909999263473,
+    "best_epoch": 6,
+    "trainable_parameters": 1265,
+    "train_rows": 4724,
+    "inner_fit_rows": 3942,
+    "inner_stop_rows": 718,
+    "score_rows": 372,
+    "wall_seconds": 9.969005199993262
+  },
+  "prediction_sha256": "317ca2e25e2030a8a57568b3dabb493bc7e76f00def0d17c6d935de9fa23767d"
+}

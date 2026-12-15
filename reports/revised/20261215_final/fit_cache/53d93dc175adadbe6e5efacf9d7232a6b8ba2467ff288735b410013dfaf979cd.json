@@ -1,0 +1,60 @@
+{
+  "context": {
+    "config_id": "A_b03_g00",
+    "protocol": "A",
+    "family": "MLP",
+    "architecture": {
+      "layers": 0,
+      "dropout": 0.0,
+      "loss": "huber"
+    },
+    "method": "A4",
+    "lead": 7,
+    "fold": 0,
+    "seed": 700,
+    "repeat": 0,
+    "phase": "final",
+    "training": {
+      "max_epochs": 300,
+      "patience": 15,
+      "batch_size": 512,
+      "learning_rate": 0.001,
+      "l2": 0.0001,
+      "huber_delta": 5.0,
+      "inner_fraction": 0.15,
+      "refit_after_inner": true,
+      "final_members": 5,
+      "point_repeats": 5,
+      "quantile_repeats": 3
+    },
+    "exclude_extremes": false,
+    "cutoff": 50.0,
+    "identity": {
+      "data_sha256": "6d700c1065a023f18422493f2c0558b061ee447c8249aef24963f014bea88a3a",
+      "split_sha256": "211a15ce251830d412c42f0f99791f04d6005e97f612f31906f814d223d3dc5c"
+    },
+    "epochs": 300,
+    "save_weights": false,
+    "code_sha256": "687f5adf96827c2ef4738ce0d470a7a6fdfadf9b2feedf368451dc3f890767ab",
+    "fit_code_sha256": "4834d1a7127a1fec1f4c7af13fd91e09f3f63d5e95612285823dae20a5176e09",
+    "nets_sha256": "ed30e0be987ccda148fdfa448511f1c4a95d66bc69a87ba2f201c64253fcc528",
+    "rain_sha256": "dcaf6b1e57fd3e6fb98fafd2f66f5397eb7f20a4e2beccce653c80a355ecdf7c",
+    "environment_sha256": "297c57892e7173941d74ebd3ab590a4bd16a3a243fceb1ecf208134c6b4c45d3",
+    "sample_ids_sha256": "b713354c5fa4bf82658f9a6a7b09185ee9024eb125a4a1d6a80f903b650dc56d",
+    "masks": {
+      "train": "9c53d294ca2819ed868f71631f63893aba14a8d2b51bcd845b068be95492bdcb",
+      "score": "a1d9c632d86ce17208e8e218e6b7235727dbb2232a234067481e04042ecc9f4b"
+    }
+  },
+  "fit": {
+    "refit_seconds": 33.92000819998793,
+    "inference_seconds": 0.013726199977099895,
+    "best_epoch": 300,
+    "trainable_parameters": 14,
+    "train_rows": 7059,
+    "score_rows": 1280,
+    "wall_seconds": 34.1505468999967
+  },
+  "prediction_sha256": "0588798cff91b57f1329b39a89be237140bc69fa7a0a1028067749ca2138a476",
+  "creation_selection_freeze_sha256": "75ca809b150b3747381daaf4becd3a9bcec728d6418135e25a3619ccd59932c6"
+}

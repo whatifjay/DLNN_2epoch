@@ -1,0 +1,151 @@
+[NbConvertApp] Converting notebook C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\notebooks\revised\20261215_final\07_rain_rnn.ipynb to notebook
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\nbconvert\__main__.py", line 5, in <module>
+    main()
+  File "C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\jupyter_core\application.py", line 284, in launch_instance
+    super().launch_instance(argv=argv, **kwargs)
+  File "C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\traitlets\config\application.py", line 1080, in launch_instance
+    app.start()
+  File "C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\nbconvert\nbconvertapp.py", line 426, in start
+    self.convert_notebooks()
+  File "C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\nbconvert\nbconvertapp.py", line 603, in convert_notebooks
+    self.convert_single_notebook(notebook_filename)
+  File "C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\nbconvert\nbconvertapp.py", line 569, in convert_single_notebook
+    output, resources = self.export_single_notebook(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\nbconvert\nbconvertapp.py", line 493, in export_single_notebook
+    output, resources = self.exporter.from_filename(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\nbconvert\exporters\exporter.py", line 200, in from_filename
+    return self.from_file(f, resources=resources, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\nbconvert\exporters\exporter.py", line 219, in from_file
+    return self.from_notebook_node(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\nbconvert\exporters\notebook.py", line 36, in from_notebook_node
+    nb_copy, resources = super().from_notebook_node(nb, resources, **kw)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\nbconvert\exporters\exporter.py", line 154, in from_notebook_node
+    nb_copy, resources = self._preprocess(nb_copy, resources)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\nbconvert\exporters\exporter.py", line 352, in _preprocess
+    nbc, resc = preprocessor(nbc, resc)
+                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\nbconvert\preprocessors\base.py", line 48, in __call__
+    return self.preprocess(nb, resources)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\nbconvert\preprocessors\execute.py", line 111, in preprocess
+    self.preprocess_cell(cell, resources, index)
+  File "C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\nbconvert\preprocessors\execute.py", line 132, in preprocess_cell
+    cell = self.execute_cell(cell, index, store_history=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\jupyter_core\utils\__init__.py", line 165, in wrapped
+    return loop.run_until_complete(inner)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lpousada\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 685, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\nbclient\client.py", line 1062, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\nbclient\client.py", line 918, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+import numpy as np
+from dlnn.rain import amount_scores
+model = pd.read_csv(PROCESSED / 'rain_model.csv.gz', parse_dates=['day'], low_memory=False)
+runs = model[[f'rain_lead{k}' for k in range(1,8)]].to_numpy()
+model['switches'] = (np.diff(runs >= 1, axis=1) != 0).sum(axis=1)
+joined = test[test.lead.eq(1) & test['repeat'].eq(0) & test.method.isin(METHODS)].merge(model[['sample_id','switches']], on='sample_id', validate='many_to_one')
+rows = []
+for (protocol,method),part in joined.groupby(['protocol','method']):
+    for label,mask in [('stable',part.switches.eq(0)),('one switch',part.switches.eq(1)),('2+ switches',part.switches.ge(2))]:
+        rows.append(dict(protocol=protocol,method=method,revision_group=label,**amount_scores(part.loc[mask,'observed'],part.loc[mask,'predicted'])))
+display(pd.DataFrame(rows))
+------------------
+
+
+[31m---------------------------------------------------------------------------[39m
+[31mFileNotFoundError[39m                         Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[7][39m[32m, line 3[39m
+[32m      1[39m [38;5;28;01mimport[39;00m numpy [38;5;28;01mas[39;00m np
+[32m      2[39m [38;5;28;01mfrom[39;00m dlnn.rain [38;5;28;01mimport[39;00m amount_scores
+[32m----> [39m[32m3[39m model = pd.read_csv(PROCESSED / [33m'rain_model.csv.gz'[39m, parse_dates=[[33m'day'[39m], low_memory=[38;5;28;01mFalse[39;00m)
+[32m      4[39m runs = model[[f'rain_lead{k}' [38;5;28;01mfor[39;00m k [38;5;28;01min[39;00m range([32m1[39m,[32m8[39m)]].to_numpy()
+[32m      5[39m model[[33m'switches'[39m] = (np.diff(runs >= [32m1[39m, axis=[32m1[39m) != [32m0[39m).sum(axis=[32m1[39m)
+[32m      6[39m joined = test[test.lead.eq([32m1[39m) & test[[33m'repeat'[39m].eq([32m0[39m) & test.method.isin(METHODS)].merge(model[[[33m'sample_id'[39m,[33m'switches'[39m]], on=[33m'sample_id'[39m, validate=[33m'many_to_one'[39m)
+
+[36mFile [39m[32mC:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\pandas\io\parsers\readers.py:1876[39m, in [36mread_csv[39m[34m(filepath_or_buffer, sep, delimiter, header, names, index_col, usecols, dtype, engine, converters, true_values, false_values, skipinitialspace, skiprows, skipfooter, nrows, na_values, keep_default_na, na_filter, skip_blank_lines, parse_dates, date_format, dayfirst, cache_dates, iterator, chunksize, compression, thousands, decimal, lineterminator, quotechar, quoting, doublequote, escapechar, comment, encoding, encoding_errors, dialect, on_bad_lines, low_memory, memory_map, float_precision, storage_options, dtype_backend)[39m
+[32m   1863[39m kwds_defaults = _refine_defaults_read(
+[32m   1864[39m     dialect,
+[32m   1865[39m     delimiter,
+[32m   (...)[39m[32m   1872[39m     lineterminator=lineterminator,
+[32m   1873[39m )
+[32m   1874[39m kwds.update(kwds_defaults)
+[32m-> [39m[32m1876[39m [38;5;28;01mreturn[39;00m [30;43m_read[39;49m[30;43m([39;49m[30;43mfilepath_or_buffer[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mkwds[39;49m[30;43m)[39;49m
+
+[36mFile [39m[32mC:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\pandas\io\parsers\readers.py:425[39m, in [36m_read[39m[34m(filepath_or_buffer, kwds)[39m
+[32m    422[39m             [38;5;28;01mreturn[39;00m result
+[32m    424[39m [38;5;66;03m# Create the parser.[39;00m
+[32m--> [39m[32m425[39m parser = [30;43mTextFileReader[39;49m[30;43m([39;49m[30;43mfilepath_or_buffer[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43m*[39;49m[30;43m*[39;49m[30;43mkwds[39;49m[30;43m)[39;49m
+[32m    427[39m [38;5;28;01mif[39;00m chunksize [38;5;129;01mor[39;00m iterator:
+[32m    428[39m     [38;5;28;01mreturn[39;00m parser
+
+[36mFile [39m[32mC:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\pandas\io\parsers\readers.py:2731[39m, in [36mTextFileReader.__init__[39m[34m(self, f, engine, **kwds)[39m
+[32m   2728[39m     [38;5;28mself[39m.options[[33m"[39m[33mhas_index_names[39m[33m"[39m] = kwds[[33m"[39m[33mhas_index_names[39m[33m"[39m]
+[32m   2730[39m [38;5;28mself[39m.handles: IOHandles | [38;5;28;01mNone[39;00m = [38;5;28;01mNone[39;00m
+[32m-> [39m[32m2731[39m [38;5;28mself[39m._engine = [30;43mself[39;49m[30;43m.[39;49m[30;43m_make_engine[39;49m[30;43m([39;49m[30;43mf[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43mengine[39;49m[30;43m)[39;49m
+
+[36mFile [39m[32mC:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\pandas\io\parsers\readers.py:2998[39m, in [36mTextFileReader._make_engine[39m[34m(self, f, engine)[39m
+[32m   2993[39m is_text = engine [38;5;129;01min[39;00m ([33m"[39m[33mpython[39m[33m"[39m, [33m"[39m[33mpython-fwf[39m[33m"[39m) [38;5;129;01mor[39;00m (
+[32m   2994[39m     engine == [33m"[39m[33mc[39m[33m"[39m
+[32m   2995[39m     [38;5;129;01mand[39;00m [38;5;28mself[39m.options.get([33m"[39m[33mencoding[39m[33m"[39m, [33m"[39m[33mutf-8[39m[33m"[39m) [38;5;129;01mnot[39;00m [38;5;129;01min[39;00m ([38;5;28;01mNone[39;00m, [33m"[39m[33mutf-8[39m[33m"[39m)
+[32m   2996[39m )
+[32m   2997[39m mode = [33m"[39m[33mr[39m[33m"[39m [38;5;28;01mif[39;00m is_text [38;5;28;01melse[39;00m [33m"[39m[33mrb[39m[33m"[39m
+[32m-> [39m[32m2998[39m [38;5;28mself[39m.handles = [30;43mget_handle[39;49m[30;43m([39;49m
+[32m   2999[39m [30;43m    [39;49m[30;43mf[39;49m[30;43m,[39;49m
+[32m   3000[39m [30;43m    [39;49m[30;43mmode[39;49m[30;43m,[39;49m
+[32m   3001[39m [30;43m    [39;49m[30;43mencoding[39;49m[30;43m=[39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43moptions[39;49m[30;43m.[39;49m[30;43mget[39;49m[30;43m([39;49m[30;43m"[39;49m[30;43mencoding[39;49m[30;43m"[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43;01mNone[39;49;00m[30;43m)[39;49m[30;43m,[39;49m
+[32m   3002[39m [30;43m    [39;49m[30;43mcompression[39;49m[30;43m=[39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43moptions[39;49m[30;43m.[39;49m[30;43mget[39;49m[30;43m([39;49m[30;43m"[39;49m[30;43mcompression[39;49m[30;43m"[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43;01mNone[39;49;00m[30;43m)[39;49m[30;43m,[39;49m
+[32m   3003[39m [30;43m    [39;49m[30;43mmemory_map[39;49m[30;43m=[39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43moptions[39;49m[30;43m.[39;49m[30;43mget[39;49m[30;43m([39;49m[30;43m"[39;49m[30;43mmemory_map[39;49m[30;43m"[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43;01mFalse[39;49;00m[30;43m)[39;49m[30;43m,[39;49m
+[32m   3004[39m [30;43m    [39;49m[30;43mis_text[39;49m[30;43m=[39;49m[30;43mis_text[39;49m[30;43m,[39;49m
+[32m   3005[39m [30;43m    [39;49m[30;43merrors[39;49m[30;43m=[39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43moptions[39;49m[30;43m.[39;49m[30;43mget[39;49m[30;43m([39;49m[30;43m"[39;49m[30;43mencoding_errors[39;49m[30;43m"[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43m"[39;49m[30;43mstrict[39;49m[30;43m"[39;49m[30;43m)[39;49m[30;43m,[39;49m
+[32m   3006[39m [30;43m    [39;49m[30;43mstorage_options[39;49m[30;43m=[39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43moptions[39;49m[30;43m.[39;49m[30;43mget[39;49m[30;43m([39;49m[30;43m"[39;49m[30;43mstorage_options[39;49m[30;43m"[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43;01mNone[39;49;00m[30;43m)[39;49m[30;43m,[39;49m
+[32m   3007[39m [30;43m[39;49m[30;43m)[39;49m
+[32m   3008[39m [38;5;28;01massert[39;00m [38;5;28mself[39m.handles [38;5;129;01mis[39;00m [38;5;129;01mnot[39;00m [38;5;28;01mNone[39;00m
+[32m   3009[39m f = [38;5;28mself[39m.handles.handle
+
+[36mFile [39m[32mC:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\pandas\io\common.py:819[39m, in [36mget_handle[39m[34m(path_or_buf, mode, encoding, compression, memory_map, is_text, errors, storage_options)[39m
+[32m    817[39m [38;5;28;01mif[39;00m compression == [33m"[39m[33mgzip[39m[33m"[39m:
+[32m    818[39m     [38;5;28;01mif[39;00m [38;5;28misinstance[39m(handle, [38;5;28mstr[39m):
+[32m--> [39m[32m819[39m         handle = [30;43mgzip[39;49m[30;43m.[39;49m[30;43mGzipFile[39;49m[30;43m([39;49m
+[32m    820[39m [30;43m            [39;49m[30;43mfilename[39;49m[30;43m=[39;49m[30;43mhandle[39;49m[30;43m,[39;49m
+[32m    821[39m [30;43m            [39;49m[30;43mmode[39;49m[30;43m=[39;49m[30;43mioargs[39;49m[30;43m.[39;49m[30;43mmode[39;49m[30;43m,[39;49m
+[32m    822[39m [30;43m            [39;49m[30;43m*[39;49m[30;43m*[39;49m[30;43mcompression_args[39;49m[30;43m,[39;49m
+[32m    823[39m [30;43m        [39;49m[30;43m)[39;49m
+[32m    824[39m     [38;5;28;01melse[39;00m:
+[32m    825[39m         handle = gzip.GzipFile(
+[32m    826[39m             [38;5;66;03m# No overload variant of "GzipFile" matches argument types[39;00m
+[32m    827[39m             [38;5;66;03m# "Union[str, BaseBuffer]", "str", "Dict[str, Any]"[39;00m
+[32m   (...)[39m[32m    830[39m             **compression_args,
+[32m    831[39m         )
+
+[36mFile [39m[32m~\AppData\Local\Programs\Python\Python312\Lib\gzip.py:192[39m, in [36mGzipFile.__init__[39m[34m(self, filename, mode, compresslevel, fileobj, mtime)[39m
+[32m    190[39m     mode += [33m'[39m[33mb[39m[33m'[39m
+[32m    191[39m [38;5;28;01mif[39;00m fileobj [38;5;129;01mis[39;00m [38;5;28;01mNone[39;00m:
+[32m--> [39m[32m192[39m     fileobj = [38;5;28mself[39m.myfileobj = [30;43mbuiltins[39;49m[30;43m.[39;49m[30;43mopen[39;49m[30;43m([39;49m[30;43mfilename[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mmode[39;49m[30;43m [39;49m[30;43;01mor[39;49;00m[30;43m [39;49m[30;43m'[39;49m[30;43mrb[39;49m[30;43m'[39;49m[30;43m)[39;49m
+[32m    193[39m [38;5;28;01mif[39;00m filename [38;5;129;01mis[39;00m [38;5;28;01mNone[39;00m:
+[32m    194[39m     filename = [38;5;28mgetattr[39m(fileobj, [33m'[39m[33mname[39m[33m'[39m, [33m'[39m[33m'[39m)
+
+[31mFileNotFoundError[39m: [Errno 2] No such file or directory: 'C:\\Workstation\\EDSA\\Deep Learning Neural Network\\Projecto_2\\DLNN_2epoch\\data\\processed\\revised\\20261215_final\\proof_of_concept\\rain_model.csv.gz'
+
+[NbConvertApp] Converting notebook C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\notebooks\revised\20261215_final\07_rain_rnn.ipynb to notebook
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 530707 bytes to C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\notebooks\revised\20261215_final\07_rain_rnn.ipynb

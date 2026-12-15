@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-12-15T16:41:21.200011+00:00",
+  "profile": "proof_of_concept",
+  "full_scientific_budget_completed": false,
+  "fit_records": 891,
+  "oof_rows": 1483440,
+  "test_rows": 785400,
+  "pre_test_freeze_sha256": "75ca809b150b3747381daaf4becd3a9bcec728d6418135e25a3619ccd59932c6",
+  "expected_oof_gaps": "B warm-up and A embargo dates remain absent; coverage checked against frozen masks",
+  "holdout_scored_only_after_freeze": true
+}

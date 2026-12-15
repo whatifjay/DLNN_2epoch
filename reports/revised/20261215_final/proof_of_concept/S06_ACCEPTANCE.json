@@ -1,0 +1,80 @@
+{
+  "status": "accepted_provisional",
+  "audited_utc": "2026-12-15T20:37:41.459475+00:00",
+  "computational_checkpoint_sha256": "d9fda93318a0a3519afeb7fbc7e060eab0c26b590a31d3b290474f2dcfe228a8",
+  "notebook_marker_sha256": "1aed040e451019a859b039bdbc83a4ad4d092abe542dbc6f0d440576677796bb",
+  "profile": "proof_of_concept",
+  "full_scientific_acceptance": false,
+  "fit_records": 891,
+  "phases": {
+    "oof": 630,
+    "final": 126,
+    "tuning": 90,
+    "sensitivity": 45
+  },
+  "populations": [
+    {
+      "protocol": "A",
+      "partition": "validation",
+      "sample_rows": 7059,
+      "dates": 811,
+      "extreme_rows": 3,
+      "imputed_rows": 0
+    },
+    {
+      "protocol": "B",
+      "partition": "validation",
+      "sample_rows": 1901,
+      "dates": 224,
+      "extreme_rows": 0,
+      "imputed_rows": 0
+    },
+    {
+      "protocol": "C",
+      "partition": "validation",
+      "sample_rows": 5168,
+      "dates": 591,
+      "extreme_rows": 1,
+      "imputed_rows": 0
+    },
+    {
+      "protocol": "A",
+      "partition": "test",
+      "sample_rows": 1280,
+      "dates": 146,
+      "extreme_rows": 0,
+      "imputed_rows": 0
+    },
+    {
+      "protocol": "B",
+      "partition": "test",
+      "sample_rows": 3100,
+      "dates": 358,
+      "extreme_rows": 2,
+      "imputed_rows": 0
+    },
+    {
+      "protocol": "C",
+      "partition": "test",
+      "sample_rows": 3100,
+      "dates": 358,
+      "extreme_rows": 2,
+      "imputed_rows": 0
+    }
+  ],
+  "checks": [
+    "all stage fingerprints/artifact/cache hashes",
+    "executed notebooks and hashes",
+    "exact keyed prediction populations and fold assignments",
+    "source observed/raw equality",
+    "all overall MAE/RMSE independently recalculated",
+    "all fit masks and finite histories",
+    "frozen pre-test selections; no training or inference during audit"
+  ],
+  "limitations": [
+    "reduced tuning/repeats/members remain provisional",
+    "additional provisional holdout exposure; never tune full settings from these scores",
+    "B/C historical test exposure and retrospective station selection remain",
+    "internal stopping rows selected epochs; dressing on them must disclose optimism"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "computational_checkpoint": "d9fda93318a0a3519afeb7fbc7e060eab0c26b590a31d3b290474f2dcfe228a8",
+  "profile": "proof_of_concept",
+  "completed_utc": "2026-12-15T20:20:20.335970+00:00",
+  "notebooks": {
+    "notebooks/revised/20261215_final/05_rain_baselines.ipynb": "ff7bdfaf885e5546232c33b7c416f362d739932ec8588c2862958847339405fa",
+    "notebooks/revised/20261215_final/06_rain_mlp.ipynb": "60cbd9d68e1e468a9633883ac42ba4951177af105cd4ccecb4deef20bfb6ad11",
+    "notebooks/revised/20261215_final/07_rain_rnn.ipynb": "f98f8269ebfa376c8af1ff2a086e428bc9148e4f232fcab49fd3d627b61d2792"
+  }
+}

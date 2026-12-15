@@ -1,0 +1,83 @@
+{
+  "architectures": {
+    "A": {
+      "MLP": {
+        "dropout": 0.2,
+        "layers": 2,
+        "loss": "huber",
+        "units": 32
+      },
+      "SimpleRNN": {
+        "dense": 32,
+        "dropout": 0.0,
+        "loss": "huber",
+        "units": 16
+      }
+    },
+    "B": {
+      "MLP": {
+        "dropout": 0.2,
+        "layers": 2,
+        "loss": "huber",
+        "units": 32
+      },
+      "SimpleRNN": {
+        "dense": 32,
+        "dropout": 0.0,
+        "loss": "huber",
+        "units": 16
+      }
+    },
+    "C": {
+      "MLP": {
+        "dropout": 0.2,
+        "layers": 2,
+        "loss": "huber",
+        "units": 32
+      },
+      "SimpleRNN": {
+        "dense": 32,
+        "dropout": 0.0,
+        "loss": "huber",
+        "units": 16
+      }
+    }
+  },
+  "tuning_mode": "screened",
+  "objective": "mean pooled validation MAE/rawMAE over leads1/3/7",
+  "tuning_sha256": "42b1283b44f384ecc48dcb37b02fc22fade79c9cf331ceb9b6bab1e1b6f65f1a",
+  "holdout_scores_accessed": false,
+  "extreme_policy": {
+    "A": {
+      "exclude_extremes": false,
+      "reason": "retain all training targets: exclusion lacks the required validation support",
+      "extreme_validation_rows_per_lead": 3,
+      "limitation": "extreme support is sparse; no claim of general extreme-event safety"
+    },
+    "B": {
+      "exclude_extremes": false,
+      "reason": "retain all training targets: exclusion lacks the required validation support",
+      "extreme_validation_rows_per_lead": 0,
+      "limitation": "extreme support is sparse; no claim of general extreme-event safety"
+    },
+    "C": {
+      "exclude_extremes": false,
+      "reason": "retain all training targets: exclusion lacks the required validation support",
+      "extreme_validation_rows_per_lead": 1,
+      "limitation": "extreme support is sparse; no claim of general extreme-event safety"
+    }
+  },
+  "sensitivity_sha256": "d1e954aeddf47f67f5ef6b70f77b46da752aeb5c8aa36c7fbcde78ec68df8466",
+  "selection_rule": "ordinary relativeMAE improves >1percent; no overall/wet MAE or wet RMSE increase",
+  "cutoff": 50.0,
+  "final_members": 1,
+  "execution_controls": {
+    "profile": "proof_of_concept",
+    "tuning": "screened",
+    "point_repeats": 1,
+    "final_members": 1,
+    "comparison_models": true
+  },
+  "full_scientific_budget_completed": false,
+  "final_epoch_rule": "floor of median base-repeat inner best epochs for each method/lead; at least1"
+}

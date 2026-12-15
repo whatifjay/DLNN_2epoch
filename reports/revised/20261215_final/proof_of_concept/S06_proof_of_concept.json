@@ -1,0 +1,74 @@
+{
+  "slice": "S06",
+  "fingerprint": "13cf7f27ee23ba8f5f082f75fcf205fb05693eefcf7788fbb6c569115af1ec56",
+  "config": {
+    "leads": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "screening_leads": [
+      1,
+      3,
+      7
+    ],
+    "training": {
+      "max_epochs": 300,
+      "patience": 15,
+      "batch_size": 512,
+      "learning_rate": 0.001,
+      "l2": 0.0001,
+      "huber_delta": 5.0,
+      "inner_fraction": 0.15,
+      "refit_after_inner": true,
+      "final_members": 5,
+      "point_repeats": 5,
+      "quantile_repeats": 3
+    },
+    "seed": 0,
+    "compute": {
+      "workers": 2
+    },
+    "extreme_cutoff_mm": 50.0,
+    "temperature_inputs": false,
+    "observed_lag_inputs": false,
+    "s06": {
+      "profile": "proof_of_concept",
+      "tuning": "screened",
+      "point_repeats": 1,
+      "final_members": 1,
+      "comparison_models": true
+    }
+  },
+  "started_utc": "2026-12-15T12:48:30.020485+00:00",
+  "finished_utc": "2026-12-15T16:41:21.961760+00:00",
+  "artifacts": {
+    "reports/revised/20261215_final/proof_of_concept/point_tuning.csv": "42b1283b44f384ecc48dcb37b02fc22fade79c9cf331ceb9b6bab1e1b6f65f1a",
+    "reports/revised/20261215_final/proof_of_concept/point_architectures.json": "1f3d96e1bb4bbc591a1611b4e3c45775dd69247ddbc5f81c44611bb3423f47f7",
+    "reports/revised/20261215_final/proof_of_concept/extreme_sensitivity.csv": "d1e954aeddf47f67f5ef6b70f77b46da752aeb5c8aa36c7fbcde78ec68df8466",
+    "reports/revised/20261215_final/proof_of_concept/point_policy.json": "5d0f2ff1624b549925e6ae6a138301b1b44d8ed5078fa44966715ac21ca4a850",
+    "reports/revised/20261215_final/proof_of_concept/point_selection.json": "75ca809b150b3747381daaf4becd3a9bcec728d6418135e25a3619ccd59932c6",
+    "reports/revised/20261215_final/proof_of_concept/point_fit_log.csv": "a7a2fae80b5d52901b504e0842a902fc0fca8052321ccdc37647e2d4daa86691",
+    "reports/revised/20261215_final/proof_of_concept/point_validation_scores.csv": "0fdb74574a8cc6f3c977ef014d346074774074ea346f01210653895830001ecf",
+    "reports/revised/20261215_final/proof_of_concept/point_test_scores.csv": "865f11b11b3d2ec5d9512c4fb1491134ecd9b30f34228efbd73abc984a5ab0c7",
+    "reports/revised/20261215_final/proof_of_concept/class_scores.csv": "a52c424bfcba0e4bc8062923500bb90bd23ec2cf21fee7fd4ef90cd3174573d5",
+    "reports/revised/20261215_final/proof_of_concept/class_reliability.csv": "e3f81814b2e42d995ee79676345862875e33b8245d085c6e5318c378eba636a9",
+    "reports/revised/20261215_final/proof_of_concept/point_prediction_coverage.csv": "a18d516d9dcbf74af89e0cd070fcf8ce4e2cf417c5a1b9fee95351617803b30b",
+    "reports/revised/20261215_final/proof_of_concept/point_comparisons.csv": "95dacbdcff96591496e10bfd814a7ba9efa134efb811722a21f6cf6a65714f4b",
+    "reports/revised/20261215_final/proof_of_concept/point_slices.csv": "be15f0d130d40202a36c4d2d861e5efe9fba624db658b322722375e4d09ed2b2",
+    "reports/revised/20261215_final/proof_of_concept/point_execution.json": "4aee8679e6cb2f2782c0600f3eefde93ce91369196c2fb6b16e68f548b720022",
+    "reports/revised/20261215_final/proof_of_concept/point_freeze_events.jsonl": "3aaf4885c3f69803bf745e9ef729be1eae0a13e9241daacf1cf43e0e723add7f",
+    "reports/revised/20261215_final/proof_of_concept/point_cache_manifest.json": "d0d15d3bc477efa87a16deb82292cf7baf19fd564de4e754647dcb00448434dd",
+    "data/processed/revised/20261215_final/proof_of_concept/point_oof.csv.gz": "02110c06817bc64d80132a627126792c6f915c860934161581d994c042acf398",
+    "data/processed/revised/20261215_final/proof_of_concept/point_test.csv.gz": "8e08f8fd8e0ff9088280899e41880d4f29472aec09221c476ca3abe19b40a6e0",
+    "data/processed/revised/20261215_final/proof_of_concept/point_calibration.csv.gz": "ef659f73e066639b7561d9a5ac1d7ba3006acf2b3818303f0e8026b216700f87",
+    "data/processed/revised/20261215_final/proof_of_concept/class_predictions.csv.gz": "1f0659e6a2281c7fe9d3ecedd48f5acb41ee1d4b9b1ca5338f43eaf0ecadc587",
+    "data/processed/revised/20261215_final/proof_of_concept/extreme_sensitivity_oof.csv.gz": "ad22e543188d0dc75b9f5df00b86eeb8de0aa1e0df79598bd7e2e9ec1195eb20"
+  },
+  "profile": "proof_of_concept",
+  "full_scientific_budget_completed": false
+}
