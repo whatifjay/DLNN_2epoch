@@ -12,7 +12,8 @@
   "protocol_a": {"block_days": [3, 7, 14, 28], "gap_days": [0, 3, 5, 8], "test_fraction": 0.15, "test_block_days": 28, "folds": 5, "relative_tie_tolerance": 0.01},
   "protocol_b": {"development_end": "2025-09-22", "test_start": "2025-10-01", "initial_months": 12, "folds": 5, "gap_days": 8},
   "protocol_c": {"development_end": "2025-09-22", "test_start": "2025-10-01", "folds": 5, "gap_days": 8},
-  "training": {"max_epochs": 300, "patience": 15, "batch_size": 512, "learning_rate": 0.001, "l2": 0.0001, "huber_delta": 5.0, "inner_fraction": 0.15},
+  "training": {"max_epochs": 300, "patience": 15, "batch_size": 512, "learning_rate": 0.001, "l2": 0.0001, "huber_delta": 5.0, "inner_fraction": 0.15, "refit_after_inner": true, "final_members": 5, "point_repeats": 5, "quantile_repeats": 3},
+  "feasibility": {"minimum_fitting_dates": 30, "minimum_inner_fitting_dates": 14, "minimum_stopping_dates": 3, "minimum_scoring_dates": 14},
   "temperature_inputs": false,
   "observed_lag_inputs": false,
   "network_acquisition": false

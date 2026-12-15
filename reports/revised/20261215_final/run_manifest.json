@@ -89,13 +89,23 @@
       "learning_rate": 0.001,
       "l2": 0.0001,
       "huber_delta": 5.0,
-      "inner_fraction": 0.15
+      "inner_fraction": 0.15,
+      "refit_after_inner": true,
+      "final_members": 5,
+      "point_repeats": 5,
+      "quantile_repeats": 3
+    },
+    "feasibility": {
+      "minimum_fitting_dates": 30,
+      "minimum_inner_fitting_dates": 14,
+      "minimum_stopping_dates": 3,
+      "minimum_scoring_dates": 14
     },
     "temperature_inputs": false,
     "observed_lag_inputs": false,
     "network_acquisition": false
   },
-  "config_sha256": "cf52b1564e8acd88e3eec87d50c3e7d3b481c59c63dc30ac306d7d0b826a67a4",
+  "config_sha256": "857d1e83ddf25176b323d9dc342460475352eacea232c5b1e0c4c39257ddf35c",
   "input_manifest": "input_hashes.json",
   "input_files": 1086,
   "input_bytes": 1645270676,
@@ -171,7 +181,13 @@
     "S03": {
       "state": "verified",
       "checkpoint": "S03_verified.json",
-      "acceptance": "S03_acceptance.json"
+      "acceptance": "S03_acceptance.json",
+      "commit": "79b2be5e3a33b97dde15c79432ac4de36c4ff60f"
+    },
+    "S04": {
+      "state": "verified",
+      "checkpoint": "S04_verified.json",
+      "acceptance": "S04_acceptance.json"
     }
   },
   "selected_imputation": {
@@ -209,5 +225,33 @@
     "historical_cross_lead_fills_used_for_model": false,
     "temperature_inputs": false,
     "observed_lag_inputs": false
+  },
+  "split_freeze": {
+    "fixed_A_test_dates": 146,
+    "A_test_fraction": 0.15051546391752577,
+    "A_test_hash": "0c16f9a6711ac9501746850a84423dd344a19fef69be3f3a8ebe3595069cb6df",
+    "seed": 0,
+    "A_allocation_inputs": "year/month/weekday and valid-SNIRH station availability counts only",
+    "A_candidates": 16,
+    "B_initial_calendar_window": "12months from2024-02-03, then8day embargo; source gaps remain unavailable",
+    "B_C_test": [
+      "2025-10-01",
+      "2026-09-29"
+    ],
+    "B_C_development_end": "2025-09-22",
+    "C_original": "751feed631b2a94bd10d820dc93ba7e231095f2f",
+    "C_revised": "exact month_folds; revised common data/features and inner stopping",
+    "inner_epoch_policy": "normalize/probe on inner fitting rows; refit fresh on all outer fitting rows for the selected epoch",
+    "final_policy": "five fresh full-development members, median inner-selected epoch, same procedure for A/B/C; original seeds",
+    "feasibility": {
+      "minimum_fitting_dates": 30,
+      "minimum_inner_fitting_dates": 14,
+      "minimum_stopping_dates": 3,
+      "minimum_scoring_dates": 14
+    },
+    "feasibility_basis": "frozen pretraining calendar support; not selected from scores",
+    "model_training_started": false,
+    "holdout_model_scores_accessed": false,
+    "historical_test_exposure": "B/C period repeatedly inspected in original project; A/B tests overlap and are not independent"
   }
 }

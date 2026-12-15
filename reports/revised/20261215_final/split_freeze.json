@@ -1,0 +1,28 @@
+{
+  "fixed_A_test_dates": 146,
+  "A_test_fraction": 0.15051546391752577,
+  "A_test_hash": "0c16f9a6711ac9501746850a84423dd344a19fef69be3f3a8ebe3595069cb6df",
+  "seed": 0,
+  "A_allocation_inputs": "year/month/weekday and valid-SNIRH station availability counts only",
+  "A_candidates": 16,
+  "B_initial_calendar_window": "12months from2024-02-03, then8day embargo; source gaps remain unavailable",
+  "B_C_test": [
+    "2025-10-01",
+    "2026-09-29"
+  ],
+  "B_C_development_end": "2025-09-22",
+  "C_original": "751feed631b2a94bd10d820dc93ba7e231095f2f",
+  "C_revised": "exact month_folds; revised common data/features and inner stopping",
+  "inner_epoch_policy": "normalize/probe on inner fitting rows; refit fresh on all outer fitting rows for the selected epoch",
+  "final_policy": "five fresh full-development members, median inner-selected epoch, same procedure for A/B/C; original seeds",
+  "feasibility": {
+    "minimum_fitting_dates": 30,
+    "minimum_inner_fitting_dates": 14,
+    "minimum_stopping_dates": 3,
+    "minimum_scoring_dates": 14
+  },
+  "feasibility_basis": "frozen pretraining calendar support; not selected from scores",
+  "model_training_started": false,
+  "holdout_model_scores_accessed": false,
+  "historical_test_exposure": "B/C period repeatedly inspected in original project; A/B tests overlap and are not independent"
+}

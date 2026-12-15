@@ -1,0 +1,74 @@
+{
+  "slice": "S04",
+  "fingerprint": "f7014fbf58090f1a8f9aeacbf1971164af8995011383e2ee864ffeac18464073",
+  "config": {
+    "calendar": {
+      "first_day": "2024-02-03",
+      "last_day": "2026-09-29",
+      "timezone": "UTC",
+      "end_of_hour": true
+    },
+    "protocol_a": {
+      "block_days": [
+        3,
+        7,
+        14,
+        28
+      ],
+      "gap_days": [
+        0,
+        3,
+        5,
+        8
+      ],
+      "test_fraction": 0.15,
+      "test_block_days": 28,
+      "folds": 5,
+      "relative_tie_tolerance": 0.01
+    },
+    "protocol_b": {
+      "development_end": "2025-09-22",
+      "test_start": "2025-10-01",
+      "initial_months": 12,
+      "folds": 5,
+      "gap_days": 8
+    },
+    "protocol_c": {
+      "development_end": "2025-09-22",
+      "test_start": "2025-10-01",
+      "folds": 5,
+      "gap_days": 8
+    },
+    "training": {
+      "max_epochs": 300,
+      "patience": 15,
+      "batch_size": 512,
+      "learning_rate": 0.001,
+      "l2": 0.0001,
+      "huber_delta": 5.0,
+      "inner_fraction": 0.15,
+      "refit_after_inner": true,
+      "final_members": 5,
+      "point_repeats": 5,
+      "quantile_repeats": 3
+    },
+    "feasibility": {
+      "minimum_fitting_dates": 30,
+      "minimum_inner_fitting_dates": 14,
+      "minimum_stopping_dates": 3,
+      "minimum_scoring_dates": 14
+    },
+    "seed": 0
+  },
+  "started_utc": "2026-12-15T01:47:18.355741+00:00",
+  "finished_utc": "2026-12-15T01:47:24.401581+00:00",
+  "artifacts": {
+    "reports/revised/20261215_final/A_holdout.csv": "0c16f9a6711ac9501746850a84423dd344a19fef69be3f3a8ebe3595069cb6df",
+    "reports/revised/20261215_final/split_dates.csv.gz": "211a15ce251830d412c42f0f99791f04d6005e97f612f31906f814d223d3dc5c",
+    "reports/revised/20261215_final/split_counts.csv": "5f5fff15381c0ecf174d46b454439744c2f5e05757485d97a0d23cdbb38839b4",
+    "reports/revised/20261215_final/split_samples.csv.gz": "15329510dd5f08a2c8f08229f923b434d9b4f30f9e9bf1c06643d2637adbb4f2",
+    "reports/revised/20261215_final/split_representation.csv": "519dad11fafb859e8426d48be1a62dfeb65c58654911839e2e0e1c85c6064017",
+    "reports/revised/20261215_final/candidate_feasibility.csv": "f368e5a74324f1ef63578439ca0980125daf1053cedb4bc6eb1081389c766ce5",
+    "reports/revised/20261215_final/split_freeze.json": "611cc7a3f9c0f9696cd68d6ee828344a76a7f9ed3fdd170c06659dfffbeed535"
+  }
+}

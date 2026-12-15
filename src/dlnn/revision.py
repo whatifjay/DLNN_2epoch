@@ -26,6 +26,14 @@ from dlnn.paths import (
 from dlnn.rain import build_rain_table, model_inputs, run_sequence, static_inputs
 from dlnn.snirh import impute_dry_hours, load_snirh, observation_calendar, parse_file
 from dlnn.temperature import grid_cell
+from dlnn.validation import (
+    date_calendar,
+    expanding_folds,
+    fixed_block_holdout,
+    inner_stopping_dates,
+    month_folds,
+    stratified_block_folds,
+)
 
 
 def write_csv(frame, path):
@@ -410,6 +418,138 @@ def alignment_stage(config, reports, processed):
     print(json.dumps(result), flush=True)
 
 
+def split_stage(config, reports, processed):
+    calendar = pd.date_range(config['calendar']['first_day'], config['calendar']['last_day'], freq='D')
+    audit = pd.read_csv(processed / 'rain_daily_audit.csv.gz', parse_dates=['day'], low_memory=False)
+    data = pd.read_csv(processed / 'rain_model.csv.gz', parse_dates=['day'], low_memory=False)
+    availability = audit.assign(available=audit.obs_mm.notna().astype(int)).pivot(
+        index='day', columns='station_code', values='available').reindex(calendar).fillna(0)
+    a = config['protocol_a']
+    test_a = fixed_block_holdout(calendar, availability, a['test_fraction'], a['test_block_days'], config['seed'])
+    holdout = pd.DataFrame({'day': calendar, 'is_test': calendar.isin(test_a)})
+    write_csv(holdout, reports / 'A_holdout.csv')  # exists before any candidate or training fit
+    b = config['protocol_b']
+    chronological_dev = calendar[calendar <= pd.Timestamp(b['development_end'])]
+    chronological_test = calendar[calendar >= pd.Timestamp(b['test_start'])]
+    candidates = []
+    for block, gap in product(a['block_days'], a['gap_days']):
+        identifier = f'A_b{block:02}_g{gap:02}'
+        dev, folds = stratified_block_folds(calendar, test_a, block, gap, a['folds'], availability, config['seed'])
+        candidates.append((identifier, 'A', block, gap, dev, test_a, folds))
+    folds_b = expanding_folds(chronological_dev, b['initial_months'], b['folds'], b['gap_days'])
+    candidates.append(('B_expanding', 'B', 7, b['gap_days'], chronological_dev, chronological_test, folds_b))
+    c = config['protocol_c']
+    folds_c = [(chronological_dev[train], chronological_dev[val])
+               for train, val in month_folds(chronological_dev, c['folds'], c['gap_days'])]
+    candidates.append(('C_month', 'C', 7, c['gap_days'], chronological_dev, chronological_test, folds_c))
+    dates, counts, samples, representation, statuses = [], [], [], [], []
+    criteria = config['feasibility']
+    for identifier, protocol, block, gap, dev, test, folds in candidates:
+        issues = []
+        for fold, (train, val) in enumerate(folds):
+            inner_fit, stop = inner_stopping_dates(train, protocol, gap, config['training']['inner_fraction'],
+                                                   block, config['seed'] + fold)
+            roles = pd.Series('unused', index=calendar, name='outer_role')
+            roles.loc[calendar.isin(test)] = 'test'
+            roles.loc[calendar.isin(dev)] = 'future_development' if protocol == 'B' else 'fold_embargo'
+            if protocol == 'B':
+                roles.loc[calendar.isin(dev) & (calendar < folds[0][1].min())] = 'warmup'
+                before_score = (calendar < val.min()) & (calendar >= val.min() - pd.Timedelta(days=gap))
+                roles.loc[calendar.isin(dev) & before_score] = 'fold_embargo'
+            if protocol == 'A':
+                roles.loc[~calendar.isin(test) & ~calendar.isin(dev)] = 'outer_embargo'
+            else:
+                outer_gap = (calendar > pd.Timestamp(b['development_end'])) & (calendar < pd.Timestamp(b['test_start']))
+                roles.loc[outer_gap] = 'outer_gap'
+            roles.loc[calendar.isin(train)] = 'train'
+            roles.loc[calendar.isin(val)] = 'validation'
+            inner = pd.Series('not_fitting', index=calendar, name='inner_role')
+            inner.loc[calendar.isin(train)] = 'inner_embargo'
+            inner.loc[calendar.isin(inner_fit)] = 'inner_fit'
+            inner.loc[calendar.isin(stop)] = 'inner_stop'
+            frame = pd.DataFrame({'day': calendar, 'config_id': identifier, 'protocol': protocol,
+                                  'fold': fold, 'outer_role': roles.to_numpy(), 'inner_role': inner.to_numpy()})
+            dates.append(frame)
+            sample = data[['sample_id', 'station_code', 'day']].merge(frame, on='day', validate='many_to_one')
+            samples.append(sample[['config_id', 'fold', 'sample_id', 'outer_role', 'inner_role']])
+            fitting_dates = date_calendar(sample.loc[sample.outer_role.eq('train'), 'day'])
+            scoring_dates = date_calendar(sample.loc[sample.outer_role.eq('validation'), 'day'])
+            fitting_inner = date_calendar(sample.loc[sample.inner_role.eq('inner_fit'), 'day'])
+            stopping_dates = date_calendar(sample.loc[sample.inner_role.eq('inner_stop'), 'day'])
+            reasons = []
+            for values, minimum, label in [(fitting_dates, criteria['minimum_fitting_dates'], 'fitting'),
+                (fitting_inner, criteria['minimum_inner_fitting_dates'], 'inner fitting'),
+                (stopping_dates, criteria['minimum_stopping_dates'], 'stopping'),
+                (scoring_dates, criteria['minimum_scoring_dates'], 'scoring')]:
+                if len(values) < minimum:
+                    reasons.append(f'{label} has{len(values)} eligible dates; requires{minimum}')
+            # At least one real consecutive three-day station window must survive the scored partition.
+            val_sample = sample[sample.outer_role.eq('validation')].sort_values(['station_code', 'day'])
+            windows = 0
+            for _, group in val_sample.groupby('station_code'):
+                d = group.day.to_numpy(dtype='datetime64[D]')
+                windows += int(((np.diff(d)[:-1] == np.timedelta64(1, 'D'))
+                                & (np.diff(d)[1:] == np.timedelta64(1, 'D'))).sum())
+            if not windows:
+                reasons.append('no consecutive three-day eligible scoring window')
+            if reasons:
+                issues.append(f'fold{fold}: ' + '; '.join(reasons))
+            count = {'config_id': identifier, 'protocol': protocol, 'fold': fold, 'block_days': block, 'gap_days': gap,
+                'train_calendar_dates': len(train), 'validation_calendar_dates': len(val),
+                'test_calendar_dates': len(test), 'development_calendar_dates': len(dev),
+                'train_eligible_dates': len(fitting_dates), 'validation_eligible_dates': len(scoring_dates),
+                'inner_fit_eligible_dates': len(fitting_inner), 'inner_stop_eligible_dates': len(stopping_dates),
+                'train_rows': int(sample.outer_role.eq('train').sum()),
+                'validation_rows': int(sample.outer_role.eq('validation').sum()),
+                'test_rows': int(sample.outer_role.eq('test').sum()),
+                'inner_fit_rows': int(sample.inner_role.eq('inner_fit').sum()),
+                'inner_stop_rows': int(sample.inner_role.eq('inner_stop').sum()), 'scored_three_day_windows': windows,
+                'train_fraction_calendar': len(train) / len(calendar), 'validation_fraction_calendar': len(val) / len(calendar),
+                'test_fraction_calendar': len(test) / len(calendar), 'feasible': not reasons, 'reason': '; '.join(reasons)}
+            counts.append(count)
+            for partition in ('train', 'validation', 'test'):
+                subset = sample[sample.outer_role.eq(partition)]
+                for dimension, labels, reference in [
+                    ('year', subset.day.dt.year, data.day.dt.year),
+                    ('month', subset.day.dt.month, data.day.dt.month),
+                    ('weekday', subset.day.dt.day_of_week, data.day.dt.day_of_week),
+                    ('station', subset.station_code, data.station_code)]:
+                    actual = labels.value_counts()
+                    for label, reference_count in reference.value_counts().items():
+                        amount = int(actual.get(label, 0))
+                        reference_share = reference_count / len(data)
+                        actual_share = amount / len(subset) if len(subset) else np.nan
+                        representation.append({'config_id': identifier, 'fold': fold, 'partition': partition,
+                            'dimension': dimension, 'category': str(label), 'rows': amount,
+                            'reference_share': reference_share, 'actual_share': actual_share,
+                            'deviation_percentage_points': 100 * (actual_share - reference_share)})
+        statuses.append({'config_id': identifier, 'protocol': protocol, 'block_days': block, 'gap_days': gap,
+                          'status': 'infeasible' if issues else 'feasible', 'reason': ' | '.join(issues)})
+    write_csv(pd.concat(dates, ignore_index=True), reports / 'split_dates.csv.gz')
+    write_csv(pd.DataFrame(counts), reports / 'split_counts.csv')
+    write_csv(pd.concat(samples, ignore_index=True), reports / 'split_samples.csv.gz')
+    write_csv(pd.DataFrame(representation), reports / 'split_representation.csv')
+    write_csv(pd.DataFrame(statuses), reports / 'candidate_feasibility.csv')
+    freeze = {'fixed_A_test_dates': len(test_a), 'A_test_fraction': len(test_a) / len(calendar),
+        'A_test_hash': sha256(reports / 'A_holdout.csv'), 'seed': config['seed'],
+        'A_allocation_inputs': 'year/month/weekday and valid-SNIRH station availability counts only',
+        'A_candidates': 16,
+        'B_initial_calendar_window': '12months from2024-02-03, then8day embargo; source gaps remain unavailable',
+        'B_C_test': [b['test_start'], config['calendar']['last_day']], 'B_C_development_end': b['development_end'],
+        'C_original': config['baseline_commit'],
+        'C_revised': 'exact month_folds; revised common data/features and inner stopping',
+        'inner_epoch_policy': 'normalize/probe on inner fitting rows; '
+                              'refit fresh on all outer fitting rows for the selected epoch',
+        'final_policy': 'five fresh full-development members, median inner-selected epoch, '
+                        'same procedure for A/B/C; original seeds',
+        'feasibility': criteria, 'feasibility_basis': 'frozen pretraining calendar support; not selected from scores',
+        'model_training_started': False, 'holdout_model_scores_accessed': False,
+        'historical_test_exposure': 'B/C period repeatedly inspected in original project; '
+                                   'A/B tests overlap and are not independent'}
+    (reports / 'split_freeze.json').write_text(json.dumps(freeze, indent=2) + '\n', encoding='utf-8')
+    print(pd.DataFrame(statuses).to_string(index=False), flush=True)
+
+
 def run_stage(stage, config):
     reports, processed = revision_paths(config['run_id'])
     reports.mkdir(parents=True, exist_ok=True)
@@ -437,6 +577,13 @@ def run_stage(stage, config):
         paths = [reports / f for f in ('grid_mapping.csv', 'forecast_coverage.csv', 'model_eligibility.csv',
                                       'feature_contract.json', 'join_coverage.json')]
         paths += [processed / f for f in ('forecast_hourly_audit.csv.gz', 'rain_daily_audit.csv.gz', 'rain_model.csv.gz')]
+    elif stage == 'S04':
+        execute = split_stage
+        config_part = {k: config[k] for k in ('calendar', 'protocol_a', 'protocol_b', 'protocol_c',
+                                             'training', 'feasibility', 'seed')}
+        functions = (split_stage, write_csv)
+        paths = [reports / f for f in ('A_holdout.csv', 'split_dates.csv.gz', 'split_counts.csv', 'split_samples.csv.gz',
+                                      'split_representation.csv', 'candidate_feasibility.csv', 'split_freeze.json')]
     else:
         raise RuntimeError(f'{stage} has not yet been implemented and verified')
     source = ''.join(ast.dump(ast.parse(inspect.getsource(f)), include_attributes=False)
@@ -444,6 +591,8 @@ def run_stage(stage, config):
     source += sha256(ROOT / 'src/dlnn/features.py')  # include UTC/category helpers and their constants
     if stage == 'S03':
         source += sha256(ROOT / 'src/dlnn/rain.py')
+    if stage == 'S04':
+        source += sha256(ROOT / 'src/dlnn/validation.py')
     payload = json.dumps(config_part, sort_keys=True) + source + sha256(reports / 'input_hashes.json')
     if stage != 'S01':
         payload += sha256(reports / f'S{int(stage[1:]) - 1:02}_verified.json')

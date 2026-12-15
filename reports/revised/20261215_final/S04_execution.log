@@ -1,0 +1,33 @@
+S01: reused verified compatible artifacts
+S02: reused verified compatible artifacts
+S03: reused verified compatible artifacts
+python.exe : <repo>\src\dlnn\revision.py:425: 
+PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, 
+which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a 
+de-fragmented frame, use `newframe = frame.copy()`
+At line:2 char:1
++ & .\.venv\Scripts\python.exe scripts\run_final.py --through S04 *> re ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Workstation\...= frame.copy()`:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  availability = audit.assign(available=audit.obs_mm.notna().astype(int)).pivot(
+  config_id protocol  block_days  gap_days   status reason
+  A_b03_g00        A           3         0 feasible       
+  A_b03_g03        A           3         3 feasible       
+  A_b03_g05        A           3         5 feasible       
+  A_b03_g08        A           3         8 feasible       
+  A_b07_g00        A           7         0 feasible       
+  A_b07_g03        A           7         3 feasible       
+  A_b07_g05        A           7         5 feasible       
+  A_b07_g08        A           7         8 feasible       
+  A_b14_g00        A          14         0 feasible       
+  A_b14_g03        A          14         3 feasible       
+  A_b14_g05        A          14         5 feasible       
+  A_b14_g08        A          14         8 feasible       
+  A_b28_g00        A          28         0 feasible       
+  A_b28_g03        A          28         3 feasible       
+  A_b28_g05        A          28         5 feasible       
+  A_b28_g08        A          28         8 feasible       
+B_expanding        B           7         8 feasible       
+    C_month        C           7         8 feasible       

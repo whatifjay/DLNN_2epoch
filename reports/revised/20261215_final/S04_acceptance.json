@@ -1,0 +1,15 @@
+{
+  "slice": "S04",
+  "state": "verified",
+  "candidates_A": 16,
+  "feasible_A": 16,
+  "control_protocols": 2,
+  "fixed_A_test_dates": 146,
+  "fixed_A_test_rows": 1280,
+  "minimum_training_dates": 127,
+  "minimum_inner_fit_dates": 70,
+  "tests": "5 split tests passed in1.27s; actual90fold date/inner/embargo checks passed",
+  "C_parity_on_actual_revised_rows": true,
+  "holdout_model_scores_accessed": false,
+  "model_training_started": false
+}
