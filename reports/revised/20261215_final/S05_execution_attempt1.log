@@ -1,0 +1,34 @@
+S01: reused verified compatible artifacts
+S02: reused verified compatible artifacts
+S03: reused verified compatible artifacts
+S04: reused verified compatible artifacts
+python.exe : WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+At line:2 char:1
++ & .\.venv\Scripts\python.exe scripts\run_final.py --through S05 *> re ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: All lo...itten to STDERR:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+I0000 00:00:1797300029.626013   27364 port.cc:153] oneDNN custom operations are on. You may see slightly different 
+numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the 
+environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797300032.869487   27364 port.cc:153] oneDNN custom operations are on. You may see slightly different 
+numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the 
+environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Workstation\EDSA\Deep Learning Neural 
+Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\backend\common\global_state.py:87: The name 
+tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+S05 1/540 A_b03_g00 MLP lead1 fold0: epoch25, 18.09s, cache=False
+S05 2/540 A_b03_g00 MLP lead1 fold1: epoch52, 11.22s, cache=False
+S05 3/540 A_b03_g00 MLP lead1 fold2: epoch67, 17.55s, cache=False
+S05 4/540 A_b03_g00 MLP lead1 fold3: epoch41, 12.46s, cache=False
+S05 5/540 A_b03_g00 MLP lead1 fold4: epoch28, 7.62s, cache=False
+S05 6/540 A_b03_g00 MLP lead3 fold0: epoch14, 5.66s, cache=False
+S05 7/540 A_b03_g00 MLP lead3 fold1: epoch90, 25.47s, cache=False
+S05 8/540 A_b03_g00 MLP lead3 fold2: epoch101, 31.97s, cache=False
+S05 9/540 A_b03_g00 MLP lead3 fold3: epoch37, 14.25s, cache=False
+S05 10/540 A_b03_g00 MLP lead3 fold4: epoch38, 11.70s, cache=False
+S05 11/540 A_b03_g00 MLP lead7 fold0: epoch31, 8.02s, cache=False
+S05 12/540 A_b03_g00 MLP lead7 fold1: epoch79, 22.06s, cache=False

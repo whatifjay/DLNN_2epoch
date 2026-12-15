@@ -584,6 +584,27 @@ def run_stage(stage, config):
         functions = (split_stage, write_csv)
         paths = [reports / f for f in ('A_holdout.csv', 'split_dates.csv.gz', 'split_counts.csv', 'split_samples.csv.gz',
                                       'split_representation.csv', 'candidate_feasibility.csv', 'split_freeze.json')]
+    elif stage == 'S05':
+        from dlnn.experiments import (
+            configure_cpu,
+            point_arrays,
+            point_fold,
+            run_screen_job,
+            score_breakdown,
+            screen_inputs,
+            screen_results,
+            screen_stage,
+            select_a_predictions,
+            take_rows,
+            train_inner_refit,
+        )
+        execute = screen_stage
+        config_part = {k: config[k] for k in ('screening_leads', 'protocol_a', 'training', 'seed', 'compute')}
+        functions = (screen_stage, select_a_predictions, score_breakdown, point_fold, point_arrays,
+                     train_inner_refit, take_rows, configure_cpu, run_screen_job, screen_inputs, screen_results, write_csv)
+        paths = [reports / f for f in ('screen_fit_log.csv', 'screen_fold_metrics.csv', 'A_screening.csv',
+                                      'screen_matched_metrics.csv', 'control_screening.csv', 'A_selection.json')]
+        paths += [processed / 'screen_oof.csv.gz']
     else:
         raise RuntimeError(f'{stage} has not yet been implemented and verified')
     source = ''.join(ast.dump(ast.parse(inspect.getsource(f)), include_attributes=False)
@@ -593,6 +614,8 @@ def run_stage(stage, config):
         source += sha256(ROOT / 'src/dlnn/rain.py')
     if stage == 'S04':
         source += sha256(ROOT / 'src/dlnn/validation.py')
+    if stage == 'S05':
+        source += sha256(ROOT / 'src/dlnn/nets.py') + sha256(ROOT / 'src/dlnn/rain.py')
     payload = json.dumps(config_part, sort_keys=True) + source + sha256(reports / 'input_hashes.json')
     if stage != 'S01':
         payload += sha256(reports / f'S{int(stage[1:]) - 1:02}_verified.json')

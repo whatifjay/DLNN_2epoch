@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-12-15T10:03:37.094103+00:00",
+  "status": "accepted",
+  "computational_marker": "S05_verified.json",
+  "verification": "Live read-only recovery audit: stage fingerprints S01-S05, seven S05 artifact hashes, all540 cache context/key/output hashes, finite arrays, fit histories, best epochs, row counts, cached-vs-OOF keyed values, and recalculated frozen selection matched. No fit rerun.",
+  "fits": 540,
+  "oof_predictions": 679374,
+  "selected_A": "A_b03_g00",
+  "selected_relative_MAE": 0.821594941088479,
+  "matched_rows": 6211,
+  "matched_dates": 715,
+  "holdout_scores_accessed": false,
+  "notebook": "05_rain_baselines.ipynb: executed successfully, no error outputs",
+  "tests": "18 passed in15.96s including actual neural normalization/refit/cache test",
+  "lint": "ruff check src scripts tests passed",
+  "limitations": [
+    "Winning gap0 gives no additional temporal separation; this is a retrospective selected protocol, not independent future validation.",
+    "Matched wet relativeMAE0.8431091034879002 and wet relativeRMSE0.8375722319726853 average six groups; individual class/wet results remain in screen_matched_metrics.csv.",
+    "A/B test dates overlap; B/C test period previously inspected in original project."
+  ]
+}

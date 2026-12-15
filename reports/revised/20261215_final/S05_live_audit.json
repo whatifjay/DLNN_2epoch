@@ -1,0 +1,9 @@
+{
+  "state": "running, not accepted",
+  "current_attempt_completed": 42,
+  "verified_cache_records": 42,
+  "expected_fits": 540,
+  "cache_hits": 12,
+  "holdout_model_scores_accessed": false,
+  "all_checked_output_hashes_finite_shapes_and_split_row_counts_passed": true
+}

@@ -1,0 +1,57 @@
+{
+  "slice": "S05",
+  "fingerprint": "b952b832b7641c1b9b2e75cef57ad226fef937398e578aeac4882e05f7205cf6",
+  "config": {
+    "screening_leads": [
+      1,
+      3,
+      7
+    ],
+    "protocol_a": {
+      "block_days": [
+        3,
+        7,
+        14,
+        28
+      ],
+      "gap_days": [
+        0,
+        3,
+        5,
+        8
+      ],
+      "test_fraction": 0.15,
+      "test_block_days": 28,
+      "folds": 5,
+      "relative_tie_tolerance": 0.01
+    },
+    "training": {
+      "max_epochs": 300,
+      "patience": 15,
+      "batch_size": 512,
+      "learning_rate": 0.001,
+      "l2": 0.0001,
+      "huber_delta": 5.0,
+      "inner_fraction": 0.15,
+      "refit_after_inner": true,
+      "final_members": 5,
+      "point_repeats": 5,
+      "quantile_repeats": 3
+    },
+    "seed": 0,
+    "compute": {
+      "workers": 2
+    }
+  },
+  "started_utc": "2026-12-15T02:07:50.343521+00:00",
+  "finished_utc": "2026-12-15T03:48:14.420421+00:00",
+  "artifacts": {
+    "reports/revised/20261215_final/screen_fit_log.csv": "4b10038e2746b9410b47dc2a43db148b89b507579a24f954d09f53b306ce8756",
+    "reports/revised/20261215_final/screen_fold_metrics.csv": "0c964e2734207925711220cdc16c5eb58cbd1d59eaaa6d8425b9dfc44901d28e",
+    "reports/revised/20261215_final/A_screening.csv": "3d0fce1e12b026c2700763d67f943c498f84c55ef5692ea5dedd96f8cf3e8ccd",
+    "reports/revised/20261215_final/screen_matched_metrics.csv": "55117786df9090d8e72a8329f36aad2c733f5b8e0d87bfad84e5a3f0010c5197",
+    "reports/revised/20261215_final/control_screening.csv": "bceece46a163334bf1c60ef70a61ac3366fe085de826b6a3a56d2834ff6744ec",
+    "reports/revised/20261215_final/A_selection.json": "fc638bdcc81bd492662ba83e986c5969e37c5c523d420e750b878af0be2b6aad",
+    "data/processed/revised/20261215_final/screen_oof.csv.gz": "7754a421a21eb25fd2ccd9567e0cb9dce0ca8a37a5c1758eeda480224e739211"
+  }
+}
