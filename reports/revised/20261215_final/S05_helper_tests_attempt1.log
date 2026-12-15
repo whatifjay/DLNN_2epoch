@@ -1,77 +1,154 @@
-F.                                                                       [100%]
-================================== FAILURES ===================================
-_____________ test_actual_point_fit_isolation_and_verified_cache ______________
-
-tmp_path = WindowsPath('C:/Users/lpousada/AppData/Local/Temp/pytest-of-lpousada/pytest-10/test_actual_point_fit_isolatio0')
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000019B01279880>
-
-    def test_actual_point_fit_isolation_and_verified_cache(tmp_path, monkeypatch):
-        from dlnn import nets
-        fc, obs, stations = _tiny_inputs(n_days=12)
-        data = build_rain_table(False, fc, obs, stations, revised_calendar=('2025-01-01', '2025-01-12'))
-        data['sample_id'] = data.station_code + '|' + data.day.dt.strftime('%Y-%m-%d')
-        masks = {'train': data.day.lt('2025-01-09').to_numpy(), 'inner_fit': data.day.lt('2025-01-07').to_numpy(),
-            'inner_stop': data.day.between('2025-01-07', '2025-01-08').to_numpy(),
-            'score': data.day.ge('2025-01-09').to_numpy()}
-        (tmp_path / 'environment.json').write_text('{"purpose":"unit smoke, not scientific results"}', encoding='utf-8')
-        training = {'max_epochs': 1, 'patience': 1, 'batch_size': 512, 'learning_rate': .001, 'l2': .0001, 'huber_delta': 5}
-        actual_build = nets.build_mlp
-        received = []
-        def observe_builder(x, **kwargs):
-            received.append(np.asarray(x).copy())
-            return actual_build(x, **kwargs)
-        monkeypatch.setattr(nets, 'build_mlp', observe_builder)
-        args = (data, masks, 'MLP', 7, {'units': 4, 'layers': 1, 'dropout': 0, 'loss': 'huber'},
-                0, training, tmp_path, {'purpose': 'unit smoke'})
->       pred, fit, key, reused = point_fold(*args)
-                                 ^^^^^^^^^^^^^^^^^
-
-tests\test_experiments.py:30: 
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-src\dlnn\experiments.py:118: in point_fold
-    residual, fit = train_inner_refit(build, values, target, train, inner_fit, inner_stop, score,
-src\dlnn\experiments.py:48: in train_inner_refit
-    probe = build(take_rows(values, inner_fit))
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-src\dlnn\experiments.py:112: in build
-    return nets.build_mlp(x, **options)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-tests\test_experiments.py:26: in observe_builder
-    return actual_build(x, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^
-src\dlnn\nets.py:43: in build_mlp
-    model.compile(optimizer=keras.optimizers.Adam(learning_rate), loss=make_loss(loss, huber_delta, quantile))
-                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-src\dlnn\nets.py:22: in make_loss
-    return keras.losses.Huber(delta=huber_delta)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-
-self = <[AttributeError("'Huber' object has no attribute 'fn'") raised in repr()] Huber object at 0x19b0cc77b30>
-delta = 5, reduction = 'sum_over_batch_size', name = 'huber_loss', dtype = None
-
-    def __init__(
-        self,
-        delta=1.0,
-        reduction="sum_over_batch_size",
-        name="huber_loss",
-        dtype=None,
-    ):
-        if not isinstance(delta, float) or delta <= 0:
->           raise ValueError(
-                "Invalid value for argument `delta`. Expected a float "
-                f"greater than 0. Received: delta={delta}"
-            )
-E           ValueError: Invalid value for argument `delta`. Expected a float greater than 0. Received: delta=5
-
-.venv\Lib\site-packages\keras\src\losses\losses.py:376: ValueError
----------------------------- Captured stderr call -----------------------------
-WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
-I0000 00:00:1797299902.521313   26628 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
-WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
-I0000 00:00:1797299908.228831   26628 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
------------------------------- Captured log call ------------------------------
-WARNING  tensorflow:module_wrapper.py:149 From <REPO>\.venv\Lib\site-packages\keras\src\backend\common\global_state.py:87: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
-=========================== short test summary info ===========================
-FAILED tests/test_experiments.py::test_actual_point_fit_isolation_and_verified_cache
-1 failed, 1 passed in 13.83s
+F.                                                                       [100%]
+
+================================== FAILURES ===================================
+
+_____________ test_actual_point_fit_isolation_and_verified_cache ______________
+
+
+
+tmp_path = WindowsPath('C:/Users/lpousada/AppData/Local/Temp/pytest-of-lpousada/pytest-10/test_actual_point_fit_isolatio0')
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000019B01279880>
+
+
+
+    def test_actual_point_fit_isolation_and_verified_cache(tmp_path, monkeypatch):
+
+        from dlnn import nets
+
+        fc, obs, stations = _tiny_inputs(n_days=12)
+
+        data = build_rain_table(False, fc, obs, stations, revised_calendar=('2025-01-01', '2025-01-12'))
+
+        data['sample_id'] = data.station_code + '|' + data.day.dt.strftime('%Y-%m-%d')
+
+        masks = {'train': data.day.lt('2025-01-09').to_numpy(), 'inner_fit': data.day.lt('2025-01-07').to_numpy(),
+
+            'inner_stop': data.day.between('2025-01-07', '2025-01-08').to_numpy(),
+
+            'score': data.day.ge('2025-01-09').to_numpy()}
+
+        (tmp_path / 'environment.json').write_text('{"purpose":"unit smoke, not scientific results"}', encoding='utf-8')
+
+        training = {'max_epochs': 1, 'patience': 1, 'batch_size': 512, 'learning_rate': .001, 'l2': .0001, 'huber_delta': 5}
+
+        actual_build = nets.build_mlp
+
+        received = []
+
+        def observe_builder(x, **kwargs):
+
+            received.append(np.asarray(x).copy())
+
+            return actual_build(x, **kwargs)
+
+        monkeypatch.setattr(nets, 'build_mlp', observe_builder)
+
+        args = (data, masks, 'MLP', 7, {'units': 4, 'layers': 1, 'dropout': 0, 'loss': 'huber'},
+
+                0, training, tmp_path, {'purpose': 'unit smoke'})
+
+>       pred, fit, key, reused = point_fold(*args)
+
+                                 ^^^^^^^^^^^^^^^^^
+
+
+
+tests\test_experiments.py:30:
+
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+src\dlnn\experiments.py:118: in point_fold
+
+    residual, fit = train_inner_refit(build, values, target, train, inner_fit, inner_stop, score,
+
+src\dlnn\experiments.py:48: in train_inner_refit
+
+    probe = build(take_rows(values, inner_fit))
+
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+src\dlnn\experiments.py:112: in build
+
+    return nets.build_mlp(x, **options)
+
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_experiments.py:26: in observe_builder
+
+    return actual_build(x, **kwargs)
+
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+src\dlnn\nets.py:43: in build_mlp
+
+    model.compile(optimizer=keras.optimizers.Adam(learning_rate), loss=make_loss(loss, huber_delta, quantile))
+
+                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+src\dlnn\nets.py:22: in make_loss
+
+    return keras.losses.Huber(delta=huber_delta)
+
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+
+
+self = <[AttributeError("'Huber' object has no attribute 'fn'") raised in repr()] Huber object at 0x19b0cc77b30>
+
+delta = 5, reduction = 'sum_over_batch_size', name = 'huber_loss', dtype = None
+
+
+
+    def __init__(
+
+        self,
+
+        delta=1.0,
+
+        reduction="sum_over_batch_size",
+
+        name="huber_loss",
+
+        dtype=None,
+
+    ):
+
+        if not isinstance(delta, float) or delta <= 0:
+
+>           raise ValueError(
+
+                "Invalid value for argument `delta`. Expected a float "
+
+                f"greater than 0. Received: delta={delta}"
+
+            )
+
+E           ValueError: Invalid value for argument `delta`. Expected a float greater than 0. Received: delta=5
+
+
+
+.venv\Lib\site-packages\keras\src\losses\losses.py:376: ValueError
+
+---------------------------- Captured stderr call -----------------------------
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+
+I0000 00:00:1797299902.521313   26628 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+
+I0000 00:00:1797299908.228831   26628 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+
+------------------------------ Captured log call ------------------------------
+
+WARNING  tensorflow:module_wrapper.py:149 From <REPO>\.venv\Lib\site-packages\keras\src\backend\common\global_state.py:87: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+=========================== short test summary info ===========================
+
+FAILED tests/test_experiments.py::test_actual_point_fit_isolation_and_verified_cache
+
+1 failed, 1 passed in 13.83s
+
