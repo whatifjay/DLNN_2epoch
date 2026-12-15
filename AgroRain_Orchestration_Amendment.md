@@ -119,3 +119,13 @@ Proof-of-concept predictions, selections, scores, progress and completion marker
 S07 can subsequently be implemented and exercised against explicitly provisional outputs. Full S06/S07 acceptance, the full original experiment budget, final handover and Git delivery remain pending until the approved full methodology is executed and verified. Keep numerical execution independent of continuous Codex involvement; provide the terminal command after implementation/testing.
 
 The user explicitly retains manual execution of **both full S06 and the proof of concept**. Codex prepares/verifies the implementation and commands, then stops; it must not launch either production workload.
+
+## 9. Latest priority: provisional results and a smaller presentation notebook
+
+The user subsequently clarified that computation is taking too long and that the immediate aim is provisional results to trim the project into a new notebook presentable to the teacher.
+
+- The immediate deliverable no longer requires executing the original full S06/S07 budgets. Preserve those configurations and the original scientific criteria as deferred work; never imply that the full criteria were satisfied by the provisional profile.
+- Reuse the independently accepted S06 predictions, scores, split/data evidence and existing comparisons. This supports a provisional presentation without additional neural training. A notebook should load saved results by default rather than fitting models during Run All.
+- Quantile training, extra seeds/members, renewed hyperparameter searches and loss/learning-rate robustness sweeps are optional for this immediate presentation objective. Preserve completed/partial artifacts and distinguish incomplete studies from actual findings.
+- First simplify the narrative and visible analysis around the research question, data quality, A/B/C methods, baseline versus MLP/RNN performance, selected evidence and limitations. Preserve historical notebooks, code, data and caches.
+- Numerical execution remains user-only. The user's active S07 run was observed on15December2026; this clarification does not mean Codex stopped that process or that the remaining S07 workload is required for the presentation notebook. Do not change hashed numerical source while a run is active.
