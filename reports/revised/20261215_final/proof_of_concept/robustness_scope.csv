@@ -1,0 +1,11 @@
+section,state,reason
+reference rows / dry wet / lookup comparison,regenerated,"saved S06 predictions, same rows"
+quality flags,regenerated,"frozen clean training; saved MLP weights, raw complete targets"
+loss sweep,regenerated,six original losses; validation only; internal stopping
+selection bias,not applicable,the historical scored-fold stopping regime is forbidden by the revised contract; all revised fits already use inner stopping. Original notebook10 section4 remains historical; no invalid duplicate fits are launched. Guard/mask audit is regenerated.
+accuracy and cost,reused actual measurements,S06 per-fit timing and parameter evidence
+learning curves,reused actual histories,all existing fold histories; no duplicate neural fits
+SEEPS,regenerated,fold-training climate for OOF; full development climate for test
+season and station mix,regenerated,descriptive after freeze; no settings changed
+ReduceLROnPlateau,regenerated,original callback on inner stopping; paired fixed-rate reference
+temperature notebook09 and appendix,historical,outside revised rain-only scope; never executed

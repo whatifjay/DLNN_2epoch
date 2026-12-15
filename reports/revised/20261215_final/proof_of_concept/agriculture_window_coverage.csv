@@ -1,0 +1,7 @@
+protocol,partition,candidate_starts,evaluated_windows,unavailable_windows,reason
+A,test,1280,1172,108,missing consecutive dates/predictions or partition/fold boundary
+A,validation,7059,2992,4067,missing consecutive dates/predictions or partition/fold boundary
+B,test,3100,3056,44,missing consecutive dates/predictions or partition/fold boundary
+B,validation,1901,1809,92,missing consecutive dates/predictions or partition/fold boundary
+C,test,3100,3056,44,missing consecutive dates/predictions or partition/fold boundary
+C,validation,5168,4814,354,missing consecutive dates/predictions or partition/fold boundary

@@ -1,0 +1,104 @@
+{
+  "status": "accepted_provisional",
+  "audited_utc": "2026-12-15T23:36:16.847455+00:00",
+  "full_scientific_acceptance": false,
+  "computational_checkpoint_sha256": "561e7005ffe6b9351cbb132541982ca6f51ace0cd2305d7065153e34cc518b39",
+  "artifact_cache_hashes": 919,
+  "notebook_marker_sha256": "17f3d9856d538c39688ddfd190c1c40284f041f7a5b09e64d5e5ffeaba0bffbb",
+  "notebooks": [
+    {
+      "path": "notebooks/revised/20261215_final/11_quantile_mlp.ipynb",
+      "code_cells": 6,
+      "unhandled_errors": 0
+    },
+    {
+      "path": "notebooks/revised/20261215_final/08_dry_window_backtest.ipynb",
+      "code_cells": 6,
+      "unhandled_errors": 0
+    },
+    {
+      "path": "notebooks/revised/20261215_final/10_robustness.ipynb",
+      "code_cells": 11,
+      "unhandled_errors": 0
+    }
+  ],
+  "fit_counts": {
+    "quantile_fit_log": {
+      "records": 126,
+      "reused": 0,
+      "new": 126
+    },
+    "robustness_fit_log": {
+      "records": 315,
+      "reused": 90,
+      "new": 225
+    }
+  },
+  "probability_score_groups": 294,
+  "robustness_score_groups": 63,
+  "agriculture_window_coverage": [
+    {
+      "protocol": "A",
+      "partition": "test",
+      "candidate_starts": 1280,
+      "evaluated_windows": 1172,
+      "unavailable_windows": 108,
+      "reason": "missing consecutive dates/predictions or partition/fold boundary"
+    },
+    {
+      "protocol": "A",
+      "partition": "validation",
+      "candidate_starts": 7059,
+      "evaluated_windows": 2992,
+      "unavailable_windows": 4067,
+      "reason": "missing consecutive dates/predictions or partition/fold boundary"
+    },
+    {
+      "protocol": "B",
+      "partition": "test",
+      "candidate_starts": 3100,
+      "evaluated_windows": 3056,
+      "unavailable_windows": 44,
+      "reason": "missing consecutive dates/predictions or partition/fold boundary"
+    },
+    {
+      "protocol": "B",
+      "partition": "validation",
+      "candidate_starts": 1901,
+      "evaluated_windows": 1809,
+      "unavailable_windows": 92,
+      "reason": "missing consecutive dates/predictions or partition/fold boundary"
+    },
+    {
+      "protocol": "C",
+      "partition": "test",
+      "candidate_starts": 3100,
+      "evaluated_windows": 3056,
+      "unavailable_windows": 44,
+      "reason": "missing consecutive dates/predictions or partition/fold boundary"
+    },
+    {
+      "protocol": "C",
+      "partition": "validation",
+      "candidate_starts": 5168,
+      "evaluated_windows": 4814,
+      "unavailable_windows": 354,
+      "reason": "missing consecutive dates/predictions or partition/fold boundary"
+    }
+  ],
+  "checks": [
+    "fingerprints and all saved artifact/cache/notebook hashes",
+    "all fit masks, keys and finite predictions",
+    "source targets and complete protocol/lead/partition populations",
+    "CRPS, BSS and interval score recalculation",
+    "independent date/fold window alignment and all 60 window-rule rows",
+    "robustness MAE/RMSE recalculation and QC clean-population score parity",
+    "no training, model inference, notebook execution or source checkpoint changes"
+  ],
+  "limits": [
+    "provisional budget and prior holdout exposure remain disclosed",
+    "bootstrap interval endpoints not independently regenerated in this audit",
+    "exit code was not captured in pasted terminal; runner and notebook completion verified",
+    "post-completion Tee logging shutdown error fixed separately; original evidence preserved"
+  ]
+}

@@ -1,6 +1,9 @@
 """The restart guard must check live sources, including newly added source files."""
 import importlib.util
+import io
 import json
+import subprocess
+import sys
 
 import pytest
 
@@ -76,3 +79,35 @@ def test_recorded_runtime_environment_is_checked(tmp_path):
     path.write_text(json.dumps(expected), encoding='utf-8')
     with pytest.raises(RuntimeError, match='environment changed'):
         runner.verify_environment(tmp_path)
+
+
+def test_tee_shutdown_preserves_borrowed_streams():
+    console, log = io.StringIO(), io.StringIO()
+    stream = runner.Tee(console, log)
+    assert stream.write('saved output\n') == 13
+    stream.close()
+    assert console.getvalue() == log.getvalue() == 'saved output\n'
+    assert not console.closed and not log.closed
+    log.close()  # the runner owns its log and closes it before logging.shutdown()
+    stream.close()
+    stream.flush()
+    assert not console.closed
+
+
+def test_absl_shutdown_after_redirected_runner_log(tmp_path):
+    code = '''
+import sys
+from contextlib import redirect_stderr
+from pathlib import Path
+from scripts.run_final import Tee
+with Path(sys.argv[1]).open('w', encoding='utf-8') as log:
+    with redirect_stderr(Tee(sys.stderr, log)):
+        from absl import logging
+        logging.warning('shutdown regression check')
+print('finished')
+'''
+    path = tmp_path / 'shutdown.log'
+    result = subprocess.run([sys.executable, '-c', code, str(path)], cwd=ROOT, capture_output=True, text=True)
+    assert result.returncode == 0, result.stderr
+    assert 'finished' in result.stdout and 'shutdown regression check' in path.read_text()
+    assert 'Exception ignored' not in result.stderr and 'AttributeError' not in result.stderr

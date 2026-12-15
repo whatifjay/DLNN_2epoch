@@ -1,0 +1,500 @@
+Runner started 2026-12-15T21:30:13.527854+00:00 PID19956
+S01: reused verified compatible artifacts
+S02: reused verified compatible artifacts
+S03: reused verified compatible artifacts
+S04: reused verified compatible artifacts
+S05: reused verified compatible artifacts
+S06: reused verified compatible artifacts
+S07 11_probabilistic: starting 2026-12-15T21:30:16.832672+00:00
+S07 quantile MLP 1/105 A lead1 fold/member0 reused=False
+S07 quantile MLP 2/105 A lead1 fold/member1 reused=False
+S07 quantile MLP 3/105 A lead1 fold/member2 reused=False
+S07 quantile MLP 4/105 A lead1 fold/member3 reused=False
+S07 quantile MLP 5/105 A lead1 fold/member4 reused=False
+S07 quantile MLP 6/105 A lead2 fold/member1 reused=False
+S07 quantile MLP 7/105 A lead2 fold/member0 reused=False
+S07 quantile MLP 8/105 A lead2 fold/member2 reused=False
+S07 quantile MLP 9/105 A lead2 fold/member3 reused=False
+S07 quantile MLP 10/105 A lead2 fold/member4 reused=False
+S07 quantile MLP 11/105 A lead3 fold/member0 reused=False
+S07 quantile MLP 12/105 A lead3 fold/member1 reused=False
+S07 quantile MLP 13/105 A lead3 fold/member2 reused=False
+S07 quantile MLP 14/105 A lead3 fold/member3 reused=False
+S07 quantile MLP 15/105 A lead3 fold/member4 reused=False
+S07 quantile MLP 16/105 A lead4 fold/member0 reused=False
+S07 quantile MLP 17/105 A lead4 fold/member1 reused=False
+S07 quantile MLP 18/105 A lead4 fold/member2 reused=False
+S07 quantile MLP 19/105 A lead4 fold/member3 reused=False
+S07 quantile MLP 20/105 A lead4 fold/member4 reused=False
+S07 quantile MLP 21/105 A lead5 fold/member0 reused=False
+S07 quantile MLP 22/105 A lead5 fold/member1 reused=False
+S07 quantile MLP 23/105 A lead5 fold/member2 reused=False
+S07 quantile MLP 24/105 A lead5 fold/member3 reused=False
+S07 quantile MLP 25/105 A lead5 fold/member4 reused=False
+S07 quantile MLP 26/105 A lead6 fold/member0 reused=False
+S07 quantile MLP 27/105 A lead6 fold/member1 reused=False
+S07 quantile MLP 28/105 A lead6 fold/member2 reused=False
+S07 quantile MLP 29/105 A lead6 fold/member3 reused=False
+S07 quantile MLP 30/105 A lead6 fold/member4 reused=False
+S07 quantile MLP 31/105 A lead7 fold/member0 reused=False
+S07 quantile MLP 32/105 A lead7 fold/member1 reused=False
+S07 quantile MLP 33/105 A lead7 fold/member2 reused=False
+S07 quantile MLP 34/105 A lead7 fold/member4 reused=False
+S07 quantile MLP 35/105 A lead7 fold/member3 reused=False
+S07 quantile MLP 36/105 B lead1 fold/member0 reused=False
+S07 quantile MLP 37/105 B lead1 fold/member1 reused=False
+S07 quantile MLP 38/105 B lead1 fold/member2 reused=False
+S07 quantile MLP 39/105 B lead1 fold/member3 reused=False
+S07 quantile MLP 40/105 B lead1 fold/member4 reused=False
+S07 quantile MLP 41/105 B lead2 fold/member0 reused=False
+S07 quantile MLP 42/105 B lead2 fold/member1 reused=False
+S07 quantile MLP 43/105 B lead2 fold/member2 reused=False
+S07 quantile MLP 44/105 B lead2 fold/member3 reused=False
+S07 quantile MLP 45/105 B lead3 fold/member0 reused=False
+S07 quantile MLP 46/105 B lead2 fold/member4 reused=False
+S07 quantile MLP 47/105 B lead3 fold/member2 reused=False
+S07 quantile MLP 48/105 B lead3 fold/member1 reused=False
+S07 quantile MLP 49/105 B lead3 fold/member4 reused=False
+S07 quantile MLP 50/105 B lead3 fold/member3 reused=False
+S07 quantile MLP 51/105 B lead4 fold/member0 reused=False
+S07 quantile MLP 52/105 B lead4 fold/member2 reused=False
+S07 quantile MLP 53/105 B lead4 fold/member1 reused=False
+S07 quantile MLP 54/105 B lead4 fold/member3 reused=False
+S07 quantile MLP 55/105 B lead5 fold/member0 reused=False
+S07 quantile MLP 56/105 B lead5 fold/member1 reused=False
+S07 quantile MLP 57/105 B lead4 fold/member4 reused=False
+S07 quantile MLP 58/105 B lead5 fold/member2 reused=False
+S07 quantile MLP 59/105 B lead5 fold/member3 reused=False
+S07 quantile MLP 60/105 B lead5 fold/member4 reused=False
+S07 quantile MLP 61/105 B lead6 fold/member0 reused=False
+S07 quantile MLP 62/105 B lead6 fold/member1 reused=False
+S07 quantile MLP 63/105 B lead6 fold/member2 reused=False
+S07 quantile MLP 64/105 B lead6 fold/member3 reused=False
+S07 quantile MLP 65/105 B lead7 fold/member0 reused=False
+S07 quantile MLP 66/105 B lead6 fold/member4 reused=False
+S07 quantile MLP 67/105 B lead7 fold/member1 reused=False
+S07 quantile MLP 68/105 B lead7 fold/member2 reused=False
+S07 quantile MLP 69/105 B lead7 fold/member3 reused=False
+S07 quantile MLP 70/105 B lead7 fold/member4 reused=False
+S07 quantile MLP 71/105 C lead1 fold/member0 reused=False
+S07 quantile MLP 72/105 C lead1 fold/member1 reused=False
+S07 quantile MLP 73/105 C lead1 fold/member2 reused=False
+S07 quantile MLP 74/105 C lead1 fold/member3 reused=False
+S07 quantile MLP 75/105 C lead1 fold/member4 reused=False
+S07 quantile MLP 76/105 C lead2 fold/member0 reused=False
+S07 quantile MLP 77/105 C lead2 fold/member1 reused=False
+S07 quantile MLP 78/105 C lead2 fold/member2 reused=False
+S07 quantile MLP 79/105 C lead2 fold/member3 reused=False
+S07 quantile MLP 80/105 C lead2 fold/member4 reused=False
+S07 quantile MLP 81/105 C lead3 fold/member0 reused=False
+S07 quantile MLP 82/105 C lead3 fold/member1 reused=False
+S07 quantile MLP 83/105 C lead3 fold/member2 reused=False
+S07 quantile MLP 84/105 C lead3 fold/member3 reused=False
+S07 quantile MLP 85/105 C lead3 fold/member4 reused=False
+S07 quantile MLP 86/105 C lead4 fold/member0 reused=False
+S07 quantile MLP 87/105 C lead4 fold/member1 reused=False
+S07 quantile MLP 88/105 C lead4 fold/member2 reused=False
+S07 quantile MLP 89/105 C lead4 fold/member3 reused=False
+S07 quantile MLP 90/105 C lead4 fold/member4 reused=False
+S07 quantile MLP 91/105 C lead5 fold/member0 reused=False
+S07 quantile MLP 92/105 C lead5 fold/member1 reused=False
+S07 quantile MLP 93/105 C lead5 fold/member2 reused=False
+S07 quantile MLP 94/105 C lead5 fold/member4 reused=False
+S07 quantile MLP 95/105 C lead5 fold/member3 reused=False
+S07 quantile MLP 96/105 C lead6 fold/member1 reused=False
+S07 quantile MLP 97/105 C lead6 fold/member0 reused=False
+S07 quantile MLP 98/105 C lead6 fold/member2 reused=False
+S07 quantile MLP 99/105 C lead6 fold/member3 reused=False
+S07 quantile MLP 100/105 C lead6 fold/member4 reused=False
+S07 quantile MLP 101/105 C lead7 fold/member1 reused=False
+S07 quantile MLP 102/105 C lead7 fold/member0 reused=False
+S07 quantile MLP 103/105 C lead7 fold/member2 reused=False
+S07 quantile MLP 104/105 C lead7 fold/member3 reused=False
+S07 quantile MLP 105/105 C lead7 fold/member4 reused=False
+S07 quantile MLP 1/21 A lead2 fold/member0 reused=False
+S07 quantile MLP 2/21 A lead1 fold/member0 reused=False
+S07 quantile MLP 3/21 A lead3 fold/member0 reused=False
+S07 quantile MLP 4/21 A lead4 fold/member0 reused=False
+S07 quantile MLP 5/21 A lead5 fold/member0 reused=False
+S07 quantile MLP 6/21 A lead6 fold/member0 reused=False
+S07 quantile MLP 7/21 A lead7 fold/member0 reused=False
+S07 quantile MLP 8/21 B lead1 fold/member0 reused=False
+S07 quantile MLP 9/21 B lead2 fold/member0 reused=False
+S07 quantile MLP 10/21 B lead4 fold/member0 reused=False
+S07 quantile MLP 11/21 B lead3 fold/member0 reused=False
+S07 quantile MLP 12/21 B lead5 fold/member0 reused=False
+S07 quantile MLP 13/21 B lead6 fold/member0 reused=False
+S07 quantile MLP 14/21 B lead7 fold/member0 reused=False
+S07 quantile MLP 15/21 C lead1 fold/member0 reused=False
+S07 quantile MLP 16/21 C lead2 fold/member0 reused=False
+S07 quantile MLP 17/21 C lead3 fold/member0 reused=False
+S07 quantile MLP 18/21 C lead5 fold/member0 reused=False
+S07 quantile MLP 19/21 C lead4 fold/member0 reused=False
+S07 quantile MLP 20/21 C lead6 fold/member0 reused=False
+S07 quantile MLP 21/21 C lead7 fold/member0 reused=False
+S07 08_agriculture: starting 2026-12-15T22:20:36.188987+00:00
+S07 10_robustness: starting 2026-12-15T22:21:12.495425+00:00
+S07 robustness Huber delta1 1/315 A lead1 fold/member0 reused=False
+S07 robustness Huber delta1 2/315 A lead1 fold/member1 reused=False
+S07 robustness Huber delta1 3/315 A lead1 fold/member3 reused=False
+S07 robustness Huber delta1 4/315 A lead1 fold/member2 reused=False
+S07 robustness Huber delta1 5/315 A lead1 fold/member4 reused=False
+S07 robustness Huber delta1 6/315 A lead3 fold/member0 reused=False
+S07 robustness Huber delta1 7/315 A lead3 fold/member1 reused=False
+S07 robustness Huber delta1 8/315 A lead3 fold/member2 reused=False
+S07 robustness Huber delta1 9/315 A lead3 fold/member3 reused=False
+S07 robustness Huber delta1 10/315 A lead3 fold/member4 reused=False
+S07 robustness Huber delta1 11/315 A lead7 fold/member0 reused=False
+S07 robustness Huber delta1 12/315 A lead7 fold/member1 reused=False
+S07 robustness Huber delta1 13/315 A lead7 fold/member2 reused=False
+S07 robustness Huber delta1 14/315 A lead7 fold/member3 reused=False
+S07 robustness Huber delta2 15/315 A lead1 fold/member0 reused=False
+S07 robustness Huber delta1 16/315 A lead7 fold/member4 reused=False
+S07 robustness Huber delta2 17/315 A lead1 fold/member1 reused=False
+S07 robustness Huber delta2 18/315 A lead1 fold/member3 reused=False
+S07 robustness Huber delta2 19/315 A lead1 fold/member2 reused=False
+S07 robustness Huber delta2 20/315 A lead3 fold/member0 reused=False
+S07 robustness Huber delta2 21/315 A lead1 fold/member4 reused=False
+S07 robustness Huber delta2 22/315 A lead3 fold/member1 reused=False
+S07 robustness Huber delta2 23/315 A lead3 fold/member2 reused=False
+S07 robustness Huber delta2 24/315 A lead3 fold/member4 reused=False
+S07 robustness Huber delta2 25/315 A lead3 fold/member3 reused=False
+S07 robustness Huber delta2 26/315 A lead7 fold/member0 reused=False
+S07 robustness Huber delta2 27/315 A lead7 fold/member1 reused=False
+S07 robustness Huber delta2 28/315 A lead7 fold/member3 reused=False
+S07 robustness Huber delta2 29/315 A lead7 fold/member2 reused=False
+S07 MLP_huber 30/315 A lead1 fold/member0 reused=True
+S07 MLP_huber 31/315 A lead1 fold/member1 reused=True
+S07 MLP_huber 32/315 A lead1 fold/member2 reused=True
+S07 MLP_huber 33/315 A lead1 fold/member3 reused=True
+S07 MLP_huber 34/315 A lead1 fold/member4 reused=True
+S07 MLP_huber 35/315 A lead3 fold/member0 reused=True
+S07 MLP_huber 36/315 A lead3 fold/member1 reused=True
+S07 MLP_huber 37/315 A lead3 fold/member2 reused=True
+S07 MLP_huber 38/315 A lead3 fold/member3 reused=True
+S07 MLP_huber 39/315 A lead3 fold/member4 reused=True
+S07 MLP_huber 40/315 A lead7 fold/member0 reused=True
+S07 MLP_huber 41/315 A lead7 fold/member1 reused=True
+S07 MLP_huber 42/315 A lead7 fold/member2 reused=True
+S07 MLP_huber 43/315 A lead7 fold/member3 reused=True
+S07 MLP_huber 44/315 A lead7 fold/member4 reused=True
+S07 robustness Huber delta10 45/315 A lead1 fold/member0 reused=False
+S07 robustness Huber delta10 46/315 A lead1 fold/member1 reused=False
+S07 robustness Huber delta2 47/315 A lead7 fold/member4 reused=False
+S07 robustness Huber delta10 48/315 A lead1 fold/member3 reused=False
+S07 robustness Huber delta10 49/315 A lead1 fold/member2 reused=False
+S07 robustness Huber delta10 50/315 A lead3 fold/member0 reused=False
+S07 robustness Huber delta10 51/315 A lead1 fold/member4 reused=False
+S07 robustness Huber delta10 52/315 A lead3 fold/member1 reused=False
+S07 robustness Huber delta10 53/315 A lead3 fold/member2 reused=False
+S07 robustness Huber delta10 54/315 A lead3 fold/member3 reused=False
+S07 robustness Huber delta10 55/315 A lead7 fold/member0 reused=False
+S07 robustness Huber delta10 56/315 A lead3 fold/member4 reused=False
+S07 robustness Huber delta10 57/315 A lead7 fold/member1 reused=False
+S07 robustness Huber delta10 58/315 A lead7 fold/member3 reused=False
+S07 robustness Huber delta10 59/315 A lead7 fold/member2 reused=False
+S07 MLP_mse 60/315 A lead1 fold/member0 reused=True
+S07 MLP_mse 61/315 A lead1 fold/member1 reused=True
+S07 MLP_mse 62/315 A lead1 fold/member2 reused=True
+S07 MLP_mse 63/315 A lead1 fold/member3 reused=True
+S07 MLP_mse 64/315 A lead1 fold/member4 reused=True
+S07 MLP_mse 65/315 A lead3 fold/member0 reused=True
+S07 MLP_mse 66/315 A lead3 fold/member1 reused=True
+S07 MLP_mse 67/315 A lead3 fold/member2 reused=True
+S07 MLP_mse 68/315 A lead3 fold/member3 reused=True
+S07 MLP_mse 69/315 A lead3 fold/member4 reused=True
+S07 MLP_mse 70/315 A lead7 fold/member0 reused=True
+S07 MLP_mse 71/315 A lead7 fold/member1 reused=True
+S07 MLP_mse 72/315 A lead7 fold/member2 reused=True
+S07 MLP_mse 73/315 A lead7 fold/member3 reused=True
+S07 MLP_mse 74/315 A lead7 fold/member4 reused=True
+S07 robustness pinball median 75/315 A lead1 fold/member0 reused=False
+S07 robustness Huber delta10 76/315 A lead7 fold/member4 reused=False
+S07 robustness pinball median 77/315 A lead1 fold/member1 reused=False
+S07 robustness pinball median 78/315 A lead1 fold/member3 reused=False
+S07 robustness pinball median 79/315 A lead1 fold/member2 reused=False
+S07 robustness pinball median 80/315 A lead1 fold/member4 reused=False
+S07 robustness pinball median 81/315 A lead3 fold/member0 reused=False
+S07 robustness pinball median 82/315 A lead3 fold/member1 reused=False
+S07 robustness pinball median 83/315 A lead3 fold/member2 reused=False
+S07 robustness pinball median 84/315 A lead3 fold/member4 reused=False
+S07 robustness pinball median 85/315 A lead3 fold/member3 reused=False
+S07 robustness pinball median 86/315 A lead7 fold/member0 reused=False
+S07 robustness pinball median 87/315 A lead7 fold/member1 reused=False
+S07 robustness pinball median 88/315 A lead7 fold/member2 reused=False
+S07 robustness pinball median 89/315 A lead7 fold/member3 reused=False
+S07 robustness ReduceLROnPlateau 90/315 A lead1 fold/member0 reused=False
+S07 robustness ReduceLROnPlateau 91/315 A lead1 fold/member1 reused=False
+S07 robustness pinball median 92/315 A lead7 fold/member4 reused=False
+S07 robustness ReduceLROnPlateau 93/315 A lead1 fold/member2 reused=False
+S07 robustness ReduceLROnPlateau 94/315 A lead1 fold/member3 reused=False
+S07 robustness ReduceLROnPlateau 95/315 A lead3 fold/member0 reused=False
+S07 robustness ReduceLROnPlateau 96/315 A lead1 fold/member4 reused=False
+S07 robustness ReduceLROnPlateau 97/315 A lead3 fold/member1 reused=False
+S07 robustness ReduceLROnPlateau 98/315 A lead3 fold/member3 reused=False
+S07 robustness ReduceLROnPlateau 99/315 A lead3 fold/member2 reused=False
+S07 robustness ReduceLROnPlateau 100/315 A lead7 fold/member0 reused=False
+S07 robustness ReduceLROnPlateau 101/315 A lead3 fold/member4 reused=False
+S07 robustness ReduceLROnPlateau 102/315 A lead7 fold/member1 reused=False
+S07 robustness ReduceLROnPlateau 103/315 A lead7 fold/member2 reused=False
+S07 robustness ReduceLROnPlateau 104/315 A lead7 fold/member3 reused=False
+S07 robustness ReduceLROnPlateau 105/315 A lead7 fold/member4 reused=False
+S07 robustness Huber delta1 106/315 B lead1 fold/member0 reused=False
+S07 robustness Huber delta1 107/315 B lead1 fold/member2 reused=False
+S07 robustness Huber delta1 108/315 B lead1 fold/member1 reused=False
+S07 robustness Huber delta1 109/315 B lead1 fold/member4 reused=False
+S07 robustness Huber delta1 110/315 B lead1 fold/member3 reused=False
+S07 robustness Huber delta1 111/315 B lead3 fold/member0 reused=False
+S07 robustness Huber delta1 112/315 B lead3 fold/member2 reused=False
+S07 robustness Huber delta1 113/315 B lead3 fold/member1 reused=False
+S07 robustness Huber delta1 114/315 B lead3 fold/member3 reused=False
+S07 robustness Huber delta1 115/315 B lead7 fold/member0 reused=False
+S07 robustness Huber delta1 116/315 B lead3 fold/member4 reused=False
+S07 robustness Huber delta1 117/315 B lead7 fold/member1 reused=False
+S07 robustness Huber delta1 118/315 B lead7 fold/member2 reused=False
+S07 robustness Huber delta1 119/315 B lead7 fold/member4 reused=False
+S07 robustness Huber delta1 120/315 B lead7 fold/member3 reused=False
+S07 robustness Huber delta2 121/315 B lead1 fold/member0 reused=False
+S07 robustness Huber delta2 122/315 B lead1 fold/member1 reused=False
+S07 robustness Huber delta2 123/315 B lead1 fold/member2 reused=False
+S07 robustness Huber delta2 124/315 B lead1 fold/member3 reused=False
+S07 robustness Huber delta2 125/315 B lead1 fold/member4 reused=False
+S07 robustness Huber delta2 126/315 B lead3 fold/member0 reused=False
+S07 robustness Huber delta2 127/315 B lead3 fold/member1 reused=False
+S07 robustness Huber delta2 128/315 B lead3 fold/member2 reused=False
+S07 robustness Huber delta2 129/315 B lead3 fold/member3 reused=False
+S07 robustness Huber delta2 130/315 B lead7 fold/member0 reused=False
+S07 robustness Huber delta2 131/315 B lead3 fold/member4 reused=False
+S07 robustness Huber delta2 132/315 B lead7 fold/member1 reused=False
+S07 robustness Huber delta2 133/315 B lead7 fold/member2 reused=False
+S07 robustness Huber delta2 134/315 B lead7 fold/member4 reused=False
+S07 MLP_huber 135/315 B lead1 fold/member0 reused=True
+S07 MLP_huber 136/315 B lead1 fold/member1 reused=True
+S07 MLP_huber 137/315 B lead1 fold/member2 reused=True
+S07 MLP_huber 138/315 B lead1 fold/member3 reused=True
+S07 MLP_huber 139/315 B lead1 fold/member4 reused=True
+S07 MLP_huber 140/315 B lead3 fold/member0 reused=True
+S07 MLP_huber 141/315 B lead3 fold/member1 reused=True
+S07 MLP_huber 142/315 B lead3 fold/member2 reused=True
+S07 MLP_huber 143/315 B lead3 fold/member3 reused=True
+S07 MLP_huber 144/315 B lead3 fold/member4 reused=True
+S07 MLP_huber 145/315 B lead7 fold/member0 reused=True
+S07 MLP_huber 146/315 B lead7 fold/member1 reused=True
+S07 MLP_huber 147/315 B lead7 fold/member2 reused=True
+S07 MLP_huber 148/315 B lead7 fold/member3 reused=True
+S07 MLP_huber 149/315 B lead7 fold/member4 reused=True
+S07 robustness Huber delta2 150/315 B lead7 fold/member3 reused=False
+S07 robustness Huber delta10 151/315 B lead1 fold/member0 reused=False
+S07 robustness Huber delta10 152/315 B lead1 fold/member1 reused=False
+S07 robustness Huber delta10 153/315 B lead1 fold/member2 reused=False
+S07 robustness Huber delta10 154/315 B lead1 fold/member3 reused=False
+S07 robustness Huber delta10 155/315 B lead1 fold/member4 reused=False
+S07 robustness Huber delta10 156/315 B lead3 fold/member0 reused=False
+S07 robustness Huber delta10 157/315 B lead3 fold/member2 reused=False
+S07 robustness Huber delta10 158/315 B lead3 fold/member1 reused=False
+S07 robustness Huber delta10 159/315 B lead3 fold/member4 reused=False
+S07 robustness Huber delta10 160/315 B lead3 fold/member3 reused=False
+S07 robustness Huber delta10 161/315 B lead7 fold/member0 reused=False
+S07 robustness Huber delta10 162/315 B lead7 fold/member2 reused=False
+S07 robustness Huber delta10 163/315 B lead7 fold/member1 reused=False
+S07 robustness Huber delta10 164/315 B lead7 fold/member4 reused=False
+S07 MLP_mse 165/315 B lead1 fold/member0 reused=True
+S07 MLP_mse 166/315 B lead1 fold/member1 reused=True
+S07 MLP_mse 167/315 B lead1 fold/member2 reused=True
+S07 MLP_mse 168/315 B lead1 fold/member3 reused=True
+S07 MLP_mse 169/315 B lead1 fold/member4 reused=True
+S07 MLP_mse 170/315 B lead3 fold/member0 reused=True
+S07 MLP_mse 171/315 B lead3 fold/member1 reused=True
+S07 MLP_mse 172/315 B lead3 fold/member2 reused=True
+S07 MLP_mse 173/315 B lead3 fold/member3 reused=True
+S07 MLP_mse 174/315 B lead3 fold/member4 reused=True
+S07 MLP_mse 175/315 B lead7 fold/member0 reused=True
+S07 MLP_mse 176/315 B lead7 fold/member1 reused=True
+S07 MLP_mse 177/315 B lead7 fold/member2 reused=True
+S07 MLP_mse 178/315 B lead7 fold/member3 reused=True
+S07 MLP_mse 179/315 B lead7 fold/member4 reused=True
+S07 robustness Huber delta10 180/315 B lead7 fold/member3 reused=False
+S07 robustness pinball median 181/315 B lead1 fold/member0 reused=False
+S07 robustness pinball median 182/315 B lead1 fold/member1 reused=False
+S07 robustness pinball median 183/315 B lead1 fold/member2 reused=False
+S07 robustness pinball median 184/315 B lead1 fold/member3 reused=False
+S07 robustness pinball median 185/315 B lead1 fold/member4 reused=False
+S07 robustness pinball median 186/315 B lead3 fold/member0 reused=False
+S07 robustness pinball median 187/315 B lead3 fold/member2 reused=False
+S07 robustness pinball median 188/315 B lead3 fold/member1 reused=False
+S07 robustness pinball median 189/315 B lead3 fold/member3 reused=False
+S07 robustness pinball median 190/315 B lead7 fold/member0 reused=False
+S07 robustness pinball median 191/315 B lead3 fold/member4 reused=False
+S07 robustness pinball median 192/315 B lead7 fold/member1 reused=False
+S07 robustness pinball median 193/315 B lead7 fold/member2 reused=False
+S07 robustness pinball median 194/315 B lead7 fold/member3 reused=False
+S07 robustness ReduceLROnPlateau 195/315 B lead1 fold/member0 reused=False
+S07 robustness pinball median 196/315 B lead7 fold/member4 reused=False
+S07 robustness ReduceLROnPlateau 197/315 B lead1 fold/member2 reused=False
+S07 robustness ReduceLROnPlateau 198/315 B lead1 fold/member1 reused=False
+S07 robustness ReduceLROnPlateau 199/315 B lead1 fold/member3 reused=False
+S07 robustness ReduceLROnPlateau 200/315 B lead1 fold/member4 reused=False
+S07 robustness ReduceLROnPlateau 201/315 B lead3 fold/member0 reused=False
+S07 robustness ReduceLROnPlateau 202/315 B lead3 fold/member1 reused=False
+S07 robustness ReduceLROnPlateau 203/315 B lead3 fold/member2 reused=False
+S07 robustness ReduceLROnPlateau 204/315 B lead3 fold/member4 reused=False
+S07 robustness ReduceLROnPlateau 205/315 B lead3 fold/member3 reused=False
+S07 robustness ReduceLROnPlateau 206/315 B lead7 fold/member0 reused=False
+S07 robustness ReduceLROnPlateau 207/315 B lead7 fold/member1 reused=False
+S07 robustness ReduceLROnPlateau 208/315 B lead7 fold/member2 reused=False
+S07 robustness ReduceLROnPlateau 209/315 B lead7 fold/member4 reused=False
+S07 robustness ReduceLROnPlateau 210/315 B lead7 fold/member3 reused=False
+S07 robustness Huber delta1 211/315 C lead1 fold/member0 reused=False
+S07 robustness Huber delta1 212/315 C lead1 fold/member1 reused=False
+S07 robustness Huber delta1 213/315 C lead1 fold/member2 reused=False
+S07 robustness Huber delta1 214/315 C lead1 fold/member3 reused=False
+S07 robustness Huber delta1 215/315 C lead1 fold/member4 reused=False
+S07 robustness Huber delta1 216/315 C lead3 fold/member0 reused=False
+S07 robustness Huber delta1 217/315 C lead3 fold/member1 reused=False
+S07 robustness Huber delta1 218/315 C lead3 fold/member2 reused=False
+S07 robustness Huber delta1 219/315 C lead3 fold/member3 reused=False
+S07 robustness Huber delta1 220/315 C lead3 fold/member4 reused=False
+S07 robustness Huber delta1 221/315 C lead7 fold/member1 reused=False
+S07 robustness Huber delta1 222/315 C lead7 fold/member0 reused=False
+S07 robustness Huber delta1 223/315 C lead7 fold/member2 reused=False
+S07 robustness Huber delta1 224/315 C lead7 fold/member3 reused=False
+S07 robustness Huber delta1 225/315 C lead7 fold/member4 reused=False
+S07 robustness Huber delta2 226/315 C lead1 fold/member0 reused=False
+S07 robustness Huber delta2 227/315 C lead1 fold/member1 reused=False
+S07 robustness Huber delta2 228/315 C lead1 fold/member2 reused=False
+S07 robustness Huber delta2 229/315 C lead1 fold/member3 reused=False
+S07 robustness Huber delta2 230/315 C lead1 fold/member4 reused=False
+S07 robustness Huber delta2 231/315 C lead3 fold/member0 reused=False
+S07 robustness Huber delta2 232/315 C lead3 fold/member1 reused=False
+S07 robustness Huber delta2 233/315 C lead3 fold/member2 reused=False
+S07 robustness Huber delta2 234/315 C lead3 fold/member3 reused=False
+S07 robustness Huber delta2 235/315 C lead3 fold/member4 reused=False
+S07 robustness Huber delta2 236/315 C lead7 fold/member1 reused=False
+S07 robustness Huber delta2 237/315 C lead7 fold/member0 reused=False
+S07 robustness Huber delta2 238/315 C lead7 fold/member2 reused=False
+S07 robustness Huber delta2 239/315 C lead7 fold/member4 reused=False
+S07 MLP_huber 240/315 C lead1 fold/member0 reused=True
+S07 MLP_huber 241/315 C lead1 fold/member1 reused=True
+S07 MLP_huber 242/315 C lead1 fold/member2 reused=True
+S07 MLP_huber 243/315 C lead1 fold/member3 reused=True
+S07 MLP_huber 244/315 C lead1 fold/member4 reused=True
+S07 MLP_huber 245/315 C lead3 fold/member0 reused=True
+S07 MLP_huber 246/315 C lead3 fold/member1 reused=True
+S07 MLP_huber 247/315 C lead3 fold/member2 reused=True
+S07 MLP_huber 248/315 C lead3 fold/member3 reused=True
+S07 MLP_huber 249/315 C lead3 fold/member4 reused=True
+S07 MLP_huber 250/315 C lead7 fold/member0 reused=True
+S07 MLP_huber 251/315 C lead7 fold/member1 reused=True
+S07 MLP_huber 252/315 C lead7 fold/member2 reused=True
+S07 MLP_huber 253/315 C lead7 fold/member3 reused=True
+S07 MLP_huber 254/315 C lead7 fold/member4 reused=True
+S07 robustness Huber delta2 255/315 C lead7 fold/member3 reused=False
+S07 robustness Huber delta10 256/315 C lead1 fold/member0 reused=False
+S07 robustness Huber delta10 257/315 C lead1 fold/member2 reused=False
+S07 robustness Huber delta10 258/315 C lead1 fold/member1 reused=False
+S07 robustness Huber delta10 259/315 C lead1 fold/member4 reused=False
+S07 robustness Huber delta10 260/315 C lead1 fold/member3 reused=False
+S07 robustness Huber delta10 261/315 C lead3 fold/member0 reused=False
+S07 robustness Huber delta10 262/315 C lead3 fold/member1 reused=False
+S07 robustness Huber delta10 263/315 C lead3 fold/member3 reused=False
+S07 robustness Huber delta10 264/315 C lead3 fold/member2 reused=False
+S07 robustness Huber delta10 265/315 C lead3 fold/member4 reused=False
+S07 robustness Huber delta10 266/315 C lead7 fold/member1 reused=False
+S07 robustness Huber delta10 267/315 C lead7 fold/member0 reused=False
+S07 robustness Huber delta10 268/315 C lead7 fold/member2 reused=False
+S07 robustness Huber delta10 269/315 C lead7 fold/member4 reused=False
+S07 MLP_mse 270/315 C lead1 fold/member0 reused=True
+S07 MLP_mse 271/315 C lead1 fold/member1 reused=True
+S07 MLP_mse 272/315 C lead1 fold/member2 reused=True
+S07 MLP_mse 273/315 C lead1 fold/member3 reused=True
+S07 MLP_mse 274/315 C lead1 fold/member4 reused=True
+S07 MLP_mse 275/315 C lead3 fold/member0 reused=True
+S07 MLP_mse 276/315 C lead3 fold/member1 reused=True
+S07 MLP_mse 277/315 C lead3 fold/member2 reused=True
+S07 MLP_mse 278/315 C lead3 fold/member3 reused=True
+S07 MLP_mse 279/315 C lead3 fold/member4 reused=True
+S07 MLP_mse 280/315 C lead7 fold/member0 reused=True
+S07 MLP_mse 281/315 C lead7 fold/member1 reused=True
+S07 MLP_mse 282/315 C lead7 fold/member2 reused=True
+S07 MLP_mse 283/315 C lead7 fold/member3 reused=True
+S07 MLP_mse 284/315 C lead7 fold/member4 reused=True
+S07 robustness Huber delta10 285/315 C lead7 fold/member3 reused=False
+S07 robustness pinball median 286/315 C lead1 fold/member0 reused=False
+S07 robustness pinball median 287/315 C lead1 fold/member1 reused=False
+S07 robustness pinball median 288/315 C lead1 fold/member2 reused=False
+S07 robustness pinball median 289/315 C lead1 fold/member3 reused=False
+S07 robustness pinball median 290/315 C lead1 fold/member4 reused=False
+S07 robustness pinball median 291/315 C lead3 fold/member1 reused=False
+S07 robustness pinball median 292/315 C lead3 fold/member0 reused=False
+S07 robustness pinball median 293/315 C lead3 fold/member3 reused=False
+S07 robustness pinball median 294/315 C lead3 fold/member2 reused=False
+S07 robustness pinball median 295/315 C lead3 fold/member4 reused=False
+S07 robustness pinball median 296/315 C lead7 fold/member0 reused=False
+S07 robustness pinball median 297/315 C lead7 fold/member1 reused=False
+S07 robustness pinball median 298/315 C lead7 fold/member2 reused=False
+S07 robustness pinball median 299/315 C lead7 fold/member3 reused=False
+S07 robustness pinball median 300/315 C lead7 fold/member4 reused=False
+S07 robustness ReduceLROnPlateau 301/315 C lead1 fold/member0 reused=False
+S07 robustness ReduceLROnPlateau 302/315 C lead1 fold/member2 reused=False
+S07 robustness ReduceLROnPlateau 303/315 C lead1 fold/member1 reused=False
+S07 robustness ReduceLROnPlateau 304/315 C lead1 fold/member4 reused=False
+S07 robustness ReduceLROnPlateau 305/315 C lead1 fold/member3 reused=False
+S07 robustness ReduceLROnPlateau 306/315 C lead3 fold/member1 reused=False
+S07 robustness ReduceLROnPlateau 307/315 C lead3 fold/member0 reused=False
+S07 robustness ReduceLROnPlateau 308/315 C lead3 fold/member2 reused=False
+S07 robustness ReduceLROnPlateau 309/315 C lead3 fold/member3 reused=False
+S07 robustness ReduceLROnPlateau 310/315 C lead3 fold/member4 reused=False
+S07 robustness ReduceLROnPlateau 311/315 C lead7 fold/member1 reused=False
+S07 robustness ReduceLROnPlateau 312/315 C lead7 fold/member0 reused=False
+S07 robustness ReduceLROnPlateau 313/315 C lead7 fold/member2 reused=False
+S07 robustness ReduceLROnPlateau 314/315 C lead7 fold/member3 reused=False
+S07 robustness ReduceLROnPlateau 315/315 C lead7 fold/member4 reused=False
+WARNING:tensorflow:From C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\backend\common\global_state.py:87: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. 
+  saveable.load_own_variables(store)
+S06: reused executed compatible notebooks
+Executing 11_quantile_mlp.ipynb from verified S07 outputs
+Executing 08_dry_window_backtest.ipynb from verified S07 outputs
+Executing 10_robustness.ipynb from verified S07 outputs
+Requested stages and notebook execution completed.

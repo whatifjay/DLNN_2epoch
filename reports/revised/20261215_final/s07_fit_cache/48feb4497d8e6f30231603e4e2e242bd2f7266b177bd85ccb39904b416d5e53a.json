@@ -1,0 +1,66 @@
+{
+  "context": {
+    "config_id": "C_month",
+    "protocol": "C",
+    "lead": 5,
+    "fold": 0,
+    "training": {
+      "max_epochs": 300,
+      "patience": 15,
+      "batch_size": 512,
+      "learning_rate": 0.001,
+      "l2": 0.0001,
+      "huber_delta": 5.0,
+      "inner_fraction": 0.15,
+      "refit_after_inner": true,
+      "final_members": 5,
+      "point_repeats": 5,
+      "quantile_repeats": 3
+    },
+    "identity": {
+      "data_sha256": "6d700c1065a023f18422493f2c0558b061ee447c8249aef24963f014bea88a3a",
+      "split_sha256": "211a15ce251830d412c42f0f99791f04d6005e97f612f31906f814d223d3dc5c"
+    },
+    "cutoff": 50.0,
+    "kind": "quantile",
+    "family": "MLP",
+    "method": "quantile MLP",
+    "repeat": 0,
+    "architecture": {
+      "dropout": 0.2,
+      "layers": 2,
+      "units": 32
+    },
+    "seed": 500,
+    "phase": "final",
+    "exclude_extremes": false,
+    "epochs": 123,
+    "code_sha256": "e4916b44c2adc514d2d9906dd1d8e66aef63554283ac8d3525615a2d18a3a46c",
+    "dependencies": {
+      "training": "687f5adf96827c2ef4738ce0d470a7a6fdfadf9b2feedf368451dc3f890767ab",
+      "experiments": "4834d1a7127a1fec1f4c7af13fd91e09f3f63d5e95612285823dae20a5176e09",
+      "nets": "ed30e0be987ccda148fdfa448511f1c4a95d66bc69a87ba2f201c64253fcc528",
+      "rain": "dcaf6b1e57fd3e6fb98fafd2f66f5397eb7f20a4e2beccce653c80a355ecdf7c",
+      "validation": "99a40132dc4b4d6dfd2e010ff306bf68d20b4ea9521f9e10a3dd52ced81c6991"
+    },
+    "environment": "297c57892e7173941d74ebd3ab590a4bd16a3a243fceb1ecf208134c6b4c45d3",
+    "samples": "863b1d2844f828a395901f535532c33437e77f524078309defa230d331ed898f",
+    "masks": {
+      "train": "4cdba4b3eb9b8bd538004f05154e6e4c8ca2b3d3bc81d894989f33734b42beaa",
+      "score": "b8401aa061cd6c58c860f86259ae374f6921282d796bba5672b9bc385841dd59"
+    }
+  },
+  "fit": {
+    "refit_seconds": 14.631891199969687,
+    "best_epoch": 123,
+    "inference_seconds": 0.02679779997561127,
+    "wall_seconds": 14.878822200000286,
+    "trainable_parameters": 2195,
+    "mask_rows": {
+      "train": 5168,
+      "score": 3100
+    }
+  },
+  "sha256": "debfddedc1c30517fc406fa8ae6ab16e81afa898e0d2338d133cf1d3f93b840e",
+  "creation_freeze_sha256": "e92ef6f4b4544e411d75311759dd0cde018a2a00879debf2c6abcbca660324e7"
+}

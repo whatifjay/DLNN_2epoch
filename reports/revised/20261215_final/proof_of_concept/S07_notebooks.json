@@ -1,0 +1,10 @@
+{
+  "computational_checkpoint": "561e7005ffe6b9351cbb132541982ca6f51ace0cd2305d7065153e34cc518b39",
+  "profile": "proof_of_concept",
+  "completed_utc": "2026-12-15T22:55:27.371240+00:00",
+  "notebooks": {
+    "notebooks/revised/20261215_final/11_quantile_mlp.ipynb": "31ffc4713227cd3829d8559bec437217b08d615c4761ed492cfb4d74adcce9f9",
+    "notebooks/revised/20261215_final/08_dry_window_backtest.ipynb": "3ca4d40f83c4da31c9d4c26b283edd2c20c3a30ec3334b069d3a679373ae1b40",
+    "notebooks/revised/20261215_final/10_robustness.ipynb": "ed226838cf227074d3c12940892bf9e6c5e5ed8256771985c271fb985cccf13e"
+  }
+}

@@ -26,8 +26,13 @@ class Tee:
         return len(text)
 
     def flush(self):
-        self.console.flush()
-        self.log.flush()
+        for stream in (self.console, self.log):
+            if not stream.closed:
+                stream.flush()
+
+    def close(self):
+        # Logging can retain this wrapper after the context exits; callers own both streams.
+        self.flush()
 
 
 def verify_environment(reports):

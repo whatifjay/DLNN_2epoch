@@ -1,0 +1,16 @@
+{
+  "fingerprint": "16235855262701ece588974d27a7287c13a91a54fc494e15e21710523e2185b0",
+  "finished_utc": "2026-12-15T22:21:12.256140+00:00",
+  "artifacts": {
+    "reports/revised/20261215_final/proof_of_concept/agriculture_daily.csv": "284d4b5b882bf75e7f3d220ab0cfd9da196f557541f76117341d8ecfa35e8e69",
+    "reports/revised/20261215_final/proof_of_concept/agriculture_matched.csv": "5f3c8e7b480e96977f10d2420a800a766f65695c90558c525538e4c6eb83f2db",
+    "reports/revised/20261215_final/proof_of_concept/agriculture_tradeoffs.csv": "8e16de4e1a7d1d74c25465462163adb4e9ee6d22b349d44d80b69ac085615103",
+    "reports/revised/20261215_final/proof_of_concept/agriculture_windows.csv": "d3836b84e4c2d3d0396da64af818c6cac4645227128fd86e1f7b49800db3dc86",
+    "reports/revised/20261215_final/proof_of_concept/agriculture_window_coverage.csv": "4eb2aa80c9268aebd139c9926e71827cc3bbe441fcb925c89f1f1e7e089605e8",
+    "reports/revised/20261215_final/proof_of_concept/agriculture_policies.csv": "6b08556765d776b23039572ebb91154656638eb7b82dac9baca518d7be60c46f",
+    "reports/revised/20261215_final/proof_of_concept/agriculture_triggers.csv": "cb78848a445287487c6a342f675e4cd0f2546e00a13909e964cd5c19b97eb41c",
+    "reports/revised/20261215_final/proof_of_concept/agriculture_brier.csv": "328d6ae111fe3bf54f232fcd5442a2f2f6462d6f3006b27b149d9adc9338766f",
+    "reports/revised/20261215_final/proof_of_concept/agriculture_reliability.csv": "c95507fbf0d7f3be21be3d30d10f3b9a089ed92af85d5dc3f60c23a5520e6ad0",
+    "data/processed/revised/20261215_final/proof_of_concept/agriculture_logistic.csv.gz": "9f1abb67242e6c96f6adaff987d59c9648e6d7de0649ff0f0de7855f15573cf3"
+  }
+}
