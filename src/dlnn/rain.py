@@ -42,30 +42,49 @@ def _col(var, k):
     return var if k == 0 else f'{var}_previous_day{k}'
 
 
-def build_rain_table(apply_flags=True, fc=None, obs=None, stations=None):
+def build_rain_table(apply_flags=True, fc=None, obs=None, stations=None, revised_calendar=None):
     """The model table. apply_flags=False keeps the observations notebook 02 flags 'exclude' (used to score the
     test year without the flags, notebook 10). fc / obs / stations default to the interim ECMWF table, the parsed
     SNIRH hours and the station catalogue; tests pass small frames instead."""
     fc = pd.read_csv(ECMWF_COMBINED, parse_dates=['timestamp_utc']) if fc is None else fc.copy()
+    st = pd.read_csv(STATIONS_IN_USE) if stations is None else stations.copy()
+    if revised_calendar is not None and fc.duplicated(['station_code', 'timestamp_utc']).any():
+        raise ValueError('Duplicate forecast station/hour keys')
     for flag in [c for c in fc.columns if c.endswith('_filled')]:
         fc.loc[fc[flag], flag.removesuffix('_filled')] = np.nan
     fc['day'] = rain_day(fc.timestamp_utc)
     fc['block'] = (fc.timestamp_utc - pd.Timedelta('1h')).dt.hour // 3
-    fc = fc[fc.day.between(FIRST_DAY, LAST_DAY)]
+    first, last = revised_calendar if revised_calendar is not None else (FIRST_DAY, LAST_DAY)
+    fc = fc[fc.day.between(first, last)]
 
     # observed daily totals (complete days only)
     obs = pd.read_csv(SNIRH_HOURLY, parse_dates=['timestamp_utc']) if obs is None else obs.copy()
     if apply_flags:
         obs = apply_quality_flags(obs)
+    extra = None
+    if revised_calendar is not None:
+        if obs.duplicated(['station_code', 'timestamp_utc']).any():
+            raise ValueError('Duplicate observation station/hour keys')
+        audit = obs.assign(day=rain_day(obs.timestamp_utc))
+        for column in ('imputed', 'precip_invalid', 'precip_qc_excluded'):
+            if column not in audit:
+                audit[column] = False
+        extra = audit.groupby(['station_code', 'day']).agg(
+            imputed_hours=('imputed', 'sum'), invalid_hours=('precip_invalid', 'sum'),
+            qc_excluded_hours=('precip_qc_excluded', 'sum'))
     obs = obs.dropna(subset=['precip_mm'])
     obs['day'] = rain_day(obs.timestamp_utc)
     od = obs.groupby(['station_code', 'day']).precip_mm.agg(['size', 'sum'])
     od = od[od['size'] == 24]['sum'].rename('obs_mm').reset_index()
+    if revised_calendar is not None:
+        calendar = pd.MultiIndex.from_product([st.code.unique(), pd.date_range(first, last, freq='D')],
+                                               names=['station_code', 'day'])
+        od = od.set_index(['station_code', 'day']).reindex(calendar).reset_index()
 
     key = ['station_code', 'day']
     p_cols, t_cols = [_col('precipitation', k) for k in LEADS], [_col('temperature_2m', k) for k in LEADS]
     g = fc.groupby(key)
-    daily = pd.DataFrame(index=g.size().index)
+    daily = pd.DataFrame(index=g.size().index if revised_calendar is None else calendar)
     for k, (p, t) in enumerate(zip(p_cols, t_cols)):
         daily[f'rain_lead{k}'] = g[p].sum().where(g[p].count() == 24)
         daily[f'temp_lead{k}_mean'] = g[t].mean().where(g[t].count() == 24)
@@ -75,20 +94,33 @@ def build_rain_table(apply_flags=True, fc=None, obs=None, stations=None):
     blocks = gb[p_cols].sum().where(gb[p_cols].count() == 3).unstack('block')
     blocks.columns = [f'rain_lead{p_cols.index(p)}_b{j}' for p, j in blocks.columns]
     daily = daily.join(blocks[[f'rain_lead{k}_b{j}' for k in LEADS for j in range(8)]])
-    region = daily[[f'rain_lead{k}' for k in LEADS]].groupby('day').mean().add_suffix('_region')
+    if revised_calendar is None:
+        region = daily[[f'rain_lead{k}' for k in LEADS]].groupby('day').mean().add_suffix('_region')
+    else:
+        cells = st[['code', 'latitude', 'longitude']].rename(columns={'code': 'station_code'})
+        cells['grid_cell'] = grid_cell(cells.latitude, cells.longitude)
+        cols = [f'rain_lead{k}' for k in LEADS]
+        cell_days = daily[cols].reset_index().merge(cells[['station_code', 'grid_cell']], on='station_code')
+        if (cell_days.groupby(['grid_cell', 'day'])[cols].nunique(dropna=False) > 1).any().any():
+            raise ValueError('Conflicting forecasts within the same selected grid cell')
+        cell_days = cell_days.drop_duplicates(['grid_cell', 'day'])
+        group = cell_days.groupby('day')[cols]
+        region = group.mean().where(group.count() == cells.grid_cell.nunique()).add_suffix('_region')
+        counts = group.count().add_suffix('_region_available_cells')
+        region = region.join(counts)
     daily = daily.reset_index().merge(region.reset_index(), on='day', how='left')
     # lead-k mean temperature of the previous day: issued a day before the lead-k run for D, so no newer information
     prev = daily[key + [f'temp_lead{k}_mean' for k in LEADS]].assign(day=lambda d: d.day + pd.Timedelta(days=1))
     daily = daily.merge(prev.rename(columns={f'temp_lead{k}_mean': f'temp_lead{k}_prev_mean' for k in LEADS}), on=key, how='left')
 
-    df = od.merge(daily, on=key, how='inner')
-    df = df.dropna(subset=[f'rain_lead{k}' for k in LEADS], how='all')     # before the forecast archive starts
+    df = od.merge(daily, on=key, how='inner' if revised_calendar is None else 'left', validate='one_to_one')
+    if revised_calendar is None:
+        df = df.dropna(subset=[f'rain_lead{k}' for k in LEADS], how='all')     # before the forecast archive starts
     lags = od.set_index(key).obs_mm
     for j in range(1, 8):
         prev = lags.rename(f'obs_mm_d{j}').reset_index().assign(day=lambda d, j=j: d.day + pd.Timedelta(days=j))
         df = df.merge(prev, on=key, how='left')
 
-    st = pd.read_csv(STATIONS_IN_USE) if stations is None else stations
     st = st[['code', 'latitude', 'longitude', 'altitude', 'telemetria']]
     st = st.rename(columns={'code': 'station_code', 'altitude': 'altitude_m'}).drop_duplicates('station_code')
     st['telemetry'] = (st.pop('telemetria') == 'SIM').astype(int)
@@ -98,6 +130,12 @@ def build_rain_table(apply_flags=True, fc=None, obs=None, stations=None):
     df['grid_cell'] = grid_cell(df.latitude, df.longitude)
     df['obs_class'] = rain_class(df.obs_mm, 'daily').astype(str)
     df['wet'] = (df.obs_mm >= 1).astype(int)
+    if revised_calendar is not None:
+        df['obs_class'] = df.obs_class.where(df.obs_mm.notna())
+        df['wet'] = df.wet.where(df.obs_mm.notna())
+        df = df.merge(extra.reset_index(), on=key, how='left', validate='one_to_one')
+        df['imputed_day'] = df.imputed_hours > 0
+        df['observed_only'] = df.obs_mm.notna() & ~df.imputed_day
     doy = df.day.dt.day_of_year - 1
     year_len = np.where(df.day.dt.is_leap_year, 366, 365)
     df['doy_sin'], df['doy_cos'] = np.sin(2 * np.pi * doy / year_len), np.cos(2 * np.pi * doy / year_len)
@@ -108,7 +146,10 @@ def build_rain_table(apply_flags=True, fc=None, obs=None, stations=None):
               + [f'rain_lead{k}_b{j}' for k in LEADS for j in range(8)]
               + [f'temp_lead{k}_{s}' for k in LEADS for s in ('mean', 'max', 'min', 'prev_mean')]
               + [f'obs_mm_d{j}' for j in range(1, 8)] + ['doy_sin', 'doy_cos', 'latitude', 'longitude', 'altitude_m'])
-    return df[front + inputs].sort_values(key).reset_index(drop=True)
+    audit_columns = [] if revised_calendar is None else (
+        [f'rain_lead{k}_region_available_cells' for k in LEADS]
+        + ['imputed_hours', 'imputed_day', 'observed_only', 'invalid_hours', 'qc_excluded_hours'])
+    return df[front + inputs + audit_columns].sort_values(key).reset_index(drop=True)
 
 
 def load_rain_table(path=RAIN_TABLE):
@@ -123,18 +164,26 @@ def season(days):
     return pd.to_datetime(pd.Series(days)).dt.month.map(SEASONS).to_numpy()
 
 
-def forecast_features(d, k):
+def forecast_features(d, k, include_temperature=True, strict_missing=False):
     """Inputs a lead-k model may use: only runs issued k or more days ahead (leads k..7) and no observations.
     Rain enters as log1p because daily totals are highly skewed."""
     runs = np.log1p(d[[f'rain_lead{j}' for j in range(k, 8)]])
     blocks = d[[f'rain_lead{k}_b{j}' for j in range(8)]]
-    return pd.DataFrame({
-        'log_total': np.log1p(d[f'rain_lead{k}']), 'log_max3h': np.log1p(blocks.max(axis=1)),
-        'wet_blocks': (blocks >= 0.5).sum(axis=1), 'log_region': np.log1p(d[f'rain_lead{k}_region']),
-        'runs_mean': runs.mean(axis=1), 'runs_spread': runs.std(axis=1, ddof=0),
-        'temp_mean': d[f'temp_lead{k}_mean'], 'temp_range': d[f'temp_lead{k}_max'] - d[f'temp_lead{k}_mean'],
-        'doy_sin': d.doy_sin, 'doy_cos': d.doy_cos, 'lat': d.latitude, 'lon': d.longitude, 'alt': d.altitude_m},
-        index=d.index)
+    wet_blocks = (blocks >= 0.5).sum(axis=1)
+    if strict_missing:
+        wet_blocks = wet_blocks.where(blocks.notna().all(axis=1))
+    values = {
+        'log_total': np.log1p(d[f'rain_lead{k}']),
+        'log_max3h': np.log1p(blocks.max(axis=1, skipna=not strict_missing)),
+        'wet_blocks': wet_blocks,
+        'log_region': np.log1p(d[f'rain_lead{k}_region']),
+        'runs_mean': runs.mean(axis=1, skipna=not strict_missing),
+        'runs_spread': runs.std(axis=1, ddof=0, skipna=not strict_missing)}
+    if include_temperature:
+        values.update(temp_mean=d[f'temp_lead{k}_mean'],
+                      temp_range=d[f'temp_lead{k}_max'] - d[f'temp_lead{k}_mean'])
+    values.update(doy_sin=d.doy_sin, doy_cos=d.doy_cos, lat=d.latitude, lon=d.longitude, alt=d.altitude_m)
+    return pd.DataFrame(values, index=d.index)
 
 
 def temperature_features(d, k):
@@ -152,16 +201,16 @@ def temperature_features(d, k):
     return out
 
 
-def static_inputs(d, k):
+def static_inputs(d, k, include_temperature=True, strict_missing=False):
     """forecast_features plus the raw lead-k forecast in mm: the linear regression's inputs (A2) and the
     SimpleRNN's non-sequence input."""
-    return forecast_features(d, k).assign(forecast=d[f'rain_lead{k}'])
+    return forecast_features(d, k, include_temperature, strict_missing).assign(forecast=d[f'rain_lead{k}'])
 
 
-def model_inputs(d, k):
+def model_inputs(d, k, include_temperature=True, strict_missing=False):
     """The MLP's inputs: static_inputs plus the revision history as columns. Also used by the linear regression
     with the MLP's inputs (A3) and the probability classifier in the backtest, so all see the same information."""
-    return pd.concat([static_inputs(d, k), run_history(d, k)], axis=1)
+    return pd.concat([static_inputs(d, k, include_temperature, strict_missing), run_history(d, k)], axis=1)
 
 
 def run_history(d, k):
@@ -169,7 +218,7 @@ def run_history(d, k):
     return np.log1p(d[[f'rain_lead{j}' for j in range(7, k - 1, -1)]]).add_prefix('log_')
 
 
-def run_sequence(d, k, detail=False):
+def run_sequence(d, k, detail=False, include_temperature=True, strict_missing=False):
     """The revision history as a sequence for a recurrent network: array (rows, 8 - k, features), one step per
     run from lead 7 (oldest) to lead k. Each step carries log1p of that run's daily total and its lead / 7;
     with detail=True also the run's 3-hour shape, regional rain and temperature. Only runs k..7 are used."""
@@ -178,8 +227,15 @@ def run_sequence(d, k, detail=False):
         f = [np.log1p(d[f'rain_lead{j}'].to_numpy(float)), np.full(len(d), j / 7)]
         if detail:
             blocks = d[[f'rain_lead{j}_b{b}' for b in range(8)]].to_numpy(float)
-            f += [np.log1p(blocks.max(axis=1)), (blocks >= 0.5).sum(axis=1), np.log1p(d[f'rain_lead{j}_region'].to_numpy(float)),
-                  d[f'temp_lead{j}_mean'].to_numpy(float), (d[f'temp_lead{j}_max'] - d[f'temp_lead{j}_mean']).to_numpy(float)]
+            maximum = blocks.max(axis=1)
+            wet = (blocks >= 0.5).sum(axis=1).astype(float)
+            if strict_missing:
+                maximum[~np.isfinite(blocks).all(axis=1)] = np.nan
+                wet[~np.isfinite(blocks).all(axis=1)] = np.nan
+            f += [np.log1p(maximum), wet, np.log1p(d[f'rain_lead{j}_region'].to_numpy(float))]
+            if include_temperature:
+                f += [d[f'temp_lead{j}_mean'].to_numpy(float),
+                      (d[f'temp_lead{j}_max'] - d[f'temp_lead{j}_mean']).to_numpy(float)]
         steps.append(np.column_stack(f))
     return np.stack(steps, axis=1)
 
@@ -191,14 +247,14 @@ def linear_residual(X, resid, train):
     return X1 @ beta
 
 
-def amount_baselines(d, k, train):
+def amount_baselines(d, k, train, include_temperature=True, strict_missing=False):
     """Corrected daily rain (mm, floored at 0) from the three baselines for lead k, fitted on `train` rows:
     A0 raw forecast, A1 mean-bias correction by season, A2 linear regression on the residual."""
     f = d[f'rain_lead{k}'].to_numpy(float)
     resid = d.obs_mm.to_numpy(float) - f
     seasons = season(d.day)
     mean_bias = pd.Series(resid[train]).groupby(seasons[train]).mean()
-    X = static_inputs(d, k)
+    X = static_inputs(d, k, include_temperature, strict_missing)
     return {'A0 raw forecast': f,
             'A1 mean-bias correction (lead × season)': np.clip(f + pd.Series(seasons).map(mean_bias).to_numpy(), 0, None),
             'A2 linear regression on the residual': np.clip(f + linear_residual(X, resid, train), 0, None)}

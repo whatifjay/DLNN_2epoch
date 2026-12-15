@@ -1,0 +1,26 @@
+...................F.                                                    [100%]
+================================== FAILURES ===================================
+________ test_revised_region_counts_unique_cells_and_requires_them_all ________
+
+    def test_revised_region_counts_unique_cells_and_requires_them_all():
+        import pandas as pd
+        import pytest
+    
+        from dlnn.rain import build_rain_table
+        fc, obs, st = _tiny_inputs()
+        fc = pd.concat([fc, fc[fc.station_code == 'B'].assign(station_code='C')], ignore_index=True)
+        obs = pd.concat([obs, obs[obs.station_code == 'B'].assign(station_code='C', station_name='C')], ignore_index=True)
+        st = pd.concat([st, st[st.code == 'B'].assign(code='C')], ignore_index=True)
+        revised = build_rain_table(False, fc, obs, st, revised_calendar=('2025-01-01', '2025-01-04'))
+>       assert revised.loc[revised.day.eq('2025-01-01'), 'rain_lead1_region'].eq(3).all()  # (2 + 4) / 2 cells
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       assert np.False_
+E        +  where np.False_ = all()
+E        +    where all = 0    False\n4    False\n8    False\nName: rain_lead1_region, dtype: bool.all
+E        +      where 0    False\n4    False\n8    False\nName: rain_lead1_region, dtype: bool = eq(3)
+E        +        where eq = 0    3.0\n4    3.0\n8    3.0\nName: rain_lead1_region, dtype: float64.eq
+
+tests\test_rain.py:266: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_rain.py::test_revised_region_counts_unique_cells_and_requires_them_all
+1 failed, 20 passed in 3.89s

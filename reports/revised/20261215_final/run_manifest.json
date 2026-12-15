@@ -165,7 +165,13 @@
     "S02": {
       "state": "verified",
       "checkpoint": "S02_verified.json",
-      "acceptance": "S02_acceptance.json"
+      "acceptance": "S02_acceptance.json",
+      "commit": "d8c36983e8a2199e05b9424462fcb8574ba1b5fc"
+    },
+    "S03": {
+      "state": "verified",
+      "checkpoint": "S03_verified.json",
+      "acceptance": "S03_acceptance.json"
     }
   },
   "selected_imputation": {
@@ -186,5 +192,22 @@
     "selection_used_predictive_scores": false,
     "rule": "Primary full-day-zero context>=3h; maximize additional qualifying stations, then minimize imputed hours, prefer longer context/lower missing cap.1h/no-full-day remain diagnostics.",
     "limitation": "Station eligibility uses all-period availability and is retrospective; same population forA/B/C."
+  },
+  "aligned_data": {
+    "stations": 9,
+    "cells": 8,
+    "audit_station_days": 8730,
+    "complete_target_days": 8456,
+    "common_model_station_days": 8339,
+    "common_model_dates": 957,
+    "extreme_model_station_days": 3,
+    "imputed_model_station_days": 0,
+    "calendar_first": "2024-02-03",
+    "calendar_last": "2026-09-29",
+    "regional_denominator": "all selected unique cells required, each counted once",
+    "raw_recovery": "all selected station CSVs and metadata checked locally; no network acquisition",
+    "historical_cross_lead_fills_used_for_model": false,
+    "temperature_inputs": false,
+    "observed_lag_inputs": false
   }
 }

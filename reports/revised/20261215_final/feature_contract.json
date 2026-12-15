@@ -1,0 +1,282 @@
+{
+  "1": {
+    "MLP": [
+      "log_total",
+      "log_max3h",
+      "wet_blocks",
+      "log_region",
+      "runs_mean",
+      "runs_spread",
+      "doy_sin",
+      "doy_cos",
+      "lat",
+      "lon",
+      "alt",
+      "forecast",
+      "log_rain_lead7",
+      "log_rain_lead6",
+      "log_rain_lead5",
+      "log_rain_lead4",
+      "log_rain_lead3",
+      "log_rain_lead2",
+      "log_rain_lead1"
+    ],
+    "SimpleRNN_static": [
+      "log_total",
+      "log_max3h",
+      "wet_blocks",
+      "log_region",
+      "runs_mean",
+      "runs_spread",
+      "doy_sin",
+      "doy_cos",
+      "lat",
+      "lon",
+      "alt",
+      "forecast"
+    ],
+    "SimpleRNN_sequence_shape": [
+      7,
+      5
+    ],
+    "temperature": false,
+    "observed_lags": false
+  },
+  "2": {
+    "MLP": [
+      "log_total",
+      "log_max3h",
+      "wet_blocks",
+      "log_region",
+      "runs_mean",
+      "runs_spread",
+      "doy_sin",
+      "doy_cos",
+      "lat",
+      "lon",
+      "alt",
+      "forecast",
+      "log_rain_lead7",
+      "log_rain_lead6",
+      "log_rain_lead5",
+      "log_rain_lead4",
+      "log_rain_lead3",
+      "log_rain_lead2"
+    ],
+    "SimpleRNN_static": [
+      "log_total",
+      "log_max3h",
+      "wet_blocks",
+      "log_region",
+      "runs_mean",
+      "runs_spread",
+      "doy_sin",
+      "doy_cos",
+      "lat",
+      "lon",
+      "alt",
+      "forecast"
+    ],
+    "SimpleRNN_sequence_shape": [
+      6,
+      5
+    ],
+    "temperature": false,
+    "observed_lags": false
+  },
+  "3": {
+    "MLP": [
+      "log_total",
+      "log_max3h",
+      "wet_blocks",
+      "log_region",
+      "runs_mean",
+      "runs_spread",
+      "doy_sin",
+      "doy_cos",
+      "lat",
+      "lon",
+      "alt",
+      "forecast",
+      "log_rain_lead7",
+      "log_rain_lead6",
+      "log_rain_lead5",
+      "log_rain_lead4",
+      "log_rain_lead3"
+    ],
+    "SimpleRNN_static": [
+      "log_total",
+      "log_max3h",
+      "wet_blocks",
+      "log_region",
+      "runs_mean",
+      "runs_spread",
+      "doy_sin",
+      "doy_cos",
+      "lat",
+      "lon",
+      "alt",
+      "forecast"
+    ],
+    "SimpleRNN_sequence_shape": [
+      5,
+      5
+    ],
+    "temperature": false,
+    "observed_lags": false
+  },
+  "4": {
+    "MLP": [
+      "log_total",
+      "log_max3h",
+      "wet_blocks",
+      "log_region",
+      "runs_mean",
+      "runs_spread",
+      "doy_sin",
+      "doy_cos",
+      "lat",
+      "lon",
+      "alt",
+      "forecast",
+      "log_rain_lead7",
+      "log_rain_lead6",
+      "log_rain_lead5",
+      "log_rain_lead4"
+    ],
+    "SimpleRNN_static": [
+      "log_total",
+      "log_max3h",
+      "wet_blocks",
+      "log_region",
+      "runs_mean",
+      "runs_spread",
+      "doy_sin",
+      "doy_cos",
+      "lat",
+      "lon",
+      "alt",
+      "forecast"
+    ],
+    "SimpleRNN_sequence_shape": [
+      4,
+      5
+    ],
+    "temperature": false,
+    "observed_lags": false
+  },
+  "5": {
+    "MLP": [
+      "log_total",
+      "log_max3h",
+      "wet_blocks",
+      "log_region",
+      "runs_mean",
+      "runs_spread",
+      "doy_sin",
+      "doy_cos",
+      "lat",
+      "lon",
+      "alt",
+      "forecast",
+      "log_rain_lead7",
+      "log_rain_lead6",
+      "log_rain_lead5"
+    ],
+    "SimpleRNN_static": [
+      "log_total",
+      "log_max3h",
+      "wet_blocks",
+      "log_region",
+      "runs_mean",
+      "runs_spread",
+      "doy_sin",
+      "doy_cos",
+      "lat",
+      "lon",
+      "alt",
+      "forecast"
+    ],
+    "SimpleRNN_sequence_shape": [
+      3,
+      5
+    ],
+    "temperature": false,
+    "observed_lags": false
+  },
+  "6": {
+    "MLP": [
+      "log_total",
+      "log_max3h",
+      "wet_blocks",
+      "log_region",
+      "runs_mean",
+      "runs_spread",
+      "doy_sin",
+      "doy_cos",
+      "lat",
+      "lon",
+      "alt",
+      "forecast",
+      "log_rain_lead7",
+      "log_rain_lead6"
+    ],
+    "SimpleRNN_static": [
+      "log_total",
+      "log_max3h",
+      "wet_blocks",
+      "log_region",
+      "runs_mean",
+      "runs_spread",
+      "doy_sin",
+      "doy_cos",
+      "lat",
+      "lon",
+      "alt",
+      "forecast"
+    ],
+    "SimpleRNN_sequence_shape": [
+      2,
+      5
+    ],
+    "temperature": false,
+    "observed_lags": false
+  },
+  "7": {
+    "MLP": [
+      "log_total",
+      "log_max3h",
+      "wet_blocks",
+      "log_region",
+      "runs_mean",
+      "runs_spread",
+      "doy_sin",
+      "doy_cos",
+      "lat",
+      "lon",
+      "alt",
+      "forecast",
+      "log_rain_lead7"
+    ],
+    "SimpleRNN_static": [
+      "log_total",
+      "log_max3h",
+      "wet_blocks",
+      "log_region",
+      "runs_mean",
+      "runs_spread",
+      "doy_sin",
+      "doy_cos",
+      "lat",
+      "lon",
+      "alt",
+      "forecast"
+    ],
+    "SimpleRNN_sequence_shape": [
+      1,
+      5
+    ],
+    "temperature": false,
+    "observed_lags": false
+  }
+}

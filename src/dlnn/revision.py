@@ -13,7 +13,17 @@ import numpy as np
 import pandas as pd
 
 from dlnn.features import rain_class, rain_day
-from dlnn.paths import QUALITY_FLAGS, ROOT, SNIRH_ALENTEJO, SNIRH_HOURLY, STATIONS_IN_USE, revision_paths
+from dlnn.paths import (
+    ECMWF_CLEAN_DIR,
+    OPEN_METEO_FORECAST,
+    QUALITY_FLAGS,
+    ROOT,
+    SNIRH_ALENTEJO,
+    SNIRH_HOURLY,
+    STATIONS_IN_USE,
+    revision_paths,
+)
+from dlnn.rain import build_rain_table, model_inputs, run_sequence, static_inputs
 from dlnn.snirh import impute_dry_hours, load_snirh, observation_calendar, parse_file
 from dlnn.temperature import grid_cell
 
@@ -278,6 +288,128 @@ def imputation_stage(config, reports, processed):
     print(json.dumps(result), flush=True)
 
 
+def alignment_stage(config, reports, processed):
+    first, last = config['calendar']['first_day'], config['calendar']['last_day']
+    times = pd.date_range(pd.Timestamp(first) + pd.Timedelta(hours=1),
+                          pd.Timestamp(last) + pd.Timedelta(days=1), freq='h')
+    selection = pd.read_csv(reports / 'station_selection.csv')
+    selected = selection[selection.selected].copy()
+    stations = pd.read_csv(STATIONS_IN_USE, keep_default_na=False)
+    stations = stations[stations.code.isin(selected.station_code)].copy()
+    obs = pd.read_csv(processed / 'selected_observations.csv.gz', parse_dates=['timestamp_utc', 'day'], low_memory=False)
+    forecasts, mapping, coverage, canonical = [], [], [], {}
+    pcols = ['precipitation' if k == 0 else f'precipitation_previous_day{k}' for k in range(8)]
+    tcols = ['temperature_2m' if k == 0 else f'temperature_2m_previous_day{k}' for k in range(8)]
+    for row in selected.itertuples():
+        uid = str(int(row.uid))
+        path = OPEN_METEO_FORECAST / 'ecmwf_ifs025' / f'{uid}.csv'
+        meta = json.loads(path.with_suffix('.metadata.json').read_text(encoding='utf-8'))
+        if any(meta['units'].get(column) != 'mm' for column in pcols):
+            raise ValueError(f'Unexpected precipitation units: {uid}')
+        if meta['station']['code'] != row.station_code or str(meta['station']['uid']) != uid:
+            raise ValueError(f'Forecast metadata identity mismatch: {row.station_code}')
+        if sha256(path) != meta['sha256']:
+            raise ValueError(f'Forecast CSV differs from its metadata hash: {uid}')
+        coordinates = {tuple(request['returned_coordinates']) for request in meta['requests']}
+        if len(coordinates) != 1:
+            raise ValueError(f'Conflicting returned grid coordinates: {uid}')
+        lat, lon = coordinates.pop()
+        cell = f'{lat:.2f}_{lon:.2f}'
+        if cell != row.grid_cell:
+            raise ValueError(f'Catalogue and returned grid cell disagree: {uid}')
+        raw = pd.read_csv(path, parse_dates=['timestamp_utc']).set_index('timestamp_utc')
+        if raw.index.has_duplicates or not raw.index.equals(raw.index.floor('h')):
+            raise ValueError(f'Duplicate/off-hour forecast timestamps: {uid}')
+        forecast = raw.reindex(times).copy()
+        forecast.index.name = 'timestamp_utc'
+        forecast['source_hour_present'] = times.isin(raw.index)
+        history = pd.read_csv(ECMWF_CLEAN_DIR / f'{uid}.csv', parse_dates=['timestamp_utc']).set_index('timestamp_utc')
+        history = history.reindex(times)
+        for k, column in enumerate(pcols):
+            forecast[f'{column}_raw'] = forecast[column]
+            invalid = forecast[column].notna() & (~np.isfinite(forecast[column]) | (forecast[column] < 0))
+            forecast[f'invalid_lead{k}'] = invalid
+            forecast.loc[invalid, column] = np.nan
+            old_flag = history.get(f'{column}_filled', pd.Series(False, index=times)).fillna(False).astype(bool)
+            forecast[f'history_filled_lead{k}'] = old_flag.to_numpy()
+            forecast[f'{column}_filled'] = old_flag.to_numpy() & forecast[column].isna()
+            forecast[f'source_missing_lead{k}'] = forecast[column].isna()
+            valid = np.flatnonzero(forecast[column].notna().to_numpy())
+            boundary = np.arange(len(times)) < valid[0] if len(valid) else np.ones(len(times), dtype=bool)
+            forecast[f'archive_boundary_lead{k}'] = boundary & forecast[column].isna()
+        mapping.append({'station_code': row.station_code, 'uid': uid, 'grid_cell': cell, 'grid_latitude': lat,
+                        'grid_longitude': lon, 'raw_csv_sha256': meta['sha256'],
+                        'raw_csv': path.relative_to(ROOT).as_posix()})
+        if cell in canonical:
+            np.testing.assert_array_equal(forecast[pcols].to_numpy(), canonical[cell][pcols].to_numpy(),
+                                          err_msg=f'Unequal precipitation sources in cell {cell}')
+        else:
+            canonical[cell] = forecast.copy()
+            day = rain_day(pd.Series(times))
+            for k, column in enumerate(pcols):
+                values = forecast[column].to_numpy()
+                complete = pd.DataFrame({'day': day, 'valid': np.isfinite(values)}).groupby('day').valid.sum().eq(24)
+                coverage.append({'grid_cell': cell, 'lead': k, 'expected_hours': len(times),
+                    'valid_hours': int(np.isfinite(values).sum()), 'complete_days': int(complete.sum()),
+                    'expected_days': int(len(complete)), 'invalid_hours': int(forecast[f'invalid_lead{k}'].sum()),
+                    'historical_cross_lead_fills': int(forecast[f'history_filled_lead{k}'].sum()),
+                    'recovered_real_raw_hours': int((forecast[f'history_filled_lead{k}'] & forecast[column].notna()).sum()),
+                    'archive_boundary_hours': int(forecast[f'archive_boundary_lead{k}'].sum()),
+                    'interior_missing_hours': int((forecast[column].isna() & ~forecast[f'archive_boundary_lead{k}']).sum())})
+        forecast['station_code'], forecast['grid_cell'] = row.station_code, cell
+        forecasts.append(forecast.reset_index())
+    fc = pd.concat(forecasts, ignore_index=True)
+    write_csv(fc, processed / 'forecast_hourly_audit.csv.gz')
+    write_csv(pd.DataFrame(mapping), reports / 'grid_mapping.csv')
+    write_csv(pd.DataFrame(coverage), reports / 'forecast_coverage.csv')
+    # Reuse original aggregation, lags and feature formulas; revised mode changes joins and regional weighting only.
+    allowed = ['station_code', 'timestamp_utc'] + pcols + tcols + [f'{p}_filled' for p in pcols]
+    daily = build_rain_table(apply_flags=False, fc=fc[allowed], obs=obs, stations=stations,
+                             revised_calendar=(first, last))
+    if daily.duplicated(['station_code', 'day']).any() or len(daily) != len(selected) * len(times) // 24:
+        raise ValueError('Aligned station-day audit calendar is incomplete or duplicated')
+    daily['sample_id'] = daily.station_code + '|' + daily.day.dt.strftime('%Y-%m-%d')
+    daily['extreme'] = daily.obs_mm >= config['extreme_cutoff_mm']
+    daily['rain_stratum'] = pd.cut(daily.obs_mm, [-np.inf, 1, 10, 20, config['extreme_cutoff_mm'], np.inf],
+                                   labels=['dry', 'light', 'heavy', 'very_heavy', 'extreme'], right=False)
+    review = pd.read_csv(reports / 'quality_decisions.csv')
+    daily['quality_review'] = False
+    for rule in review[review.severity.eq('review') & review.variable.isin(['precip_mm', 'all'])].itertuples():
+        boundaries = rain_day(pd.Series([pd.Timestamp(rule.start), pd.Timestamp(rule.end)])).to_numpy()
+        mask = daily.station_code.eq(rule.station_code) & daily.day.between(boundaries[0], boundaries[1])
+        daily.loc[mask, 'quality_review'] = True
+    features, eligibility = {}, []
+    for lead in config['leads']:
+        x = model_inputs(daily, lead, include_temperature=False, strict_missing=True)
+        static = static_inputs(daily, lead, include_temperature=False, strict_missing=True)
+        sequence = run_sequence(daily, lead, detail=True, include_temperature=False, strict_missing=True)
+        assert not any('temp' in c or c.startswith('obs') for c in x.columns)
+        finite = np.isfinite(x).all(axis=1) & np.isfinite(static).all(axis=1) & np.isfinite(sequence).all(axis=(1, 2))
+        daily[f'eligible_lead{lead}'] = finite & np.isfinite(daily.obs_mm)
+        eligibility.append(daily[f'eligible_lead{lead}'].to_numpy())
+        features[str(lead)] = {'MLP': list(x.columns), 'SimpleRNN_static': list(static.columns),
+            'SimpleRNN_sequence_shape': list(sequence.shape[1:]), 'temperature': False, 'observed_lags': False}
+    daily['common_eligible'] = np.logical_and.reduce(eligibility)
+    eligible = daily[daily.common_eligible].copy()
+    write_csv(daily, processed / 'rain_daily_audit.csv.gz')
+    write_csv(eligible, processed / 'rain_model.csv.gz')
+    exclusions = daily.groupby('station_code').agg(audit_days=('day', 'size'), complete_target_days=('obs_mm', 'count'),
+                                                  common_model_days=('common_eligible', 'sum'))
+    exclusions['unusable_target_days'] = exclusions.audit_days - exclusions.complete_target_days
+    exclusions['forecast_feature_exclusions_among_valid_targets'] = exclusions.complete_target_days - exclusions.common_model_days
+    write_csv(exclusions.reset_index(), reports / 'model_eligibility.csv')
+    (reports / 'feature_contract.json').write_text(json.dumps(features, indent=2) + '\n', encoding='utf-8')
+    result = {'stations': len(selected), 'cells': len(canonical), 'audit_station_days': len(daily),
+        'complete_target_days': int(daily.obs_mm.notna().sum()), 'common_model_station_days': len(eligible),
+        'common_model_dates': int(eligible.day.nunique()), 'extreme_model_station_days': int(eligible.extreme.sum()),
+        'imputed_model_station_days': int(eligible.imputed_day.sum()), 'calendar_first': first, 'calendar_last': last,
+        'regional_denominator': 'all selected unique cells required, each counted once',
+        'raw_recovery': 'all selected station CSVs and metadata checked locally; no network acquisition',
+        'historical_cross_lead_fills_used_for_model': False, 'temperature_inputs': False, 'observed_lag_inputs': False}
+    (reports / 'join_coverage.json').write_text(json.dumps(result, indent=2) + '\n', encoding='utf-8')
+    print(json.dumps(result), flush=True)
+
+
 def run_stage(stage, config):
     reports, processed = revision_paths(config['run_id'])
     reports.mkdir(parents=True, exist_ok=True)
@@ -297,11 +429,21 @@ def run_stage(stage, config):
         paths = [reports / f for f in ('imputation_grid.csv', 'imputation_coverage.csv',
                                       'station_selection.csv', 'coverage_periods.csv', 'imputation_selection.json')]
         paths += [processed / f for f in ('selected_observations.csv.gz', 'daily_obs_imputed.csv.gz', 'imputed_hours.csv.gz')]
+    elif stage == 'S03':
+        execute = alignment_stage
+        config_part = {k: config[k] for k in ('calendar', 'leads', 'extreme_cutoff_mm',
+                                             'temperature_inputs', 'observed_lag_inputs')}
+        functions = (alignment_stage, build_rain_table, model_inputs, static_inputs, run_sequence, grid_cell, write_csv)
+        paths = [reports / f for f in ('grid_mapping.csv', 'forecast_coverage.csv', 'model_eligibility.csv',
+                                      'feature_contract.json', 'join_coverage.json')]
+        paths += [processed / f for f in ('forecast_hourly_audit.csv.gz', 'rain_daily_audit.csv.gz', 'rain_model.csv.gz')]
     else:
         raise RuntimeError(f'{stage} has not yet been implemented and verified')
     source = ''.join(ast.dump(ast.parse(inspect.getsource(f)), include_attributes=False)
                      for f in functions)
     source += sha256(ROOT / 'src/dlnn/features.py')  # include UTC/category helpers and their constants
+    if stage == 'S03':
+        source += sha256(ROOT / 'src/dlnn/rain.py')
     payload = json.dumps(config_part, sort_keys=True) + source + sha256(reports / 'input_hashes.json')
     if stage != 'S01':
         payload += sha256(reports / f'S{int(stage[1:]) - 1:02}_verified.json')

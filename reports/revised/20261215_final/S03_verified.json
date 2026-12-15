@@ -1,0 +1,36 @@
+{
+  "slice": "S03",
+  "fingerprint": "2ce73418fad433330ce1bc4b129334512025a7ea09aef246e97fa592dfe3dc61",
+  "config": {
+    "calendar": {
+      "first_day": "2024-02-03",
+      "last_day": "2026-09-29",
+      "timezone": "UTC",
+      "end_of_hour": true
+    },
+    "leads": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "extreme_cutoff_mm": 50.0,
+    "temperature_inputs": false,
+    "observed_lag_inputs": false
+  },
+  "started_utc": "2026-12-15T01:37:40.750568+00:00",
+  "finished_utc": "2026-12-15T01:37:59.068634+00:00",
+  "artifacts": {
+    "reports/revised/20261215_final/grid_mapping.csv": "1f4c62dc94fb2f87eaecef5dad0c3331d027e6f6c6877b3898308ab2e86d72a6",
+    "reports/revised/20261215_final/forecast_coverage.csv": "6ba6953352ae7ed87a3e515a9a5d19c94546028db46839d50e9b1a5b9be02452",
+    "reports/revised/20261215_final/model_eligibility.csv": "18e9c8666dffafadd5fdbd3e84e0a2da7896e470bbd9392fb47b373a257c487e",
+    "reports/revised/20261215_final/feature_contract.json": "a40498fb0ab4a4f74816b4b61246b41447e2fcfa68360cb7c88e8b9a0b0bda5e",
+    "reports/revised/20261215_final/join_coverage.json": "fcf8ac2f38590ca346d0dad47d44892a5a694e0ce15e7c74e739f2037ee88528",
+    "data/processed/revised/20261215_final/forecast_hourly_audit.csv.gz": "6d836a237ccfc7c7ee51c9bceaeaa23d2e4d99c43f433653a7c44d2aad358eab",
+    "data/processed/revised/20261215_final/rain_daily_audit.csv.gz": "cc0d36dfdc71d888b68b88804351fca747f07f7f4b783e49f6b7f03081ba6b3b",
+    "data/processed/revised/20261215_final/rain_model.csv.gz": "6d700c1065a023f18422493f2c0558b061ee447c8249aef24963f014bea88a3a"
+  }
+}

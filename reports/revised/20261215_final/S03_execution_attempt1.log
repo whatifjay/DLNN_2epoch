@@ -1,0 +1,44 @@
+S01: reused verified compatible artifacts
+S02: reused verified compatible artifacts
+python.exe : Traceback (most recent call last):
+At line:2 char:1
++ & .\.venv\Scripts\python.exe scripts\run_final.py --through S03 *> re ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<repo>\scripts\run_final.py", line 39, in 
+<module>
+    main()
+  File "<repo>\scripts\run_final.py", line 35, in main
+    run_stage(f'S{i:02}', config)
+  File "<repo>\src\dlnn\revision.py", line 460, in 
+run_stage
+    execute(config, reports, processed)
+  File "<repo>\src\dlnn\revision.py", line 378, in 
+alignment_stage
+    boundaries = rain_day(pd.Series([rule.start, rule.end])).to_numpy()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\src\dlnn\features.py", line 63, in 
+rain_day
+    return (pd.to_datetime(ts) - pd.Timedelta('1h')).dt.floor('D')
+            ^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\pandas\core\tools\datetimes.py", line 1239, in to_datetime
+    values = convert_listlike(arg._values, format)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\pandas\core\tools\datetimes.py", line 484, in 
+_convert_listlike_datetimes
+    return _array_strptime_with_fallback(arg, name, utc, format, exact, errors)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\.venv\Lib\site-packages\pandas\core\tools\datetimes.py", line 518, in 
+_array_strptime_with_fallback
+    result, tz_out = array_strptime(arg, fmt, exact=exact, errors=errors, utc=utc)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/tslibs/strptime.pyx", line 644, in pandas._libs.tslibs.strptime.array_strptime
+  File "pandas/_libs/tslibs/strptime.pyx", line 561, in pandas._libs.tslibs.strptime.array_strptime
+  File "pandas/_libs/tslibs/strptime.pyx", line 715, in pandas._libs.tslibs.strptime._parse_with_format
+ValueError: unconverted data remains when parsing with format "%Y-%m-%d": " 23:00". You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use 
+`dayfirst` alongside this.

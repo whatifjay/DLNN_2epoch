@@ -1,0 +1,17 @@
+{
+  "stations": 9,
+  "cells": 8,
+  "audit_station_days": 8730,
+  "complete_target_days": 8456,
+  "common_model_station_days": 8339,
+  "common_model_dates": 957,
+  "extreme_model_station_days": 3,
+  "imputed_model_station_days": 0,
+  "calendar_first": "2024-02-03",
+  "calendar_last": "2026-09-29",
+  "regional_denominator": "all selected unique cells required, each counted once",
+  "raw_recovery": "all selected station CSVs and metadata checked locally; no network acquisition",
+  "historical_cross_lead_fills_used_for_model": false,
+  "temperature_inputs": false,
+  "observed_lag_inputs": false
+}

@@ -235,3 +235,67 @@ def test_seeps_climate_splits_wet_days_two_to_one():
     obs = np.r_[np.zeros(4), np.arange(1.0, 7.0)]                           # 4 dry, 6 wet days
     c = seeps_climate(['A'] * 10, ['DJF'] * 10, obs).loc[('A', 'DJF')]
     assert c.p1 == 0.4 and c.t2 == np.quantile(np.arange(1.0, 7.0), 2 / 3)
+
+
+def test_revised_calendar_keeps_missing_targets_and_calendar_lags():
+    import pandas as pd
+
+    from dlnn.rain import build_rain_table
+    fc, obs, st = _tiny_inputs()
+    remove = (obs.station_code == 'A') & obs.timestamp_utc.between('2025-01-02 01:00', '2025-01-03 00:00')
+    audit = build_rain_table(False, fc, obs[~remove], st, revised_calendar=('2025-01-01', '2025-01-04'))
+    assert len(audit) == 8 and not audit.duplicated(['station_code', 'day']).any()
+    a = audit[audit.station_code == 'A'].set_index('day')
+    assert np.isnan(a.loc[pd.Timestamp('2025-01-02'), 'obs_mm'])
+    assert np.isnan(a.loc[pd.Timestamp('2025-01-03'), 'obs_mm_d1'])
+    assert a.loc[pd.Timestamp('2025-01-03'), 'obs_mm_d2'] == 24
+    assert a.loc[pd.Timestamp('2025-01-04'), 'obs_mm_d1'] == 72
+    assert pd.isna(a.loc[pd.Timestamp('2025-01-02'), 'wet'])
+
+
+def test_revised_region_counts_unique_cells_and_requires_them_all():
+    import pandas as pd
+    import pytest
+
+    from dlnn.rain import build_rain_table
+    fc, obs, st = _tiny_inputs()
+    fc = pd.concat([fc, fc[fc.station_code == 'B'].assign(station_code='C')], ignore_index=True)
+    obs = pd.concat([obs, obs[obs.station_code == 'B'].assign(station_code='C', station_name='C')], ignore_index=True)
+    st = pd.concat([st, st[st.code == 'B'].assign(code='C')], ignore_index=True)
+    revised = build_rain_table(False, fc, obs, st, revised_calendar=('2025-01-01', '2025-01-04'))
+    np.testing.assert_allclose(revised.loc[revised.day.eq('2025-01-01'), 'rain_lead1_region'], 3)  # (2 + 4) / 2 cells
+    assert revised.rain_lead1_region_available_cells.eq(2).all()
+    missing = fc.station_code.isin(['B', 'C']) & fc.timestamp_utc.eq('2025-01-02 01:00')
+    fc.loc[missing, 'precipitation_previous_day1'] = np.nan
+    revised = build_rain_table(False, fc, obs, st, revised_calendar=('2025-01-01', '2025-01-04'))
+    assert revised.loc[revised.day.eq('2025-01-02'), 'rain_lead1_region'].isna().all()
+    assert revised.loc[revised.day.eq('2025-01-02'), 'rain_lead1_region_available_cells'].eq(1).all()
+    fc.loc[fc.station_code.eq('C'), 'precipitation_previous_day2'] = 999
+    with pytest.raises(ValueError, match='Conflicting forecasts'):
+        build_rain_table(False, fc, obs, st, revised_calendar=('2025-01-01', '2025-01-04'))
+
+
+def test_rain_only_features_ignore_temperature_observed_lags_and_newer_leads():
+    import pandas as pd
+
+    from dlnn.rain import build_rain_table, model_inputs, run_sequence
+    fc, obs, st = _tiny_inputs()
+    d = build_rain_table(False, fc, obs, st, revised_calendar=('2025-01-01', '2025-01-04'))
+    options = dict(include_temperature=False, strict_missing=True)
+    x = model_inputs(d, 3, **options)
+    seq = run_sequence(d, 3, detail=True, **options)
+    assert seq.shape == (8, 5, 5) and np.isfinite(seq).all()
+    assert not any('temp' in c or c.startswith('obs') for c in x.columns)
+    changed = d.copy()
+    for column in d:
+        if column.startswith(('temp_', 'obs_mm_d')) or column.startswith(tuple(f'rain_lead{k}' for k in range(3))):
+            changed[column] = np.nan
+    pd.testing.assert_frame_equal(x, model_inputs(changed, 3, **options))
+    np.testing.assert_array_equal(seq, run_sequence(changed, 3, detail=True, **options))
+    changed.loc[0, 'rain_lead7'] = np.nan
+    strict = model_inputs(changed, 3, **options)
+    assert pd.isna(strict.loc[0, 'runs_mean']) and pd.isna(strict.loc[0, 'runs_spread'])
+    changed.loc[1, 'rain_lead3_b0'] = np.nan
+    strict = model_inputs(changed, 3, **options)
+    assert pd.isna(strict.loc[1, 'wet_blocks']) and pd.isna(strict.loc[1, 'log_max3h'])
+    assert np.isnan(run_sequence(changed, 3, detail=True, **options)[1, -1, 3])
