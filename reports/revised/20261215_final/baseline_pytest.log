@@ -1,0 +1,17 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.2, pytest-9.2.0, pluggy-1.7.0
+rootdir: <repo>
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0, platformdirs-4.15.1
+collected 41 items
+
+tests\test_bootstrap.py ...                                              [  7%]
+tests\test_features.py ......                                            [ 21%]
+tests\test_nets.py ......                                                [ 36%]
+tests\test_rain.py ..................                                    [ 80%]
+tests\test_snirh.py ....                                                 [ 90%]
+tests\test_temperature.py ..                                             [ 95%]
+tests\test_validation.py ..                                              [100%]
+
+============================= 41 passed in 27.00s =============================

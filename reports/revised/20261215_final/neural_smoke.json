@@ -1,0 +1,44 @@
+{
+  "MLP": {
+    "rows_fit": 1500,
+    "rows_probe": 500,
+    "epochs_run": 3,
+    "best_epoch": 3,
+    "seconds_including_build": 1.5243348999938462,
+    "finite_predictions": true,
+    "history": {
+      "loss": [
+        3.615096092224121,
+        3.5364813804626465,
+        3.467542886734009
+      ],
+      "val_loss": [
+        4.050111293792725,
+        3.9738106727600098,
+        3.9119536876678467
+      ]
+    },
+    "purpose": "environment smoke fit only, historical development rows; no model selection"
+  },
+  "SimpleRNN": {
+    "rows_fit": 1500,
+    "rows_probe": 500,
+    "epochs_run": 3,
+    "best_epoch": 3,
+    "seconds_including_build": 3.0179257999989204,
+    "finite_predictions": true,
+    "history": {
+      "loss": [
+        4.2060546875,
+        4.039808750152588,
+        3.9079458713531494
+      ],
+      "val_loss": [
+        4.702451229095459,
+        4.545020580291748,
+        4.4171624183654785
+      ]
+    },
+    "purpose": "environment smoke fit only, historical development rows; no model selection"
+  }
+}
