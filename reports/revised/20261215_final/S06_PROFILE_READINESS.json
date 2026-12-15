@@ -1,0 +1,37 @@
+{
+  "recorded_utc": "2026-12-15T12:33:35.317653+00:00",
+  "controls": {
+    "profile": "proof_of_concept",
+    "tuning": "screened",
+    "point_repeats": 1,
+    "final_members": 1,
+    "comparison_models": true
+  },
+  "default_config": "configs/agro_rain_final.json",
+  "full_config": "configs/agro_rain_full.json",
+  "accepted_S01_S05_config_unchanged": true,
+  "actual_S01_S05_restart": "all five verified stages reused",
+  "actual_fixed_model_cache_checks": [
+    {
+      "family": "MLP",
+      "cache_id": "ccfc7ae33bbf4d7fa1d86fb409e899f9fe961c740446cfe06234fd6f75a8daaa",
+      "reused": true
+    },
+    {
+      "family": "SimpleRNN",
+      "cache_id": "452e778c9892020087b4d66fff0eacefb1b7b593f18ba9ca3ffbde25a0663db7",
+      "reused": true
+    }
+  ],
+  "new_scientific_fits": 0,
+  "test_evidence": {
+    "suite": "97 passed;1 cache assertion failed while source changed during the running test",
+    "stable_source_neural_recheck": "2 passed,7 deselected; verifies current cache code, actual weights and compatible future-freeze reuse",
+    "integration": "full, proof-of-concept with comparisons, and minimal proof-of-concept controller cases passed",
+    "warning": "Keras optimizer slots warning on inference weight reload; predictions were verified identical"
+  },
+  "provisional_execution_launched": false,
+  "full_scientific_acceptance": false,
+  "reports": "reports/revised/20261215_final/proof_of_concept",
+  "processed": "data/processed/revised/20261215_final/proof_of_concept"
+}

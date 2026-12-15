@@ -17,5 +17,12 @@
   "feasibility": {"minimum_fitting_dates": 30, "minimum_inner_fitting_dates": 14, "minimum_stopping_dates": 3, "minimum_scoring_dates": 14},
   "temperature_inputs": false,
   "observed_lag_inputs": false,
-  "network_acquisition": false
+  "network_acquisition": false,
+  "s06": {
+    "profile": "proof_of_concept",
+    "tuning": "screened",
+    "point_repeats": 1,
+    "final_members": 1,
+    "comparison_models": true
+  }
 }

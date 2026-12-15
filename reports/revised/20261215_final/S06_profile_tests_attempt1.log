@@ -1,0 +1,77 @@
+........................................................................ [ 73%]
+.............F............                                               [100%]
+================================== FAILURES ===================================
+___________ test_actual_selected_fit_cache_weights_and_failure[MLP] ___________
+
+tmp_path = WindowsPath('C:/Users/lpousada/AppData/Local/Temp/pytest-of-lpousada/pytest-18/test_actual_selected_fit_cache0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000225342E79B0>
+family = 'MLP'
+
+    @pytest.mark.parametrize('family', ['MLP', 'SimpleRNN_detail'])
+    def test_actual_selected_fit_cache_weights_and_failure(tmp_path, monkeypatch, family):
+        config, reports, processed = tiny_run(tmp_path)
+        architecture = dict(layers=1, units=4, dropout=0., loss='huber') if family == 'MLP' \
+            else dict(units=4, dense=0, dropout=0., loss='huber')
+        train = dict(config['training'], max_epochs=1, patience=1)
+        job = dict(config_id='A_b03_g00', protocol='A', family=family, method='MLP_huber' if family == 'MLP' else 'RNN_detail',
+            lead=7, fold=0, seed=700, repeat=0, architecture=architecture, training=train, exclude_extremes=False,
+            cutoff=50., identity=t.common_identity(reports, processed), reports=str(reports), processed=str(processed), phase='oof')
+        data, masks = t.fold_data(job)
+        actual_build = t.build_point
+        received = []
+        def observe(values, *args):
+            received.append(values)
+            return actual_build(values, *args)
+        monkeypatch.setattr(t, 'build_point', observe)
+        output, fit, key, reused = t.cached_point(job, data, masks)
+        assert not reused and fit['best_epoch'] == 1 and np.isfinite(output['prediction']).all()
+        assert output['calibration_prediction'].shape == (masks['inner_stop'].sum(),)
+        values = t.arrays_for(data, family, 7)
+        for actual, mask in zip(received, [masks['inner_fit'], masks['train']]):
+            expected = t.take_rows(values, mask)
+            if isinstance(expected, list):
+                for a, b in zip(actual, expected):
+                    np.testing.assert_array_equal(a, b)
+            else:
+                np.testing.assert_array_equal(actual, expected)
+        again, _, same_key, reused = t.cached_point(job, data, masks)
+        assert reused and key == same_key and len(received) == 2
+        np.testing.assert_array_equal(output['prediction'], again['prediction'])
+        if family == 'MLP':
+            with t.runner_lock(reports):
+                results = list(t.job_results([job, dict(job, seed=702)], workers=2))
+            assert {record['seed']: record['reused'] for _, record, _ in results} == {700: True, 702: False}
+            # A synthetic holdout checks the final gate and saved normalizer/weights; never scientific test rows.
+            t.atomic_json(reports / 'point_selection.json', {'holdout_scores_accessed': False, 'purpose': 'unit test'})
+            final = dict(job, phase='final', epochs=1, save_weights=True,
+                         freeze_sha256=sha256(reports / 'point_selection.json'))
+            data, masks = t.fold_data(final, final=True)
+            out, _, cache_id, _ = t.cached_point(final, data, masks)
+            model = actual_build(t.take_rows(t.arrays_for(data, family, 7), masks['train']), family, architecture, train)
+            model.load_weights(reports / 'fit_cache' / f'{cache_id}.weights.h5')
+            pred = t.nets.predict(model, t.take_rows(t.arrays_for(data, family, 7), masks['score']))
+            np.testing.assert_array_equal(pred, out['residual'])
+            bad = dict(final, freeze_sha256='wrong')
+            with pytest.raises(RuntimeError, match='unchanged pre-test freeze'):
+                t.cached_point(bad, data, masks)
+            another_freeze = reports / 'point_selection_full.json'
+            t.atomic_json(another_freeze, {'holdout_scores_accessed': False, 'purpose': 'compatible later budget'})
+            compatible = dict(final, selection_path=str(another_freeze), freeze_sha256=sha256(another_freeze))
+>           _, _, reused_key, reused = t.cached_point(compatible, data, masks)
+E           Failed: DID NOT RAISE RuntimeError
+
+tests\test_training.py:122: Failed
+---------------------------- Captured stderr call -----------------------------
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797337587.025802   30060 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797337596.082571   30060 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+============================== warnings summary ===============================
+tests/test_training.py::test_actual_selected_fit_cache_weights_and_failure[MLP]
+  <REPO>\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 10 variables.
+    saveable.load_own_variables(store)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_training.py::test_actual_selected_fit_cache_weights_and_failure[MLP]
+1 failed, 97 passed, 1 warning in 226.05s (0:03:46)

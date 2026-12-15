@@ -107,3 +107,15 @@ Avoid repeated repository-wide audits, unnecessary progress polling, verbose int
 Use the persistent implementation status, frozen contracts, verification markers, Git history and execution artifacts as the primary recovery context.
 
 The objective is to reserve Codex usage for software engineering, scientific reasoning, debugging and acceptance, while allowing local Python processes to perform numerical computations independently.
+
+## 8. User-approved proof-of-concept pass (subsequent instruction, 15 December 2026)
+
+The user subsequently requested configurable controls for a proof of concept before proceeding to S07, retaining as much of the original colleague's structure as possible, with the full computation deferred until later.
+
+This authorizes a **provisional execution profile**, not a change to the final scientific acceptance criteria. Keep the existing data, station population, features, all seven leads, A/B/C protocols, five validation folds, builders, losses, inner stopping safeguards and original notebook roles. Reuse the previously screened configurations instead of running a new hyperparameter search, and permit reduced seed-repeat/final-member budgets. Retain the original comparisons by default; expose an explicit switch to defer them for a smaller engineering pass.
+
+Proof-of-concept predictions, selections, scores, progress and completion markers must be separated from full S06 outputs and labelled provisional. Never create or imply the full S06 acceptance checkpoint from reduced work. Compatible actual fits may be shared across profiles; preserve the interrupted full run and its completed caches. Do not select later full-run settings using proof-of-concept holdout scores, and disclose this additional test exposure.
+
+S07 can subsequently be implemented and exercised against explicitly provisional outputs. Full S06/S07 acceptance, the full original experiment budget, final handover and Git delivery remain pending until the approved full methodology is executed and verified. Keep numerical execution independent of continuous Codex involvement; provide the terminal command after implementation/testing.
+
+The user explicitly retains manual execution of **both full S06 and the proof of concept**. Codex prepares/verifies the implementation and commands, then stops; it must not launch either production workload.

@@ -12,7 +12,7 @@ from pathlib import Path
 
 from dlnn.paths import ROOT, revision_paths
 from dlnn.revision import run_stage, sha256
-from dlnn.training import atomic_json, runner_lock, stamp
+from dlnn.training import atomic_json, runner_lock, s06_controls, s06_marker, s06_outputs, stamp
 
 
 class Tee:
@@ -47,11 +47,13 @@ def verify_environment(reports):
         raise RuntimeError(f'Recorded environment changed; inspect before cache reuse: {mismatches}')
 
 
-def execute_point_notebooks(reports):
-    paths = [ROOT / 'notebooks/revised' / reports.name / f'{name}.ipynb'
+def execute_point_notebooks(reports, config):
+    source_reports = reports
+    reports, _ = s06_outputs(config, reports, revision_paths(config['run_id'])[1])
+    paths = [ROOT / 'notebooks/revised' / source_reports.name / f'{name}.ipynb'
              for name in ('05_rain_baselines', '06_rain_mlp', '07_rain_rnn')]
     marker = reports / 'S06_notebooks.json'
-    checkpoint = sha256(reports / 'S06_verified.json')
+    checkpoint = sha256(reports / s06_marker(config))
     if marker.exists():
         saved = json.loads(marker.read_text(encoding='utf-8'))
         if saved['computational_checkpoint'] == checkpoint and all(
@@ -68,7 +70,7 @@ def execute_point_notebooks(reports):
         if any(c.get('execution_count') is None or any(o.get('output_type') == 'error' for o in c.get('outputs', []))
                for c in notebook['cells'] if c['cell_type'] == 'code'):
             raise RuntimeError(f'Notebook incomplete: {path.name}')
-    atomic_json(marker, dict(computational_checkpoint=checkpoint, completed_utc=stamp(),
+    atomic_json(marker, dict(computational_checkpoint=checkpoint, profile=s06_controls(config)['profile'], completed_utc=stamp(),
                             notebooks={p.relative_to(ROOT).as_posix(): sha256(p) for p in paths}))
 
 
@@ -93,25 +95,30 @@ def main():
     parser.add_argument('--config', default=ROOT / 'configs/agro_rain_final.json')
     parser.add_argument('--through', choices=[f'S{i:02}' for i in range(1, 7)], default='S06')
     args = parser.parse_args()
-    with open(args.config, encoding='utf-8') as stream:
+    config_path = Path(args.config).resolve()
+    with config_path.open(encoding='utf-8') as stream:
         config = json.load(stream)
-    reports, _ = revision_paths(config['run_id'])
+    reports, processed = revision_paths(config['run_id'])
+    execution_reports = s06_outputs(config, reports, processed)[0] if args.through == 'S06' else reports
+    execution_reports.mkdir(parents=True, exist_ok=True)
     os.chdir(ROOT)
     os.environ.update(TF_NUM_INTRAOP_THREADS='2', TF_NUM_INTEROP_THREADS='1', OMP_NUM_THREADS='2')
-    with runner_lock(reports), (reports / f'{args.through}_execution.log').open('a', encoding='utf-8') as log:
+    os.environ['AGRO_RAIN_CONFIG'] = str(config_path)
+    with runner_lock(reports), (execution_reports / f'{args.through}_execution.log').open('a', encoding='utf-8') as log:
         with redirect_stdout(Tee(sys.stdout, log)), redirect_stderr(Tee(sys.stderr, log)):
-            state = dict(pid=os.getpid(), through=args.through, started_utc=stamp(), state='running')
-            atomic_json(reports / 'runner_state.json', state)
+            state = dict(pid=os.getpid(), through=args.through, started_utc=stamp(), state='running',
+                         profile=s06_controls(config)['profile'])
+            atomic_json(execution_reports / 'runner_state.json', state)
             print(f'Runner started {state["started_utc"]} PID{os.getpid()}', flush=True)
             try:
                 verify_environment(reports)
                 verify_inputs(reports)
                 for i in range(1, int(args.through[1:]) + 1):
                     state['stage'] = f'S{i:02}'
-                    atomic_json(reports / 'runner_state.json', state)
+                    atomic_json(execution_reports / 'runner_state.json', state)
                     run_stage(state['stage'], config)
                 if args.through == 'S06':
-                    execute_point_notebooks(reports)
+                    execute_point_notebooks(reports, config)
                 state.update(state='complete', finished_utc=stamp())
                 print('Requested stages and notebook execution completed.', flush=True)
             except BaseException as exc:
@@ -120,7 +127,7 @@ def main():
                 traceback.print_exc()
                 raise
             finally:
-                atomic_json(reports / 'runner_state.json', state)
+                atomic_json(execution_reports / 'runner_state.json', state)
 
 
 if __name__ == '__main__':

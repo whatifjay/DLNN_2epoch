@@ -1,12 +1,12 @@
 # S06 independent execution and recovery
 
-Status: implementation prepared; full S06 scientific execution and acceptance are pending. Read the master plan, orchestration amendment, implementation status and frozen training contract before resuming engineering work. S05 was accepted at `33785ec`; preserved log line endings were normalized at `75978cd`.
+Status: full S06 scientific execution and acceptance remain pending. The default configuration now selects the user-approved proof of concept; see [S06_PROOF_OF_CONCEPT.md](S06_PROOF_OF_CONCEPT.md). Use the explicit full configuration below for the original complete budget. Read the master plan, orchestration amendment, implementation status and frozen training contract before resuming engineering work. S05 was accepted at `33785ec`; preserved log line endings were normalized at `75978cd`.
 
 ## Run from a normal VS Code PowerShell terminal
 
 ```powershell
 Set-Location -LiteralPath 'C:\Workstation\EDSA\Deep Learning Neural Network\Projecto_2\DLNN_2epoch'
-& .\.venv\Scripts\python.exe -u .\scripts\run_final.py --config .\configs\agro_rain_final.json --through S06
+& .\.venv\Scripts\python.exe -u .\scripts\run_final.py --config .\configs\agro_rain_full.json --through S06
 $LASTEXITCODE
 ```
 
@@ -14,7 +14,7 @@ Keep the terminal open and the computer awake with sufficient power. The command
 
 The runner checks the immutable input inventory and hashes, reuses compatible S01–S05 computational markers, then executes S06. It freezes architectures, the training-extreme policy and final epochs before any revised S06 test inference. It generates actual predictions, recalculable scores, model/cache provenance and the computational `S06_verified.json`, then executes revised notebooks 05, 06 and 07 from those outputs. These notebooks consume results rather than retraining models. Successful notebook execution writes `S06_notebooks.json`; the runner state becomes `complete` only afterwards. The AI must still audit/accept the results on the next orchestration turn.
 
-## Exact remaining computation at this preparation checkpoint
+## Original full-budget estimate at preparation checkpoint7d08ce8
 
 | Experiment family | Total jobs | Compatible completed jobs | New jobs remaining |
 |---|---:|---:|---:|
@@ -28,6 +28,8 @@ The runner checks the immutable input inventory and hashes, reuses compatible S0
 The sensitivity's 45 retain-extremes fits are already in the tuning grid. The 990 OOF jobs comprise linear MSE 105, linear Huber 105, MLP MSE/Huber 390, SimpleRNN 285, and rain-only RNN run detail 105. The final-member inventory has the same counts. Main MLP and SimpleRNN have five repeats on leads 1/3/7; repeat zero is reused. Other leads and comparison variants retain their original main-run budget. Selected MLP is an alias of its chosen loss variant, and keep-zero variants derive from existing predictions, so neither causes duplicate fits. Learning curves consume saved histories.
 
 Each new outer-fold job runs an internal epoch probe and a fresh outer refit. Each final-member job runs one fixed-epoch refit. Thus **7,196 `model.fit()` calls remain**, plus inexpensive original statistical/logistic/lookup fits, metrics, bootstrap and presentation work. See `S06_fit_budget.json`. These are neural jobs/calls, not the number of epochs or batches.
+
+The user subsequently interrupted an initial full run after six additional compatible tuning fits. Those caches are preserved in `S06_INTERRUPTION_RECOVERY.json`; the table above is the historical initial estimate.
 
 The two completed representative fits are original-grid validation fits, retained in the normal verified cache: A MLP MSE/128/3/dropout0.2, lead1/fold0, 17.143s; A SimpleRNN Huber/64/dense32/dropout0.2, lead1/fold0, 16.651s. Their internal best epochs were 9 and 13, so these short runs cannot bound longer early-stopping runs. Neither used the holdout. See `S06_representative_fits.json`.
 

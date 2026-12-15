@@ -1,0 +1,18 @@
+{
+  "profile": "proof_of_concept",
+  "controls": {
+    "profile": "proof_of_concept",
+    "tuning": "screened",
+    "point_repeats": 1,
+    "final_members": 1,
+    "comparison_models": true
+  },
+  "tuning_jobs": 90,
+  "tuning_reused_S05": 90,
+  "sensitivity_new_outer_fits": 45,
+  "selected_OOF_outer_fits": 630,
+  "final_fixed_epoch_fits": 126,
+  "outstanding_neural_jobs": 801,
+  "outstanding_model_fit_calls": 1476,
+  "note": "Initial proof-of-concept budget. Compatible selected-fit caches reduce actual work on restart. Full scientific acceptance and deferred experiments remain pending."
+}

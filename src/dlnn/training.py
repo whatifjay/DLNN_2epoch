@@ -62,6 +62,36 @@ def selected_protocols(reports):
     return {'A': a['selected_A'], 'B': 'B_expanding', 'C': 'C_month'}
 
 
+def s06_controls(config):
+    defaults = dict(profile='full', tuning='original_grid', point_repeats=config['training']['point_repeats'],
+                    final_members=config['training']['final_members'], comparison_models=True)
+    supplied = config.get('s06', {})
+    if set(supplied) - set(defaults):
+        raise ValueError(f'Unknown S06 controls: {set(supplied) - set(defaults)}')
+    controls = dict(defaults, **supplied)
+    if controls['profile'] not in ('full', 'proof_of_concept'):
+        raise ValueError('S06 profile must be full or proof_of_concept')
+    if controls['tuning'] not in ('original_grid', 'screened'):
+        raise ValueError('S06 tuning must be original_grid or screened')
+    if any(type(controls[k]) is not int or not 1 <= controls[k] <= 5 for k in ('point_repeats', 'final_members')):
+        raise ValueError('S06 repeat/member controls must be integers from1 to5')
+    if type(controls['comparison_models']) is not bool:
+        raise ValueError('S06 comparison_models must be boolean')
+    if controls['profile'] == 'full' and controls != defaults:
+        raise ValueError('Reduced S06 budgets require profile=proof_of_concept; full acceptance keeps the approved budget')
+    return controls
+
+
+def s06_outputs(config, reports, processed):
+    if s06_controls(config)['profile'] == 'proof_of_concept':
+        return reports / 'proof_of_concept', processed / 'proof_of_concept'
+    return reports, processed
+
+
+def s06_marker(config):
+    return 'S06_proof_of_concept.json' if s06_controls(config)['profile'] == 'proof_of_concept' else 'S06_verified.json'
+
+
 def original_grids():
     return {
         'MLP': [dict(loss=loss, units=u, layers=n, dropout=d)
@@ -78,12 +108,16 @@ def common_identity(reports, processed):
 
 def tuning_jobs(config, reports, processed):
     identity = common_identity(reports, processed)
+    grids = original_grids()
+    if s06_controls(config)['tuning'] == 'screened':
+        screened = json.loads((reports / 'run_manifest.json').read_text(encoding='utf-8'))['historical_screen_configs']
+        grids = {family: [architecture] for family, architecture in screened.items()}
     return [dict(config_id=identifier, protocol=protocol, family=family, architecture=architecture,
                  grid_id=f'{family}_{number:02}', lead=lead, fold=fold, seed=config['seed'] + fold,
                  training=config['training'], identity=identity, reports=str(reports), processed=str(processed),
                  phase='tuning')
             for protocol, identifier in selected_protocols(reports).items()
-            for family, grid in original_grids().items() for number, architecture in enumerate(grid)
+            for family, grid in grids.items() for number, architecture in enumerate(grid)
             for lead in config['screening_leads'] for fold in range(5)]
 
 
@@ -168,10 +202,12 @@ def cached_point(job, data, masks):
     validate_masks(data, masks)
     final = job['phase'] == 'final'
     if final:
-        freeze = json.loads((reports / 'point_selection.json').read_text(encoding='utf-8'))
-        if freeze['holdout_scores_accessed'] or sha256(reports / 'point_selection.json') != job['freeze_sha256']:
+        selection_path = ROOT / job.get('selection_path', str(reports / 'point_selection.json'))
+        freeze = json.loads(selection_path.read_text(encoding='utf-8'))
+        if freeze['holdout_scores_accessed'] or sha256(selection_path) != job['freeze_sha256']:
             raise RuntimeError('Final inference requires the unchanged pre-test freeze')
-    context = {k: v for k, v in job.items() if k not in ('reports', 'processed')}
+    # Freeze validation authorizes inference; only actual fitting/inference inputs identify reusable models.
+    context = {k: v for k, v in job.items() if k not in ('reports', 'processed', 'selection_path', 'freeze_sha256')}
     context.update(code_sha256=sha256(ROOT / 'src/dlnn/training.py'),
                    fit_code_sha256=sha256(ROOT / 'src/dlnn/experiments.py'),
                    nets_sha256=sha256(ROOT / 'src/dlnn/nets.py'), rain_sha256=sha256(ROOT / 'src/dlnn/rain.py'),
@@ -247,6 +283,8 @@ def cached_point(job, data, masks):
         os.replace(temporary, out_path)
         fit['wall_seconds'] = time.perf_counter() - started
         meta = {'context': context, 'fit': fit, 'prediction_sha256': sha256(out_path)}
+        if final:
+            meta['creation_selection_freeze_sha256'] = job['freeze_sha256']
         if job.get('save_weights'):
             meta['weights_sha256'] = sha256(weights)
         atomic_json(meta_path, meta)  # metadata last: interrupted partial fits are never called verified
@@ -292,6 +330,7 @@ def run_point_job(job):
         record.update(validation_summary(part, job['cutoff']))
     if final:
         part['residual'] = output['residual']
+        record['selection_freeze_sha256'] = job['freeze_sha256']
     calibration = None
     if not final and job['phase'] == 'oof' and job['method'].startswith('MLP_') and job['repeat'] == 0:
         calibration = prediction_frame(data, masks['inner_stop'], job, output['calibration_prediction'])
@@ -457,8 +496,8 @@ def choose_extreme_policy(sensitivity):
     return policies
 
 
-def method_definitions(chosen):
-    return {
+def method_definitions(chosen, comparisons=True):
+    methods = {
         'A5': ('MLP', dict(layers=0, dropout=0., loss='mse')),
         'A4': ('MLP', dict(layers=0, dropout=0., loss='huber')),
         'MLP_mse': ('MLP', dict(chosen['MLP'], loss='mse')),
@@ -466,22 +505,25 @@ def method_definitions(chosen):
         'RNN': ('SimpleRNN', chosen['SimpleRNN']),
         'RNN_detail': ('SimpleRNN_detail', chosen['SimpleRNN']),
     }
+    return methods if comparisons else {key: methods[key] for key in ('MLP_' + chosen['MLP']['loss'], 'RNN')}
 
 
-def selected_jobs(config, reports, processed, selection, phase, epochs=None):
+def selected_jobs(config, reports, processed, selection, phase, epochs=None, output_reports=None):
     jobs = []
+    controls = s06_controls(config)
+    output_reports = reports if output_reports is None else output_reports
     identity = common_identity(reports, processed)
     report_path = reports.relative_to(ROOT) if reports.is_relative_to(ROOT) else reports
     processed_path = processed.relative_to(ROOT) if processed.is_relative_to(ROOT) else processed
     for protocol, identifier in selected_protocols(reports).items():
         chosen = selection['architectures'][protocol]
         main_mlp = 'MLP_' + chosen['MLP']['loss']
-        for method, (family, architecture) in method_definitions(chosen).items():
+        for method, (family, architecture) in method_definitions(chosen, controls['comparison_models']).items():
             for lead in config['leads']:
-                repeats = range(config['training']['point_repeats']) if method in (main_mlp, 'RNN') \
+                repeats = range(controls['point_repeats']) if method in (main_mlp, 'RNN') \
                     and lead in config['screening_leads'] else range(1)
                 for repeat in repeats:
-                    for fold in range(5):
+                    for fold in range(controls['final_members'] if phase == 'final' else 5):
                         job = dict(config_id=identifier, protocol=protocol, family=family, architecture=architecture,
                             method=method, lead=lead, fold=fold, seed=100 * lead + 1000 * repeat + fold,
                             repeat=repeat, phase=phase, training=config['training'],
@@ -490,7 +532,8 @@ def selected_jobs(config, reports, processed, selection, phase, epochs=None):
                             reports=str(report_path), processed=str(processed_path))
                         if phase == 'final':
                             job.update(epochs=epochs[(protocol, method, lead)],
-                                       freeze_sha256=sha256(reports / 'point_selection.json'),
+                                       freeze_sha256=sha256(output_reports / 'point_selection.json'),
+                                       selection_path=str(output_reports / 'point_selection.json'),
                                        save_weights=method in (main_mlp, 'RNN') and repeat == 0)
                         jobs.append(job)
     return jobs
@@ -606,7 +649,9 @@ def check_prediction_keys(frame, config, reports, processed):
     for identifier in selected_protocols(reports).values():
         for partition in ('validation', 'test'):
             part = frame[frame.config_id.eq(identifier) & frame.partition.eq(partition)]
-            for method in ('MLP', 'RNN', 'RNN_detail', 'A4', 'A5', 'MLP_mse', 'MLP_huber'):
+            required = ('MLP', 'RNN', 'RNN_detail', 'A4', 'A5', 'MLP_mse', 'MLP_huber') \
+                if s06_controls(config)['comparison_models'] else ('MLP', 'RNN')
+            for method in required:
                 if set(part.loc[part.method.eq(method) & part.repeat.eq(0), 'lead']) != set(config['leads']):
                     raise RuntimeError('Missing required family/lead')
 
@@ -623,6 +668,10 @@ def point_diagnostics(point, reports):
         observed = base.observed.to_numpy()
         boots = {name: DayBootstrap(base.day, block_days=days) for name, days in [('days', 1), ('weeks', 7)]}
         for left, right in comparisons:
+            if left not in pivot or right not in pivot:
+                rows.append(dict(protocol=protocol, partition=partition, lead=lead, left=left, right=right,
+                                 reason='comparison deferred by proof-of-concept controls'))
+                continue
             difference = np.abs(observed - pivot[left].to_numpy()) - np.abs(observed - pivot[right].to_numpy())
             row = dict(protocol=protocol, partition=partition, lead=lead, left=left, right=right,
                        rows=len(base), dates=int(base.day.nunique()))
@@ -661,20 +710,25 @@ def cache_inventory(reports, records):
 
 def train_stage(config, reports, processed):
     configure_cpu()
+    controls = s06_controls(config)
+    out_reports, out_processed = s06_outputs(config, reports, processed)
+    out_reports.mkdir(parents=True, exist_ok=True)
+    out_processed.mkdir(parents=True, exist_ok=True)
     if not json.loads((reports / 'S05_ACCEPTANCE.json').read_text(encoding='utf-8'))['status'] == 'accepted':
         raise RuntimeError('Finish S05 acceptance before S06')
     records = []
     jobs = tuning_jobs(config, reports, processed)
     for job in jobs:
         job['cutoff'] = config['extreme_cutoff_mm']
-    collect_jobs(jobs, config, reports, records)
+    collect_jobs(jobs, config, out_reports, records)
     tuning = aggregate_validation(records, ['protocol', 'config_id', 'family', 'grid_id', 'architecture', 'lead'])
     tuning['partition'] = 'validation'
-    write_csv(tuning, reports / 'point_tuning.csv')
+    write_csv(tuning, out_reports / 'point_tuning.csv')
     architectures = choose_architectures(tuning)
-    tuning_freeze = dict(architectures=architectures, objective='mean pooled validation MAE/rawMAE over leads1/3/7',
-                         tuning_sha256=sha256(reports / 'point_tuning.csv'), holdout_scores_accessed=False)
-    freeze_json(reports / 'point_architectures.json', tuning_freeze)
+    tuning_freeze = dict(architectures=architectures, tuning_mode=controls['tuning'],
+                         objective='mean pooled validation MAE/rawMAE over leads1/3/7',
+                         tuning_sha256=sha256(out_reports / 'point_tuning.csv'), holdout_scores_accessed=False)
+    freeze_json(out_reports / 'point_architectures.json', tuning_freeze)
     sensitivity_records, sensitivity_frames = [], []
     for protocol, identifier in selected_protocols(reports).items():
         chosen = architectures[protocol]['MLP']
@@ -691,36 +745,37 @@ def train_stage(config, reports, processed):
             training=config['training'], exclude_extremes=True, cutoff=config['extreme_cutoff_mm'],
             identity=common_identity(reports, processed), reports=str(reports), processed=str(processed))
             for lead in config['screening_leads'] for fold in range(5)]
-        collect_jobs(sensitivity_jobs, config, reports, sensitivity_records, sensitivity_frames)
+        collect_jobs(sensitivity_jobs, config, out_reports, sensitivity_records, sensitivity_frames)
     sensitivity = aggregate_validation(sensitivity_records, ['protocol', 'exclude_extremes', 'lead'])
     sensitivity['partition'] = 'validation'
-    write_csv(sensitivity, reports / 'extreme_sensitivity.csv')
+    write_csv(sensitivity, out_reports / 'extreme_sensitivity.csv')
     sensitivity_oof = pd.concat(sensitivity_frames, ignore_index=True).sort_values(
         ['protocol', 'excluded_training_extremes', 'lead', 'sample_id'])
-    write_csv(sensitivity_oof, processed / 'extreme_sensitivity_oof.csv.gz')
+    write_csv(sensitivity_oof, out_processed / 'extreme_sensitivity_oof.csv.gz')
     selection = dict(tuning_freeze, extreme_policy=choose_extreme_policy(sensitivity),
-                     sensitivity_sha256=sha256(reports / 'extreme_sensitivity.csv'),
+                     sensitivity_sha256=sha256(out_reports / 'extreme_sensitivity.csv'),
                      selection_rule='ordinary relativeMAE improves >1percent; no overall/wet MAE or wet RMSE increase',
-                     cutoff=config['extreme_cutoff_mm'], final_members=5,
+                     cutoff=config['extreme_cutoff_mm'], final_members=controls['final_members'],
+                     execution_controls=controls, full_scientific_budget_completed=controls['profile'] == 'full',
                      final_epoch_rule='floor of median base-repeat inner best epochs for each method/lead; at least1')
-    freeze_json(reports / 'point_policy.json', selection)
+    freeze_json(out_reports / 'point_policy.json', selection)
     records.extend([r for r in sensitivity_records if r.get('phase') == 'sensitivity'])
     oof, calibration = [], []
     oof_jobs = selected_jobs(config, reports, processed, selection, 'oof')
-    collect_jobs(oof_jobs, config, reports, records, oof, calibration)
+    collect_jobs(oof_jobs, config, out_reports, records, oof, calibration)
     selected_records = pd.DataFrame([r for r in records if r['phase'] == 'oof' and r['repeat'] == 0])
     epochs = {key: max(1, int(group.best_epoch.median())) for key, group in
               selected_records.groupby(['protocol', 'method', 'lead'])}
     epoch_rows = [dict(protocol=k[0], method=k[1], lead=int(k[2]), epochs=v) for k, v in sorted(epochs.items())]
     selection['epochs'] = epoch_rows
     selection['oof_fit_cache_ids'] = sorted(r['cache_id'] for r in records if r['phase'] == 'oof')
-    freeze_json(reports / 'point_selection.json', selection)  # no holdout inference above this line
+    freeze_json(out_reports / 'point_selection.json', selection)  # no holdout inference above this line
     ensembles = {}
-    collect_jobs(selected_jobs(config, reports, processed, selection, 'final', epochs), config, reports,
+    collect_jobs(selected_jobs(config, reports, processed, selection, 'final', epochs, out_reports), config, out_reports,
                  records, ensembles=ensembles)
     tests = []
     for base, residual, seeds in ensembles.values():
-        if len(seeds) != config['training']['final_members'] or len(set(seeds)) != len(seeds):
+        if len(seeds) != controls['final_members'] or len(set(seeds)) != len(seeds):
             raise RuntimeError('Incomplete final ensemble')
         base['predicted'] = np.maximum(0, base.raw.to_numpy() + residual / len(seeds))
         base['member_seeds'], base['seed'], base['fold'] = json.dumps(sorted(seeds)), -1, -1
@@ -730,14 +785,14 @@ def train_stage(config, reports, processed):
     point = pd.concat([point, references], ignore_index=True)
     point = point.sort_values(['config_id', 'partition', 'method', 'lead', 'repeat', 'sample_id']).reset_index(drop=True)
     check_prediction_keys(point, config, reports, processed)
-    write_csv(point[point.partition.eq('validation')], processed / 'point_oof.csv.gz')
-    write_csv(point[point.partition.eq('test')], processed / 'point_test.csv.gz')
+    write_csv(point[point.partition.eq('validation')], out_processed / 'point_oof.csv.gz')
+    write_csv(point[point.partition.eq('test')], out_processed / 'point_test.csv.gz')
     cal = pd.concat(calibration, ignore_index=True).sort_values(['config_id', 'method', 'lead', 'fold', 'sample_id'])
-    write_csv(cal, processed / 'point_calibration.csv.gz')
-    write_csv(classes, processed / 'class_predictions.csv.gz')
+    write_csv(cal, out_processed / 'point_calibration.csv.gz')
+    write_csv(classes, out_processed / 'class_predictions.csv.gz')
     scores = point_metrics(point)
-    write_csv(scores[scores.partition.eq('validation')], reports / 'point_validation_scores.csv')
-    write_csv(scores[scores.partition.eq('test')], reports / 'point_test_scores.csv')
+    write_csv(scores[scores.partition.eq('validation')], out_reports / 'point_validation_scores.csv')
+    write_csv(scores[scores.partition.eq('test')], out_reports / 'point_test_scores.csv')
     class_scores = []
     for key, part in classes.groupby(['protocol', 'config_id', 'partition', 'method', 'lead']):
         row = dict(zip(['protocol', 'config_id', 'partition', 'method', 'lead'], key))
@@ -752,7 +807,7 @@ def train_stage(config, reports, processed):
         row['undefined_metrics'] = ', '.join(undefined)
         row['reason'] = 'zero denominator or absent event/class support for listed metrics' if undefined else ''
         class_scores.append(row)
-    write_csv(pd.DataFrame(class_scores), reports / 'class_scores.csv')
+    write_csv(pd.DataFrame(class_scores), out_reports / 'class_scores.csv')
     reliability = []
     for (protocol, partition, lead), part in classes[classes.method.str.startswith('R3')].groupby(
             ['protocol', 'partition', 'lead']):
@@ -766,22 +821,42 @@ def train_stage(config, reports, processed):
                     mean_probability=float(probabilities[mask].mean()) if mask.any() else np.nan,
                     observed_frequency=float((part.loc[mask, 'observed'] >= threshold).mean()) if mask.any() else np.nan,
                     reason='' if mask.any() else 'empty probability bin'))
-    write_csv(pd.DataFrame(reliability), reports / 'class_reliability.csv')
-    write_csv(pd.DataFrame(records), reports / 'point_fit_log.csv')
-    atomic_json(reports / 'point_cache_manifest.json', cache_inventory(reports, records))
+    write_csv(pd.DataFrame(reliability), out_reports / 'class_reliability.csv')
+    write_csv(pd.DataFrame(records), out_reports / 'point_fit_log.csv')
+    atomic_json(out_reports / 'point_cache_manifest.json', cache_inventory(reports, records))
     coverage = point[point.repeat.eq(0)].groupby(['protocol', 'partition', 'method', 'lead']).agg(
         rows=('sample_id', 'size'), dates=('day', 'nunique')).reset_index()
-    write_csv(coverage, reports / 'point_prediction_coverage.csv')
-    point_diagnostics(point, reports)
-    atomic_json(reports / 'point_execution.json', dict(completed_utc=stamp(),
+    write_csv(coverage, out_reports / 'point_prediction_coverage.csv')
+    point_diagnostics(point, out_reports)
+    atomic_json(out_reports / 'point_execution.json', dict(completed_utc=stamp(),
+        profile=controls['profile'], full_scientific_budget_completed=controls['profile'] == 'full',
         fit_records=len(records), oof_rows=int(point.partition.eq('validation').sum()),
-        test_rows=int(point.partition.eq('test').sum()), pre_test_freeze_sha256=sha256(reports / 'point_selection.json'),
+        test_rows=int(point.partition.eq('test').sum()), pre_test_freeze_sha256=sha256(out_reports / 'point_selection.json'),
         expected_oof_gaps='B warm-up and A embargo dates remain absent; coverage checked against frozen masks',
         holdout_scored_only_after_freeze=True))
 
 
 def fit_budget(config, reports, processed):
     """Exact nominal jobs; tuning cache reuse is counted by verified S05-compatible architecture records."""
+    controls = s06_controls(config)
+    if controls['profile'] == 'proof_of_concept':
+        historical = json.loads((reports / 'run_manifest.json').read_text(encoding='utf-8'))['historical_screen_configs']
+        selection = dict(architectures={protocol: historical for protocol in selected_protocols(reports)},
+                         extreme_policy={protocol: {'exclude_extremes': False} for protocol in selected_protocols(reports)})
+        outer = len(selected_jobs(config, reports, processed, selection, 'oof'))
+        final = outer // 5 * controls['final_members']
+        sensitivity = len(selected_protocols(reports)) * len(config['screening_leads']) * 5
+        tuning_total, tuning_new = len(tuning_jobs(config, reports, processed)), 0
+        if controls['tuning'] == 'original_grid':
+            full = fit_budget(dict(config, s06={'profile': 'full'}), reports, processed)
+            tuning_new = tuning_total - sum(full['tuning_reused_S05'].values()) \
+                - sum(full['representative_tuning_caches'].values())
+        return dict(profile='proof_of_concept', controls=controls, tuning_jobs=tuning_total, tuning_reused_S05=90,
+                    sensitivity_new_outer_fits=sensitivity, selected_OOF_outer_fits=outer,
+                    final_fixed_epoch_fits=final, outstanding_neural_jobs=tuning_new + outer + final + sensitivity,
+                    outstanding_model_fit_calls=2 * (tuning_new + outer + sensitivity) + final,
+                    note='Initial proof-of-concept budget. Compatible selected-fit caches reduce actual work on restart. '
+                         'Full scientific acceptance and deferred experiments remain pending.')
     jobs = tuning_jobs(config, reports, processed)
     identity = common_identity(reports, processed)
     log = pd.read_csv(reports / 'screen_fit_log.csv')

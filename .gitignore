@@ -7,3 +7,4 @@ __pycache__/
 .DS_Store
 reports/revised/*/runner.lock
 reports/revised/*/runner_state.json
+reports/revised/*/proof_of_concept/runner_state.json

@@ -1,0 +1,32 @@
+Runner started 2026-12-15T12:08:38.309342+00:00 PID14624
+S01: reused verified compatible artifacts
+S02: reused verified compatible artifacts
+S03: reused verified compatible artifacts
+S04: reused verified compatible artifacts
+S05: reused verified compatible artifacts
+S06 tuning 1/2160 A_b03_g00 MLP lead1 fold/member0 epoch32 cache=False
+S06 tuning 2/2160 A_b03_g00 MLP lead1 fold/member1 epoch43 cache=False
+S06 tuning 3/2160 A_b03_g00 MLP lead1 fold/member3 epoch83 cache=False
+S06 tuning 4/2160 A_b03_g00 MLP lead1 fold/member2 epoch108 cache=False
+S06 tuning 5/2160 A_b03_g00 MLP lead3 fold/member0 epoch24 cache=False
+S06 tuning 6/2160 A_b03_g00 MLP lead1 fold/member4 epoch89 cache=False
+Traceback (most recent call last):
+  File "<REPO>\scripts\run_final.py", line 112, in main
+    run_stage(state['stage'], config)
+  File "<REPO>\src\dlnn\revision.py", line 654, in run_stage
+    execute(config, reports, processed)
+  File "<REPO>\src\dlnn\training.py", line 670, in train_stage
+    collect_jobs(jobs, config, reports, records)
+  File "<REPO>\src\dlnn\training.py", line 374, in collect_jobs
+    for completed, (part, record, cal) in enumerate(job_results(jobs, config['compute']['workers']), 1):
+  File "<REPO>\src\dlnn\training.py", line 361, in job_results
+    finished, pending = wait(pending, return_when=FIRST_COMPLETED)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<USERPROFILE>\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 305, in wait
+    waiter.event.wait(timeout)
+  File "<USERPROFILE>\AppData\Local\Programs\Python\Python312\Lib\threading.py", line 655, in wait
+    signaled = self._cond.wait(timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<USERPROFILE>\AppData\Local\Programs\Python\Python312\Lib\threading.py", line 355, in wait
+    waiter.acquire()
+KeyboardInterrupt

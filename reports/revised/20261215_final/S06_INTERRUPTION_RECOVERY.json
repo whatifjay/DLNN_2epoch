@@ -1,0 +1,89 @@
+{
+  "recorded_utc": "2026-12-15T12:29:47.049994+00:00",
+  "runner_state": {
+    "pid": 14624,
+    "through": "S06",
+    "started_utc": "2026-12-15T12:08:38.309342+00:00",
+    "state": "interrupted",
+    "stage": "S06",
+    "finished_utc": "2026-12-15T12:10:16.412668+00:00",
+    "error": "KeyboardInterrupt()"
+  },
+  "additional_completed_core_fits": [
+    {
+      "cache_id": "04ef1207380598e5be8beefbad23c6b032db1c625fc13ffdb93bca5c21c3ba77",
+      "family": "MLP",
+      "lead": 1,
+      "architecture": {
+        "loss": "mse",
+        "units": 32,
+        "layers": 1,
+        "dropout": 0.0
+      },
+      "prediction_sha256": "d76fde9f3ff0513799b16aef7de0b43707bded1a9f88b274f4bf2e3ea1d51a00"
+    },
+    {
+      "cache_id": "257327bb7ee28abdae896cec52960196a48a865e03262efbe5f413e1309dd045",
+      "family": "MLP",
+      "lead": 1,
+      "architecture": {
+        "loss": "mse",
+        "units": 32,
+        "layers": 1,
+        "dropout": 0.0
+      },
+      "prediction_sha256": "e2fccb563ab0e4f3b32292b285a2b61fe15cd2dcd372d09663c44af23ab49d57"
+    },
+    {
+      "cache_id": "49aa8f640cce386bdfbbd6a12fff226afb32aa590b98c3a8d03cfc445cf9cc8d",
+      "family": "MLP",
+      "lead": 3,
+      "architecture": {
+        "loss": "mse",
+        "units": 32,
+        "layers": 1,
+        "dropout": 0.0
+      },
+      "prediction_sha256": "b644b460955b08f0967ac186e165ec2b16d9a812bb638917b255aedf2e1a9cb5"
+    },
+    {
+      "cache_id": "7f11f210b9407e6b9931ff00417989d21b13bc58a57179fcb75c7036f484f065",
+      "family": "MLP",
+      "lead": 1,
+      "architecture": {
+        "loss": "mse",
+        "units": 32,
+        "layers": 1,
+        "dropout": 0.0
+      },
+      "prediction_sha256": "95b340c1d15baea1ac6531e810db8222f661e83cd004c4720cae1afd9651d3bb"
+    },
+    {
+      "cache_id": "a31edb3f8b85e8554b538d000c260e0359e2d5937e359312293547397d5d84fc",
+      "family": "MLP",
+      "lead": 1,
+      "architecture": {
+        "loss": "mse",
+        "units": 32,
+        "layers": 1,
+        "dropout": 0.0
+      },
+      "prediction_sha256": "8835aedaf4b594f8c0e4102d74bd997225d84d1d7e03e02df0f241f2334f05fa"
+    },
+    {
+      "cache_id": "b89b3c7fd87fce30c33ee41a5d0a4e09cff08c8f24419fecfc76ed00a754a6da",
+      "family": "MLP",
+      "lead": 1,
+      "architecture": {
+        "loss": "mse",
+        "units": 32,
+        "layers": 1,
+        "dropout": 0.0
+      },
+      "prediction_sha256": "d77a5f8fb8b013aba8a4fcdf344af295f47548a748b08f5da991c62f6e918f72"
+    }
+  ],
+  "count": 6,
+  "preserved": true,
+  "holdout_inference_started": false
+}

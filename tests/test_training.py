@@ -40,6 +40,10 @@ def tiny_run(tmp_path):
     (reports / 'environment.json').write_text('{"purpose":"isolated unit tests"}', encoding='utf-8')
     (reports / 'A_selection.json').write_text('{"selected_A":"A_b03_g00","holdout_scores_accessed":false}')
     config = json.loads((ROOT / 'configs/agro_rain_final.json').read_text(encoding='utf-8'))
+    config.pop('s06', None)  # legacy/full tests must not inherit the user's selected execution profile
+    historical = {'MLP': dict(loss='huber', units=32, layers=2, dropout=.2),
+                  'SimpleRNN': dict(loss='huber', units=16, dense=32, dropout=0.)}
+    (reports / 'run_manifest.json').write_text(json.dumps({'historical_screen_configs': historical}))
     return config, reports, processed
 
 
@@ -112,6 +116,11 @@ def test_actual_selected_fit_cache_weights_and_failure(tmp_path, monkeypatch, fa
         bad = dict(final, freeze_sha256='wrong')
         with pytest.raises(RuntimeError, match='unchanged pre-test freeze'):
             t.cached_point(bad, data, masks)
+        another_freeze = reports / 'point_selection_full.json'
+        t.atomic_json(another_freeze, {'holdout_scores_accessed': False, 'purpose': 'compatible later budget'})
+        compatible = dict(final, selection_path=str(another_freeze), freeze_sha256=sha256(another_freeze))
+        _, _, reused_key, reused = t.cached_point(compatible, data, masks)
+        assert reused and reused_key == cache_id  # no refitting an identical member when a later budget expands
     path = reports / 'fit_cache' / f'{key}.npz'
     path.write_bytes(path.read_bytes() + b'corrupt')
     data, masks = t.fold_data(job)
@@ -169,11 +178,17 @@ def test_runner_rejects_parent_and_orphan_worker_locks(tmp_path):
             pass  # stale lock file must not prevent restart after all owners exit
 
 
-def test_pipeline_integration_on_isolated_synthetic_run(tmp_path, monkeypatch):
+@pytest.mark.parametrize('profile,comparisons', [('full', True), ('proof_of_concept', True), ('proof_of_concept', False)])
+def test_pipeline_integration_on_isolated_synthetic_run(tmp_path, monkeypatch, profile, comparisons):
     """Exercise production selection/output branches with a fake fit engine; never claim scientific results."""
     config, reports, processed = tiny_run(tmp_path)
     config['leads'], config['screening_leads'] = [1], [1]
     config['training']['point_repeats'] = 2
+    if profile == 'proof_of_concept':
+        config['s06'] = dict(profile=profile, tuning='screened', point_repeats=1, final_members=1,
+                             comparison_models=comparisons)
+    output_reports, output_processed = t.s06_outputs(config, reports, processed)
+    input_hash = sha256(processed / 'rain_model.csv.gz')
     (reports / 'S05_ACCEPTANCE.json').write_text('{"status":"accepted","purpose":"unit test"}')
     grids = {family: grid[:1] for family, grid in t.original_grids().items()}
     monkeypatch.setattr(t, 'original_grids', lambda: grids)
@@ -181,9 +196,9 @@ def test_pipeline_integration_on_isolated_synthetic_run(tmp_path, monkeypatch):
         for job in reversed(jobs):  # completion order must not alter decisions
             final = job['phase'] == 'final'
             if final:
-                assert (reports / 'point_selection.json').is_file()
+                assert (output_reports / 'point_selection.json').is_file()
             else:
-                assert job['phase'] != 'tuning' or not (reports / 'point_selection.json').exists()
+                assert job['phase'] != 'tuning' or not (output_reports / 'point_selection.json').exists()
             data, masks = t.fold_data(job, final)
             if not final:
                 assert not data.day.ge('2025-01-11').any()
@@ -211,13 +226,39 @@ def test_pipeline_integration_on_isolated_synthetic_run(tmp_path, monkeypatch):
             yield part, record, cal
     monkeypatch.setattr(t, 'job_results', fake_results)
     t.train_stage(config, reports, processed)
-    selection = json.loads((reports / 'point_selection.json').read_text())
+    selection = json.loads((output_reports / 'point_selection.json').read_text())
     assert not selection['holdout_scores_accessed']
-    oof = pd.read_csv(processed / 'point_oof.csv.gz')
-    test = pd.read_csv(processed / 'point_test.csv.gz')
+    oof = pd.read_csv(output_processed / 'point_oof.csv.gz')
+    test = pd.read_csv(output_processed / 'point_test.csv.gz')
     assert oof.partition.eq('validation').all() and test.partition.eq('test').all()
     assert np.isfinite(oof.predicted).all() and np.isfinite(test.predicted).all()
-    assert set(test.method) >= {'MLP', 'RNN', 'RNN_detail', 'A4', 'A5', 'MLP_mse', 'MLP_huber', 'lookup_median'}
+    assert set(test.method) >= {'MLP', 'RNN', 'lookup_median'}
+    if comparisons:
+        assert set(test.method) >= {'RNN_detail', 'A4', 'A5', 'MLP_mse', 'MLP_huber'}
     assert not oof.duplicated(['protocol', 'method', 'lead', 'repeat', 'sample_id']).any()
-    assert (reports / 'point_comparisons.csv').is_file() and (reports / 'class_scores.csv').is_file()
-    assert json.loads((reports / 'point_execution.json').read_text())['holdout_scored_only_after_freeze']
+    assert (output_reports / 'point_comparisons.csv').is_file() and (output_reports / 'class_scores.csv').is_file()
+    execution = json.loads((output_reports / 'point_execution.json').read_text())
+    assert execution['holdout_scored_only_after_freeze']
+    assert execution['full_scientific_budget_completed'] == (profile == 'full')
+    assert sha256(processed / 'rain_model.csv.gz') == input_hash
+    if profile == 'proof_of_concept':
+        assert not (reports / 'point_selection.json').exists()
+        assert not (reports / 'S06_verified.json').exists()
+        assert test.member_seeds.dropna().map(lambda s: len(json.loads(s))).eq(1).all()
+
+
+def test_s06_controls_cannot_mislabel_reduced_work_as_full(tmp_path):
+    config, reports, processed = tiny_run(tmp_path)
+    assert t.s06_controls(config)['profile'] == 'full'
+    for reduced in [dict(tuning='screened'), dict(point_repeats=1), dict(final_members=1), dict(comparison_models=False)]:
+        with pytest.raises(ValueError, match='Reduced S06 budgets'):
+            t.s06_controls(dict(config, s06=reduced))
+    profile = dict(profile='proof_of_concept', tuning='screened', point_repeats=1, final_members=1, comparison_models=True)
+    config['s06'] = profile
+    assert len(t.tuning_jobs(config, reports, processed)) == 90
+    assert t.s06_marker(config) == 'S06_proof_of_concept.json'
+    assert t.s06_outputs(config, reports, processed) == (reports / 'proof_of_concept', processed / 'proof_of_concept')
+    budget = t.fit_budget(config, reports, processed)
+    assert budget['outstanding_neural_jobs'] == 801 and budget['outstanding_model_fit_calls'] == 1476
+    config['s06']['comparison_models'] = False
+    assert t.fit_budget(config, reports, processed)['outstanding_neural_jobs'] == 297
