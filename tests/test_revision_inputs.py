@@ -62,3 +62,17 @@ def test_recorded_size_is_checked_in_addition_to_hash(input_snapshot):
     manifest.write_text(json.dumps(inputs), encoding='utf-8')
     with pytest.raises(RuntimeError, match='changed or missing: stations.csv'):
         runner.verify_inputs(reports, root)
+
+
+def test_recorded_runtime_environment_is_checked(tmp_path):
+    import importlib.metadata
+    import platform
+    expected = dict(python=platform.python_version(), platform=platform.system(), machine=platform.machine(),
+                    versions={'numpy': importlib.metadata.version('numpy')})
+    path = tmp_path / 'environment.json'
+    path.write_text(json.dumps(expected), encoding='utf-8')
+    runner.verify_environment(tmp_path)
+    expected['versions']['numpy'] = 'incompatible-version'
+    path.write_text(json.dumps(expected), encoding='utf-8')
+    with pytest.raises(RuntimeError, match='environment changed'):
+        runner.verify_environment(tmp_path)

@@ -7,4 +7,3 @@
 [IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
 
 [NbConvertApp] Writing 207443 bytes to notebooks\revised\20261215_final\05_rain_baselines.ipynb
-

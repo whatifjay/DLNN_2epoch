@@ -1,0 +1,30 @@
+{
+  "recorded_utc": "2026-12-15T10:33:06.529584+00:00",
+  "state": "ready for user standalone execution; full workload not launched",
+  "S05_commit": "33785ec",
+  "full_suite": "94 passed,1 optimizer-state warning,no skips,88.32s",
+  "final_focused": "16 passed,2 deselected,46.00s",
+  "lint": "passed",
+  "dependency_check": "passed",
+  "neural_fitting_and_weights": "actual unit MLP/RNN detail fits, two-worker cache/fitting smoke, exact inference after weight reload",
+  "integration": "complete controller on isolated synthetic inputs in temporary test directories; not scientific results",
+  "notebooks": "05 S05 section executed at S05 checkpoint; all05/06/07 code compiles; real S06 cells pending standalone computation",
+  "representative_fits": 2,
+  "representative_cache_reuse_new_fits": 0,
+  "S06_holdout_inference_started": false,
+  "S06_scientific_checkpoint_exists": false,
+  "remaining_neural_jobs": 4093,
+  "remaining_model_fit_calls": 7196,
+  "source_sha256": {
+    "src/dlnn/training.py": "ec65261079e0a34d38c4727b78a2c7f355b6f8873c3fed8e7b691035cf4683ea",
+    "src/dlnn/revision.py": "379f324fcc314027bacee126935fb1a9e54a02f5c1cd70ee8f89b9103e70e859",
+    "scripts/run_final.py": "b5fd68f94927860e21a9ff55c8a7e421eab478f2e32c54cc17977c85085f5e46",
+    "configs/agro_rain_final.json": "85fae165201d3523a11214eb33516e95901ba0491517d5254635c8e89029b4ad",
+    "tests/test_training.py": "43009b8c4127dcfa254a9455d76a7537a2e5f29de6c204b97dc6f9344e8a7248",
+    "tests/test_revision_inputs.py": "5c26cd228d64fc39b0638cb5d8d3ab0dd788fb7566c90339434f6e2722240e1d",
+    "notebooks/revised/20261215_final/05_rain_baselines.ipynb": "af7df6e52b6b38c6c046bca2d46f8e89cbdffd89853f7a160eff9fb299c11215",
+    "notebooks/revised/20261215_final/06_rain_mlp.ipynb": "19baedaacdf220abba3efeae4407d18262b6e3a87765cac46f8536627049c2a5",
+    "notebooks/revised/20261215_final/07_rain_rnn.ipynb": "9ba5b8d74dd7c6a178595bcc3fa789121a83158535be690722fec0989d960eed"
+  },
+  "next_step": "User runs exact PowerShell command in S06_EXECUTION.md; next AI turn accepts S06 before S07."
+}

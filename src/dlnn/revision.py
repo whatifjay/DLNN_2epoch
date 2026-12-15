@@ -605,6 +605,19 @@ def run_stage(stage, config):
         paths = [reports / f for f in ('screen_fit_log.csv', 'screen_fold_metrics.csv', 'A_screening.csv',
                                       'screen_matched_metrics.csv', 'control_screening.csv', 'A_selection.json')]
         paths += [processed / 'screen_oof.csv.gz']
+    elif stage == 'S06':
+        from dlnn.training import train_stage
+        execute = train_stage
+        config_part = {k: config[k] for k in ('leads', 'screening_leads', 'training', 'seed', 'compute',
+                                             'extreme_cutoff_mm', 'temperature_inputs', 'observed_lag_inputs')}
+        functions = (train_stage, write_csv)
+        paths = [reports / f for f in ('point_tuning.csv', 'point_architectures.json', 'extreme_sensitivity.csv',
+            'point_policy.json', 'point_selection.json', 'point_fit_log.csv', 'point_validation_scores.csv',
+            'point_test_scores.csv', 'class_scores.csv', 'class_reliability.csv', 'point_prediction_coverage.csv',
+            'point_comparisons.csv', 'point_slices.csv', 'point_execution.json', 'point_freeze_events.jsonl',
+            'point_cache_manifest.json')]
+        paths += [processed / f for f in ('point_oof.csv.gz', 'point_test.csv.gz', 'point_calibration.csv.gz',
+                                         'class_predictions.csv.gz', 'extreme_sensitivity_oof.csv.gz')]
     else:
         raise RuntimeError(f'{stage} has not yet been implemented and verified')
     source = ''.join(ast.dump(ast.parse(inspect.getsource(f)), include_attributes=False)
@@ -616,6 +629,10 @@ def run_stage(stage, config):
         source += sha256(ROOT / 'src/dlnn/validation.py')
     if stage == 'S05':
         source += sha256(ROOT / 'src/dlnn/nets.py') + sha256(ROOT / 'src/dlnn/rain.py')
+    if stage == 'S06':
+        source += ''.join(sha256(ROOT / f'src/dlnn/{name}.py')
+                          for name in ('training', 'experiments', 'nets', 'rain', 'validation', 'bootstrap'))
+        source += sha256(reports / 'S05_ACCEPTANCE.json')
     payload = json.dumps(config_part, sort_keys=True) + source + sha256(reports / 'input_hashes.json')
     if stage != 'S01':
         payload += sha256(reports / f'S{int(stage[1:]) - 1:02}_verified.json')
@@ -623,8 +640,13 @@ def run_stage(stage, config):
     marker = reports / f'{stage}_verified.json'
     if marker.exists():
         saved = json.loads(marker.read_text(encoding='utf-8'))
-        if saved['fingerprint'] == fingerprint and all((ROOT / p).is_file() and sha256(ROOT / p) == h
-                                                       for p, h in saved['artifacts'].items()):
+        required = {p.relative_to(ROOT).as_posix() for p in paths}
+        compatible = (saved['fingerprint'] == fingerprint and set(saved['artifacts']) == required
+                      and all((ROOT / p).is_file() and sha256(ROOT / p) == h for p, h in saved['artifacts'].items()))
+        if compatible and stage == 'S06':
+            inventory = json.loads((reports / 'point_cache_manifest.json').read_text(encoding='utf-8'))
+            compatible = all((reports / p).is_file() and sha256(reports / p) == h for p, h in inventory.items())
+        if compatible:
             print(f'{stage}: reused verified compatible artifacts', flush=True)
             return
         raise RuntimeError(f'{stage} artifacts or inputs changed; inspect checkpoint before rerunning')

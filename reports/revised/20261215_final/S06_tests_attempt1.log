@@ -1,0 +1,228 @@
+F..F.F...........                                                        [100%]
+================================== FAILURES ===================================
+______________ test_original_inventory_seeds_and_stage_isolation ______________
+
+tmp_path = WindowsPath('C:/Users/lpousada/AppData/Local/Temp/pytest-of-lpousada/pytest-13/test_original_inventory_seeds_0')
+
+    def test_original_inventory_seeds_and_stage_isolation(tmp_path):
+        config, reports, processed = tiny_run(tmp_path)
+        grids = t.original_grids()
+        assert len(grids['MLP']) == 36 and len(grids['SimpleRNN']) == 12
+        jobs = t.tuning_jobs(config, reports, processed)
+        assert len(jobs) == 2160
+        assert len({json.dumps({k: j[k] for k in ('protocol', 'family', 'architecture', 'lead', 'fold')}, sort_keys=True)
+                    for j in jobs}) == 2160
+        chosen = {p: {f: grid[0] for f, grid in grids.items()} for p in ('A', 'B', 'C')}
+        selection = {'architectures': chosen, 'extreme_policy': {p: {'exclude_extremes': False} for p in chosen}}
+>       oof = t.selected_jobs(config, reports, processed, selection, 'oof')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_training.py:56:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\dlnn\training.py:476: in selected_jobs
+    reports=str(reports.relative_to(ROOT)), processed=str(processed.relative_to(ROOT)))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = WindowsPath('C:/Users/lpousada/AppData/Local/Temp/pytest-of-lpousada/pytest-13/test_original_inventory_seeds_0/reports')
+other = WindowsPath('C:/Workstation/EDSA/Deep Learning Neural Network/Projecto_2/DLNN_2epoch')
+walk_up = False, _deprecated = ()
+
+    def relative_to(self, other, /, *_deprecated, walk_up=False):
+        """Return the relative path to another path identified by the passed
+        arguments.  If the operation is not possible (because this is not
+        related to the other path), raise ValueError.
+
+        The *walk_up* parameter controls whether `..` may be used to resolve
+        the path.
+        """
+        if _deprecated:
+            msg = ("support for supplying more than one positional argument "
+                   "to pathlib.PurePath.relative_to() is deprecated and "
+                   "scheduled for removal in Python {remove}")
+            warnings._deprecated("pathlib.PurePath.relative_to(*args)", msg,
+                                 remove=(3, 14))
+        other = self.with_segments(other, *_deprecated)
+        for step, path in enumerate([other] + list(other.parents)):
+            if self.is_relative_to(path):
+                break
+            elif not walk_up:
+>               raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+E               ValueError: 'C:\\Users\\lpousada\\AppData\\Local\\Temp\\pytest-of-lpousada\\pytest-13\\test_original_inventory_seeds_0\\reports' is not in the subpath of 'C:\\Workstation\\EDSA\\Deep Learning Neural Network\\Projecto_2\\DLNN_2epoch'
+
+<USERPROFILE>\AppData\Local\Programs\Python\Python312\Lib\pathlib.py:682: ValueError
+_________ test_extreme_masks_selection_and_deterministic_aggregation __________
+
+tmp_path = WindowsPath('C:/Users/lpousada/AppData/Local/Temp/pytest-of-lpousada/pytest-13/test_extreme_masks_selection_a0')
+
+    def test_extreme_masks_selection_and_deterministic_aggregation(tmp_path):
+        config, reports, processed = tiny_run(tmp_path)
+        job = dict(config_id='A_b03_g00', fold=0, reports=str(reports), processed=str(processed))
+        data, original = t.fold_data(job)
+        data.loc[original['inner_fit'], 'obs_mm'] = 51.
+        # One retained fitting date keeps this deliberately extreme tiny case feasible.
+        data.loc[data.day.eq(data.loc[original['inner_fit'], 'day'].min()), 'obs_mm'] = 0.
+        data.to_csv(processed / 'rain_model.csv.gz', index=False)
+        t.screen_inputs.cache_clear()
+>       _, removed = t.fold_data(dict(job, exclude_extremes=True, cutoff=50.))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_training.py:134:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+job = {'config_id': 'A_b03_g00', 'fold': 0, 'reports': 'C:\\Users\\lpousada\\AppData\\Local\\Temp\\pytest-of-lpousada\\pytes...Users\\lpousada\\AppData\\Local\\Temp\\pytest-of-lpousada\\pytest-13\\test_extreme_masks_selection_a0\\processed', ...}
+final = False
+
+    def fold_data(job, final=False):
+        full, splits = screen_inputs(str(ROOT / job['processed']), str(ROOT / job['reports']))
+        dates = splits[splits.config_id.eq(job['config_id'])]
+        if final:
+            development = dates.loc[dates.outer_role.isin(['train', 'validation']), 'day'].unique()
+            test = dates.loc[dates.outer_role.eq('test'), 'day'].unique()
+            if set(development) & set(test):
+                raise RuntimeError('Development/test date overlap')
+            data = full[full.day.isin(np.concatenate([development, test]))].copy().reset_index(drop=True)
+            masks = {'train': data.day.isin(development).to_numpy(), 'score': data.day.isin(test).to_numpy()}
+        else:
+            dates = dates[dates.fold.eq(job['fold'])]
+            allowed = dates.loc[dates.outer_role.isin(['train', 'validation']), 'day']
+            data = full[full.day.isin(allowed)].copy().reset_index(drop=True)
+            roles = data[['day']].merge(dates[['day', 'outer_role', 'inner_role']], on='day', validate='many_to_one')
+            masks = {'train': roles.outer_role.eq('train').to_numpy(),
+                     'inner_fit': roles.inner_role.eq('inner_fit').to_numpy(),
+                     'inner_stop': roles.inner_role.eq('inner_stop').to_numpy(),
+                     'score': roles.outer_role.eq('validation').to_numpy()}
+        if job.get('exclude_extremes', False):
+            ordinary = data.obs_mm.to_numpy() < job['cutoff']
+>           masks['train'] &= ordinary
+E           ValueError: output array is read-only
+
+src\dlnn\training.py:111: ValueError
+_____________ test_pipeline_integration_on_isolated_synthetic_run _____________
+
+tmp_path = WindowsPath('C:/Users/lpousada/AppData/Local/Temp/pytest-of-lpousada/pytest-13/test_pipeline_integration_on_i0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000223845B3890>
+
+    def test_pipeline_integration_on_isolated_synthetic_run(tmp_path, monkeypatch):
+        """Exercise production selection/output branches with a fake fit engine; never claim scientific results."""
+        config, reports, processed = tiny_run(tmp_path)
+        config['leads'], config['screening_leads'] = [1], [1]
+        config['training']['point_repeats'] = 2
+        (reports / 'S05_ACCEPTANCE.json').write_text('{"status":"accepted","purpose":"unit test"}')
+        grids = {family: grid[:1] for family, grid in t.original_grids().items()}
+        monkeypatch.setattr(t, 'original_grids', lambda: grids)
+        def fake_results(jobs, workers):
+            for job in reversed(jobs):  # completion order must not alter decisions
+                final = job['phase'] == 'final'
+                if final:
+                    assert (reports / 'point_selection.json').is_file()
+                else:
+                    assert job['phase'] != 'tuning' or not (reports / 'point_selection.json').exists()
+                data, masks = t.fold_data(job, final)
+                if not final:
+                    assert not data.day.ge('2025-01-11').any()
+                prediction = data.loc[masks['score'], f'rain_lead{job["lead"]}'].to_numpy()
+                part = t.prediction_frame(data, masks['score'], job, prediction)
+                key = t.hashlib.sha256(json.dumps(job, sort_keys=True).encode()).hexdigest()
+                record = {k: job.get(k) for k in ('phase', 'protocol', 'config_id', 'family', 'method', 'lead', 'fold',
+                                                 'seed', 'repeat', 'grid_id', 'exclude_extremes')}
+                record.update(cache_id=key, architecture=json.dumps(job['architecture'], sort_keys=True),
+                              best_epoch=1, wall_seconds=.01, reused=False)
+                cal = None
+                if not final:
+                    record.update(t.validation_summary(part, 50.))
+                if job['phase'] == 'tuning':
+                    (reports / 'fit_cache').mkdir(exist_ok=True)
+                    np.savez_compressed(reports / 'fit_cache' / f'{key}.npz', prediction=prediction)
+                    part = None
+                elif final:
+                    part['residual'] = 0.
+                elif job['phase'] == 'oof' and job['method'].startswith('MLP_') and job['repeat'] == 0:
+                    cal = t.prediction_frame(data, masks['inner_stop'], job,
+                                             data.loc[masks['inner_stop'], f'rain_lead{job["lead"]}'].to_numpy())
+                    cal['partition'] = 'internal_stopping'
+                yield part, record, cal
+        monkeypatch.setattr(t, 'job_results', fake_results)
+>       t.train_stage(config, reports, processed)
+
+tests\test_training.py:206:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\dlnn\training.py:667: in train_stage
+    collect_jobs(sensitivity_jobs, config, reports, sensitivity_records, sensitivity_frames)
+src\dlnn\training.py:374: in collect_jobs
+    for completed, (part, record, cal) in enumerate(job_results(jobs, config['compute']['workers']), 1):
+tests\test_training.py:181: in fake_results
+    data, masks = t.fold_data(job, final)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+job = {'config_id': 'A_b03_g00', 'protocol': 'A', 'family': 'MLP', 'architecture': {'dropout': 0.0, 'layers': 1, 'loss': 'mse', 'units': 32}, ...}
+final = False
+
+    def fold_data(job, final=False):
+        full, splits = screen_inputs(str(ROOT / job['processed']), str(ROOT / job['reports']))
+        dates = splits[splits.config_id.eq(job['config_id'])]
+        if final:
+            development = dates.loc[dates.outer_role.isin(['train', 'validation']), 'day'].unique()
+            test = dates.loc[dates.outer_role.eq('test'), 'day'].unique()
+            if set(development) & set(test):
+                raise RuntimeError('Development/test date overlap')
+            data = full[full.day.isin(np.concatenate([development, test]))].copy().reset_index(drop=True)
+            masks = {'train': data.day.isin(development).to_numpy(), 'score': data.day.isin(test).to_numpy()}
+        else:
+            dates = dates[dates.fold.eq(job['fold'])]
+            allowed = dates.loc[dates.outer_role.isin(['train', 'validation']), 'day']
+            data = full[full.day.isin(allowed)].copy().reset_index(drop=True)
+            roles = data[['day']].merge(dates[['day', 'outer_role', 'inner_role']], on='day', validate='many_to_one')
+            masks = {'train': roles.outer_role.eq('train').to_numpy(),
+                     'inner_fit': roles.inner_role.eq('inner_fit').to_numpy(),
+                     'inner_stop': roles.inner_role.eq('inner_stop').to_numpy(),
+                     'score': roles.outer_role.eq('validation').to_numpy()}
+        if job.get('exclude_extremes', False):
+            ordinary = data.obs_mm.to_numpy() < job['cutoff']
+>           masks['train'] &= ordinary
+E           ValueError: output array is read-only
+
+src\dlnn\training.py:111: ValueError
+---------------------------- Captured stdout call -----------------------------
+S06 tuning 1/30 C_month SimpleRNN lead1 fold/member4 epoch1 cache=False
+S06 tuning 2/30 C_month SimpleRNN lead1 fold/member3 epoch1 cache=False
+S06 tuning 3/30 C_month SimpleRNN lead1 fold/member2 epoch1 cache=False
+S06 tuning 4/30 C_month SimpleRNN lead1 fold/member1 epoch1 cache=False
+S06 tuning 5/30 C_month SimpleRNN lead1 fold/member0 epoch1 cache=False
+S06 tuning 6/30 C_month MLP lead1 fold/member4 epoch1 cache=False
+S06 tuning 7/30 C_month MLP lead1 fold/member3 epoch1 cache=False
+S06 tuning 8/30 C_month MLP lead1 fold/member2 epoch1 cache=False
+S06 tuning 9/30 C_month MLP lead1 fold/member1 epoch1 cache=False
+S06 tuning 10/30 C_month MLP lead1 fold/member0 epoch1 cache=False
+S06 tuning 11/30 B_expanding SimpleRNN lead1 fold/member4 epoch1 cache=False
+S06 tuning 12/30 B_expanding SimpleRNN lead1 fold/member3 epoch1 cache=False
+S06 tuning 13/30 B_expanding SimpleRNN lead1 fold/member2 epoch1 cache=False
+S06 tuning 14/30 B_expanding SimpleRNN lead1 fold/member1 epoch1 cache=False
+S06 tuning 15/30 B_expanding SimpleRNN lead1 fold/member0 epoch1 cache=False
+S06 tuning 16/30 B_expanding MLP lead1 fold/member4 epoch1 cache=False
+S06 tuning 17/30 B_expanding MLP lead1 fold/member3 epoch1 cache=False
+S06 tuning 18/30 B_expanding MLP lead1 fold/member2 epoch1 cache=False
+S06 tuning 19/30 B_expanding MLP lead1 fold/member1 epoch1 cache=False
+S06 tuning 20/30 B_expanding MLP lead1 fold/member0 epoch1 cache=False
+S06 tuning 21/30 A_b03_g00 SimpleRNN lead1 fold/member4 epoch1 cache=False
+S06 tuning 22/30 A_b03_g00 SimpleRNN lead1 fold/member3 epoch1 cache=False
+S06 tuning 23/30 A_b03_g00 SimpleRNN lead1 fold/member2 epoch1 cache=False
+S06 tuning 24/30 A_b03_g00 SimpleRNN lead1 fold/member1 epoch1 cache=False
+S06 tuning 25/30 A_b03_g00 SimpleRNN lead1 fold/member0 epoch1 cache=False
+S06 tuning 26/30 A_b03_g00 MLP lead1 fold/member4 epoch1 cache=False
+S06 tuning 27/30 A_b03_g00 MLP lead1 fold/member3 epoch1 cache=False
+S06 tuning 28/30 A_b03_g00 MLP lead1 fold/member2 epoch1 cache=False
+S06 tuning 29/30 A_b03_g00 MLP lead1 fold/member1 epoch1 cache=False
+S06 tuning 30/30 A_b03_g00 MLP lead1 fold/member0 epoch1 cache=False
+============================== warnings summary ===============================
+tests/test_training.py::test_actual_selected_fit_cache_weights_and_failure[MLP]
+  <REPO>\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 10 variables.
+    saveable.load_own_variables(store)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_training.py::test_original_inventory_seeds_and_stage_isolation
+FAILED tests/test_training.py::test_extreme_masks_selection_and_deterministic_aggregation
+FAILED tests/test_training.py::test_pipeline_integration_on_isolated_synthetic_run
+3 failed, 14 passed, 1 warning in 25.98s

@@ -1,0 +1,32 @@
+{
+  "tuning_total": {
+    "MLP": 1620,
+    "SimpleRNN": 540
+  },
+  "tuning_reused_S05": {
+    "MLP": 45,
+    "SimpleRNN": 45
+  },
+  "representative_tuning_caches": {
+    "MLP": 1,
+    "SimpleRNN": 1
+  },
+  "sensitivity_new_outer_fits": 45,
+  "selected_OOF_outer_fits": {
+    "linear_MSE": 105,
+    "linear_Huber": 105,
+    "MLP_mse_and_huber": 390,
+    "RNN": 285,
+    "RNN_detail": 105
+  },
+  "final_fixed_epoch_fits": {
+    "linear_MSE": 105,
+    "linear_Huber": 105,
+    "MLP_mse_and_huber": 390,
+    "RNN": 285,
+    "RNN_detail": 105
+  },
+  "outstanding_neural_jobs": 4093,
+  "outstanding_model_fit_calls": 7196,
+  "note": "Each outer fit = internal epoch probe + fresh refit; each final member = one fixed-epoch fit. Extra main-point repeats use5 seeds at leads1/3/7; repeat0 is reused. Statistical fits and derived keep-zero predictions are additional inexpensive work."
+}

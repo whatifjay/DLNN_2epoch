@@ -65,4 +65,3 @@ S05 10/540 A_b03_g00 MLP lead3 fold4: epoch38, 11.70s, cache=False
 S05 11/540 A_b03_g00 MLP lead7 fold0: epoch31, 8.02s, cache=False
 
 S05 12/540 A_b03_g00 MLP lead7 fold1: epoch79, 22.06s, cache=False
-

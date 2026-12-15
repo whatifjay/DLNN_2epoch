@@ -1,0 +1,42 @@
+{
+  "recorded_utc": "2026-12-15T10:31:10.716972+00:00",
+  "basis": "90 selected-protocol S05 actual fits plus two cached full-grid timing probes",
+  "S05_selected_protocol_mean_seconds": {
+    "MLP": {
+      "wall_seconds": 16.83832320444635,
+      "probe_seconds": 10.27545241777811,
+      "refit_seconds": 5.508654855555182
+    },
+    "SimpleRNN": {
+      "wall_seconds": 30.51536337111029,
+      "probe_seconds": 18.911657884440178,
+      "refit_seconds": 10.96297181332872
+    }
+  },
+  "remaining_outer_jobs": {
+    "MLP_and_linear": 2219,
+    "RNN_and_detail": 884
+  },
+  "remaining_final_members": {
+    "MLP_and_linear": 600,
+    "RNN_and_detail": 390
+  },
+  "estimated_worker_seconds": 72802.98802253023,
+  "two_worker_hours_at_observed_means": 10.111526114240311,
+  "planning_range_hours": [
+    10,
+    20
+  ],
+  "ceiling_or_guarantee": false,
+  "assumptions": [
+    "Two workers,2intra/1inter/OMP2, same host, no other heavy workload.",
+    "Final-member timing approximates observed refit plus non-probe overhead; full-development rows and chosen widths may be larger.",
+    "Epochs, grid sizes, run-detail RNN, thermal load, serialization, bootstrap and notebooks can extend runtime beyond the range."
+  ],
+  "resource_check": {
+    "total_physical_KiB": 24824384,
+    "free_physical_KiB": 8560148
+  },
+  "paid_compute": false,
+  "experiments_reduced": false
+}

@@ -1,0 +1,9 @@
+........................................................................ [ 76%]
+......................                                                   [100%]
+============================== warnings summary ===============================
+tests/test_training.py::test_actual_selected_fit_cache_weights_and_failure[MLP]
+  <REPO>\.venv\Lib\site-packages\keras\src\saving\saving_lib.py:841: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 10 variables.
+    saveable.load_own_variables(store)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+94 passed, 1 warning in 88.32s (0:01:28)

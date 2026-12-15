@@ -1204,3 +1204,24 @@ S05 540/540 C_month SimpleRNN lead7 fold3: epoch297, 71.40s, cache=False
 
 {"selected_A": "A_b03_g00", "objective": "mean validation MAE/rawMAE across2 architectures x leads1/3/7", "minimum_relative_MAE": 0.821594941088479, "selected_relative_MAE": 0.821594941088479, "practical_tie_tolerance": 0.01, "practical_ties": ["A_b03_g00"], "matched_common_rows": 6211, "matched_common_dates": 715, "common_population_used": true, "fitting_row_loss_reference_population": 7059, "common_population_rule": ">=100dates and >=50percent of smallest candidate OOF population, fixed pretraining", "controls": ["B_expanding", "C_month"], "holdout_scores_accessed": false, "tie_rule": "lower fitting-row loss, stronger gap, lower representation deviation, stable configID", "wet_results": "see screen_matched_metrics.csv; no wet deterioration is hidden", "negative_results": "Candidate selection optimizes mean MAE; RMSE/wet/class skill may differ and remain reported.", "fits": 540, "fit_processes": 2, "oof_predictions": 679374, "frozen_utc": "2026-12-15T03:48:14.357315+00:00"}
 
+Runner started 2026-12-15T10:19:05.608647+00:00 PID30632
+S01: reused verified compatible artifacts
+S02: reused verified compatible artifacts
+S03: reused verified compatible artifacts
+S04: reused verified compatible artifacts
+S05: reused verified compatible artifacts
+Requested stages and notebook execution completed.
+Runner started 2026-12-15T10:26:54.514614+00:00 PID11204
+S01: reused verified compatible artifacts
+S02: reused verified compatible artifacts
+S03: reused verified compatible artifacts
+S04: reused verified compatible artifacts
+S05: reused verified compatible artifacts
+Requested stages and notebook execution completed.
+Runner started 2026-12-15T10:33:02.702600+00:00 PID6580
+S01: reused verified compatible artifacts
+S02: reused verified compatible artifacts
+S03: reused verified compatible artifacts
+S04: reused verified compatible artifacts
+S05: reused verified compatible artifacts
+Requested stages and notebook execution completed.
