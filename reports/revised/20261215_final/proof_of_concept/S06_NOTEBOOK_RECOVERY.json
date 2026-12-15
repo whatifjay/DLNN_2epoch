@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-12-15T20:16:30.233687+00:00",
+  "failure": "07 revision-switch diagnostic read shared rain_model.csv.gz from profile output directory",
+  "fix": "Keep SOURCE_PROCESSED before s06_outputs and read shared model input there",
+  "computational_fingerprint_compatible": true,
+  "verified_computational_artifacts": 21,
+  "verified_cache_files": 1824,
+  "exact_failed_cell_executed_successfully": true,
+  "diagnostic_rows": 45,
+  "matched_protocol_method_groups": 15,
+  "shared_model_input_unchanged": true,
+  "scientific_fit_records": 891,
+  "computation_finished_utc": "2026-12-15T16:41:21.961760+00:00",
+  "notebook_05_06_completed": true,
+  "notebook_07_full_execution_pending": true,
+  "new_fits": 0,
+  "full_scientific_acceptance": false,
+  "manual_restart_command": "& .\\.venv\\Scripts\\python.exe -u .\\scripts\\run_final.py --config .\\configs\\agro_rain_final.json --through S06",
+  "warning": "Non-fatal pandas DataFrame fragmentation PerformanceWarning during saved-data diagnostic; no numerical error"
+}
