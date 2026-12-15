@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-12-15T20:22:52.594089+00:00",
+  "runner_state": {
+    "pid": 17240,
+    "through": "S06",
+    "started_utc": "2026-12-15T20:19:23.855698+00:00",
+    "state": "complete",
+    "profile": "proof_of_concept",
+    "stage": "S06",
+    "finished_utc": "2026-12-15T20:20:20.338972+00:00"
+  },
+  "notebook_checkpoint_matches_computation": true,
+  "notebook_hashes_match": true,
+  "executed_code_cells": {
+    "05_rain_baselines.ipynb": 4,
+    "06_rain_mlp.ipynb": 6,
+    "07_rain_rnn.ipynb": 7
+  },
+  "unhandled_cell_errors": 0,
+  "computational_checks": "All21 computational artifact hashes and1824 cache/weight hashes verified in S06_NOTEBOOK_RECOVERY.json; no source/config/computational changes since that check",
+  "provisional_acceptance": "pending independent scientific result audit and Git checkpoint",
+  "full_scientific_acceptance": false,
+  "next_step": "Audit/accept provisional S06 without retraining; checkpoint actual artifacts; implement/test S07; provide user-only standalone execution command"
+}
