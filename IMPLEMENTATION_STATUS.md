@@ -14,8 +14,8 @@ Approved specification: [AgroRain_Master_Implementation_Plan.md](AgroRain_Master
 
 | Slice | State | Acceptance evidence / remaining work | Commit |
 |---|---|---|---|
-| S00 | Verified | Isolated branch/environment; TensorFlow 2.22 / Keras 3.16 CPU fits passed (MLP 1.524s, RNN 3.018s / 3 epochs). Baseline **41 tests passed in 27.00s, no skips**; ruff and pip check passed. Explicit kernel installed. 1,086 input hashes and resolved versions recorded in run manifest. | Baseline commit pending below |
-| S01 | Pending | Coverage/calendar/quality review and tests. | — |
+| S00 | Verified | Isolated branch/environment; TensorFlow 2.22 / Keras 3.16 CPU fits passed (MLP 1.524s, RNN 3.018s / 3 epochs). Baseline **41 tests passed in 27.00s, no skips**; ruff and pip check passed. Explicit kernel installed. 1,086 input hashes and resolved versions recorded in run manifest. | `82d1dfb` |
+| S01 | Verified | 102 stations × 970 days, 2,374,560 distinct hours; raw parser matches interim. Coverage/annual/header/other-variable/QC/extreme evidence saved. 25 focused tests and ruff passed; revised notebooks 01/02 fully executed without errors. Input tamper/inventory guard and compatible-restart check passed. | Pending slice commit |
 | S02 | Pending | All 24 imputation configurations, conservative selection, provenance and tests. | — |
 | S03 | Pending | Aligned full audit calendar, rain-only feature contract and eligibility. | — |
 | S04 | Pending | Freeze and verify A/B/C splits, inner stopping and manifests. | — |
@@ -34,6 +34,9 @@ Approved specification: [AgroRain_Master_Implementation_Plan.md](AgroRain_Master
 - S00 smoke fits used 1,500 historical development rows and 500 probe rows for 3 epochs, solely to verify execution; these are not revised scientific results. No test predictions or selection scores were produced. See `reports/revised/20261215_final/neural_smoke.json`.
 - Actual environment: Python 3.12.2, TensorFlow 2.22.0, Keras 3.16.0, numpy 2.5.5, pandas 3.1.2. Exact resolved versions, input hashes, configuration/seeds and commands are in the versioned run directory. The explicit `agro-rain-final` kernel is installed inside `.venv`.
 - Workload has thousands of actual neural fits and will take several hours on local CPU. The short smoke timings include build/trace overhead and cannot establish a precise total; refine using real screening fits. Run fits sequentially with 2 intra-op / 1 inter-op threads.
+- S01: full calendar retained, 24 hours per station-day. All 60 original quality decisions reviewed; existing severities retained with inferred-fault wording and limited spatial replication disclosed. Two additional uncertain periods are review-only. 24,723 observed precipitation hours excluded across 102 stations (23,283 in the 96-station forecast catalogue); overlapping rule counts are not additive. 23 post-QC extreme station-days on five dates across all SNIRH stations; these are not final selected-population results.
+- Before S02 imputation, nine catalogue stations have >=90% complete days (8,456 station-days). This count is diagnostic, not a selection target. Other-variable coverage and raw header presence are diagnostic only. `absent_rows` refers to parsed interim absence, which includes completely blank raw rows removed by the historical parser.
+- S01 notebook attempt 1 failed before executing cells because `python -m jupyter nbconvert` dispatched the global Jupyter executable. Retained both failure logs; corrected to `.venv/Scripts/python -m nbconvert` and both notebooks executed successfully with the isolated kernel. No successful scientific experiment was repeated.
 
 ## Outstanding blockers
 

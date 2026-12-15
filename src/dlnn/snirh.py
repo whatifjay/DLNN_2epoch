@@ -13,8 +13,10 @@ writes data/interim/snirh_hourly.csv.gz
 import re
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
+from dlnn.features import rain_day
 from dlnn.paths import QUALITY_FLAGS
 from dlnn.paths import SNIRH_ALENTEJO as SOURCE
 from dlnn.paths import SNIRH_HOURLY as OUTPUT
@@ -74,6 +76,52 @@ def apply_quality_flags(obs, flags_path=QUALITY_FLAGS, severities=('exclude',)):
         if r.variable in ('temp_c', 'all'):
             obs.loc[m, 'temp_c'] = float('nan')
     return obs
+
+
+def observation_calendar(obs, station_codes, first_day, last_day, flags_path=QUALITY_FLAGS):
+    """Full UTC end-of-hour calendar, retaining raw values and reasons a rain hour is missing.
+
+    Only original NaNs outside invalid/quality-excluded hours are eligible for later imputation.
+    Exclusion intervals also mark absent source rows; review flags retain their observations.
+    """
+    obs = obs.copy()
+    obs['timestamp_utc'] = pd.to_datetime(obs.timestamp_utc)
+    if obs.timestamp_utc.dt.tz is not None:
+        raise ValueError('Observation timestamps must be naive UTC, as in the SNIRH source.')
+    if obs.timestamp_utc.isna().any() or obs.timestamp_utc.ne(obs.timestamp_utc.dt.floor('h')).any():
+        raise ValueError('Observation timestamps must be distinct whole UTC hours, without NaT.')
+    if obs.duplicated(['station_code', 'timestamp_utc']).any():
+        raise ValueError('Duplicate station/timestamp observations; resolve source provenance first.')
+    first, last = pd.Timestamp(first_day), pd.Timestamp(last_day)
+    if first != first.normalize() or last != last.normalize() or first > last:
+        raise ValueError('first_day and last_day must be ordered UTC calendar dates.')
+    hours = pd.date_range(first + pd.Timedelta(hours=1), last + pd.Timedelta(days=1), freq='h')
+    index = pd.MultiIndex.from_product([pd.Index(station_codes).unique(), hours],
+                                      names=['station_code', 'timestamp_utc'])
+    source = obs.set_index(['station_code', 'timestamp_utc'])
+    out = source.reindex(index).reset_index()
+    if 'station_name' not in out:
+        out['station_name'] = pd.NA
+    else:
+        names = obs.dropna(subset=['station_name']).drop_duplicates('station_code').set_index('station_code').station_name
+        out['station_name'] = out.station_name.fillna(out.station_code.map(names))
+    out['source_present'] = index.isin(source.index)
+    out['day'] = rain_day(out.timestamp_utc)
+    out['raw_precip_mm'], out['raw_temp_c'] = out.precip_mm.copy(), out.temp_c.copy()
+    rain = out.raw_precip_mm.to_numpy(dtype=float, na_value=np.nan)
+    out['precip_invalid'] = out.raw_precip_mm.notna() & ((rain < 0) | ~np.isfinite(rain))
+    out.loc[out.precip_invalid, 'precip_mm'] = np.nan
+    out['precip_qc_excluded'] = False
+    flags = pd.read_csv(flags_path, parse_dates=['start', 'end'])
+    for r in flags[flags.severity == 'exclude'].itertuples():
+        mask = (out.station_code == r.station_code) & out.timestamp_utc.between(r.start, r.end)
+        if r.variable in ('precip_mm', 'all'):
+            out.loc[mask, 'precip_qc_excluded'] = True
+            out.loc[mask, 'precip_mm'] = np.nan
+        if r.variable in ('temp_c', 'all'):
+            out.loc[mask, 'temp_c'] = np.nan
+    out['eligible_missing'] = out.raw_precip_mm.isna() & ~out.precip_invalid & ~out.precip_qc_excluded
+    return out
 
 
 def run():

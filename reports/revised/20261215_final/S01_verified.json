@@ -1,0 +1,28 @@
+{
+  "slice": "S01",
+  "fingerprint": "476f4ec7633d8bbc33ec1b1e5fdb379487ac708ede3361d81085a41b475516ec",
+  "config": {
+    "calendar": {
+      "first_day": "2024-02-03",
+      "last_day": "2026-09-29",
+      "timezone": "UTC",
+      "end_of_hour": true
+    },
+    "coverage_threshold": 0.9,
+    "extreme_cutoff_mm": 50.0
+  },
+  "started_utc": "2026-12-15T01:12:12.513462+00:00",
+  "finished_utc": "2026-12-15T01:13:48.653178+00:00",
+  "artifacts": {
+    "reports/revised/20261215_final/coverage.csv": "180674e63761c5f044f9b5e2bd8524797f2a85c7405d2cc3bb428e2ce06ea93e",
+    "reports/revised/20261215_final/coverage_annual.csv": "23abb953c3ddb2fa696f90bc7e3af11756608231069f064bbce5f1f731160f7e",
+    "reports/revised/20261215_final/raw_header_inventory.csv": "916e06033a8c70eb5f68c4c448b663f75a7c7ff17b34cb899629647808ea3020",
+    "reports/revised/20261215_final/other_variable_coverage.csv": "3d6f2db68b8230d809c606bf9dd5d47ab282d627a5aecc747108ebaf76d206d4",
+    "reports/revised/20261215_final/quality_decisions.csv": "bbf2d38b60588995127a07698d5a94f36f0d8e8f33cd471f8a150981eeb9c73f",
+    "reports/revised/20261215_final/extreme_days.csv": "d7bd0699067026951ab52f1c82a5518ba285d3522b2165c12fce1c208e7ab54a",
+    "reports/revised/20261215_final/calendar_audit.json": "37746a847581d191f68937726298eb9770a6f89b1a070f830f0da606039e9e25",
+    "data/processed/revised/20261215_final/daily_obs_qc.csv.gz": "fae1d01960be3c65957f1142bea820e9a044d4928c370dfd752261bbbccf7ff0",
+    "data/processed/revised/20261215_final/observation_calendar.csv.gz": "4ea762bb5f3331d30f7248215584415d62ae64b0b6b36b14dbfacd320c94b3e1"
+  },
+  "source_fingerprint_rule": "AST normalized; identical coverage-stage AST verified before/after lint-only formatting; no repeated data processing; CSV writer and unchanged UTC/category source dependencies included before acceptance"
+}

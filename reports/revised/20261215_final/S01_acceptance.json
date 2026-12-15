@@ -1,0 +1,22 @@
+{
+  "S01": "verified",
+  "candidate_stations_before_imputation": 9,
+  "candidate_complete_days_before_imputation": 8456,
+  "coverage_audit_stations": 102,
+  "tests": "25 passed in1.33s",
+  "ruff": "passed",
+  "notebooks": {
+    "01_eda.ipynb": {
+      "code_cells": 5,
+      "all_executed": true,
+      "errors": 0
+    },
+    "02_outliers.ipynb": {
+      "code_cells": 5,
+      "all_executed": true,
+      "errors": 0
+    }
+  },
+  "absence_basis": "absent_rows/source_present refer to parsed interim input; original parser drops rows with no rain or temperature, so absence includes raw blank rows. Ordinary missing rain is never zero.",
+  "quality_counts": "24723 excluded observed hours over102SNIRH stations; catalogue96 subtotal is23283; overlapping flag row counts must not be added."
+}

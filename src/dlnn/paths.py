@@ -63,3 +63,10 @@ ROBUSTNESS = REPORTS / 'robustness.csv'                            # notebooks/1
 RAIN_QUANTILE_SCORES = REPORTS / 'rain_quantile_scores.csv'      # notebooks/11_quantile_mlp.ipynb
 RAIN_PRED_QUANTILE = PROCESSED / 'rain_predictions_quantile.csv.gz'  # test-year quantiles, notebooks/11_quantile_mlp.ipynb
 RAIN_VAL_QUANTILE = PROCESSED / 'rain_validation_quantile.csv.gz'  # out-of-fold P(>= 1 mm), P(>= 5 mm), notebook 11
+
+
+def revision_paths(run_id):
+    """Isolated outputs; historical constants above keep their original meaning."""
+    if not run_id or any(c not in 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_-' for c in run_id):
+        raise ValueError('run_id must contain only letters, digits, underscores or hyphens')
+    return REPORTS / 'revised' / run_id, PROCESSED / 'revised' / run_id

@@ -1,0 +1,126 @@
+python.exe : [NbConvertApp] Converting notebook notebooks\revised\20261215_final\01_eda.ipynb to notebook
+At line:2 char:1
++ & .\.venv\Scripts\python.exe -m jupyter nbconvert --to notebook --exe ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([NbConvertApp] ...ynb to notebook:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[NbConvertApp] ERROR | No such kernel named agro-rain-final
+Traceback (most recent call last):
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\jupyter_client\manager.py", line 
+107, in wrapper
+    out = await method(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\jupyter_client\manager.py", line 
+528, in _async_start_kernel
+    kernel_cmd, kw = await self._async_pre_start_kernel(**kw)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\jupyter_client\manager.py", line 
+490, in _async_pre_start_kernel
+    self.kernel_spec,
+    ^^^^^^^^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\jupyter_client\manager.py", line 
+267, in kernel_spec
+    self._kernel_spec = self.kernel_spec_manager.get_kernel_spec(self.kernel_name)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\jupyter_client\kernelspec.py", 
+line 295, in get_kernel_spec
+    raise NoSuchKernel(kernel_name)
+jupyter_client.kernelspec.NoSuchKernel: No such kernel named agro-rain-final
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<user>\AppData\Local\Programs\Python\Python312\Scripts\jupyter-nbconvert.EXE\__main__.py", line 5, 
+in <module>
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\jupyter_core\application.py", line 
+284, in launch_instance
+    super().launch_instance(argv=argv, **kwargs)
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\traitlets\config\application.py", 
+line 1080, in launch_instance
+    app.start()
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\nbconvert\nbconvertapp.py", line 
+420, in start
+    self.convert_notebooks()
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\nbconvert\nbconvertapp.py", line 
+597, in convert_notebooks
+    self.convert_single_notebook(notebook_filename)
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\nbconvert\nbconvertapp.py", line 
+563, in convert_single_notebook
+    output, resources = self.export_single_notebook(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\nbconvert\nbconvertapp.py", line 
+487, in export_single_notebook
+    output, resources = self.exporter.from_filename(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\nbconvert\exporters\exporter.py", 
+line 201, in from_filename
+    return self.from_file(f, resources=resources, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\nbconvert\exporters\exporter.py", 
+line 220, in from_file
+    return self.from_notebook_node(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\nbconvert\exporters\notebook.py", 
+line 36, in from_notebook_node
+    nb_copy, resources = super().from_notebook_node(nb, resources, **kw)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\nbconvert\exporters\exporter.py", 
+line 154, in from_notebook_node
+    nb_copy, resources = self._preprocess(nb_copy, resources)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\nbconvert\exporters\exporter.py", 
+line 353, in _preprocess
+    nbc, resc = preprocessor(nbc, resc)
+                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\nbconvert\preprocessors\base.py", 
+line 48, in __call__
+    return self.preprocess(nb, resources)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\nbconvert\preprocessors\execute.py", line 
+97, in preprocess
+    with self.setup_kernel():
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\nbclient\client.py", line 600, in 
+setup_kernel
+    self.start_new_kernel(**kwargs)
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\jupyter_core\utils\__init__.py", 
+line 165, in wrapped
+    return loop.run_until_complete(inner)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 685, in 
+run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\nbclient\client.py", line 550, in 
+async_start_new_kernel
+    await ensure_async(self.km.start_kernel(extra_arguments=self.extra_arguments, **kwargs))
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\jupyter_core\utils\__init__.py", 
+line 214, in ensure_async
+    result = await obj
+             ^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\jupyter_client\manager.py", line 
+116, in wrapper
+    raise e
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\jupyter_client\manager.py", line 
+107, in wrapper
+    out = await method(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\jupyter_client\manager.py", line 
+528, in _async_start_kernel
+    kernel_cmd, kw = await self._async_pre_start_kernel(**kw)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\jupyter_client\manager.py", line 
+490, in _async_pre_start_kernel
+    self.kernel_spec,
+    ^^^^^^^^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\jupyter_client\manager.py", line 
+267, in kernel_spec
+    self._kernel_spec = self.kernel_spec_manager.get_kernel_spec(self.kernel_name)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<user>\AppData\Local\Programs\Python\Python312\Lib\site-packages\jupyter_client\kernelspec.py", 
+line 295, in get_kernel_spec
+    raise NoSuchKernel(kernel_name)
+jupyter_client.kernelspec.NoSuchKernel: No such kernel named agro-rain-final

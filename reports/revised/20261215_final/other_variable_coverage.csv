@@ -1,0 +1,519 @@
+station_code,variable,valid_hours,expected_hours,coverage,potential_issue_below_90pct,eligibility_rule,basis
+21M/02UG,Direcção do vento horária (°),17649,23280,0.7581185567010309,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21M/02UG,Precipitação horária (mm),17648,23280,0.7580756013745704,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21M/02UG,Velocidade do vento horária (m/s),17649,23280,0.7581185567010309,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21M/02UG,Velocidade do vento máxima horária (m/s),17649,23280,0.7581185567010309,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26J/04UG,Direcção do vento horária (°),8291,23280,0.3561426116838488,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26J/04UG,Precipitação horária (mm),8290,23280,0.35609965635738833,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26J/04UG,Velocidade do vento horária (m/s),8291,23280,0.3561426116838488,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26J/04UG,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26J/04UG,Velocidade do vento máxima horária (m/s),8291,23280,0.3561426116838488,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28J/01G,Direcção do vento horária (°),6162,23280,0.26469072164948454,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28J/01G,Precipitação horária (mm),6162,23280,0.26469072164948454,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28J/01G,Velocidade do vento horária (m/s),6162,23280,0.26469072164948454,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28J/01G,Velocidade do vento máxima horária (m/s),6162,23280,0.26469072164948454,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23I/01C,Direcção do vento horária (°),17516,23280,0.7524054982817869,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23I/01C,Humidade relativa horária (%),23159,23280,0.9948024054982818,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23I/01C,Nível na tina horário (mm),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23I/01C,Precipitação horária (mm),23221,23280,0.9974656357388316,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23I/01C,Radiação horária (W/m2),23163,23280,0.9949742268041237,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23I/01C,Temperatura da água na tina horária (°C),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23I/01C,Temperatura do ar horária (°C),23167,23280,0.9951460481099657,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23I/01C,Velocidade do vento horária (m/s),23192,23280,0.9962199312714777,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23I/01C,Velocidade do vento máxima horária (m/s),23154,23280,0.9945876288659794,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18K/02UG,Direcção do vento horária (°),7935,23280,0.34085051546391754,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18K/02UG,Precipitação horária (mm),7917,23280,0.3400773195876289,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18K/02UG,Velocidade do vento horária (m/s),7935,23280,0.34085051546391754,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18K/02UG,Velocidade do vento máxima horária (m/s),7935,23280,0.34085051546391754,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28H/01G,Direcção do vento horária (°),8961,23280,0.38492268041237115,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28H/01G,Precipitação horária (mm),8963,23280,0.3850085910652921,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28H/01G,Velocidade do vento horária (m/s),8961,23280,0.38492268041237115,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28H/01G,Velocidade do vento máxima horária (m/s),8961,23280,0.38492268041237115,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18N/02G,Direcção do vento horária (°),4349,23280,0.1868127147766323,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18N/02G,Precipitação horária (mm),8176,23280,0.35120274914089344,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18N/02G,Velocidade do vento horária (m/s),4349,23280,0.1868127147766323,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18N/02G,Velocidade do vento máxima horária (m/s),4349,23280,0.1868127147766323,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27K/01UG,Direcção do vento horária (°),3960,23280,0.17010309278350516,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27K/01UG,Precipitação horária (mm),3993,23280,0.17152061855670103,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27K/01UG,Velocidade do vento horária (m/s),3960,23280,0.17010309278350516,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27K/01UG,Velocidade do vento máxima horária (m/s),3960,23280,0.17010309278350516,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28I/01UG,Direcção do vento horária (°),6185,23280,0.2656786941580756,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28I/01UG,Precipitação horária (mm),6185,23280,0.2656786941580756,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28I/01UG,Velocidade do vento horária (m/s),6185,23280,0.2656786941580756,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28I/01UG,Velocidade do vento máxima horária (m/s),6185,23280,0.2656786941580756,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17L/03UG,Direcção do vento horária (°),8171,23280,0.35098797250859104,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17L/03UG,Precipitação horária (mm),8171,23280,0.35098797250859104,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17L/03UG,Velocidade do vento horária (m/s),8171,23280,0.35098797250859104,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17L/03UG,Velocidade do vento máxima horária (m/s),8171,23280,0.35098797250859104,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18L/01UG,Direcção do vento horária (°),8198,23280,0.3521477663230241,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18L/01UG,Precipitação horária (mm),8198,23280,0.3521477663230241,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18L/01UG,Velocidade do vento horária (m/s),8198,23280,0.3521477663230241,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18L/01UG,Velocidade do vento máxima horária (m/s),8198,23280,0.3521477663230241,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24N/01UG,Direcção do vento horária (°),13432,23280,0.5769759450171821,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24N/01UG,Precipitação horária (mm),13405,23280,0.5758161512027491,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24N/01UG,Velocidade do vento horária (m/s),13432,23280,0.5769759450171821,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24N/01UG,Velocidade do vento máxima horária (m/s),13432,23280,0.5769759450171821,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/02UG,Direcção do vento horária (°),13809,23280,0.5931701030927835,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/02UG,Precipitação horária (mm),13719,23280,0.5893041237113402,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/02UG,Velocidade do vento horária (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/02UG,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/02UG,Velocidade do vento máxima horária (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19N/01UG,Direcção do vento horária (°),8178,23280,0.3512886597938144,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19N/01UG,Precipitação horária (mm),8178,23280,0.3512886597938144,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19N/01UG,Velocidade do vento horária (m/s),8178,23280,0.3512886597938144,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19N/01UG,Velocidade do vento máxima horária (m/s),8178,23280,0.3512886597938144,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19J/03UG,Direcção do vento horária (°),5416,23280,0.23264604810996564,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19J/03UG,Precipitação horária (mm),13112,23280,0.5632302405498282,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19J/03UG,Velocidade do vento horária (m/s),10906,23280,0.4684707903780069,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19J/03UG,Velocidade do vento máxima horária (m/s),13114,23280,0.5633161512027491,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21K/01UG,Direcção do vento horária (°),22648,23280,0.9728522336769759,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21K/01UG,Precipitação horária (mm),23056,23280,0.9903780068728523,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21K/01UG,Velocidade do vento horária (m/s),22648,23280,0.9728522336769759,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21K/01UG,Velocidade do vento máxima horária (m/s),22648,23280,0.9728522336769759,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25G/01UG,Direcção do vento horária (°),23280,23280,1.0,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25G/01UG,Precipitação horária (mm),23280,23280,1.0,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25G/01UG,Velocidade do vento horária (m/s),23280,23280,1.0,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25G/01UG,Velocidade do vento máxima horária (m/s),23280,23280,1.0,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26F/02C,Direcção do vento horária (°),7850,23280,0.33719931271477666,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26F/02C,Humidade relativa horária (%),9493,23280,0.4077749140893471,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26F/02C,Nível na tina horário (mm),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26F/02C,Precipitação horária (mm),9493,23280,0.4077749140893471,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26F/02C,Radiação horária (W/m2),9493,23280,0.4077749140893471,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26F/02C,Temperatura da água na tina horária (°C),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26F/02C,Temperatura do ar horária (°C),9493,23280,0.4077749140893471,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26F/02C,Velocidade do vento horária (m/s),7850,23280,0.33719931271477666,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26F/02C,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26F/02C,Velocidade do vento máxima horária (m/s),7850,23280,0.33719931271477666,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28G/01C,Direcção do vento horária (°),17802,23280,0.7646907216494845,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28G/01C,Humidade relativa horária (%),17802,23280,0.7646907216494845,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28G/01C,Nível na tina horário (mm),17801,23280,0.764647766323024,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28G/01C,Precipitação horária (mm),17797,23280,0.7644759450171821,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28G/01C,Radiação horária (W/m2),17802,23280,0.7646907216494845,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28G/01C,Temperatura do ar horária (°C),17826,23280,0.7657216494845361,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28G/01C,Velocidade do vento horária (m/s),17378,23280,0.7464776632302406,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28G/01C,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28G/01C,Velocidade do vento máxima horária (m/s),17378,23280,0.7464776632302406,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19H/02C,Direcção do vento horária (°),22492,23280,0.9661512027491409,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19H/02C,Humidade relativa horária (%),22472,23280,0.9652920962199313,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19H/02C,Nível na tina horário (mm),22492,23280,0.9661512027491409,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19H/02C,Precipitação horária (mm),22505,23280,0.9667096219931272,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19H/02C,Radiação horária (W/m2),22492,23280,0.9661512027491409,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19H/02C,Temperatura da água na tina horária (°C),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19H/02C,Temperatura do ar horária (°C),22477,23280,0.9655068728522337,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19H/02C,Velocidade do vento horária (m/s),22492,23280,0.9661512027491409,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19H/02C,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19H/02C,Velocidade do vento máxima horária (m/s),22492,23280,0.9661512027491409,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24I/03C,Direcção do vento horária (°),22504,23280,0.9666666666666667,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24I/03C,Humidade relativa horária (%),22504,23280,0.9666666666666667,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24I/03C,Nível na tina horário (mm),22504,23280,0.9666666666666667,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24I/03C,Precipitação horária (mm),22490,23280,0.9660652920962199,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24I/03C,Radiação horária (W/m2),22504,23280,0.9666666666666667,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24I/03C,Temperatura do ar horária (°C),22504,23280,0.9666666666666667,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24I/03C,Velocidade do vento horária (m/s),22504,23280,0.9666666666666667,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24I/03C,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24I/03C,Velocidade do vento máxima horária (m/s),22504,23280,0.9666666666666667,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23G/01C,Direcção do vento horária (°),15249,23280,0.6550257731958763,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23G/01C,Humidade relativa horária (%),15249,23280,0.6550257731958763,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23G/01C,Nível na tina horário (mm),15249,23280,0.6550257731958763,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23G/01C,Precipitação horária (mm),15249,23280,0.6550257731958763,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23G/01C,Radiação horária (W/m2),15249,23280,0.6550257731958763,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23G/01C,Temperatura do ar horária (°C),15249,23280,0.6550257731958763,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23G/01C,Velocidade do vento horária (m/s),14977,23280,0.6433419243986255,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23G/01C,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23G/01C,Velocidade do vento máxima horária (m/s),14977,23280,0.6433419243986255,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24H/02C,Direcção do vento horária (°),16186,23280,0.695274914089347,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24H/02C,Humidade relativa horária (%),16186,23280,0.695274914089347,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24H/02C,Nível na tina horário (mm),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24H/02C,Precipitação horária (mm),16185,23280,0.6952319587628866,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24H/02C,Radiação horária (W/m2),16186,23280,0.695274914089347,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24H/02C,Temperatura da água na tina horária (°C),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24H/02C,Temperatura do ar horária (°C),16186,23280,0.695274914089347,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24H/02C,Velocidade do vento horária (m/s),16186,23280,0.695274914089347,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24H/02C,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24H/02C,Velocidade do vento máxima horária (m/s),16186,23280,0.695274914089347,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19O/02C,Direcção do vento horária (°),17608,23280,0.7563573883161512,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19O/02C,Humidade relativa horária (%),17604,23280,0.7561855670103093,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19O/02C,Nível na tina horário (mm),17606,23280,0.7562714776632302,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19O/02C,Precipitação horária (mm),17607,23280,0.7563144329896907,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19O/02C,Radiação horária (W/m2),17608,23280,0.7563573883161512,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19O/02C,Temperatura do ar horária (°C),17608,23280,0.7563573883161512,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19O/02C,Velocidade do vento horária (m/s),14816,23280,0.6364261168384879,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19O/02C,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19O/02C,Velocidade do vento máxima horária (m/s),14815,23280,0.6363831615120275,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/03C,Direcção do vento horária (°),19762,23280,0.8488831615120275,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/03C,Humidade relativa horária (%),19761,23280,0.848840206185567,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/03C,Nível na tina horário (mm),3876,23280,0.16649484536082473,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/03C,Precipitação horária (mm),19761,23280,0.848840206185567,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/03C,Radiação horária (W/m2),19762,23280,0.8488831615120275,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/03C,Temperatura da água na tina horária (°C),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/03C,Temperatura do ar horária (°C),19764,23280,0.8489690721649484,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/03C,Velocidade do vento horária (m/s),19762,23280,0.8488831615120275,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/03C,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/03C,Velocidade do vento máxima horária (m/s),19762,23280,0.8488831615120275,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19J/04C,Direcção do vento horária (°),20942,23280,0.8995704467353952,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19J/04C,Humidade relativa horária (%),20939,23280,0.8994415807560138,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19J/04C,Nível na tina horário (mm),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19J/04C,Precipitação horária (mm),20942,23280,0.8995704467353952,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19J/04C,Radiação horária (W/m2),20942,23280,0.8995704467353952,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19J/04C,Temperatura do ar horária (°C),20942,23280,0.8995704467353952,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19J/04C,Velocidade do vento horária (m/s),18168,23280,0.7804123711340206,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19J/04C,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19J/04C,Velocidade do vento máxima horária (m/s),18168,23280,0.7804123711340206,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26I/02C,Direcção do vento horária (°),9543,23280,0.4099226804123711,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26I/02C,Humidade relativa horária (%),9543,23280,0.4099226804123711,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26I/02C,Nível na tina horário (mm),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26I/02C,Precipitação horária (mm),9543,23280,0.4099226804123711,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26I/02C,Radiação horária (W/m2),9543,23280,0.4099226804123711,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26I/02C,Temperatura do ar horária (°C),9543,23280,0.4099226804123711,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26I/02C,Velocidade do vento horária (m/s),9543,23280,0.4099226804123711,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26I/02C,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26I/02C,Velocidade do vento máxima horária (m/s),9543,23280,0.4099226804123711,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17M/03UG,Direcção do vento horária (°),8175,23280,0.35115979381443296,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17M/03UG,Precipitação horária (mm),8175,23280,0.35115979381443296,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17M/03UG,Velocidade do vento horária (m/s),8175,23280,0.35115979381443296,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17M/03UG,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17M/03UG,Velocidade do vento máxima horária (m/s),8175,23280,0.35115979381443296,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20I/02UG,Direcção do vento horária (°),15568,23280,0.6687285223367697,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20I/02UG,Precipitação horária (mm),15568,23280,0.6687285223367697,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20I/02UG,Velocidade do vento horária (m/s),15568,23280,0.6687285223367697,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20I/02UG,Velocidade do vento máxima horária (m/s),15568,23280,0.6687285223367697,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19L/01UG,Direcção do vento horária (°),8198,23280,0.3521477663230241,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19L/01UG,Precipitação horária (mm),8198,23280,0.3521477663230241,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19L/01UG,Velocidade do vento horária (m/s),8198,23280,0.3521477663230241,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19L/01UG,Velocidade do vento máxima horária (m/s),8198,23280,0.3521477663230241,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20O/02UG,Direcção do vento horária (°),1096,23280,0.047079037800687284,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20O/02UG,Precipitação horária (mm),9382,23280,0.4030068728522337,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20O/02UG,Velocidade do vento horária (m/s),1096,23280,0.047079037800687284,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20O/02UG,Velocidade do vento máxima horária (m/s),1096,23280,0.047079037800687284,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18K/01C,Direcção do vento horária (°),13240,23280,0.5687285223367697,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18K/01C,Humidade relativa horária (%),13239,23280,0.5686855670103093,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18K/01C,Nível na tina horário (mm),12600,23280,0.5412371134020618,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18K/01C,Precipitação horária (mm),13239,23280,0.5686855670103093,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18K/01C,Radiação horária (W/m2),13240,23280,0.5687285223367697,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18K/01C,Temperatura do ar horária (°C),13239,23280,0.5686855670103093,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18K/01C,Velocidade do vento horária (m/s),13240,23280,0.5687285223367697,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18K/01C,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18K/01C,Velocidade do vento máxima horária (m/s),13240,23280,0.5687285223367697,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21L/01UG,Direcção do vento horária (°),12909,23280,0.5545103092783505,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21L/01UG,Precipitação horária (mm),12908,23280,0.5544673539518901,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21L/01UG,Velocidade do vento horária (m/s),12909,23280,0.5545103092783505,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21L/01UG,Velocidade do vento máxima horária (m/s),12909,23280,0.5545103092783505,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20K/02UG,Direcção do vento horária (°),6015,23280,0.25837628865979384,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20K/02UG,Precipitação horária (mm),6015,23280,0.25837628865979384,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20K/02UG,Velocidade do vento horária (m/s),6015,23280,0.25837628865979384,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20K/02UG,Velocidade do vento máxima horária (m/s),6015,23280,0.25837628865979384,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17M/01G,Direcção do vento horária (°),21697,23280,0.9320017182130584,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17M/01G,Precipitação horária (mm),21642,23280,0.929639175257732,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17M/01G,Velocidade do vento horária (m/s),21698,23280,0.9320446735395189,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17M/01G,Velocidade do vento máxima horária (m/s),21698,23280,0.9320446735395189,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27I/01G,Direcção do vento horária (°),23279,23280,0.9999570446735395,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27I/01G,Precipitação horária (mm),23280,23280,1.0,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27I/01G,Velocidade do vento horária (m/s),23279,23280,0.9999570446735395,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27I/01G,Velocidade do vento máxima horária (m/s),23279,23280,0.9999570446735395,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27E/01UG,Direcção do vento horária (°),14806,23280,0.6359965635738831,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27E/01UG,Precipitação horária (mm),14804,23280,0.6359106529209622,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27E/01UG,Velocidade do vento horária (m/s),14806,23280,0.6359965635738831,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27E/01UG,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27E/01UG,Velocidade do vento máxima horária (m/s),14806,23280,0.6359965635738831,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17K/01UG,Direcção do vento horária (°),8151,23280,0.3501288659793814,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17K/01UG,Precipitação horária (mm),8151,23280,0.3501288659793814,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17K/01UG,Velocidade do vento horária (m/s),8151,23280,0.3501288659793814,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17K/01UG,Velocidade do vento máxima horária (m/s),8151,23280,0.3501288659793814,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23E/01C,Direcção do vento horária (°),14892,23280,0.6396907216494845,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23E/01C,Humidade relativa horária (%),14891,23280,0.639647766323024,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23E/01C,Nível na tina horário (mm),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23E/01C,Precipitação horária (mm),14892,23280,0.6396907216494845,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23E/01C,Radiação horária (W/m2),14892,23280,0.6396907216494845,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23E/01C,Temperatura da água na tina horária (°C),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23E/01C,Temperatura do ar horária (°C),14892,23280,0.6396907216494845,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23E/01C,Velocidade do vento horária (m/s),14892,23280,0.6396907216494845,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23E/01C,Velocidade do vento máxima horária (m/s),14892,23280,0.6396907216494845,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27K/02UG,Direcção do vento horária (°),3682,23280,0.1581615120274914,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27K/02UG,Precipitação horária (mm),3676,23280,0.15790378006872852,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27K/02UG,Velocidade do vento horária (m/s),4030,23280,0.17310996563573883,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27K/02UG,Velocidade do vento máxima horária (m/s),4030,23280,0.17310996563573883,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19O/03UG,Direcção do vento horária (°),8195,23280,0.35201890034364264,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19O/03UG,Precipitação horária (mm),8195,23280,0.35201890034364264,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19O/03UG,Velocidade do vento horária (m/s),8195,23280,0.35201890034364264,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19O/03UG,Velocidade do vento máxima horária (m/s),8195,23280,0.35201890034364264,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19N/03UG,Direcção do vento horária (°),8177,23280,0.3512457044673539,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19N/03UG,Precipitação horária (mm),8177,23280,0.3512457044673539,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19N/03UG,Velocidade do vento horária (m/s),8177,23280,0.3512457044673539,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19N/03UG,Velocidade do vento máxima horária (m/s),8177,23280,0.3512457044673539,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20L/01G,Direcção do vento horária (°),10763,23280,0.4623281786941581,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20L/01G,Precipitação horária (mm),10700,23280,0.45962199312714774,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20L/01G,Velocidade do vento horária (m/s),10950,23280,0.47036082474226804,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20L/01G,Velocidade do vento máxima horária (m/s),10950,23280,0.47036082474226804,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24F/01C,Direcção do vento horária (°),23256,23280,0.9989690721649485,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24F/01C,Humidade relativa horária (%),23229,23280,0.9978092783505155,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24F/01C,Nível na tina horário (mm),23233,23280,0.9979810996563574,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24F/01C,Precipitação horária (mm),23280,23280,1.0,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24F/01C,Radiação horária (W/m2),23233,23280,0.9979810996563574,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24F/01C,Temperatura do ar horária (°C),23258,23280,0.9990549828178694,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24F/01C,Velocidade do vento horária (m/s),22981,23280,0.9871563573883162,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24F/01C,Velocidade do vento máxima horária (m/s),22981,23280,0.9871563573883162,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29J/05UG,Direcção do vento horária (°),2236,23280,0.09604810996563574,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29J/05UG,Precipitação horária (mm),6185,23280,0.2656786941580756,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29J/05UG,Velocidade do vento horária (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29J/05UG,Velocidade do vento máxima horária (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26M/01C,Direcção do vento horária (°),22846,23280,0.9813573883161512,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26M/01C,Humidade relativa horária (%),22820,23280,0.9802405498281787,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26M/01C,Nível na tina horário (mm),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26M/01C,Precipitação horária (mm),22820,23280,0.9802405498281787,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26M/01C,Radiação horária (W/m2),22821,23280,0.9802835051546391,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26M/01C,Temperatura da água na tina horária (°C),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26M/01C,Temperatura do ar horária (°C),22846,23280,0.9813573883161512,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26M/01C,Velocidade do vento horária (m/s),22846,23280,0.9813573883161512,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26M/01C,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26M/01C,Velocidade do vento máxima horária (m/s),22846,23280,0.9813573883161512,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21N/01UG,Direcção do vento horária (°),9648,23280,0.4144329896907217,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21N/01UG,Precipitação horária (mm),9682,23280,0.41589347079037803,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21N/01UG,Velocidade do vento horária (m/s),9648,23280,0.4144329896907217,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21N/01UG,Velocidade do vento máxima horária (m/s),9648,23280,0.4144329896907217,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21G/02UG,Direcção do vento horária (°),8127,23280,0.3490979381443299,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21G/02UG,Precipitação horária (mm),8114,23280,0.3485395189003436,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21G/02UG,Velocidade do vento horária (m/s),8127,23280,0.3490979381443299,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21G/02UG,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21G/02UG,Velocidade do vento máxima horária (m/s),8127,23280,0.3490979381443299,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17J/02UG,Direcção do vento horária (°),8150,23280,0.35008591065292094,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17J/02UG,Precipitação horária (mm),8150,23280,0.35008591065292094,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17J/02UG,Velocidade do vento horária (m/s),8150,23280,0.35008591065292094,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17J/02UG,Velocidade do vento máxima horária (m/s),8150,23280,0.35008591065292094,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22F/03C,Direcção do vento horária (°),23047,23280,0.9899914089347079,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22F/03C,Humidade relativa horária (%),21303,23280,0.9150773195876288,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22F/03C,Nível na tina horário (mm),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22F/03C,Precipitação horária (mm),23280,23280,1.0,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22F/03C,Radiação horária (W/m2),21307,23280,0.9152491408934708,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22F/03C,Temperatura do ar horária (°C),21337,23280,0.9165378006872852,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22F/03C,Velocidade do vento horária (m/s),23250,23280,0.9987113402061856,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22F/03C,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22F/03C,Velocidade do vento máxima horária (m/s),23250,23280,0.9987113402061856,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+16L/01UG,Direcção do vento horária (°),19396,23280,0.8331615120274914,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+16L/01UG,Precipitação horária (mm),19394,23280,0.8330756013745705,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+16L/01UG,Velocidade do vento horária (m/s),19396,23280,0.8331615120274914,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+16L/01UG,Velocidade do vento máxima horária (m/s),19396,23280,0.8331615120274914,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25M/03C,Direcção do vento horária (°),9542,23280,0.40987972508591064,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25M/03C,Humidade relativa horária (%),9542,23280,0.40987972508591064,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25M/03C,Nível na tina horário (mm),9542,23280,0.40987972508591064,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25M/03C,Precipitação horária (mm),9542,23280,0.40987972508591064,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25M/03C,Radiação horária (W/m2),9542,23280,0.40987972508591064,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25M/03C,Temperatura do ar horária (°C),9542,23280,0.40987972508591064,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25M/03C,Velocidade do vento horária (m/s),7943,23280,0.3411941580756014,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25M/03C,Velocidade do vento máxima horária (m/s),3075,23280,0.13208762886597938,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22H/01UG,Direcção do vento horária (°),6709,23280,0.2881872852233677,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22H/01UG,Precipitação horária (mm),12036,23280,0.5170103092783506,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22H/01UG,Velocidade do vento horária (m/s),11986,23280,0.5148625429553264,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22H/01UG,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22H/01UG,Velocidade do vento máxima horária (m/s),11986,23280,0.5148625429553264,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23F/01UG,Direcção do vento horária (°),23280,23280,1.0,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23F/01UG,Precipitação horária (mm),23280,23280,1.0,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23F/01UG,Velocidade do vento horária (m/s),23280,23280,1.0,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23F/01UG,Velocidade do vento máxima horária (m/s),23280,23280,1.0,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22L/03UG,Direcção do vento horária (°),9666,23280,0.41520618556701033,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22L/03UG,Precipitação horária (mm),9666,23280,0.41520618556701033,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22L/03UG,Velocidade do vento horária (m/s),9666,23280,0.41520618556701033,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22L/03UG,Velocidade do vento máxima horária (m/s),9666,23280,0.41520618556701033,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28L/01UG,Direcção do vento horária (°),5737,23280,0.24643470790378008,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28L/01UG,Precipitação horária (mm),5721,23280,0.24574742268041236,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28L/01UG,Velocidade do vento horária (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28L/01UG,Velocidade do vento máxima horária (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27H/01CG,Direcção do vento horária (°),8606,23280,0.36967353951890036,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27H/01CG,Precipitação horária (mm),8608,23280,0.3697594501718213,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27H/01CG,Velocidade do vento horária (m/s),8605,23280,0.3696305841924399,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27H/01CG,Velocidade do vento máxima horária (m/s),8605,23280,0.3696305841924399,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20I/01G,Direcção do vento horária (°),21274,23280,0.9138316151202749,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20I/01G,Precipitação horária (mm),21216,23280,0.911340206185567,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20I/01G,Velocidade do vento horária (m/s),22268,23280,0.9565292096219932,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20I/01G,Velocidade do vento máxima horária (m/s),22268,23280,0.9565292096219932,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25L/01UG,Direcção do vento horária (°),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25L/01UG,Precipitação horária (mm),4324,23280,0.18573883161512028,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25L/01UG,Velocidade do vento horária (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25L/01UG,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25L/01UG,Velocidade do vento máxima horária (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29K/04UG,Direcção do vento horária (°),2232,23280,0.09587628865979382,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29K/04UG,Precipitação horária (mm),6182,23280,0.26554982817869416,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29K/04UG,Velocidade do vento horária (m/s),2232,23280,0.09587628865979382,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29K/04UG,Velocidade do vento máxima horária (m/s),2232,23280,0.09587628865979382,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28J/02UG,Direcção do vento horária (°),6161,23280,0.26464776632302406,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28J/02UG,Precipitação horária (mm),6161,23280,0.26464776632302406,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28J/02UG,Velocidade do vento horária (m/s),6161,23280,0.26464776632302406,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28J/02UG,Velocidade do vento máxima horária (m/s),6161,23280,0.26464776632302406,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24K/01UG,Direcção do vento horária (°),13567,23280,0.5827749140893471,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24K/01UG,Precipitação horária (mm),13566,23280,0.5827319587628866,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24K/01UG,Velocidade do vento horária (m/s),13567,23280,0.5827749140893471,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24K/01UG,Velocidade do vento máxima horária (m/s),13567,23280,0.5827749140893471,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+16L/04UG,Direcção do vento horária (°),5967,23280,0.2563144329896907,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+16L/04UG,Precipitação horária (mm),5966,23280,0.2562714776632302,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+16L/04UG,Velocidade do vento horária (m/s),5967,23280,0.2563144329896907,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+16L/04UG,Velocidade do vento máxima horária (m/s),5967,23280,0.2563144329896907,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23L/01G,Direcção do vento horária (°),22944,23280,0.9855670103092784,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23L/01G,Precipitação horária (mm),23005,23280,0.9881872852233677,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23L/01G,Velocidade do vento horária (m/s),22944,23280,0.9855670103092784,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23L/01G,Velocidade do vento máxima horária (m/s),22944,23280,0.9855670103092784,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27G/01G,Direcção do vento horária (°),22980,23280,0.9871134020618557,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27G/01G,Precipitação horária (mm),23013,23280,0.9885309278350516,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27G/01G,Velocidade do vento horária (m/s),22980,23280,0.9871134020618557,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27G/01G,Velocidade do vento máxima horária (m/s),22980,23280,0.9871134020618557,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21I/01UG,Direcção do vento horária (°),15525,23280,0.666881443298969,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21I/01UG,Precipitação horária (mm),15522,23280,0.6667525773195876,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21I/01UG,Velocidade do vento horária (m/s),15525,23280,0.666881443298969,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21I/01UG,Velocidade do vento máxima horária (m/s),15525,23280,0.666881443298969,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22M/03UG,Direcção do vento horária (°),9666,23280,0.41520618556701033,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22M/03UG,Precipitação horária (mm),9666,23280,0.41520618556701033,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22M/03UG,Velocidade do vento horária (m/s),9666,23280,0.41520618556701033,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22M/03UG,Velocidade do vento máxima horária (m/s),9666,23280,0.41520618556701033,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29G/01UG,Direcção do vento horária (°),15235,23280,0.6544243986254296,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29G/01UG,Precipitação horária (mm),15234,23280,0.6543814432989691,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29G/01UG,Velocidade do vento horária (m/s),15235,23280,0.6544243986254296,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29G/01UG,Velocidade do vento máxima horária (m/s),15235,23280,0.6544243986254296,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26K/01UG,Direcção do vento horária (°),8789,23280,0.3775343642611684,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26K/01UG,Precipitação horária (mm),8786,23280,0.37740549828178693,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26K/01UG,Velocidade do vento horária (m/s),6600,23280,0.28350515463917525,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26K/01UG,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26K/01UG,Velocidade do vento máxima horária (m/s),6600,23280,0.28350515463917525,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28J/03UG,Direcção do vento horária (°),6186,23280,0.2657216494845361,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28J/03UG,Precipitação horária (mm),6186,23280,0.2657216494845361,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28J/03UG,Velocidade do vento horária (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28J/03UG,Velocidade do vento máxima horária (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29J/03UG,Direcção do vento horária (°),6183,23280,0.26559278350515464,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29J/03UG,Precipitação horária (mm),6183,23280,0.26559278350515464,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29J/03UG,Velocidade do vento horária (m/s),6183,23280,0.26559278350515464,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29J/03UG,Velocidade do vento máxima horária (m/s),6183,23280,0.26559278350515464,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26L/02UG,Direcção do vento horária (°),6155,23280,0.2643900343642612,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26L/02UG,Precipitação horária (mm),6155,23280,0.2643900343642612,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26L/02UG,Velocidade do vento horária (m/s),6155,23280,0.2643900343642612,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26L/02UG,Velocidade do vento máxima horária (m/s),6155,23280,0.2643900343642612,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22L/02UG,Direcção do vento horária (°),4247,23280,0.18243127147766322,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22L/02UG,Precipitação horária (mm),8409,23280,0.36121134020618556,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22L/02UG,Velocidade do vento horária (m/s),8418,23280,0.3615979381443299,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22L/02UG,Velocidade do vento máxima horária (m/s),8418,23280,0.3615979381443299,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26I/01UG,Direcção do vento horária (°),8059,23280,0.3461769759450172,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26I/01UG,Precipitação horária (mm),8057,23280,0.3460910652920962,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26I/01UG,Velocidade do vento horária (m/s),8059,23280,0.3461769759450172,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26I/01UG,Velocidade do vento máxima horária (m/s),8059,23280,0.3461769759450172,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28H/03UG,Direcção do vento horária (°),8113,23280,0.34849656357388314,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28H/03UG,Precipitação horária (mm),8110,23280,0.3483676975945017,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28H/03UG,Velocidade do vento horária (m/s),8113,23280,0.34849656357388314,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28H/03UG,Velocidade do vento máxima horária (m/s),8113,23280,0.34849656357388314,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22H/02UG,Direcção do vento horária (°),16987,23280,0.7296821305841924,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22H/02UG,Precipitação horária (mm),17010,23280,0.7306701030927835,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22H/02UG,Velocidade do vento horária (m/s),16987,23280,0.7296821305841924,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22H/02UG,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22H/02UG,Velocidade do vento máxima horária (m/s),16987,23280,0.7296821305841924,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22M/01UG,Direcção do vento horária (°),8353,23280,0.3588058419243986,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22M/01UG,Precipitação horária (mm),10440,23280,0.4484536082474227,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22M/01UG,Velocidade do vento horária (m/s),11266,23280,0.48393470790378007,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22M/01UG,Velocidade do vento máxima horária (m/s),11266,23280,0.48393470790378007,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20M/01UG,Direcção do vento horária (°),13460,23280,0.5781786941580757,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20M/01UG,Precipitação horária (mm),13469,23280,0.57856529209622,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20M/01UG,Velocidade do vento horária (m/s),13460,23280,0.5781786941580757,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20M/01UG,Velocidade do vento máxima horária (m/s),13460,23280,0.5781786941580757,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25O/01UG,Direcção do vento horária (°),8818,23280,0.3787800687285223,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25O/01UG,Precipitação horária (mm),8816,23280,0.37869415807560136,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25O/01UG,Velocidade do vento horária (m/s),6137,23280,0.2636168384879725,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25O/01UG,Velocidade do vento máxima horária (m/s),8818,23280,0.3787800687285223,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19K/01UG,Direcção do vento horária (°),18086,23280,0.7768900343642612,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19K/01UG,Precipitação horária (mm),18085,23280,0.7768470790378007,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19K/01UG,Velocidade do vento horária (m/s),16430,23280,0.7057560137457045,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+19K/01UG,Velocidade do vento máxima horária (m/s),18086,23280,0.7768900343642612,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26L/01UG,Direcção do vento horária (°),18120,23280,0.7783505154639175,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26L/01UG,Precipitação horária (mm),18119,23280,0.778307560137457,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26L/01UG,Velocidade do vento horária (m/s),18120,23280,0.7783505154639175,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26L/01UG,Velocidade do vento máxima horária (m/s),18120,23280,0.7783505154639175,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25N/01UG,Direcção do vento horária (°),11297,23280,0.485266323024055,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25N/01UG,Precipitação horária (mm),11289,23280,0.48492268041237113,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25N/01UG,Velocidade do vento horária (m/s),11297,23280,0.485266323024055,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+25N/01UG,Velocidade do vento máxima horária (m/s),11297,23280,0.485266323024055,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20K/01UG,Direcção do vento horária (°),6014,23280,0.25833333333333336,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20K/01UG,Precipitação horária (mm),6008,23280,0.2580756013745705,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20K/01UG,Velocidade do vento horária (m/s),6014,23280,0.25833333333333336,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+20K/01UG,Velocidade do vento máxima horária (m/s),6014,23280,0.25833333333333336,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29I/01UG,Direcção do vento horária (°),14978,23280,0.643384879725086,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29I/01UG,Precipitação horária (mm),19524,23280,0.838659793814433,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29I/01UG,Velocidade do vento horária (m/s),15679,23280,0.6734965635738832,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+29I/01UG,Velocidade do vento máxima horária (m/s),15451,23280,0.6637027491408934,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26F/01UG,Direcção do vento horária (°),6414,23280,0.2755154639175258,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26F/01UG,Precipitação horária (mm),7733,23280,0.33217353951890033,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26F/01UG,Velocidade do vento horária (m/s),6414,23280,0.2755154639175258,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26F/01UG,Velocidade do vento máxima horária (m/s),7734,23280,0.3322164948453608,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21H/01UG,Direcção do vento horária (°),15602,23280,0.6701890034364261,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21H/01UG,Precipitação horária (mm),15600,23280,0.6701030927835051,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21H/01UG,Velocidade do vento horária (m/s),15602,23280,0.6701890034364261,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21H/01UG,Velocidade do vento máxima horária (m/s),15602,23280,0.6701890034364261,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28K/01UG,Direcção do vento horária (°),6161,23280,0.26464776632302406,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28K/01UG,Precipitação horária (mm),6161,23280,0.26464776632302406,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28K/01UG,Velocidade do vento horária (m/s),6161,23280,0.26464776632302406,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28K/01UG,Velocidade do vento máxima horária (m/s),6161,23280,0.26464776632302406,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18N/01UG,Direcção do vento horária (°),8176,23280,0.35120274914089344,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18N/01UG,Precipitação horária (mm),8176,23280,0.35120274914089344,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18N/01UG,Velocidade do vento horária (m/s),8176,23280,0.35120274914089344,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+18N/01UG,Velocidade do vento máxima horária (m/s),8176,23280,0.35120274914089344,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23K/01UG,Direcção do vento horária (°),18149,23280,0.7795962199312715,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23K/01UG,Precipitação horária (mm),17795,23280,0.7643900343642611,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23K/01UG,Velocidade do vento horária (m/s),18149,23280,0.7795962199312715,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23K/01UG,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+23K/01UG,Velocidade do vento máxima horária (m/s),18149,23280,0.7795962199312715,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22G/01UG,Direcção do vento horária (°),15644,23280,0.6719931271477664,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22G/01UG,Precipitação horária (mm),15566,23280,0.6686426116838488,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22G/01UG,Velocidade do vento horária (m/s),6175,23280,0.2652491408934708,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+22G/01UG,Velocidade do vento máxima horária (m/s),6175,23280,0.2652491408934708,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24H/01UG,Direcção do vento horária (°),9517,23280,0.4088058419243986,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24H/01UG,Precipitação horária (mm),9516,23280,0.40876288659793814,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24H/01UG,Velocidade do vento horária (m/s),9517,23280,0.4088058419243986,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24H/01UG,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24H/01UG,Velocidade do vento máxima horária (m/s),9517,23280,0.4088058419243986,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26J/01UG,Direcção do vento horária (°),8290,23280,0.35609965635738833,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26J/01UG,Precipitação horária (mm),8288,23280,0.35601374570446737,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26J/01UG,Velocidade do vento horária (m/s),8292,23280,0.3561855670103093,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+26J/01UG,Velocidade do vento máxima horária (m/s),8292,23280,0.3561855670103093,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27J/03C,Direcção do vento horária (°),18187,23280,0.7812285223367698,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27J/03C,Humidade relativa horária (%),18186,23280,0.7811855670103093,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27J/03C,Nível na tina horário (mm),18187,23280,0.7812285223367698,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27J/03C,Precipitação horária (mm),18186,23280,0.7811855670103093,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27J/03C,Radiação horária (W/m2),18187,23280,0.7812285223367698,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27J/03C,Temperatura da água na tina horária (°C),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27J/03C,Temperatura do ar horária (°C),18187,23280,0.7812285223367698,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27J/03C,Velocidade do vento horária (m/s),16353,23280,0.7024484536082474,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27J/03C,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+27J/03C,Velocidade do vento máxima horária (m/s),16353,23280,0.7024484536082474,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17L/02UG,Direcção do vento horária (°),23279,23280,0.9999570446735395,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17L/02UG,Precipitação horária (mm),23280,23280,1.0,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17L/02UG,Velocidade do vento horária (m/s),23279,23280,0.9999570446735395,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+17L/02UG,Velocidade do vento máxima horária (m/s),23279,23280,0.9999570446735395,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21K/03UG,Direcção do vento horária (°),17052,23280,0.7324742268041237,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21K/03UG,Precipitação horária (mm),17050,23280,0.7323883161512027,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21K/03UG,Velocidade do vento horária (m/s),17052,23280,0.7324742268041237,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21K/03UG,Velocidade do vento máxima horária (m/s),19713,23280,0.8467783505154639,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21G/01UG,Direcção do vento horária (°),616,23280,0.026460481099656357,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21G/01UG,Precipitação horária (mm),616,23280,0.026460481099656357,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21G/01UG,Velocidade do vento horária (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21G/01UG,Velocidade do vento máxima horária (m/s),616,23280,0.026460481099656357,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24I/01C,Direcção do vento horária (°),23272,23280,0.9996563573883162,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24I/01C,Humidade relativa horária (%),23272,23280,0.9996563573883162,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24I/01C,Nível na tina horário (mm),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24I/01C,Precipitação horária (mm),23280,23280,1.0,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24I/01C,Radiação horária (W/m2),23272,23280,0.9996563573883162,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24I/01C,Temperatura do ar horária (°C),23272,23280,0.9996563573883162,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24I/01C,Velocidade do vento horária (m/s),23272,23280,0.9996563573883162,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24I/01C,Velocidade do vento máxima horária (m/s),21626,23280,0.9289518900343643,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24K/02UG,Direcção do vento horária (°),9543,23280,0.4099226804123711,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24K/02UG,Precipitação horária (mm),9543,23280,0.4099226804123711,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24K/02UG,Velocidade do vento horária (m/s),9543,23280,0.4099226804123711,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+24K/02UG,Velocidade do vento máxima horária (m/s),9543,23280,0.4099226804123711,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21M/01UG,Direcção do vento horária (°),22353,23280,0.960180412371134,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21M/01UG,Precipitação horária (mm),22173,23280,0.9524484536082474,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21M/01UG,Velocidade do vento horária (m/s),22353,23280,0.960180412371134,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21M/01UG,Velocidade do vento máxima horária (m/s),22353,23280,0.960180412371134,False,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/01UG,Direcção do vento horária (°),6008,23280,0.2580756013745705,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/01UG,Precipitação horária (mm),6001,23280,0.25777491408934705,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/01UG,Velocidade do vento horária (m/s),6011,23280,0.2582044673539519,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/01UG,Velocidade do vento instantânea (m/s),0,23280,0.0,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21J/01UG,Velocidade do vento máxima horária (m/s),6011,23280,0.2582044673539519,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28K/02UG,Direcção do vento horária (°),6181,23280,0.2655068728522337,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28K/02UG,Precipitação horária (mm),6181,23280,0.2655068728522337,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28K/02UG,Velocidade do vento horária (m/s),6181,23280,0.2655068728522337,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+28K/02UG,Velocidade do vento máxima horária (m/s),6181,23280,0.2655068728522337,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21K/02UG,Direcção do vento horária (°),13253,23280,0.569286941580756,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21K/02UG,Precipitação horária (mm),13207,23280,0.5673109965635739,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21K/02UG,Velocidade do vento horária (m/s),13253,23280,0.569286941580756,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded
+21K/02UG,Velocidade do vento máxima horária (m/s),13254,23280,0.5693298969072165,True,False,raw hourly nonmissing finite values; no imputation; header presence separately recorded

@@ -153,7 +153,13 @@
         "baseline_ruff.log",
         "neural_smoke.json",
         "input_hashes.json"
-      ]
+      ],
+      "commit": "82d1dfb0bcb70475b1975b338c8346ad22618fee"
+    },
+    "S01": {
+      "state": "verified",
+      "checkpoint": "S01_verified.json",
+      "acceptance": "S01_acceptance.json"
     }
   }
 }
