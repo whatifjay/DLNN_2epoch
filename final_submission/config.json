@@ -1,0 +1,50 @@
+{
+  "start_date": "2024-01-01",
+  "end_date": "2026-09-30",
+  "station_file": "stations_meteorologica_in_use.csv",
+  "active_only": false,
+  "min_coverage_pct": 95,
+  "min_coverage_per_year_pct": 89,
+  "lead_days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "timezone": "GMT",
+  "max_workers": 3,
+  "extended_leads_enabled": false,
+  "timeout_seconds": [
+    15,
+    180
+  ],
+  "max_attempts": 3,
+  "fallback_chunk_days": 30,
+  "quota": {
+    "minute": 480,
+    "hour": 4000,
+    "day": 8000,
+    "month": 240000
+  },
+  "known_external_usage": [],
+  "models": [
+    "ecmwf_ifs025"
+  ],
+  "historical_models": [],
+  "target_forecast_models": 1,
+  "accept_partial_forecast_portfolio": false,
+  "candidate_models": {
+    "forecast": [
+      "ecmwf_ifs025"
+    ]
+  },
+  "historical_candidate_models": [],
+  "variables": {
+    "precipitation": true,
+    "temperature_2m": true
+  }
+}
