@@ -1,0 +1,62 @@
+{
+  "recorded_utc": "2026-12-16T00:10:36.213859+00:00",
+  "status": "delivered_provisional_content",
+  "record_scope": "Verified S00-S08 content at content_commit; this receipt/status and pinned-link corrections follow in a documentation-only commit.",
+  "full_scientific_acceptance": false,
+  "notebook_assembly": "deferred_by_user",
+  "repository": "whatifjay/DLNN_2epoch",
+  "visibility": "private",
+  "branch": "agro-rain/final-revision",
+  "content_commit": "6e63152d81f4649af8e392a5ad8e5214e270435a",
+  "remote_content_commit_verified": true,
+  "unchanged_main": "751feed631b2a94bd10d820dc93ba7e231095f2f",
+  "pull_request": {
+    "number": 1,
+    "url": "https://github.com/whatifjay/DLNN_2epoch/pull/1",
+    "state": "OPEN",
+    "draft": true,
+    "base": "main",
+    "head_at_verification": "6e63152d81f4649af8e392a5ad8e5214e270435a"
+  },
+  "ci": {
+    "actions_workflows": 0,
+    "check_runs": 0,
+    "status_contexts": 0,
+    "combined_api_state": "pending",
+    "interpretation": "No configured/reported checks; not a passed CI result."
+  },
+  "dataset": {
+    "url": "https://github.com/whatifjay/DLNN_2epoch/tree/6e63152d81f4649af8e392a5ad8e5214e270435a/data",
+    "authenticated_api_verified": true,
+    "evaluator_access": "unverified",
+    "redistribution_rights": "team confirmation required"
+  },
+  "recovery": {
+    "first_push": "HTTP408; branch not created",
+    "successful_retry": "git -c http.postBuffer=536870912 -c pack.threads=2 -c pack.window=0 -c maintenance.auto=false push -u origin agro-rain/final-revision",
+    "pr_create": "HTTP502 after creation; read-back verified PR1 OPEN, no duplicate request"
+  },
+  "remote_notice": "GitHub accepted the actual 72-73MB agriculture_tradeoffs.csv history with its recommended 50MB size warning; artifacts preserved.",
+  "validations": "S08_VERIFICATION.json",
+  "preserved_user_file": {
+    "path": "configs/agro_rain_final copy.json",
+    "sha256": "85fae165201d3523a11214eb33516e95901ba0491517d5254635c8e89029b4ad",
+    "untracked": true
+  },
+  "team_actions": [
+    "Confirm evaluator dataset access and redistribution rights.",
+    "Confirm actual group number, exact deadline and course AI/submission rules.",
+    "Colleague completes the five-page Arial-11 report.",
+    "Prepare actual group-named source/data/report archive; submit through required channels and prepare defence."
+  ],
+  "not_performed": [
+    "Additional model fitting/inference or experimental reruns.",
+    "New presentation notebook assembly.",
+    "Full-budget scientific acceptance.",
+    "Main push/merge, visibility change, external data upload or academic submission."
+  ],
+  "final_local_document_links": {
+    "checked": 87,
+    "broken": []
+  }
+}
