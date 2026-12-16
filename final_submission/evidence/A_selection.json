@@ -1,0 +1,27 @@
+{
+  "selected_A": "A_b03_g00",
+  "objective": "mean validation MAE/rawMAE across2 architectures x leads1/3/7",
+  "minimum_relative_MAE": 0.821594941088479,
+  "selected_relative_MAE": 0.821594941088479,
+  "practical_tie_tolerance": 0.01,
+  "practical_ties": [
+    "A_b03_g00"
+  ],
+  "matched_common_rows": 6211,
+  "matched_common_dates": 715,
+  "common_population_used": true,
+  "fitting_row_loss_reference_population": 7059,
+  "common_population_rule": ">=100dates and >=50percent of smallest candidate OOF population, fixed pretraining",
+  "controls": [
+    "B_expanding",
+    "C_month"
+  ],
+  "holdout_scores_accessed": false,
+  "tie_rule": "lower fitting-row loss, stronger gap, lower representation deviation, stable configID",
+  "wet_results": "see screen_matched_metrics.csv; no wet deterioration is hidden",
+  "negative_results": "Candidate selection optimizes mean MAE; RMSE/wet/class skill may differ and remain reported.",
+  "fits": 540,
+  "fit_processes": 2,
+  "oof_predictions": 679374,
+  "frozen_utc": "2026-12-15T03:48:14.357315+00:00"
+}

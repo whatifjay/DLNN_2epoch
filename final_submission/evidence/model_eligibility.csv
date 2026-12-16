@@ -1,0 +1,10 @@
+station_code,audit_days,complete_target_days,common_model_days,unusable_target_days,forecast_feature_exclusions_among_valid_targets
+17L/02UG,970,876,863,94,13
+21K/01UG,970,907,894,63,13
+21M/01UG,970,912,899,58,13
+22F/03C,970,970,957,0,13
+23F/01UG,970,938,925,32,13
+23L/01G,970,958,945,12,13
+25G/01UG,970,970,957,0,13
+27G/01G,970,955,942,15,13
+27I/01G,970,970,957,0,13

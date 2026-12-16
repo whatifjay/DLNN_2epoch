@@ -1,0 +1,3666 @@
+{
+  "source_commit": "adb414954e6cda1827235a2576a3635a02ccc601",
+  "origin": "https://github.com/whatifjay/DLNN_2epoch",
+  "dataset_tree": "https://github.com/whatifjay/DLNN_2epoch/tree/6e63152d81f4649af8e392a5ad8e5214e270435a/data",
+  "source_checks": {
+    "profile": "proof_of_concept",
+    "audited_completed_point_checkpoint": "d9fda93318a0a3519afeb7fbc7e060eab0c26b590a31d3b290474f2dcfe228a8",
+    "audited_completed_robustness_checkpoint": "561e7005ffe6b9351cbb132541982ca6f51ace0cd2305d7065153e34cc518b39",
+    "all_42_member_predictions_matched_keyed_test_archive_mm": 0.0,
+    "independent_test_archive": {
+      "path": "data/processed/revised/20261215_final/proof_of_concept/point_test.csv.gz",
+      "sha256": "8e08f8fd8e0ff9088280899e41880d4f29472aec09221c476ca3abe19b40a6e0"
+    }
+  },
+  "files": {
+    "config.json": {
+      "sha256": "c0c68c9e852b66a0b47c9db40d30e26b1686f66aa92199dbb3629528c87a0be2",
+      "sources": [
+        {
+          "path": "config.json",
+          "sha256": "09798733b69eb8d325e203369daa223cba3f506fde0cac4d6aabcecbb26d7f0f"
+        }
+      ]
+    },
+    "data/open_meteo/forecast/ecmwf_ifs025/920685082.csv": {
+      "sha256": "af0dff64e4fdd5c00b38325bf69a6ba3b268227baccd06cb4c7cc545e1160295",
+      "sources": [
+        {
+          "path": "data/open_meteo/forecast/ecmwf_ifs025/920685082.csv",
+          "sha256": "af0dff64e4fdd5c00b38325bf69a6ba3b268227baccd06cb4c7cc545e1160295"
+        }
+      ]
+    },
+    "data/open_meteo/forecast/ecmwf_ifs025/920685082.metadata.json": {
+      "sha256": "9afcde8e6be878d837c087f7945a66a349f7322c7305b405d21441899b94f55b",
+      "sources": [
+        {
+          "path": "data/open_meteo/forecast/ecmwf_ifs025/920685082.metadata.json",
+          "sha256": "9afcde8e6be878d837c087f7945a66a349f7322c7305b405d21441899b94f55b"
+        }
+      ]
+    },
+    "data/open_meteo/forecast/ecmwf_ifs025/920685218.csv": {
+      "sha256": "66e65832b4a7a102361cd99e1e289205a82330156273929fa4d3b69be61c6635",
+      "sources": [
+        {
+          "path": "data/open_meteo/forecast/ecmwf_ifs025/920685218.csv",
+          "sha256": "66e65832b4a7a102361cd99e1e289205a82330156273929fa4d3b69be61c6635"
+        }
+      ]
+    },
+    "data/open_meteo/forecast/ecmwf_ifs025/920685218.metadata.json": {
+      "sha256": "2a86aa3b1dafc5165bc614b6c56eb8c7718724cf0e260fcab01e11aab3e12ad8",
+      "sources": [
+        {
+          "path": "data/open_meteo/forecast/ecmwf_ifs025/920685218.metadata.json",
+          "sha256": "2a86aa3b1dafc5165bc614b6c56eb8c7718724cf0e260fcab01e11aab3e12ad8"
+        }
+      ]
+    },
+    "data/open_meteo/forecast/ecmwf_ifs025/920685494.csv": {
+      "sha256": "d71833603c80196af9d31b64e1d92df155a4f318c515ab2614d949e5b0d6d832",
+      "sources": [
+        {
+          "path": "data/open_meteo/forecast/ecmwf_ifs025/920685494.csv",
+          "sha256": "d71833603c80196af9d31b64e1d92df155a4f318c515ab2614d949e5b0d6d832"
+        }
+      ]
+    },
+    "data/open_meteo/forecast/ecmwf_ifs025/920685494.metadata.json": {
+      "sha256": "dda95703bf689ea122a3249bf962e91c550f0c54326cbcf92f7131335ab86509",
+      "sources": [
+        {
+          "path": "data/open_meteo/forecast/ecmwf_ifs025/920685494.metadata.json",
+          "sha256": "dda95703bf689ea122a3249bf962e91c550f0c54326cbcf92f7131335ab86509"
+        }
+      ]
+    },
+    "data/open_meteo/forecast/ecmwf_ifs025/920685514.csv": {
+      "sha256": "b5d142fa1e8ed4f85957ce544745644b19954e46b6901039145a6c4c28869835",
+      "sources": [
+        {
+          "path": "data/open_meteo/forecast/ecmwf_ifs025/920685514.csv",
+          "sha256": "b5d142fa1e8ed4f85957ce544745644b19954e46b6901039145a6c4c28869835"
+        }
+      ]
+    },
+    "data/open_meteo/forecast/ecmwf_ifs025/920685514.metadata.json": {
+      "sha256": "9ad54e27f54c017b00352f8034c60b126334ef70d0f30cce47e751898dcd8cec",
+      "sources": [
+        {
+          "path": "data/open_meteo/forecast/ecmwf_ifs025/920685514.metadata.json",
+          "sha256": "9ad54e27f54c017b00352f8034c60b126334ef70d0f30cce47e751898dcd8cec"
+        }
+      ]
+    },
+    "data/open_meteo/forecast/ecmwf_ifs025/920685652.csv": {
+      "sha256": "4b90dc992e985b79ec7e59b021970493585886e48399a9b1a5436306d4677be5",
+      "sources": [
+        {
+          "path": "data/open_meteo/forecast/ecmwf_ifs025/920685652.csv",
+          "sha256": "4b90dc992e985b79ec7e59b021970493585886e48399a9b1a5436306d4677be5"
+        }
+      ]
+    },
+    "data/open_meteo/forecast/ecmwf_ifs025/920685652.metadata.json": {
+      "sha256": "96e74f687bd9cab02d9fbacec88dcb5f3f0c12480d418231f9f0daf638323c2b",
+      "sources": [
+        {
+          "path": "data/open_meteo/forecast/ecmwf_ifs025/920685652.metadata.json",
+          "sha256": "96e74f687bd9cab02d9fbacec88dcb5f3f0c12480d418231f9f0daf638323c2b"
+        }
+      ]
+    },
+    "data/open_meteo/forecast/ecmwf_ifs025/920685654.csv": {
+      "sha256": "d7a184c3fc085430fffc560a9e082e3343f8980a49ef1fb0cdbfe767c17d1647",
+      "sources": [
+        {
+          "path": "data/open_meteo/forecast/ecmwf_ifs025/920685654.csv",
+          "sha256": "d7a184c3fc085430fffc560a9e082e3343f8980a49ef1fb0cdbfe767c17d1647"
+        }
+      ]
+    },
+    "data/open_meteo/forecast/ecmwf_ifs025/920685654.metadata.json": {
+      "sha256": "076c0dcca5c584bc91d6256448e0146c8f23f98e1eeab55699d192c8575725c7",
+      "sources": [
+        {
+          "path": "data/open_meteo/forecast/ecmwf_ifs025/920685654.metadata.json",
+          "sha256": "076c0dcca5c584bc91d6256448e0146c8f23f98e1eeab55699d192c8575725c7"
+        }
+      ]
+    },
+    "data/open_meteo/forecast/ecmwf_ifs025/920685910.csv": {
+      "sha256": "b475dd5c4b351c4f2a0409968b403a5914cd455d5b90848f5d9f3d8a32c20e28",
+      "sources": [
+        {
+          "path": "data/open_meteo/forecast/ecmwf_ifs025/920685910.csv",
+          "sha256": "b475dd5c4b351c4f2a0409968b403a5914cd455d5b90848f5d9f3d8a32c20e28"
+        }
+      ]
+    },
+    "data/open_meteo/forecast/ecmwf_ifs025/920685910.metadata.json": {
+      "sha256": "c678477fca4c931ff7b0b15f142d395d7f4560a1e8cced8ed4b99361dfa23322",
+      "sources": [
+        {
+          "path": "data/open_meteo/forecast/ecmwf_ifs025/920685910.metadata.json",
+          "sha256": "c678477fca4c931ff7b0b15f142d395d7f4560a1e8cced8ed4b99361dfa23322"
+        }
+      ]
+    },
+    "data/open_meteo/forecast/ecmwf_ifs025/920685956.csv": {
+      "sha256": "9e2320e2b54babec6a9f2f660827bba3ce630dbe5dcb26df9639f4e8ebdfe50e",
+      "sources": [
+        {
+          "path": "data/open_meteo/forecast/ecmwf_ifs025/920685956.csv",
+          "sha256": "9e2320e2b54babec6a9f2f660827bba3ce630dbe5dcb26df9639f4e8ebdfe50e"
+        }
+      ]
+    },
+    "data/open_meteo/forecast/ecmwf_ifs025/920685956.metadata.json": {
+      "sha256": "3123a7b9814918f00c2d39d38d8473e2d25a605e68bcfc6021d2a277e5eaddae",
+      "sources": [
+        {
+          "path": "data/open_meteo/forecast/ecmwf_ifs025/920685956.metadata.json",
+          "sha256": "3123a7b9814918f00c2d39d38d8473e2d25a605e68bcfc6021d2a277e5eaddae"
+        }
+      ]
+    },
+    "data/open_meteo/forecast/ecmwf_ifs025/920685988.csv": {
+      "sha256": "ee1796e4a85349ac6c6c39e6e2f27650e24c2a3a8ad09da97cc68ff7ab7523ff",
+      "sources": [
+        {
+          "path": "data/open_meteo/forecast/ecmwf_ifs025/920685988.csv",
+          "sha256": "ee1796e4a85349ac6c6c39e6e2f27650e24c2a3a8ad09da97cc68ff7ab7523ff"
+        }
+      ]
+    },
+    "data/open_meteo/forecast/ecmwf_ifs025/920685988.metadata.json": {
+      "sha256": "be643819e4c890c08273d97bfe6758d53ee646251e32414810d498cfff71645c",
+      "sources": [
+        {
+          "path": "data/open_meteo/forecast/ecmwf_ifs025/920685988.metadata.json",
+          "sha256": "be643819e4c890c08273d97bfe6758d53ee646251e32414810d498cfff71645c"
+        }
+      ]
+    },
+    "data/processed/rain_daily_audit.csv.gz": {
+      "sha256": "cc0d36dfdc71d888b68b88804351fca747f07f7f4b783e49f6b7f03081ba6b3b",
+      "sources": [
+        {
+          "path": "data/processed/revised/20261215_final/rain_daily_audit.csv.gz",
+          "sha256": "cc0d36dfdc71d888b68b88804351fca747f07f7f4b783e49f6b7f03081ba6b3b"
+        }
+      ]
+    },
+    "data/processed/rain_model.csv.gz": {
+      "sha256": "6d700c1065a023f18422493f2c0558b061ee447c8249aef24963f014bea88a3a",
+      "sources": [
+        {
+          "path": "data/processed/revised/20261215_final/rain_model.csv.gz",
+          "sha256": "6d700c1065a023f18422493f2c0558b061ee447c8249aef24963f014bea88a3a"
+        }
+      ]
+    },
+    "data/processed/snirh_quality_flags.csv": {
+      "sha256": "b23dbff67c646b4e487f6acc7efbdc0b89758f52b8dca1679d6eb24a83fb0132",
+      "sources": [
+        {
+          "path": "data/processed/snirh_quality_flags.csv",
+          "sha256": "b23dbff67c646b4e487f6acc7efbdc0b89758f52b8dca1679d6eb24a83fb0132"
+        }
+      ]
+    },
+    "data/processed/split_dates.csv.gz": {
+      "sha256": "211a15ce251830d412c42f0f99791f04d6005e97f612f31906f814d223d3dc5c",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/split_dates.csv.gz",
+          "sha256": "211a15ce251830d412c42f0f99791f04d6005e97f612f31906f814d223d3dc5c"
+        }
+      ]
+    },
+    "data/processed/validation_predictions.csv.gz": {
+      "sha256": "fc5142d0bd681f836ceba317eaf15419a7b7881ef5abfc2bc5d5031e89960806",
+      "sources": [
+        {
+          "path": "data/processed/revised/20261215_final/proof_of_concept/point_oof.csv.gz",
+          "sha256": "02110c06817bc64d80132a627126792c6f915c860934161581d994c042acf398"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALANDROAL_21M_02UG.csv": {
+      "sha256": "4de50e007c263e3c880186b9aa0ec1e2b046e2ce88ff77bb17d6e9ed72a2dfa2",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALANDROAL_21M_02UG.csv",
+          "sha256": "4de50e007c263e3c880186b9aa0ec1e2b046e2ce88ff77bb17d6e9ed72a2dfa2"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALBERNOA_26J_04UG.csv": {
+      "sha256": "226d1ad300f8ec50c8ed2662ffbc281dfab6f52f2a7247134e36588c75d3e08d",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALBERNOA_26J_04UG.csv",
+          "sha256": "226d1ad300f8ec50c8ed2662ffbc281dfab6f52f2a7247134e36588c75d3e08d"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALCARIA LONGA_28J_01G.csv": {
+      "sha256": "a15a908c396fafecefde6ee369763cb587ff103a8c359f3752ebdeaf36fa7839",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALCARIA LONGA_28J_01G.csv",
+          "sha256": "a15a908c396fafecefde6ee369763cb587ff103a8c359f3752ebdeaf36fa7839"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALCÁÇOVAS_23I_01C.csv": {
+      "sha256": "9f600a7d986ebd556476387f51d815346bd2c5de07c2769e3afa67d3d978dd3b",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALCÁÇOVAS_23I_01C.csv",
+          "sha256": "9f600a7d986ebd556476387f51d815346bd2c5de07c2769e3afa67d3d978dd3b"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALDEIA DA MATA_18K_02UG.csv": {
+      "sha256": "6284d13dd971cf5b671b3284f9e7edef2ddaf8825fc62ab43d028e4281615050",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALDEIA DA MATA_18K_02UG.csv",
+          "sha256": "6284d13dd971cf5b671b3284f9e7edef2ddaf8825fc62ab43d028e4281615050"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALDEIA DE PALHEIROS_28H_01G.csv": {
+      "sha256": "1782c4c12243684970072b6f79163bddf8b9540729d6218d00117b48f7ca999f",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALDEIA DE PALHEIROS_28H_01G.csv",
+          "sha256": "1782c4c12243684970072b6f79163bddf8b9540729d6218d00117b48f7ca999f"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALEGRETE_18N_02G.csv": {
+      "sha256": "cc7eef5b10c4703f1459d59a216a19b4cc65b71ac9fba80efdac71d10d2889d6",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALEGRETE_18N_02G.csv",
+          "sha256": "cc7eef5b10c4703f1459d59a216a19b4cc65b71ac9fba80efdac71d10d2889d6"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALGODÔR_27K_01UG.csv": {
+      "sha256": "aae7bb5168b6bc095b6df91eda4f4305dabdafdf62da6328234178dc4553d242",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALGODÔR_27K_01UG.csv",
+          "sha256": "aae7bb5168b6bc095b6df91eda4f4305dabdafdf62da6328234178dc4553d242"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALMODÔVAR_28I_01UG.csv": {
+      "sha256": "563f8fb3fdefdd2ae5f703c05c1269c81013aba99721d9bbb27837cc6719bcae",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALMODÔVAR_28I_01UG.csv",
+          "sha256": "563f8fb3fdefdd2ae5f703c05c1269c81013aba99721d9bbb27837cc6719bcae"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALPALHÃO_17L_03UG.csv": {
+      "sha256": "a61d7ca1bb90314fe2c1aaecb3e572abe39758953a98e65bc3200d38d9e3813b",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALPALHÃO_17L_03UG.csv",
+          "sha256": "a61d7ca1bb90314fe2c1aaecb3e572abe39758953a98e65bc3200d38d9e3813b"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALTER DO CHÃO_18L_01UG.csv": {
+      "sha256": "486de51e915148d56a1283a6123268bf97b8381d5e9dea6891675e55cb06fbfe",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALTER DO CHÃO_18L_01UG.csv",
+          "sha256": "486de51e915148d56a1283a6123268bf97b8381d5e9dea6891675e55cb06fbfe"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/AMARELEJA_24N_01UG.csv": {
+      "sha256": "2a155b2d44fdcfd1460a0a9b88a7c11247318c4a0f424aa97343a4a7cd43c46c",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/AMARELEJA_24N_01UG.csv",
+          "sha256": "2a155b2d44fdcfd1460a0a9b88a7c11247318c4a0f424aa97343a4a7cd43c46c"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ARRAIOLOS_21J_02UG.csv": {
+      "sha256": "3ad4d1af7c306283567656dd69b6cf1334c398c8e7e9c083ac1f3bd48d817eb9",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ARRAIOLOS_21J_02UG.csv",
+          "sha256": "3ad4d1af7c306283567656dd69b6cf1334c398c8e7e9c083ac1f3bd48d817eb9"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ARRONCHES_19N_01UG.csv": {
+      "sha256": "30ea3c5cd74fe37e92fb9807b537c843f41669712d99c1fe8e34d9b2a7dbdb16",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ARRONCHES_19N_01UG.csv",
+          "sha256": "30ea3c5cd74fe37e92fb9807b537c843f41669712d99c1fe8e34d9b2a7dbdb16"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/AVIS_19J_03UG.csv": {
+      "sha256": "ca13ea81b04b7b0e4116cb67a89e5f1be95eadd307f3bb679ec1917ebea8d30c",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/AVIS_19J_03UG.csv",
+          "sha256": "ca13ea81b04b7b0e4116cb67a89e5f1be95eadd307f3bb679ec1917ebea8d30c"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/AZARUJA_21K_01UG.csv": {
+      "sha256": "35715f7af54ab8dcfcd776fb8edf91afabbfe60da54bee6391ac6ed3f4fe4d5b",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/AZARUJA_21K_01UG.csv",
+          "sha256": "35715f7af54ab8dcfcd776fb8edf91afabbfe60da54bee6391ac6ed3f4fe4d5b"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/AZINHEIRA BARROS_25G_01UG.csv": {
+      "sha256": "5f5927254537a730e46d5933abfad9c6cbdc6f0c047ae3921757aa3ff145f216",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/AZINHEIRA BARROS_25G_01UG.csv",
+          "sha256": "5f5927254537a730e46d5933abfad9c6cbdc6f0c047ae3921757aa3ff145f216"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DE CAMPILHAS_26F_02C.csv": {
+      "sha256": "ed2f2ce7877407168d395cafbb5b517725d10bd6ad201e75a2c68906be2c2eb8",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DE CAMPILHAS_26F_02C.csv",
+          "sha256": "ed2f2ce7877407168d395cafbb5b517725d10bd6ad201e75a2c68906be2c2eb8"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DE MIRA_28G_01C.csv": {
+      "sha256": "93d6785c70d5798267a5e664f8708fde78ba336cf0ae8fd7f8b77e463cb734ec",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DE MIRA_28G_01C.csv",
+          "sha256": "93d6785c70d5798267a5e664f8708fde78ba336cf0ae8fd7f8b77e463cb734ec"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DE MONTARGIL_19H_02C.csv": {
+      "sha256": "c107f0de3b01e4bc2b196341143112d6cad68c7ceeb0aef06f48cdeef3024a45",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DE MONTARGIL_19H_02C.csv",
+          "sha256": "c107f0de3b01e4bc2b196341143112d6cad68c7ceeb0aef06f48cdeef3024a45"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DE ODIVELAS_24I_03C.csv": {
+      "sha256": "0cd279013f6424d99b21452657c9b586e1eefb087fa8c7b4583e59f42453a8a6",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DE ODIVELAS_24I_03C.csv",
+          "sha256": "0cd279013f6424d99b21452657c9b586e1eefb087fa8c7b4583e59f42453a8a6"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DE PEGO DO ALTAR_23G_01C.csv": {
+      "sha256": "0b90c9ed89330ab4f03049cc0064a53cd4327168a5f84d916e3f067bb2360ef2",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DE PEGO DO ALTAR_23G_01C.csv",
+          "sha256": "0b90c9ed89330ab4f03049cc0064a53cd4327168a5f84d916e3f067bb2360ef2"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DE VALE DO GAIO_24H_02C.csv": {
+      "sha256": "c6d8130e74ef32c797a05eaea3e800f9f094381357790b4a91c00db72fa59580",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DE VALE DO GAIO_24H_02C.csv",
+          "sha256": "c6d8130e74ef32c797a05eaea3e800f9f094381357790b4a91c00db72fa59580"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DO CAIA_19O_02C.csv": {
+      "sha256": "ac1ca17685b9b4df78377e57acb249e5249ce719ccf8da2eddfb1fad58100f4c",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DO CAIA_19O_02C.csv",
+          "sha256": "ac1ca17685b9b4df78377e57acb249e5249ce719ccf8da2eddfb1fad58100f4c"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DO DIVOR_21J_03C.csv": {
+      "sha256": "f25b28f0e448a38c8d819a888ad3fe247a91a25f5c9fbde98124362e46d0912f",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DO DIVOR_21J_03C.csv",
+          "sha256": "f25b28f0e448a38c8d819a888ad3fe247a91a25f5c9fbde98124362e46d0912f"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DO MARANHÃO_19J_04C.csv": {
+      "sha256": "16dece7e70d290bfa2278dbf72b9bf816850cd76a92446f14ad74cb22f7928e3",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DO MARANHÃO_19J_04C.csv",
+          "sha256": "16dece7e70d290bfa2278dbf72b9bf816850cd76a92446f14ad74cb22f7928e3"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DO ROXO_26I_02C.csv": {
+      "sha256": "cab7d3f940282b09c4df6b0045bbddb93bbbda6a7786acaf78c81a4a0f440a5f",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DO ROXO_26I_02C.csv",
+          "sha256": "cab7d3f940282b09c4df6b0045bbddb93bbbda6a7786acaf78c81a4a0f440a5f"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BEIRÃ_17M_03UG.csv": {
+      "sha256": "2192af7b37da2e6485b80601a4e4ca82aeb90fcdee7fd5494197205ba18fc03f",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BEIRÃ_17M_03UG.csv",
+          "sha256": "2192af7b37da2e6485b80601a4e4ca82aeb90fcdee7fd5494197205ba18fc03f"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BROTAS_20I_02UG.csv": {
+      "sha256": "b86db6d5063c08a74ba74124c4345205619469b2c862ef08b7035f8e4f9248eb",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BROTAS_20I_02UG.csv",
+          "sha256": "b86db6d5063c08a74ba74124c4345205619469b2c862ef08b7035f8e4f9248eb"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CABEÇO DE VIDE_19L_01UG.csv": {
+      "sha256": "74dd432b36ce8c0ea13ee1b5f545d1227f86ff985fc2c4f577208de2ad72fddc",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CABEÇO DE VIDE_19L_01UG.csv",
+          "sha256": "74dd432b36ce8c0ea13ee1b5f545d1227f86ff985fc2c4f577208de2ad72fddc"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CAIA (MONTE CALDEIRA)_20O_02UG.csv": {
+      "sha256": "e49791c7437a9bdd56c9e02e3987a9d781db5a86f088739bc70fdfa6f3a50739",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CAIA (MONTE CALDEIRA)_20O_02UG.csv",
+          "sha256": "e49791c7437a9bdd56c9e02e3987a9d781db5a86f088739bc70fdfa6f3a50739"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CAMPO EXPERIMENTAL CRATO (CHANÇA)_18K_01C.csv": {
+      "sha256": "a43077923ff04a3c1c2f4fcba2605fbe9e55d0660716e393d4f66399f20766aa",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CAMPO EXPERIMENTAL CRATO (CHANÇA)_18K_01C.csv",
+          "sha256": "a43077923ff04a3c1c2f4fcba2605fbe9e55d0660716e393d4f66399f20766aa"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CANAL_21L_01UG.csv": {
+      "sha256": "d2f296fe24bc5b0899008c3db14990a4327893ffe89cd954ade2190278f570d3",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CANAL_21L_01UG.csv",
+          "sha256": "d2f296fe24bc5b0899008c3db14990a4327893ffe89cd954ade2190278f570d3"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CASA BRANCA_20K_02UG.csv": {
+      "sha256": "1a3c1a05b73f139ff3cad5598e0419695729a8d4bbc5242ef92f23a34f64ce8a",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CASA BRANCA_20K_02UG.csv",
+          "sha256": "1a3c1a05b73f139ff3cad5598e0419695729a8d4bbc5242ef92f23a34f64ce8a"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CASTELO DE VIDE_17M_01G.csv": {
+      "sha256": "9c83536f6e716d7fb1f5802ed0946069c27e1bffe97520427e77164542b82bb3",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CASTELO DE VIDE_17M_01G.csv",
+          "sha256": "9c83536f6e716d7fb1f5802ed0946069c27e1bffe97520427e77164542b82bb3"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CASTRO VERDE_27I_01G.csv": {
+      "sha256": "5c8cf215ed43390b5968c3994b003347f0ef38380e6ab455ddc73255222e2acc",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CASTRO VERDE_27I_01G.csv",
+          "sha256": "5c8cf215ed43390b5968c3994b003347f0ef38380e6ab455ddc73255222e2acc"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CERCAL DO ALENTEJO_27E_01UG.csv": {
+      "sha256": "db90900f51f4fd612cc56cb4c0670d32252df607d1f8c6143d6533eda5bd9ed9",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CERCAL DO ALENTEJO_27E_01UG.csv",
+          "sha256": "db90900f51f4fd612cc56cb4c0670d32252df607d1f8c6143d6533eda5bd9ed9"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/COMENDA_17K_01UG.csv": {
+      "sha256": "b0bbf5bc6864a341db4054a4ad34a21e2b05769ca8fc257779bc4f9399bbec20",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/COMENDA_17K_01UG.csv",
+          "sha256": "b0bbf5bc6864a341db4054a4ad34a21e2b05769ca8fc257779bc4f9399bbec20"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/COMPORTA_23E_01C.csv": {
+      "sha256": "f38658d9512b952a63f54e398a55fad35cfc97713edec7803c671953300fcf21",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/COMPORTA_23E_01C.csv",
+          "sha256": "f38658d9512b952a63f54e398a55fad35cfc97713edec7803c671953300fcf21"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CORTE DA VELHA_27K_02UG.csv": {
+      "sha256": "3e52bfe4400d5bb655e8c59a768cb4a6bb13e34c1fc78897eff851fc0e26e451",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CORTE DA VELHA_27K_02UG.csv",
+          "sha256": "3e52bfe4400d5bb655e8c59a768cb4a6bb13e34c1fc78897eff851fc0e26e451"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/DEGOLADOS_19O_03UG.csv": {
+      "sha256": "57968af4904c50cbc645ebe76f776fb58ffd18c2ef04e7d4e1a15ddb88ed8e58",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/DEGOLADOS_19O_03UG.csv",
+          "sha256": "57968af4904c50cbc645ebe76f776fb58ffd18c2ef04e7d4e1a15ddb88ed8e58"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ESPERANÇA_19N_03UG.csv": {
+      "sha256": "86f8ebf23aa876bbb5784dc8054e81fa15481a6565bde71e605485c1b43d2c1b",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ESPERANÇA_19N_03UG.csv",
+          "sha256": "86f8ebf23aa876bbb5784dc8054e81fa15481a6565bde71e605485c1b43d2c1b"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ESTREMOZ_20L_01G.csv": {
+      "sha256": "0ac86aa63308afa983068a089d64e935f90bd4585017c2307f486b2eb0ed84ad",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ESTREMOZ_20L_01G.csv",
+          "sha256": "0ac86aa63308afa983068a089d64e935f90bd4585017c2307f486b2eb0ed84ad"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/GRÂNDOLA_24F_01C.csv": {
+      "sha256": "93f129838081c185171964fc0f34b9f11f78f6957478fd61a83c3c61bc85f62f",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/GRÂNDOLA_24F_01C.csv",
+          "sha256": "93f129838081c185171964fc0f34b9f11f78f6957478fd61a83c3c61bc85f62f"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/GUEDELHAS_29J_05UG.csv": {
+      "sha256": "e6c978612023edc2f36af7fcf21b82fe4651f39bc5469d3f48d4809f293e1ba5",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/GUEDELHAS_29J_05UG.csv",
+          "sha256": "e6c978612023edc2f36af7fcf21b82fe4651f39bc5469d3f48d4809f293e1ba5"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/HERDADE DE VALADA_26M_01C.csv": {
+      "sha256": "a50925b28d46af5316b38e1eaeacb7655bbcb0763eff3cead540224ac06df3ee",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/HERDADE DE VALADA_26M_01C.csv",
+          "sha256": "a50925b28d46af5316b38e1eaeacb7655bbcb0763eff3cead540224ac06df3ee"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/JUROMENHA_21N_01UG.csv": {
+      "sha256": "54d2bbbf99f4efe738805b437d08c40da6081b848be0b7aff2582a15c0b8d860",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/JUROMENHA_21N_01UG.csv",
+          "sha256": "54d2bbbf99f4efe738805b437d08c40da6081b848be0b7aff2582a15c0b8d860"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/LAVRE_21G_02UG.csv": {
+      "sha256": "0d23d054ab34df72ec5efec39cac9693c5f10def560756a9452fc91b95d7319e",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/LAVRE_21G_02UG.csv",
+          "sha256": "0d23d054ab34df72ec5efec39cac9693c5f10def560756a9452fc91b95d7319e"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MARGEM_17J_02UG.csv": {
+      "sha256": "f2270443b41b903487c82e1e16c29e3353ca25ac66e398f6e9f301366257267f",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MARGEM_17J_02UG.csv",
+          "sha256": "f2270443b41b903487c82e1e16c29e3353ca25ac66e398f6e9f301366257267f"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MOINHOLA_22F_03C.csv": {
+      "sha256": "d1b73d88386b5f7e933b0237830236b4b9bf155b317db1c1b196035003026880",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MOINHOLA_22F_03C.csv",
+          "sha256": "d1b73d88386b5f7e933b0237830236b4b9bf155b317db1c1b196035003026880"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MONTALVÃO_16L_01UG.csv": {
+      "sha256": "0aaab7ed36c5b2678128f36868bfdd8698aaf112f4569c1a2a6e89269eb7bd81",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MONTALVÃO_16L_01UG.csv",
+          "sha256": "0aaab7ed36c5b2678128f36868bfdd8698aaf112f4569c1a2a6e89269eb7bd81"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MONTE DA TORRE_25M_03C.csv": {
+      "sha256": "3f0e3c26001581172e60d8cd81cb534b8dc724b9a3ec29caf3a265005eb1f083",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MONTE DA TORRE_25M_03C.csv",
+          "sha256": "3f0e3c26001581172e60d8cd81cb534b8dc724b9a3ec29caf3a265005eb1f083"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MONTEMOR-O-NOVO_22H_01UG.csv": {
+      "sha256": "63f46b93c91ad14570aceaf1b04faf71b4b2e1886d96e31f71f8c3922b539129",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MONTEMOR-O-NOVO_22H_01UG.csv",
+          "sha256": "63f46b93c91ad14570aceaf1b04faf71b4b2e1886d96e31f71f8c3922b539129"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MONTEVIL_23F_01UG.csv": {
+      "sha256": "5073949fdb11a96bad3999f91bbe6c86e12f76530005faf15ae6c392256be7fe",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MONTEVIL_23F_01UG.csv",
+          "sha256": "5073949fdb11a96bad3999f91bbe6c86e12f76530005faf15ae6c392256be7fe"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MONTOITO_22L_03UG.csv": {
+      "sha256": "29d89b5e74e5ede7c1ec5dc595b9907393302c9ba474c47235a424160b518d6b",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MONTOITO_22L_03UG.csv",
+          "sha256": "29d89b5e74e5ede7c1ec5dc595b9907393302c9ba474c47235a424160b518d6b"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MÉRTOLA_28L_01UG.csv": {
+      "sha256": "ee5a57455d8a0a19dfa0964700f37826a8b5ac868caadc27f5613c96cf969cb7",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MÉRTOLA_28L_01UG.csv",
+          "sha256": "ee5a57455d8a0a19dfa0964700f37826a8b5ac868caadc27f5613c96cf969cb7"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PANÓIAS_27H_01CG.csv": {
+      "sha256": "86fc3b9c158fd0270c4eca13ff431978dd39936ca98c8971b90927e2ec03b949",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PANÓIAS_27H_01CG.csv",
+          "sha256": "86fc3b9c158fd0270c4eca13ff431978dd39936ca98c8971b90927e2ec03b949"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PAVIA_20I_01G.csv": {
+      "sha256": "89f8edd2c37b005c1e8ab1efde19e6f8ecf69b4dca14310fd4adb4b78064e31a",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PAVIA_20I_01G.csv",
+          "sha256": "89f8edd2c37b005c1e8ab1efde19e6f8ecf69b4dca14310fd4adb4b78064e31a"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PEDROGÃO DO ALENTEJO_25L_01UG.csv": {
+      "sha256": "dcd22f1f6ce965e8fea8b55ff9bc8e47f9c71c3ca65223ab18bd870c5ab7b9d2",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PEDROGÃO DO ALENTEJO_25L_01UG.csv",
+          "sha256": "dcd22f1f6ce965e8fea8b55ff9bc8e47f9c71c3ca65223ab18bd870c5ab7b9d2"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PENEDOS_29K_04UG.csv": {
+      "sha256": "5c47e169455a8d59840fe108bfaeb50321d431cff4556bc1cc7c100310ed0e81",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PENEDOS_29K_04UG.csv",
+          "sha256": "5c47e169455a8d59840fe108bfaeb50321d431cff4556bc1cc7c100310ed0e81"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PENILHOS_28J_02UG.csv": {
+      "sha256": "125164e87ea1ee1cc804887446d8b173b82d6e99517668d5491aa29d955903a2",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PENILHOS_28J_02UG.csv",
+          "sha256": "125164e87ea1ee1cc804887446d8b173b82d6e99517668d5491aa29d955903a2"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PORTEL_24K_01UG.csv": {
+      "sha256": "98716aad4cf5a1a21531c997c5dc07aa30c346309604a9c8db2c54bcd7b9ab3e",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PORTEL_24K_01UG.csv",
+          "sha256": "98716aad4cf5a1a21531c997c5dc07aa30c346309604a9c8db2c54bcd7b9ab3e"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PÓVOA E MEADAS_16L_04UG.csv": {
+      "sha256": "5eaf6749448af6347eb87a79202d8feaa7028e53d7f770f2ad90ae06d70db8da",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PÓVOA E MEADAS_16L_04UG.csv",
+          "sha256": "5eaf6749448af6347eb87a79202d8feaa7028e53d7f770f2ad90ae06d70db8da"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/REGUENGOS_23L_01G.csv": {
+      "sha256": "54d3df132f0accec7d1841cf722ad9d8d654dcb959e2a8bd54fd78b89d6e6e9c",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/REGUENGOS_23L_01G.csv",
+          "sha256": "54d3df132f0accec7d1841cf722ad9d8d654dcb959e2a8bd54fd78b89d6e6e9c"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/RELÍQUIAS_27G_01G.csv": {
+      "sha256": "9c76a0be998cb2fc0abe75c00b6d0d63a0f34d5fa82904767b7dd96c50a4cff7",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/RELÍQUIAS_27G_01G.csv",
+          "sha256": "9c76a0be998cb2fc0abe75c00b6d0d63a0f34d5fa82904767b7dd96c50a4cff7"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/REPRESA_21I_01UG.csv": {
+      "sha256": "3a06b7fd70635997fb38626848f451c673c20d39fc7407067205d5dd50de0318",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/REPRESA_21I_01UG.csv",
+          "sha256": "3a06b7fd70635997fb38626848f451c673c20d39fc7407067205d5dd50de0318"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ROSÁRIO (CAPELINS)_22M_03UG.csv": {
+      "sha256": "1c396232ec8085a38fa2bda360165cb1f6fbea6c35bf9435a6d50eb0e4105e41",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ROSÁRIO (CAPELINS)_22M_03UG.csv",
+          "sha256": "1c396232ec8085a38fa2bda360165cb1f6fbea6c35bf9435a6d50eb0e4105e41"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SABÓIA_29G_01UG.csv": {
+      "sha256": "00c12c11c380ba94da49486b389fc55a63c9723d6d6f276cf7da2a0f66977ff6",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SABÓIA_29G_01UG.csv",
+          "sha256": "00c12c11c380ba94da49486b389fc55a63c9723d6d6f276cf7da2a0f66977ff6"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SALVADA_26K_01UG.csv": {
+      "sha256": "83263602dfa04fb57eafa9ac072b7126bfb168efd60ea1b6faa3e3a3904aadd5",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SALVADA_26K_01UG.csv",
+          "sha256": "83263602dfa04fb57eafa9ac072b7126bfb168efd60ea1b6faa3e3a3904aadd5"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTA BARBARA DE PADRÕES_28J_03UG.csv": {
+      "sha256": "65edf7dba00c3fdfd43bc830b1428ab509e75d40da4e18e156187e37e94e907d",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTA BARBARA DE PADRÕES_28J_03UG.csv",
+          "sha256": "65edf7dba00c3fdfd43bc830b1428ab509e75d40da4e18e156187e37e94e907d"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTA CRUZ_29J_03UG.csv": {
+      "sha256": "60b70b3e10f34aa3b57bcc55d187d16a79ca7a31a727b7d4751329503d27e586",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTA CRUZ_29J_03UG.csv",
+          "sha256": "60b70b3e10f34aa3b57bcc55d187d16a79ca7a31a727b7d4751329503d27e586"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTA IRIA_26L_02UG.csv": {
+      "sha256": "8c6c11dbc1da0db21527e91e79df7614370793e4d274d373913dda60dd858b77",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTA IRIA_26L_02UG.csv",
+          "sha256": "8c6c11dbc1da0db21527e91e79df7614370793e4d274d373913dda60dd858b77"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTA SUSANA_22L_02UG.csv": {
+      "sha256": "3580f2edf92c5b67ec331b2f4f1837a8d532eee4509cce5c1b31111a99537c63",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTA SUSANA_22L_02UG.csv",
+          "sha256": "3580f2edf92c5b67ec331b2f4f1837a8d532eee4509cce5c1b31111a99537c63"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTA VITÓRIA_26I_01UG.csv": {
+      "sha256": "df2818e1313afde643cc60524c532e7364eecd002290e5610e38601c1bc830e5",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTA VITÓRIA_26I_01UG.csv",
+          "sha256": "df2818e1313afde643cc60524c532e7364eecd002290e5610e38601c1bc830e5"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTANA DA SERRA_28H_03UG.csv": {
+      "sha256": "f951e2070fc8c49e637044ec1cdc60bb091b1c3cc4802dad8cac1a3d5943f0ed",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTANA DA SERRA_28H_03UG.csv",
+          "sha256": "f951e2070fc8c49e637044ec1cdc60bb091b1c3cc4802dad8cac1a3d5943f0ed"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTIAGO DO ESCOURAL_22H_02UG.csv": {
+      "sha256": "ce2be05c453eb5eca3c9aee4554b3080f7bffd530c92ab0e1f4306efbe86dd00",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTIAGO DO ESCOURAL_22H_02UG.csv",
+          "sha256": "ce2be05c453eb5eca3c9aee4554b3080f7bffd530c92ab0e1f4306efbe86dd00"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTIAGO MAIOR_22M_01UG.csv": {
+      "sha256": "2696beaa66ddc9c32d93e7e2029d79774ff3e34a0dfd4d77c25da6165ea0ba7a",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTIAGO MAIOR_22M_01UG.csv",
+          "sha256": "2696beaa66ddc9c32d93e7e2029d79774ff3e34a0dfd4d77c25da6165ea0ba7a"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTO ALEIXO (SORRAIA)_20M_01UG.csv": {
+      "sha256": "5f212595745d2b7d04689c1443b8ccfd22b358d53545088d80be3ca271aeb05d",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTO ALEIXO (SORRAIA)_20M_01UG.csv",
+          "sha256": "5f212595745d2b7d04689c1443b8ccfd22b358d53545088d80be3ca271aeb05d"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTO ALEIXO DA RESTAURAÇÃO_25O_01UG.csv": {
+      "sha256": "10d4535f33b2690b8f226a1fb3f85eb8e820b84dab9a8bc9d5be5012442b98c8",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTO ALEIXO DA RESTAURAÇÃO_25O_01UG.csv",
+          "sha256": "10d4535f33b2690b8f226a1fb3f85eb8e820b84dab9a8bc9d5be5012442b98c8"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SEDA_19K_01UG.csv": {
+      "sha256": "e64ff2220008b624ddca1d02e5131c3fa119a75b7af3fbf76ae78e222a893c8e",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SEDA_19K_01UG.csv",
+          "sha256": "e64ff2220008b624ddca1d02e5131c3fa119a75b7af3fbf76ae78e222a893c8e"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SERPA_26L_01UG.csv": {
+      "sha256": "7af1b4afc6b412e11d82a4062d18f912a1db38b82da2dae536c2b17b78ecc983",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SERPA_26L_01UG.csv",
+          "sha256": "7af1b4afc6b412e11d82a4062d18f912a1db38b82da2dae536c2b17b78ecc983"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SOBRAL DA ADIÇA_25N_01UG.csv": {
+      "sha256": "326d67ae7181116f2806ab1274edaa59712f1ce534dd46eb066fa081351d4c7b",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SOBRAL DA ADIÇA_25N_01UG.csv",
+          "sha256": "326d67ae7181116f2806ab1274edaa59712f1ce534dd46eb066fa081351d4c7b"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SOUSEL_20K_01UG.csv": {
+      "sha256": "e201a300c4616f85b1788c72e63550a524388e8c2ae3cb915879d007488320c9",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SOUSEL_20K_01UG.csv",
+          "sha256": "e201a300c4616f85b1788c72e63550a524388e8c2ae3cb915879d007488320c9"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO BARNABÉ_29I_01UG.csv": {
+      "sha256": "69b71fb3bd452af8d3d4d6a1b8da10b3d48b03131dbeb1349707f0dac915869f",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO BARNABÉ_29I_01UG.csv",
+          "sha256": "69b71fb3bd452af8d3d4d6a1b8da10b3d48b03131dbeb1349707f0dac915869f"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO DOMINGOS_26F_01UG.csv": {
+      "sha256": "29560158b4969c224a5c74605ead301b6581654e972572837d990d36d5480ed0",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO DOMINGOS_26F_01UG.csv",
+          "sha256": "29560158b4969c224a5c74605ead301b6581654e972572837d990d36d5480ed0"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO GERALDO_21H_01UG.csv": {
+      "sha256": "4484da1aa95ec8d037fca08b244bc861fee8719b835f773dcd30b82c470cfd40",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO GERALDO_21H_01UG.csv",
+          "sha256": "4484da1aa95ec8d037fca08b244bc861fee8719b835f773dcd30b82c470cfd40"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO JOÃO DOS CALDEIREIROS_28K_01UG.csv": {
+      "sha256": "7d563e21dec5866d295e23911f2afaf7f84a3e9724206f57a43d55a29ba73af7",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO JOÃO DOS CALDEIREIROS_28K_01UG.csv",
+          "sha256": "7d563e21dec5866d295e23911f2afaf7f84a3e9724206f57a43d55a29ba73af7"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO JULIÃO_18N_01UG.csv": {
+      "sha256": "e04462fdf90a2cdf93493424b677ae699c688fbf41705c2eaa92d13df3d47c66",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO JULIÃO_18N_01UG.csv",
+          "sha256": "e04462fdf90a2cdf93493424b677ae699c688fbf41705c2eaa92d13df3d47c66"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO MANÇOS_23K_01UG.csv": {
+      "sha256": "600f37bd624d9415c4701fbae8951e9a61e0b9a399e044fccbe604fb0c2fb3ae",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO MANÇOS_23K_01UG.csv",
+          "sha256": "600f37bd624d9415c4701fbae8951e9a61e0b9a399e044fccbe604fb0c2fb3ae"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO MARTINHO DE CASEBRES_22G_01UG.csv": {
+      "sha256": "be3c60ebe3d04be12788a58d5520e18aeae0f6359c1f2f6872b3f2941106c46d",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO MARTINHO DE CASEBRES_22G_01UG.csv",
+          "sha256": "be3c60ebe3d04be12788a58d5520e18aeae0f6359c1f2f6872b3f2941106c46d"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/TORRÃO_24H_01UG.csv": {
+      "sha256": "3a70dbf1cdb4867b241813f65c31037216a09c6366d0e930160ec837bf307c83",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/TORRÃO_24H_01UG.csv",
+          "sha256": "3a70dbf1cdb4867b241813f65c31037216a09c6366d0e930160ec837bf307c83"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/TRINDADE_26J_01UG.csv": {
+      "sha256": "e0c7808a8109a5f766c73d85c0e8159997204dc197a23e7ec8aa7d47d0f299ef",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/TRINDADE_26J_01UG.csv",
+          "sha256": "e0c7808a8109a5f766c73d85c0e8159997204dc197a23e7ec8aa7d47d0f299ef"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VALE DE CAMELOS_27J_03C.csv": {
+      "sha256": "c2125d21b6dbbfbb5b7d9d3f97009658ea27824c6d09a8c028e19a9f878c2551",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VALE DE CAMELOS_27J_03C.csv",
+          "sha256": "c2125d21b6dbbfbb5b7d9d3f97009658ea27824c6d09a8c028e19a9f878c2551"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VALE DO PESO_17L_02UG.csv": {
+      "sha256": "42d7597aa0e5d0fc7a26150ab9164060e1ab428b651cb1626c06c29a63dfb1f9",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VALE DO PESO_17L_02UG.csv",
+          "sha256": "42d7597aa0e5d0fc7a26150ab9164060e1ab428b651cb1626c06c29a63dfb1f9"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VALE PEREIRO_21K_03UG.csv": {
+      "sha256": "e16b4e1df7214026a3b93b7d00dc1c9b8f7ddc56e4a513ab225ecbec50e6b1da",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VALE PEREIRO_21K_03UG.csv",
+          "sha256": "e16b4e1df7214026a3b93b7d00dc1c9b8f7ddc56e4a513ab225ecbec50e6b1da"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VENDAS NOVAS_21G_01UG.csv": {
+      "sha256": "6c52b194e34e9c4e4577b7dfdd86498665f98b96560084508cad176fbbd96099",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VENDAS NOVAS_21G_01UG.csv",
+          "sha256": "6c52b194e34e9c4e4577b7dfdd86498665f98b96560084508cad176fbbd96099"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VIANA DO ALENTEJO_24I_01C.csv": {
+      "sha256": "997ca5b2a4fd6540f81b3deb1b620db1532f221339c1ebd748838e1434dcec5d",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VIANA DO ALENTEJO_24I_01C.csv",
+          "sha256": "997ca5b2a4fd6540f81b3deb1b620db1532f221339c1ebd748838e1434dcec5d"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VIDIGUEIRA_24K_02UG.csv": {
+      "sha256": "6226e5f9bdf9bab2dd2a00b987bfe6ed0cf3de5527163318ab9b0e7fc4ca154c",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VIDIGUEIRA_24K_02UG.csv",
+          "sha256": "6226e5f9bdf9bab2dd2a00b987bfe6ed0cf3de5527163318ab9b0e7fc4ca154c"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VILA VIÇOSA_21M_01UG.csv": {
+      "sha256": "a27ce7c99740fa8dd9f1b0ada6f0d377c67daaa35c7b21d96c060bdb905d5e47",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VILA VIÇOSA_21M_01UG.csv",
+          "sha256": "a27ce7c99740fa8dd9f1b0ada6f0d377c67daaa35c7b21d96c060bdb905d5e47"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VIMIEIRO_21J_01UG.csv": {
+      "sha256": "3f11d57b12b2a1780baad5e66dd5a36927a8f9c75873fac29f3a9d357006d6f9",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VIMIEIRO_21J_01UG.csv",
+          "sha256": "3f11d57b12b2a1780baad5e66dd5a36927a8f9c75873fac29f3a9d357006d6f9"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ÁLAMO_28K_02UG.csv": {
+      "sha256": "a4d5524d62caa26035016c161902a96162dca3cc2751e03dbc9d6bb682315098",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ÁLAMO_28K_02UG.csv",
+          "sha256": "a4d5524d62caa26035016c161902a96162dca3cc2751e03dbc9d6bb682315098"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ÉVORA-MONTE_21K_02UG.csv": {
+      "sha256": "9651483cc653327698d4a3eed84e6ac78a6204e873dccea8ffef84a271bb348f",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ÉVORA-MONTE_21K_02UG.csv",
+          "sha256": "9651483cc653327698d4a3eed84e6ac78a6204e873dccea8ffef84a271bb348f"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALANDROAL_21M_02UG.csv": {
+      "sha256": "4a4a74d05c4c92ae2b56cce2643612771f993063374e25e4724bf42f4c077b2d",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALANDROAL_21M_02UG.csv",
+          "sha256": "4a4a74d05c4c92ae2b56cce2643612771f993063374e25e4724bf42f4c077b2d"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALBERNOA_26J_04UG.csv": {
+      "sha256": "a69a39a66834f0f9fe3cc96a94d62f90bbc77227c983be1b1f705ca0d0792564",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALBERNOA_26J_04UG.csv",
+          "sha256": "a69a39a66834f0f9fe3cc96a94d62f90bbc77227c983be1b1f705ca0d0792564"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALCÁÇOVAS_23I_01C.csv": {
+      "sha256": "13c3a6f32c58f6c33aadbade43f1bde6309f0dc630859929c41852047d24e924",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALCÁÇOVAS_23I_01C.csv",
+          "sha256": "13c3a6f32c58f6c33aadbade43f1bde6309f0dc630859929c41852047d24e924"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALDEIA DA MATA_18K_02UG.csv": {
+      "sha256": "d11fe2845b07b48f04df113681baa9384138f5e990224039d01a0223bb291707",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALDEIA DA MATA_18K_02UG.csv",
+          "sha256": "d11fe2845b07b48f04df113681baa9384138f5e990224039d01a0223bb291707"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALDEIA DE PALHEIROS_28H_01G.csv": {
+      "sha256": "aaf184c286ebb00665f03c5e03f6429e3afb00b7a68f9a0ccbca2ac9031bd3d3",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALDEIA DE PALHEIROS_28H_01G.csv",
+          "sha256": "aaf184c286ebb00665f03c5e03f6429e3afb00b7a68f9a0ccbca2ac9031bd3d3"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALEGRETE_18N_02G.csv": {
+      "sha256": "9fe25c493df3243af61e1ea2b0d57f0991ce418cf2d244bb80066ced6094525b",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALEGRETE_18N_02G.csv",
+          "sha256": "9fe25c493df3243af61e1ea2b0d57f0991ce418cf2d244bb80066ced6094525b"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALPALHÃO_17L_03UG.csv": {
+      "sha256": "8e20716abae0ed98dcb94cfcc2c35002e93f12116717d3303b25b925a06e79bc",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALPALHÃO_17L_03UG.csv",
+          "sha256": "8e20716abae0ed98dcb94cfcc2c35002e93f12116717d3303b25b925a06e79bc"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALTER DO CHÃO_18L_01UG.csv": {
+      "sha256": "a3759aba77906350bde26428ddd8d057fd0ffa4a3b7d6bbd63ccd4f92ba104d7",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALTER DO CHÃO_18L_01UG.csv",
+          "sha256": "a3759aba77906350bde26428ddd8d057fd0ffa4a3b7d6bbd63ccd4f92ba104d7"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/AMARELEJA_24N_01UG.csv": {
+      "sha256": "7f099dd4389061ce88659372831ab58d506086383e1bcde16cb12bb427541c09",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/AMARELEJA_24N_01UG.csv",
+          "sha256": "7f099dd4389061ce88659372831ab58d506086383e1bcde16cb12bb427541c09"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ARRAIOLOS_21J_02UG.csv": {
+      "sha256": "b3ae166caabad12a2c5bde4e5a57d51430a40edfbf5dc4b4b9edda24253aa47a",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ARRAIOLOS_21J_02UG.csv",
+          "sha256": "b3ae166caabad12a2c5bde4e5a57d51430a40edfbf5dc4b4b9edda24253aa47a"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ARRONCHES_19N_01UG.csv": {
+      "sha256": "6103407f598cda3aa5aea08152e4502cb17f08de1c006f79918e5462594fef30",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ARRONCHES_19N_01UG.csv",
+          "sha256": "6103407f598cda3aa5aea08152e4502cb17f08de1c006f79918e5462594fef30"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/AZARUJA_21K_01UG.csv": {
+      "sha256": "cf51ea525d1135e1ea0319fe04f875067071b4ddd623a87a18f43fbbee00f157",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/AZARUJA_21K_01UG.csv",
+          "sha256": "cf51ea525d1135e1ea0319fe04f875067071b4ddd623a87a18f43fbbee00f157"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/AZINHEIRA BARROS_25G_01UG.csv": {
+      "sha256": "711a0641cda4f1b309be9b99408a1b0bfa0ee9638674def62f46409b7a4a4044",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/AZINHEIRA BARROS_25G_01UG.csv",
+          "sha256": "711a0641cda4f1b309be9b99408a1b0bfa0ee9638674def62f46409b7a4a4044"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DE CAMPILHAS_26F_02C.csv": {
+      "sha256": "e93c9bfe130ff13546dfb13e101db949556d3e50df2d7b5d4186379dae294584",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DE CAMPILHAS_26F_02C.csv",
+          "sha256": "e93c9bfe130ff13546dfb13e101db949556d3e50df2d7b5d4186379dae294584"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DE MIRA_28G_01C.csv": {
+      "sha256": "6ca42938d2321768bee210b3003875d0b6b8b87d5f23093b7d913831d7028d7f",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DE MIRA_28G_01C.csv",
+          "sha256": "6ca42938d2321768bee210b3003875d0b6b8b87d5f23093b7d913831d7028d7f"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DE MONTARGIL_19H_02C.csv": {
+      "sha256": "e936c3d35dd98cba3cd8a4cd9a1501bc99de6a21fd28dbde4ccde6e019d2e666",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DE MONTARGIL_19H_02C.csv",
+          "sha256": "e936c3d35dd98cba3cd8a4cd9a1501bc99de6a21fd28dbde4ccde6e019d2e666"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DE ODIVELAS_24I_03C.csv": {
+      "sha256": "89c9a3f2cd2c904587b6a938707e4636cef8ffab58c1f976f694ce77ad11c690",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DE ODIVELAS_24I_03C.csv",
+          "sha256": "89c9a3f2cd2c904587b6a938707e4636cef8ffab58c1f976f694ce77ad11c690"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DE PEGO DO ALTAR_23G_01C.csv": {
+      "sha256": "2a6557ed9c7d030195833d2709a5a05c1413f67faa2cbcee449576bafe74a06e",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DE PEGO DO ALTAR_23G_01C.csv",
+          "sha256": "2a6557ed9c7d030195833d2709a5a05c1413f67faa2cbcee449576bafe74a06e"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DE VALE DO GAIO_24H_02C.csv": {
+      "sha256": "f232bab4aea8a437f457ba05993f17e400fc3b7d4e260ddba7e8ac84ba2114af",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DE VALE DO GAIO_24H_02C.csv",
+          "sha256": "f232bab4aea8a437f457ba05993f17e400fc3b7d4e260ddba7e8ac84ba2114af"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DO CAIA_19O_02C.csv": {
+      "sha256": "767c912f5742dee4231867e40b15b35665078df383146e3e6093187ff6104609",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DO CAIA_19O_02C.csv",
+          "sha256": "767c912f5742dee4231867e40b15b35665078df383146e3e6093187ff6104609"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DO DIVOR_21J_03C.csv": {
+      "sha256": "02490ceb6879f7f0f219fa9daa770c723511412f06a460eae5f43e525d3aa06d",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DO DIVOR_21J_03C.csv",
+          "sha256": "02490ceb6879f7f0f219fa9daa770c723511412f06a460eae5f43e525d3aa06d"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DO MARANHÃO_19J_04C.csv": {
+      "sha256": "7e5dd1ea37a9ad2032abe66c407bbbfaad081e4dbdc6371e8fcd9f2e5173b7cc",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DO MARANHÃO_19J_04C.csv",
+          "sha256": "7e5dd1ea37a9ad2032abe66c407bbbfaad081e4dbdc6371e8fcd9f2e5173b7cc"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DO ROXO_26I_02C.csv": {
+      "sha256": "087ec6459ba9bf9374a4e0f5366e60a9d7f292a03db3d1c5ab9e1e96a3dbcd59",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DO ROXO_26I_02C.csv",
+          "sha256": "087ec6459ba9bf9374a4e0f5366e60a9d7f292a03db3d1c5ab9e1e96a3dbcd59"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BEIRÃ_17M_03UG.csv": {
+      "sha256": "c13eacd6194909c994b4f143b36cdfbe13a97170b4e174d86a3691696cea6b14",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BEIRÃ_17M_03UG.csv",
+          "sha256": "c13eacd6194909c994b4f143b36cdfbe13a97170b4e174d86a3691696cea6b14"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BROTAS_20I_02UG.csv": {
+      "sha256": "b0d33df6a843845bdc45ca0970d03a9a78f7228ad3b47ba3cf61670d5ac8a392",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BROTAS_20I_02UG.csv",
+          "sha256": "b0d33df6a843845bdc45ca0970d03a9a78f7228ad3b47ba3cf61670d5ac8a392"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CABEÇO DE VIDE_19L_01UG.csv": {
+      "sha256": "c8c2f032e509b44a21ec96a4425eff762ebd88e523e97656d632b473aefe449b",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CABEÇO DE VIDE_19L_01UG.csv",
+          "sha256": "c8c2f032e509b44a21ec96a4425eff762ebd88e523e97656d632b473aefe449b"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CAIA (MONTE CALDEIRA)_20O_02UG.csv": {
+      "sha256": "e01796a2b01d2e61d9504ac5573f77604a2a3f52467ff8cbf8fd4de8c36a18b9",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CAIA (MONTE CALDEIRA)_20O_02UG.csv",
+          "sha256": "e01796a2b01d2e61d9504ac5573f77604a2a3f52467ff8cbf8fd4de8c36a18b9"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CAMPO EXPERIMENTAL CRATO (CHANÇA)_18K_01C.csv": {
+      "sha256": "06d57f949cf888c2540bd6e5dce9876334361565e20a5d1fdd07bb5c1e0e4e22",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CAMPO EXPERIMENTAL CRATO (CHANÇA)_18K_01C.csv",
+          "sha256": "06d57f949cf888c2540bd6e5dce9876334361565e20a5d1fdd07bb5c1e0e4e22"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CANAL_21L_01UG.csv": {
+      "sha256": "1d2ca33862a64ebd53752ebb4585f9c3150cf7e3df62a22786d1863a192d75e8",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CANAL_21L_01UG.csv",
+          "sha256": "1d2ca33862a64ebd53752ebb4585f9c3150cf7e3df62a22786d1863a192d75e8"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CASTELO DE VIDE_17M_01G.csv": {
+      "sha256": "71e77294df734c35b71029f735332bec98f3dc9d22ecc08848374a5c978a9bec",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CASTELO DE VIDE_17M_01G.csv",
+          "sha256": "71e77294df734c35b71029f735332bec98f3dc9d22ecc08848374a5c978a9bec"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CASTRO VERDE_27I_01G.csv": {
+      "sha256": "e075b4bdc5e686e88ac9c84a29c5532c8cd992f732736c660b674545c22099d9",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CASTRO VERDE_27I_01G.csv",
+          "sha256": "e075b4bdc5e686e88ac9c84a29c5532c8cd992f732736c660b674545c22099d9"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CERCAL DO ALENTEJO_27E_01UG.csv": {
+      "sha256": "9e72c36fe160c8201c8af2a2a1ee546865d8c06db6dcde04b4d954880b19959a",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CERCAL DO ALENTEJO_27E_01UG.csv",
+          "sha256": "9e72c36fe160c8201c8af2a2a1ee546865d8c06db6dcde04b4d954880b19959a"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/COMENDA_17K_01UG.csv": {
+      "sha256": "ff0ee08083d8eeb53468c0c95bcfc6f714d2ffb7bb151eb54ba4f25c8ce525f4",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/COMENDA_17K_01UG.csv",
+          "sha256": "ff0ee08083d8eeb53468c0c95bcfc6f714d2ffb7bb151eb54ba4f25c8ce525f4"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/COMPORTA_23E_01C.csv": {
+      "sha256": "a83b7110780713a11ad7102db861be6426b61fe2c7315842def4c60f6bdf1404",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/COMPORTA_23E_01C.csv",
+          "sha256": "a83b7110780713a11ad7102db861be6426b61fe2c7315842def4c60f6bdf1404"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/DEGOLADOS_19O_03UG.csv": {
+      "sha256": "2db3a852840e3be4bd21b8969bc6991e15c075adcdb77b75d3d7221628fbed96",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/DEGOLADOS_19O_03UG.csv",
+          "sha256": "2db3a852840e3be4bd21b8969bc6991e15c075adcdb77b75d3d7221628fbed96"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ESPERANÇA_19N_03UG.csv": {
+      "sha256": "ff359bbc18b2ca243f02a91af95368bc4b969505d3eb3be271da57e2a46e9f5c",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ESPERANÇA_19N_03UG.csv",
+          "sha256": "ff359bbc18b2ca243f02a91af95368bc4b969505d3eb3be271da57e2a46e9f5c"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ESTREMOZ_20L_01G.csv": {
+      "sha256": "c8f6f217c21d15b7727c5648c7c0b37cbdde4132e60dfcdfc0367e15902ad59c",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ESTREMOZ_20L_01G.csv",
+          "sha256": "c8f6f217c21d15b7727c5648c7c0b37cbdde4132e60dfcdfc0367e15902ad59c"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/GRÂNDOLA_24F_01C.csv": {
+      "sha256": "3237032e8f2d1f8c6104f0e13bbf439b17ee86aca9addc84bcbab4a32074f905",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/GRÂNDOLA_24F_01C.csv",
+          "sha256": "3237032e8f2d1f8c6104f0e13bbf439b17ee86aca9addc84bcbab4a32074f905"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/HERDADE DE VALADA_26M_01C.csv": {
+      "sha256": "750ae8b7bf4e551b32bee8efe217aff4c8f6a72b7587816f7199f8df9ec92088",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/HERDADE DE VALADA_26M_01C.csv",
+          "sha256": "750ae8b7bf4e551b32bee8efe217aff4c8f6a72b7587816f7199f8df9ec92088"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/JUROMENHA_21N_01UG.csv": {
+      "sha256": "2ae0b2ffcb9b2d76a66d11235b691ffa47ee7d2b5f9664b933fb84f61a113b18",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/JUROMENHA_21N_01UG.csv",
+          "sha256": "2ae0b2ffcb9b2d76a66d11235b691ffa47ee7d2b5f9664b933fb84f61a113b18"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/LAVRE_21G_02UG.csv": {
+      "sha256": "a79e2582e39dd7f60e94c7c3bf4275ddd95570ae35fd143d85cb39f1854408db",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/LAVRE_21G_02UG.csv",
+          "sha256": "a79e2582e39dd7f60e94c7c3bf4275ddd95570ae35fd143d85cb39f1854408db"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/MARGEM_17J_02UG.csv": {
+      "sha256": "e01337628280ac49141a30b212392d145fa8eb4e4b4e0bc3871a27326b35f69c",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/MARGEM_17J_02UG.csv",
+          "sha256": "e01337628280ac49141a30b212392d145fa8eb4e4b4e0bc3871a27326b35f69c"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/MOINHOLA_22F_03C.csv": {
+      "sha256": "fff3ac22e9595529a49d6ae2140aad657e12624001b43a07e9be27cc90268c44",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/MOINHOLA_22F_03C.csv",
+          "sha256": "fff3ac22e9595529a49d6ae2140aad657e12624001b43a07e9be27cc90268c44"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/MONTALVÃO_16L_01UG.csv": {
+      "sha256": "257d7c2d9d21ed86880522040f6400b9b4a7d77328a5a2130702fb3cdc2174c6",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/MONTALVÃO_16L_01UG.csv",
+          "sha256": "257d7c2d9d21ed86880522040f6400b9b4a7d77328a5a2130702fb3cdc2174c6"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/MONTE DA TORRE_25M_03C.csv": {
+      "sha256": "ace8e8e54ecf694fe0740c8b763d5e4e1c8084f46cfa48258f16685bce5705da",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/MONTE DA TORRE_25M_03C.csv",
+          "sha256": "ace8e8e54ecf694fe0740c8b763d5e4e1c8084f46cfa48258f16685bce5705da"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/MONTEMOR-O-NOVO_22H_01UG.csv": {
+      "sha256": "23635e96c58f5af3a664d83fb96cf1fcbf937b17de33a5abb3156d8017b493e1",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/MONTEMOR-O-NOVO_22H_01UG.csv",
+          "sha256": "23635e96c58f5af3a664d83fb96cf1fcbf937b17de33a5abb3156d8017b493e1"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/MONTEVIL_23F_01UG.csv": {
+      "sha256": "5e27e3c33bbe033667b32170523c707b63bc7b390c97a22015cb6a0b1647eb0c",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/MONTEVIL_23F_01UG.csv",
+          "sha256": "5e27e3c33bbe033667b32170523c707b63bc7b390c97a22015cb6a0b1647eb0c"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/MONTOITO_22L_03UG.csv": {
+      "sha256": "8eb0a16e3d6c4f3657521e00ba04383f27b389cef39f0f70162ac338ea7f56ff",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/MONTOITO_22L_03UG.csv",
+          "sha256": "8eb0a16e3d6c4f3657521e00ba04383f27b389cef39f0f70162ac338ea7f56ff"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/PANÓIAS_27H_01CG.csv": {
+      "sha256": "8c7131d1aa7dc510ef2b792dd970ac45e45cc5f73165935fb70ee10cc6d64259",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/PANÓIAS_27H_01CG.csv",
+          "sha256": "8c7131d1aa7dc510ef2b792dd970ac45e45cc5f73165935fb70ee10cc6d64259"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/PAVIA_20I_01G.csv": {
+      "sha256": "48f5de0ce4d490f17e205073ac7a05af17255f62c30d80a2c02697effcf76f1c",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/PAVIA_20I_01G.csv",
+          "sha256": "48f5de0ce4d490f17e205073ac7a05af17255f62c30d80a2c02697effcf76f1c"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/PORTEL_24K_01UG.csv": {
+      "sha256": "e85de0bda5fa7657f23106f60c4b4fb8e6548d1ebb3d645db401d6a19d8bdf6b",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/PORTEL_24K_01UG.csv",
+          "sha256": "e85de0bda5fa7657f23106f60c4b4fb8e6548d1ebb3d645db401d6a19d8bdf6b"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/PÓVOA E MEADAS_16L_04UG.csv": {
+      "sha256": "63f93cb457d961930148b3e5e3ef5a383f43718fff3af80faca7e407ae9ed23a",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/PÓVOA E MEADAS_16L_04UG.csv",
+          "sha256": "63f93cb457d961930148b3e5e3ef5a383f43718fff3af80faca7e407ae9ed23a"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/REGUENGOS_23L_01G.csv": {
+      "sha256": "22ceb849d45f969c22142c0a9353f4dd721569a3416860e087b7e17de244bbd1",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/REGUENGOS_23L_01G.csv",
+          "sha256": "22ceb849d45f969c22142c0a9353f4dd721569a3416860e087b7e17de244bbd1"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/RELÍQUIAS_27G_01G.csv": {
+      "sha256": "3b06947a7bcec06bcdad6f38a8a965237a64c432c4c4ada976470177fe226b88",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/RELÍQUIAS_27G_01G.csv",
+          "sha256": "3b06947a7bcec06bcdad6f38a8a965237a64c432c4c4ada976470177fe226b88"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/REPRESA_21I_01UG.csv": {
+      "sha256": "a809ee32501c64bd7acb250b80d110a769e2e75a40f92ef93e7c667a9c365871",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/REPRESA_21I_01UG.csv",
+          "sha256": "a809ee32501c64bd7acb250b80d110a769e2e75a40f92ef93e7c667a9c365871"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ROSÁRIO (CAPELINS)_22M_03UG.csv": {
+      "sha256": "3fab1ab6c9971e7aab2ba1512ef77de115f3659c6913102b2105b3803ab88d61",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ROSÁRIO (CAPELINS)_22M_03UG.csv",
+          "sha256": "3fab1ab6c9971e7aab2ba1512ef77de115f3659c6913102b2105b3803ab88d61"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SABÓIA_29G_01UG.csv": {
+      "sha256": "a7d74f605a5e1e947148cac52383587ef4d3bc7ae5fc93dec21c072823c33bf2",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SABÓIA_29G_01UG.csv",
+          "sha256": "a7d74f605a5e1e947148cac52383587ef4d3bc7ae5fc93dec21c072823c33bf2"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SALVADA_26K_01UG.csv": {
+      "sha256": "4ebf94353935fc8d25156c8b3858c7453b940d811b4fcf44dfb93bd9055f107b",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SALVADA_26K_01UG.csv",
+          "sha256": "4ebf94353935fc8d25156c8b3858c7453b940d811b4fcf44dfb93bd9055f107b"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTA SUSANA_22L_02UG.csv": {
+      "sha256": "4591cafc15c8fc5af258a69a664d5b0472c92e0a185fc05adcc10e113ca34039",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTA SUSANA_22L_02UG.csv",
+          "sha256": "4591cafc15c8fc5af258a69a664d5b0472c92e0a185fc05adcc10e113ca34039"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTA VITÓRIA_26I_01UG.csv": {
+      "sha256": "0853d65178664a4a761e1d418ca80bbb381fe2e509dde08c0183180f08b93a91",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTA VITÓRIA_26I_01UG.csv",
+          "sha256": "0853d65178664a4a761e1d418ca80bbb381fe2e509dde08c0183180f08b93a91"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTANA DA SERRA_28H_03UG.csv": {
+      "sha256": "48c70cf374dd81b179830bdd7b779f5adb5305208e95aab21aabff57c561e907",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTANA DA SERRA_28H_03UG.csv",
+          "sha256": "48c70cf374dd81b179830bdd7b779f5adb5305208e95aab21aabff57c561e907"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTIAGO DO ESCOURAL_22H_02UG.csv": {
+      "sha256": "0ae5c392a308b51548441a08a30d345a0d931f005bd8057ab902960e259c3cc8",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTIAGO DO ESCOURAL_22H_02UG.csv",
+          "sha256": "0ae5c392a308b51548441a08a30d345a0d931f005bd8057ab902960e259c3cc8"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTIAGO MAIOR_22M_01UG.csv": {
+      "sha256": "9b20f37c1d5d889f54512f3c1e0a8811fcc933f5ed95c29f5baf30d02ca61186",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTIAGO MAIOR_22M_01UG.csv",
+          "sha256": "9b20f37c1d5d889f54512f3c1e0a8811fcc933f5ed95c29f5baf30d02ca61186"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTO ALEIXO (SORRAIA)_20M_01UG.csv": {
+      "sha256": "a91d39a9670eeec76fa1f9afa68563c9b8299d5e9631437303d68e3096297b1b",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTO ALEIXO (SORRAIA)_20M_01UG.csv",
+          "sha256": "a91d39a9670eeec76fa1f9afa68563c9b8299d5e9631437303d68e3096297b1b"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTO ALEIXO DA RESTAURAÇÃO_25O_01UG.csv": {
+      "sha256": "ee79fff91bbba662535bdb986e0e840f7ef170fd26da1df28dadcfdb54e38f7e",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTO ALEIXO DA RESTAURAÇÃO_25O_01UG.csv",
+          "sha256": "ee79fff91bbba662535bdb986e0e840f7ef170fd26da1df28dadcfdb54e38f7e"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SEDA_19K_01UG.csv": {
+      "sha256": "f638bc0accce7ffb8929fe4bfa1b36f20c13f25ad4d8784a8746f9abc99671f0",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SEDA_19K_01UG.csv",
+          "sha256": "f638bc0accce7ffb8929fe4bfa1b36f20c13f25ad4d8784a8746f9abc99671f0"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SERPA_26L_01UG.csv": {
+      "sha256": "e9b9b8853694cf9592bc4d68ebd56d70de6f09537f9ea2fca7704767b3e6cb82",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SERPA_26L_01UG.csv",
+          "sha256": "e9b9b8853694cf9592bc4d68ebd56d70de6f09537f9ea2fca7704767b3e6cb82"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SOBRAL DA ADIÇA_25N_01UG.csv": {
+      "sha256": "7a4aea8b4f864758d847973ade508880b5b7477b44c589ae883984eff5ce857c",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SOBRAL DA ADIÇA_25N_01UG.csv",
+          "sha256": "7a4aea8b4f864758d847973ade508880b5b7477b44c589ae883984eff5ce857c"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO BARNABÉ_29I_01UG.csv": {
+      "sha256": "367819f823c7edf1f75d0fc3465f7f35f330f5131ef325ff5efb786d680d710b",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO BARNABÉ_29I_01UG.csv",
+          "sha256": "367819f823c7edf1f75d0fc3465f7f35f330f5131ef325ff5efb786d680d710b"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO DOMINGOS_26F_01UG.csv": {
+      "sha256": "d88c5f8b561f069d6dcd916d8f05c577cb69238db0fc44e56189acf557a9d761",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO DOMINGOS_26F_01UG.csv",
+          "sha256": "d88c5f8b561f069d6dcd916d8f05c577cb69238db0fc44e56189acf557a9d761"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO GERALDO_21H_01UG.csv": {
+      "sha256": "600ae849c5f18c33932a7be1d80edb460d323320508ad46d4e0f62225b43b77c",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO GERALDO_21H_01UG.csv",
+          "sha256": "600ae849c5f18c33932a7be1d80edb460d323320508ad46d4e0f62225b43b77c"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO JULIÃO_18N_01UG.csv": {
+      "sha256": "0d88b9a3e8a368a19af3bb2cafb80af8173e79ac58d1177f3a59e5c392ce51fd",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO JULIÃO_18N_01UG.csv",
+          "sha256": "0d88b9a3e8a368a19af3bb2cafb80af8173e79ac58d1177f3a59e5c392ce51fd"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO MANÇOS_23K_01UG.csv": {
+      "sha256": "2191b7375cf1f5db1f96116a13d1ee0dade7deccb4fe364a8e13b3bf461bf010",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO MANÇOS_23K_01UG.csv",
+          "sha256": "2191b7375cf1f5db1f96116a13d1ee0dade7deccb4fe364a8e13b3bf461bf010"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO MARTINHO DE CASEBRES_22G_01UG.csv": {
+      "sha256": "49ef55058b0efe5d7277a8f6ad00b908382823b1f598887b0f199f738b3caea3",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO MARTINHO DE CASEBRES_22G_01UG.csv",
+          "sha256": "49ef55058b0efe5d7277a8f6ad00b908382823b1f598887b0f199f738b3caea3"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/TORRÃO_24H_01UG.csv": {
+      "sha256": "eee47637380444227c1bdf4175fecd85760e4efb2f2c9af06fa4c21fe5baae4a",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/TORRÃO_24H_01UG.csv",
+          "sha256": "eee47637380444227c1bdf4175fecd85760e4efb2f2c9af06fa4c21fe5baae4a"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/TRINDADE_26J_01UG.csv": {
+      "sha256": "654dd939465384c3a1dd2d107eaf01fec223355af3558b715977d7883d86427c",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/TRINDADE_26J_01UG.csv",
+          "sha256": "654dd939465384c3a1dd2d107eaf01fec223355af3558b715977d7883d86427c"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/VALE DE CAMELOS_27J_03C.csv": {
+      "sha256": "09dc3db9c852d7209f50eff9fd8be709425eaeb09155d418ba4ccd69c2d3dfac",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/VALE DE CAMELOS_27J_03C.csv",
+          "sha256": "09dc3db9c852d7209f50eff9fd8be709425eaeb09155d418ba4ccd69c2d3dfac"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/VALE DO PESO_17L_02UG.csv": {
+      "sha256": "32bd1f91c11b1f73e51fbbc8957b83104c52d8b9edbf2802b2e2b5289ebc887d",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/VALE DO PESO_17L_02UG.csv",
+          "sha256": "32bd1f91c11b1f73e51fbbc8957b83104c52d8b9edbf2802b2e2b5289ebc887d"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/VALE PEREIRO_21K_03UG.csv": {
+      "sha256": "a1d1a158c5e83e5794276f5f1f242d9fd15c504f9d4c630c95c2cf030a5bb603",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/VALE PEREIRO_21K_03UG.csv",
+          "sha256": "a1d1a158c5e83e5794276f5f1f242d9fd15c504f9d4c630c95c2cf030a5bb603"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/VIANA DO ALENTEJO_24I_01C.csv": {
+      "sha256": "c8e7999a35a9b16a6b453a45f706e76cc2192263fc472bf718d227a16ccba3d2",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/VIANA DO ALENTEJO_24I_01C.csv",
+          "sha256": "c8e7999a35a9b16a6b453a45f706e76cc2192263fc472bf718d227a16ccba3d2"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/VIDIGUEIRA_24K_02UG.csv": {
+      "sha256": "2b1e98bf727f67fdaa7d101127468b9840ee839f35b2fe043964c6e19d92169f",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/VIDIGUEIRA_24K_02UG.csv",
+          "sha256": "2b1e98bf727f67fdaa7d101127468b9840ee839f35b2fe043964c6e19d92169f"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/VILA VIÇOSA_21M_01UG.csv": {
+      "sha256": "a10011459d4046b5ee88cae1eba67dbf4813048b7f27b0099026e83518b16c34",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/VILA VIÇOSA_21M_01UG.csv",
+          "sha256": "a10011459d4046b5ee88cae1eba67dbf4813048b7f27b0099026e83518b16c34"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ÉVORA-MONTE_21K_02UG.csv": {
+      "sha256": "e7c16ca57897697552475bf7f99ce482978441eda751a524defd1ce208f4f5df",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ÉVORA-MONTE_21K_02UG.csv",
+          "sha256": "e7c16ca57897697552475bf7f99ce482978441eda751a524defd1ce208f4f5df"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/ALANDROAL_21M_02UG.csv": {
+      "sha256": "70d2a8805fdbba742d890ae92eef5fb4eccfae49ee0b331d65dde1b5b72d2989",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/ALANDROAL_21M_02UG.csv",
+          "sha256": "70d2a8805fdbba742d890ae92eef5fb4eccfae49ee0b331d65dde1b5b72d2989"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/ALCÁÇOVAS_23I_01C.csv": {
+      "sha256": "1812b2ca0b5798be9c59fd05b65a8ba7c4079c2220d242ade7e20651098fa238",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/ALCÁÇOVAS_23I_01C.csv",
+          "sha256": "1812b2ca0b5798be9c59fd05b65a8ba7c4079c2220d242ade7e20651098fa238"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/ARRAIOLOS_21J_02UG.csv": {
+      "sha256": "f585f35e3db09a020fdd5cc0ff9f10cf509031cef7038a1986bd0466544697b0",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/ARRAIOLOS_21J_02UG.csv",
+          "sha256": "f585f35e3db09a020fdd5cc0ff9f10cf509031cef7038a1986bd0466544697b0"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/AVIS_19J_03UG.csv": {
+      "sha256": "37022345f88577984ca9ed9ba66d31d6be9655f396393da0dfc47fe243de0f92",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/AVIS_19J_03UG.csv",
+          "sha256": "37022345f88577984ca9ed9ba66d31d6be9655f396393da0dfc47fe243de0f92"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/AZARUJA_21K_01UG.csv": {
+      "sha256": "c988d48c696d2a845ffcbaba25f48744a9392992a0a8b28484753c7b8788a30f",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/AZARUJA_21K_01UG.csv",
+          "sha256": "c988d48c696d2a845ffcbaba25f48744a9392992a0a8b28484753c7b8788a30f"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/AZINHEIRA BARROS_25G_01UG.csv": {
+      "sha256": "c7e0457dcbde15ae257004901b7aaec6cfaf5441ba035845d4acbf8d2a063b22",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/AZINHEIRA BARROS_25G_01UG.csv",
+          "sha256": "c7e0457dcbde15ae257004901b7aaec6cfaf5441ba035845d4acbf8d2a063b22"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/BARRAGEM DE MIRA_28G_01C.csv": {
+      "sha256": "a6d2c1c715ccd55a3326468bca6e4f140b245c31591e30c8b17c2512afeafac9",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/BARRAGEM DE MIRA_28G_01C.csv",
+          "sha256": "a6d2c1c715ccd55a3326468bca6e4f140b245c31591e30c8b17c2512afeafac9"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/BARRAGEM DE MONTARGIL_19H_02C.csv": {
+      "sha256": "21cea19856e2238fe9cd06dd6b6e9ac38573931cf9b9243676d4c259df5eb7df",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/BARRAGEM DE MONTARGIL_19H_02C.csv",
+          "sha256": "21cea19856e2238fe9cd06dd6b6e9ac38573931cf9b9243676d4c259df5eb7df"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/BARRAGEM DE ODIVELAS_24I_03C.csv": {
+      "sha256": "2528af0b31284c800a51d82a1a95def5c64747c5058c458f6bac9e57644b371b",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/BARRAGEM DE ODIVELAS_24I_03C.csv",
+          "sha256": "2528af0b31284c800a51d82a1a95def5c64747c5058c458f6bac9e57644b371b"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/BARRAGEM DE VALE DO GAIO_24H_02C.csv": {
+      "sha256": "d7e53fd7dc85071a7e984b71f846b1c397658433e0e5f0a2d58b3c55c4b4ba67",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/BARRAGEM DE VALE DO GAIO_24H_02C.csv",
+          "sha256": "d7e53fd7dc85071a7e984b71f846b1c397658433e0e5f0a2d58b3c55c4b4ba67"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/BARRAGEM DO CAIA_19O_02C.csv": {
+      "sha256": "2d2aa20208f4cc8ebb16bafd08ff030fa8885742a5a4bbcd5a80536ec1bacc21",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/BARRAGEM DO CAIA_19O_02C.csv",
+          "sha256": "2d2aa20208f4cc8ebb16bafd08ff030fa8885742a5a4bbcd5a80536ec1bacc21"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/BARRAGEM DO DIVOR_21J_03C.csv": {
+      "sha256": "0638f4a7a4ccfc4549d9d9c55f4233d53b6c7b2b6240d3a1e3d01ed5a5b9f3c4",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/BARRAGEM DO DIVOR_21J_03C.csv",
+          "sha256": "0638f4a7a4ccfc4549d9d9c55f4233d53b6c7b2b6240d3a1e3d01ed5a5b9f3c4"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/BARRAGEM DO MARANHÃO_19J_04C.csv": {
+      "sha256": "d63d46b99298413c29eab48c1c273c4f5006c82886688a7027efd6c96c3bcc33",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/BARRAGEM DO MARANHÃO_19J_04C.csv",
+          "sha256": "d63d46b99298413c29eab48c1c273c4f5006c82886688a7027efd6c96c3bcc33"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/CANAL_21L_01UG.csv": {
+      "sha256": "317ed6c1046261f564942d0f6cdc5dcd6c289ccd6488dcdb5a6a3c7c60caf22e",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/CANAL_21L_01UG.csv",
+          "sha256": "317ed6c1046261f564942d0f6cdc5dcd6c289ccd6488dcdb5a6a3c7c60caf22e"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/CASTELO DE VIDE_17M_01G.csv": {
+      "sha256": "835c19f633b752adce79d5ef802199d0f3325a03cffc1ec9acdd4860b67a73e2",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/CASTELO DE VIDE_17M_01G.csv",
+          "sha256": "835c19f633b752adce79d5ef802199d0f3325a03cffc1ec9acdd4860b67a73e2"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/CASTRO VERDE_27I_01G.csv": {
+      "sha256": "acf249162ef21edb8eca978ebfa8dcf80471ca8e03592e1ce3e72de276dfb7a7",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/CASTRO VERDE_27I_01G.csv",
+          "sha256": "acf249162ef21edb8eca978ebfa8dcf80471ca8e03592e1ce3e72de276dfb7a7"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/ESTREMOZ_20L_01G.csv": {
+      "sha256": "c54941d329e13c058b24970bcdf20b66e26d86366a32e9027952b1a184b57b4b",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/ESTREMOZ_20L_01G.csv",
+          "sha256": "c54941d329e13c058b24970bcdf20b66e26d86366a32e9027952b1a184b57b4b"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/GRÂNDOLA_24F_01C.csv": {
+      "sha256": "9728b3d5023319baa81041c76535d3dcceb60a49ac4f0996409ab06ff1b621f0",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/GRÂNDOLA_24F_01C.csv",
+          "sha256": "9728b3d5023319baa81041c76535d3dcceb60a49ac4f0996409ab06ff1b621f0"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/HERDADE DE VALADA_26M_01C.csv": {
+      "sha256": "bf2bf3d9f40f814794242a7e089089e81fa832cbabd7477acbd69b1e6e62b1a6",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/HERDADE DE VALADA_26M_01C.csv",
+          "sha256": "bf2bf3d9f40f814794242a7e089089e81fa832cbabd7477acbd69b1e6e62b1a6"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/MOINHOLA_22F_03C.csv": {
+      "sha256": "2166616db2c04b479f7f417b1b68678de2a7477d0329bdb182799ad80657b38a",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/MOINHOLA_22F_03C.csv",
+          "sha256": "2166616db2c04b479f7f417b1b68678de2a7477d0329bdb182799ad80657b38a"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/MONTALVÃO_16L_01UG.csv": {
+      "sha256": "00c384ccaee389fb69740813d3c3a5cf0dc1040bb672814ccb6e89b6e72393d7",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/MONTALVÃO_16L_01UG.csv",
+          "sha256": "00c384ccaee389fb69740813d3c3a5cf0dc1040bb672814ccb6e89b6e72393d7"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/MONTEMOR-O-NOVO_22H_01UG.csv": {
+      "sha256": "a15968176ee9baef148b88a8cf5d610e8c74a631f20ca082edccdc0bb4cbbac8",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/MONTEMOR-O-NOVO_22H_01UG.csv",
+          "sha256": "a15968176ee9baef148b88a8cf5d610e8c74a631f20ca082edccdc0bb4cbbac8"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/MONTEVIL_23F_01UG.csv": {
+      "sha256": "522f5b86d708cfd3c128883f8f791b0ca13f0c15dd5908569674e35bf11d7cc4",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/MONTEVIL_23F_01UG.csv",
+          "sha256": "522f5b86d708cfd3c128883f8f791b0ca13f0c15dd5908569674e35bf11d7cc4"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/PAVIA_20I_01G.csv": {
+      "sha256": "13779e825a84213a2f1914b3a220da84989a3af9f41e1be8edaf2fcdfd9bf117",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/PAVIA_20I_01G.csv",
+          "sha256": "13779e825a84213a2f1914b3a220da84989a3af9f41e1be8edaf2fcdfd9bf117"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/REGUENGOS_23L_01G.csv": {
+      "sha256": "cfe960f332494437c0a2ccb20326c746eb36f63ccc2785342e9c55a80e6334bf",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/REGUENGOS_23L_01G.csv",
+          "sha256": "cfe960f332494437c0a2ccb20326c746eb36f63ccc2785342e9c55a80e6334bf"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/RELÍQUIAS_27G_01G.csv": {
+      "sha256": "a0bad14ac707b10ff9a7e46d927188c06b6fcca0aaa237d71b9ebb16de82c8d8",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/RELÍQUIAS_27G_01G.csv",
+          "sha256": "a0bad14ac707b10ff9a7e46d927188c06b6fcca0aaa237d71b9ebb16de82c8d8"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/REPRESA_21I_01UG.csv": {
+      "sha256": "4d0ab4ae440584c3574325dec2be47bfe1b81d08cf4ab733ef38edd6623f80d1",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/REPRESA_21I_01UG.csv",
+          "sha256": "4d0ab4ae440584c3574325dec2be47bfe1b81d08cf4ab733ef38edd6623f80d1"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SANTIAGO DO ESCOURAL_22H_02UG.csv": {
+      "sha256": "f304a7325a4baff39b6de7f21fe6cd995f71af02f40e661a943f8f95724229a3",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SANTIAGO DO ESCOURAL_22H_02UG.csv",
+          "sha256": "f304a7325a4baff39b6de7f21fe6cd995f71af02f40e661a943f8f95724229a3"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SANTO ALEIXO (SORRAIA)_20M_01UG.csv": {
+      "sha256": "1db8638ab33c56aa83269c6d34905a0d98d63c4d1cf070f7f09d0570cef207f9",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SANTO ALEIXO (SORRAIA)_20M_01UG.csv",
+          "sha256": "1db8638ab33c56aa83269c6d34905a0d98d63c4d1cf070f7f09d0570cef207f9"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SEDA_19K_01UG.csv": {
+      "sha256": "e2ff5b67ea55a88e67822c07ed6ee9cdf77a3b5f6fb27c735cf48e45583f382d",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SEDA_19K_01UG.csv",
+          "sha256": "e2ff5b67ea55a88e67822c07ed6ee9cdf77a3b5f6fb27c735cf48e45583f382d"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SERPA_26L_01UG.csv": {
+      "sha256": "857a30590b28290628949837a4b9fe7ab27cba435f3e9c5280cedb3e64c2db7d",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SERPA_26L_01UG.csv",
+          "sha256": "857a30590b28290628949837a4b9fe7ab27cba435f3e9c5280cedb3e64c2db7d"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SÃO BARNABÉ_29I_01UG.csv": {
+      "sha256": "5359f25196bcce87aadcd896c06f7897c6917cc1fb9ab5ddc308958c205fab42",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SÃO BARNABÉ_29I_01UG.csv",
+          "sha256": "5359f25196bcce87aadcd896c06f7897c6917cc1fb9ab5ddc308958c205fab42"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SÃO GERALDO_21H_01UG.csv": {
+      "sha256": "0431447490c375e7e0c53a2484489e84a8ccee60cac94635fcda1c1fdaa663c5",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SÃO GERALDO_21H_01UG.csv",
+          "sha256": "0431447490c375e7e0c53a2484489e84a8ccee60cac94635fcda1c1fdaa663c5"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SÃO MANÇOS_23K_01UG.csv": {
+      "sha256": "25945f371df1b96ca9bcba79479724aa34c20fbe8f090065ca175b4bd6b9d496",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SÃO MANÇOS_23K_01UG.csv",
+          "sha256": "25945f371df1b96ca9bcba79479724aa34c20fbe8f090065ca175b4bd6b9d496"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SÃO MARTINHO DE CASEBRES_22G_01UG.csv": {
+      "sha256": "4d2152e5f0f208b2ac176f990bc0ff7450d870badcfa189ae4b7e6915bebd297",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SÃO MARTINHO DE CASEBRES_22G_01UG.csv",
+          "sha256": "4d2152e5f0f208b2ac176f990bc0ff7450d870badcfa189ae4b7e6915bebd297"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/VALE DE CAMELOS_27J_03C.csv": {
+      "sha256": "6f087761fa192111ee33cef6f5f3fb42956bdd9e28cef997ed5a9af95ce5b443",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/VALE DE CAMELOS_27J_03C.csv",
+          "sha256": "6f087761fa192111ee33cef6f5f3fb42956bdd9e28cef997ed5a9af95ce5b443"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/VALE DO PESO_17L_02UG.csv": {
+      "sha256": "9cfb179be7b0d1877a31e3888f7ccd079cb7a3d1b005ce78a3de027306f9c9f5",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/VALE DO PESO_17L_02UG.csv",
+          "sha256": "9cfb179be7b0d1877a31e3888f7ccd079cb7a3d1b005ce78a3de027306f9c9f5"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/VALE PEREIRO_21K_03UG.csv": {
+      "sha256": "0fb40629ecdb00770548715e2dfe42d44323a421cbe27a491906f0adfc81c7a7",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/VALE PEREIRO_21K_03UG.csv",
+          "sha256": "0fb40629ecdb00770548715e2dfe42d44323a421cbe27a491906f0adfc81c7a7"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/VIANA DO ALENTEJO_24I_01C.csv": {
+      "sha256": "386e865e082d86b20408735ef7adfc2a2ab0f5ec08c76a745bcf5f237f849666",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/VIANA DO ALENTEJO_24I_01C.csv",
+          "sha256": "386e865e082d86b20408735ef7adfc2a2ab0f5ec08c76a745bcf5f237f849666"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/VILA VIÇOSA_21M_01UG.csv": {
+      "sha256": "ee4862012159a6538b12140433a028e77e849ec5adb43b14235bc5fd3d1be85e",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/VILA VIÇOSA_21M_01UG.csv",
+          "sha256": "ee4862012159a6538b12140433a028e77e849ec5adb43b14235bc5fd3d1be85e"
+        }
+      ]
+    },
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/ÉVORA-MONTE_21K_02UG.csv": {
+      "sha256": "141c84e27cd4702c9e8e1b951e610360cad09bc7612751880fae69e4bd534e92",
+      "sources": [
+        {
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/ÉVORA-MONTE_21K_02UG.csv",
+          "sha256": "141c84e27cd4702c9e8e1b951e610360cad09bc7612751880fae69e4bd534e92"
+        }
+      ]
+    },
+    "evidence/A_screening.csv": {
+      "sha256": "3d0fce1e12b026c2700763d67f943c498f84c55ef5692ea5dedd96f8cf3e8ccd",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/A_screening.csv",
+          "sha256": "3d0fce1e12b026c2700763d67f943c498f84c55ef5692ea5dedd96f8cf3e8ccd"
+        }
+      ]
+    },
+    "evidence/A_selection.json": {
+      "sha256": "fc638bdcc81bd492662ba83e986c5969e37c5c523d420e750b878af0be2b6aad",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/A_selection.json",
+          "sha256": "fc638bdcc81bd492662ba83e986c5969e37c5c523d420e750b878af0be2b6aad"
+        }
+      ]
+    },
+    "evidence/calendar_audit.json": {
+      "sha256": "37746a847581d191f68937726298eb9770a6f89b1a070f830f0da606039e9e25",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/calendar_audit.json",
+          "sha256": "37746a847581d191f68937726298eb9770a6f89b1a070f830f0da606039e9e25"
+        }
+      ]
+    },
+    "evidence/coverage.csv": {
+      "sha256": "180674e63761c5f044f9b5e2bd8524797f2a85c7405d2cc3bb428e2ce06ea93e",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/coverage.csv",
+          "sha256": "180674e63761c5f044f9b5e2bd8524797f2a85c7405d2cc3bb428e2ce06ea93e"
+        }
+      ]
+    },
+    "evidence/dry_window_reference.csv": {
+      "sha256": "7bbb2216467bbe1e90fd47e8dc454b2ab99ad70c9cc580ca53fc06c323fc7b5c",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/proof_of_concept/agriculture_windows.csv",
+          "sha256": "d3836b84e4c2d3d0396da64af818c6cac4645227128fd86e1f7b49800db3dc86"
+        }
+      ]
+    },
+    "evidence/extreme_sensitivity.csv": {
+      "sha256": "d1e954aeddf47f67f5ef6b70f77b46da752aeb5c8aa36c7fbcde78ec68df8466",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/proof_of_concept/extreme_sensitivity.csv",
+          "sha256": "d1e954aeddf47f67f5ef6b70f77b46da752aeb5c8aa36c7fbcde78ec68df8466"
+        }
+      ]
+    },
+    "evidence/fit_cost.csv": {
+      "sha256": "94a9e61762ce144ca8bfdb5156665ec5dc780f31750b99d7bf848ca3e4ebae8a",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/proof_of_concept/robustness_cost.csv",
+          "sha256": "972b3fb88d7d8f0c3c80f6530e60e3b496e01d50c1a04041d6c51d640b15db16"
+        }
+      ]
+    },
+    "evidence/forecast_coverage.csv": {
+      "sha256": "6ba6953352ae7ed87a3e515a9a5d19c94546028db46839d50e9b1a5b9be02452",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/forecast_coverage.csv",
+          "sha256": "6ba6953352ae7ed87a3e515a9a5d19c94546028db46839d50e9b1a5b9be02452"
+        }
+      ]
+    },
+    "evidence/grid_mapping.csv": {
+      "sha256": "1f4c62dc94fb2f87eaecef5dad0c3331d027e6f6c6877b3898308ab2e86d72a6",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/grid_mapping.csv",
+          "sha256": "1f4c62dc94fb2f87eaecef5dad0c3331d027e6f6c6877b3898308ab2e86d72a6"
+        }
+      ]
+    },
+    "evidence/historical_rain_mlp_tuning.csv": {
+      "sha256": "741201e330b6c2bcd30f5e4372b1582e9f0a1ab0b72dc9dda0dc4a82a3ad34e7",
+      "sources": [
+        {
+          "path": "reports/rain_mlp_tuning.csv",
+          "sha256": "741201e330b6c2bcd30f5e4372b1582e9f0a1ab0b72dc9dda0dc4a82a3ad34e7"
+        }
+      ]
+    },
+    "evidence/historical_rain_rnn_tuning.csv": {
+      "sha256": "083be373f8db6e49cf4135b29ed75abd6374d4fb4413aed9d4291631eebbfd94",
+      "sources": [
+        {
+          "path": "reports/rain_rnn_tuning.csv",
+          "sha256": "083be373f8db6e49cf4135b29ed75abd6374d4fb4413aed9d4291631eebbfd94"
+        }
+      ]
+    },
+    "evidence/imputation_grid.csv": {
+      "sha256": "ca9b4562a47409cf20e8b7341760dbe7e7c4fc4ca7ebbd7f47c0e09a1cf635b9",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/imputation_grid.csv",
+          "sha256": "ca9b4562a47409cf20e8b7341760dbe7e7c4fc4ca7ebbd7f47c0e09a1cf635b9"
+        }
+      ]
+    },
+    "evidence/imputation_selection.json": {
+      "sha256": "b14ff6fb89b45b442999a557082cb84d64d74b65626d0abc54f2c42a9e6638fd",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/imputation_selection.json",
+          "sha256": "b14ff6fb89b45b442999a557082cb84d64d74b65626d0abc54f2c42a9e6638fd"
+        }
+      ]
+    },
+    "evidence/learning_curves.csv": {
+      "sha256": "d53652f5a81fe88e9164455d1b10dbe9fb26975f795031b9f7528add46b7b77e",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/proof_of_concept/point_fit_log.csv",
+          "sha256": "a7a2fae80b5d52901b504e0842a902fc0fca8052321ccdc37647e2d4daa86691"
+        }
+      ]
+    },
+    "evidence/model_eligibility.csv": {
+      "sha256": "18e9c8666dffafadd5fdbd3e84e0a2da7896e470bbd9392fb47b373a257c487e",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/model_eligibility.csv",
+          "sha256": "18e9c8666dffafadd5fdbd3e84e0a2da7896e470bbd9392fb47b373a257c487e"
+        }
+      ]
+    },
+    "evidence/paired_test_mae.csv": {
+      "sha256": "8b4679b9ac782371f253bc59d3cee4136b6bb90b4e2b6bafb2fac0634b3125da",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/proof_of_concept/point_comparisons.csv",
+          "sha256": "95dacbdcff96591496e10bfd814a7ba9efa134efb811722a21f6cf6a65714f4b"
+        }
+      ]
+    },
+    "evidence/point_selection.json": {
+      "sha256": "75ca809b150b3747381daaf4becd3a9bcec728d6418135e25a3619ccd59932c6",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/proof_of_concept/point_selection.json",
+          "sha256": "75ca809b150b3747381daaf4becd3a9bcec728d6418135e25a3619ccd59932c6"
+        }
+      ]
+    },
+    "evidence/point_tuning.csv": {
+      "sha256": "42b1283b44f384ecc48dcb37b02fc22fade79c9cf331ceb9b6bab1e1b6f65f1a",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/proof_of_concept/point_tuning.csv",
+          "sha256": "42b1283b44f384ecc48dcb37b02fc22fade79c9cf331ceb9b6bab1e1b6f65f1a"
+        }
+      ]
+    },
+    "evidence/quality_decisions.csv": {
+      "sha256": "bbf2d38b60588995127a07698d5a94f36f0d8e8f33cd471f8a150981eeb9c73f",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/quality_decisions.csv",
+          "sha256": "bbf2d38b60588995127a07698d5a94f36f0d8e8f33cd471f8a150981eeb9c73f"
+        }
+      ]
+    },
+    "evidence/robustness_loss_sweep.csv": {
+      "sha256": "13a9a56639c0178668d6b9adcdf6e082518fd541255a1e261bd638bcd5d3c240",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/proof_of_concept/robustness_loss_sweep.csv",
+          "sha256": "13a9a56639c0178668d6b9adcdf6e082518fd541255a1e261bd638bcd5d3c240"
+        }
+      ]
+    },
+    "evidence/robustness_schedule.csv": {
+      "sha256": "ba1ee36192df2b4ccb33700eac6c8755d50f344e7cc747df3535325752c194cd",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/proof_of_concept/robustness_schedule.csv",
+          "sha256": "ba1ee36192df2b4ccb33700eac6c8755d50f344e7cc747df3535325752c194cd"
+        }
+      ]
+    },
+    "evidence/seeps_reference.csv": {
+      "sha256": "6342c2c30a73ed58fb5558282857f8a87fb0577108eafce4871c729ad706d295",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/proof_of_concept/robustness_seeps.csv",
+          "sha256": "8a7994ad727f51f6eff1a826dac9ca6cd304e9b83dadb04e5b48154dc801f331"
+        }
+      ]
+    },
+    "evidence/selected_fold_epochs.csv": {
+      "sha256": "7deb29ce2ce239984a7dfae3002c5a92d6fdf10868642c19219e18b81cf5b4a4",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/proof_of_concept/point_fit_log.csv",
+          "sha256": "a7a2fae80b5d52901b504e0842a902fc0fca8052321ccdc37647e2d4daa86691"
+        }
+      ]
+    },
+    "evidence/station_selection.csv": {
+      "sha256": "40416fd7c84cdac39bca9c6b9541485a1aac4b997c2e950a8eec56851d7f9fe4",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/station_selection.csv",
+          "sha256": "40416fd7c84cdac39bca9c6b9541485a1aac4b997c2e950a8eec56851d7f9fe4"
+        }
+      ]
+    },
+    "extract_open_meteo.py": {
+      "sha256": "65412e702dee359fd9a22dfc96b54fe5c8e5aa9dddec21c66ff7ef22ce8b98f9",
+      "sources": [
+        {
+          "path": "extract_open_meteo.py",
+          "sha256": "65412e702dee359fd9a22dfc96b54fe5c8e5aa9dddec21c66ff7ef22ce8b98f9"
+        }
+      ]
+    },
+    "models/A/MLP/lead1.json": {
+      "sha256": "27b059178f95c3fb26c88df8bdb2306bd1957fa93946f9a7eaf9dfd4719708c8",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/edfbeed51995a35dca2893012d028e183030428a474bdf57442b6332f94150a3.json",
+          "sha256": "27b059178f95c3fb26c88df8bdb2306bd1957fa93946f9a7eaf9dfd4719708c8"
+        }
+      ]
+    },
+    "models/A/MLP/lead1.npz": {
+      "sha256": "832f6b955c50be2ad263a7c2091ca2625a1a340205e3cba7e03e6356e8c1af96",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/edfbeed51995a35dca2893012d028e183030428a474bdf57442b6332f94150a3.npz",
+          "sha256": "832f6b955c50be2ad263a7c2091ca2625a1a340205e3cba7e03e6356e8c1af96"
+        }
+      ]
+    },
+    "models/A/MLP/lead1.weights.h5": {
+      "sha256": "59430e30235881dea8e5492536643bdbffc0d4785d5e5395e0a2844c2befd800",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/edfbeed51995a35dca2893012d028e183030428a474bdf57442b6332f94150a3.weights.h5",
+          "sha256": "59430e30235881dea8e5492536643bdbffc0d4785d5e5395e0a2844c2befd800"
+        }
+      ]
+    },
+    "models/A/MLP/lead2.json": {
+      "sha256": "bb69a04ce6390ac80e5f4a2e07ffa913a8c465ba8f5e8c4e573fb335d7797e2f",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/0185ce03e4476c9b5fa323031f75087844e49d99355dc0abad132f1271dbee45.json",
+          "sha256": "bb69a04ce6390ac80e5f4a2e07ffa913a8c465ba8f5e8c4e573fb335d7797e2f"
+        }
+      ]
+    },
+    "models/A/MLP/lead2.npz": {
+      "sha256": "117b475d392e9d1944e0ea909df13ddd50ada228c760dc73e244244fc0d2fd83",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/0185ce03e4476c9b5fa323031f75087844e49d99355dc0abad132f1271dbee45.npz",
+          "sha256": "117b475d392e9d1944e0ea909df13ddd50ada228c760dc73e244244fc0d2fd83"
+        }
+      ]
+    },
+    "models/A/MLP/lead2.weights.h5": {
+      "sha256": "d613fd0a810bfbc0e2fa9f69a21c16ceb87553f55d09fa8f267053ddfc63f0df",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/0185ce03e4476c9b5fa323031f75087844e49d99355dc0abad132f1271dbee45.weights.h5",
+          "sha256": "d613fd0a810bfbc0e2fa9f69a21c16ceb87553f55d09fa8f267053ddfc63f0df"
+        }
+      ]
+    },
+    "models/A/MLP/lead3.json": {
+      "sha256": "45be4d9a5a9772464c5caaa09610d66e6a579655b7d750fd035dc7b46d6a4983",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/9c8e943f0c3483564c5d177513bc3fd08b44b9b56c6eb72e30c33cbb7db6c321.json",
+          "sha256": "45be4d9a5a9772464c5caaa09610d66e6a579655b7d750fd035dc7b46d6a4983"
+        }
+      ]
+    },
+    "models/A/MLP/lead3.npz": {
+      "sha256": "910a6b0cfeff333c7b256cc91730fc8a3af2a7904a7f2b714e9e40989dc6bfba",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/9c8e943f0c3483564c5d177513bc3fd08b44b9b56c6eb72e30c33cbb7db6c321.npz",
+          "sha256": "910a6b0cfeff333c7b256cc91730fc8a3af2a7904a7f2b714e9e40989dc6bfba"
+        }
+      ]
+    },
+    "models/A/MLP/lead3.weights.h5": {
+      "sha256": "641c11b23a7df464703cb92b15af3f61261c9b1eddabc8835219199bb474723f",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/9c8e943f0c3483564c5d177513bc3fd08b44b9b56c6eb72e30c33cbb7db6c321.weights.h5",
+          "sha256": "641c11b23a7df464703cb92b15af3f61261c9b1eddabc8835219199bb474723f"
+        }
+      ]
+    },
+    "models/A/MLP/lead4.json": {
+      "sha256": "51c2973dbb9392549f5b9d323e2abbf650d70ad86a0907c26b8d0051d22f4567",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/ce79597b62e54c9db17357dcebd05e426f4fa46abbe08670e42dac69fbb2b55d.json",
+          "sha256": "51c2973dbb9392549f5b9d323e2abbf650d70ad86a0907c26b8d0051d22f4567"
+        }
+      ]
+    },
+    "models/A/MLP/lead4.npz": {
+      "sha256": "16fee60d062d40434c4f361283880b13fa196e5a1967826ea2771ae68abb56b1",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/ce79597b62e54c9db17357dcebd05e426f4fa46abbe08670e42dac69fbb2b55d.npz",
+          "sha256": "16fee60d062d40434c4f361283880b13fa196e5a1967826ea2771ae68abb56b1"
+        }
+      ]
+    },
+    "models/A/MLP/lead4.weights.h5": {
+      "sha256": "b61d3c229aa52c8aa665aa48daa998b2d7f6112cc16cf2b3467dff0458c72cab",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/ce79597b62e54c9db17357dcebd05e426f4fa46abbe08670e42dac69fbb2b55d.weights.h5",
+          "sha256": "b61d3c229aa52c8aa665aa48daa998b2d7f6112cc16cf2b3467dff0458c72cab"
+        }
+      ]
+    },
+    "models/A/MLP/lead5.json": {
+      "sha256": "6c85c24eb70f703adbeeb4fc8db00bcbd5b8a0c2703c06a36513e59d9cfa002e",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/c484de954a7e1793768909183ecaab071f0360798f22fae6beda9f0d60b9b2b2.json",
+          "sha256": "6c85c24eb70f703adbeeb4fc8db00bcbd5b8a0c2703c06a36513e59d9cfa002e"
+        }
+      ]
+    },
+    "models/A/MLP/lead5.npz": {
+      "sha256": "89806edb4c2f6685f511efa3f0161142b4495d5c29833827eb1b4e6cadf33bff",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/c484de954a7e1793768909183ecaab071f0360798f22fae6beda9f0d60b9b2b2.npz",
+          "sha256": "89806edb4c2f6685f511efa3f0161142b4495d5c29833827eb1b4e6cadf33bff"
+        }
+      ]
+    },
+    "models/A/MLP/lead5.weights.h5": {
+      "sha256": "4a4d18643c2951eecdd996ac9c791f0c7f5397c5dab74a46cc740042ae2069f1",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/c484de954a7e1793768909183ecaab071f0360798f22fae6beda9f0d60b9b2b2.weights.h5",
+          "sha256": "4a4d18643c2951eecdd996ac9c791f0c7f5397c5dab74a46cc740042ae2069f1"
+        }
+      ]
+    },
+    "models/A/MLP/lead6.json": {
+      "sha256": "3a4666c58b5319975ac29b4008df4dd0c3334f197dbb942e90508a76dafd5f52",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/17aa26793809c0d48f7001505503ab59ad712585acd494cf0b346e04b54e1641.json",
+          "sha256": "3a4666c58b5319975ac29b4008df4dd0c3334f197dbb942e90508a76dafd5f52"
+        }
+      ]
+    },
+    "models/A/MLP/lead6.npz": {
+      "sha256": "7a5bf5d172116cdfecec325079bd1fd749779354ce323c35d988a38c7237f91f",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/17aa26793809c0d48f7001505503ab59ad712585acd494cf0b346e04b54e1641.npz",
+          "sha256": "7a5bf5d172116cdfecec325079bd1fd749779354ce323c35d988a38c7237f91f"
+        }
+      ]
+    },
+    "models/A/MLP/lead6.weights.h5": {
+      "sha256": "bb1629f3ce3d338add327d7f228115694cab76bfb6fb9f3058fd8249912b8a7b",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/17aa26793809c0d48f7001505503ab59ad712585acd494cf0b346e04b54e1641.weights.h5",
+          "sha256": "bb1629f3ce3d338add327d7f228115694cab76bfb6fb9f3058fd8249912b8a7b"
+        }
+      ]
+    },
+    "models/A/MLP/lead7.json": {
+      "sha256": "ced2a7db1be12eaa52b21e8fb695c9a6b47bbdabfe30861e2fac50b1966b7d4f",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/9b23c44734a477c68f0c9b955467212e0b4bfab2de8d71227779b4fe398dcb97.json",
+          "sha256": "ced2a7db1be12eaa52b21e8fb695c9a6b47bbdabfe30861e2fac50b1966b7d4f"
+        }
+      ]
+    },
+    "models/A/MLP/lead7.npz": {
+      "sha256": "25d05f43446318150557b4d5aae22958def39f896979400f85c7aa7a454ae096",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/9b23c44734a477c68f0c9b955467212e0b4bfab2de8d71227779b4fe398dcb97.npz",
+          "sha256": "25d05f43446318150557b4d5aae22958def39f896979400f85c7aa7a454ae096"
+        }
+      ]
+    },
+    "models/A/MLP/lead7.weights.h5": {
+      "sha256": "f061048fa92a1ff034103ac88aaf17fbeca6a61539e14a16f22c9cf5eb8f0b81",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/9b23c44734a477c68f0c9b955467212e0b4bfab2de8d71227779b4fe398dcb97.weights.h5",
+          "sha256": "f061048fa92a1ff034103ac88aaf17fbeca6a61539e14a16f22c9cf5eb8f0b81"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead1.json": {
+      "sha256": "4a97465d216c98d462c2911decd668d7d5363dba12f6ca86d8488ce5b06d643e",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/98c7752965aed162cc0be9774da1def07f73f5f549c97937028d4b0f6fe75dc9.json",
+          "sha256": "4a97465d216c98d462c2911decd668d7d5363dba12f6ca86d8488ce5b06d643e"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead1.npz": {
+      "sha256": "c440db8c7d0fb01c5620573a680308b38689b85bf318383d4644ef37e64843f1",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/98c7752965aed162cc0be9774da1def07f73f5f549c97937028d4b0f6fe75dc9.npz",
+          "sha256": "c440db8c7d0fb01c5620573a680308b38689b85bf318383d4644ef37e64843f1"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead1.weights.h5": {
+      "sha256": "90f444eb9fd90456040a38192ac8b42a0421917cf6c22efac51adc25b5e67be5",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/98c7752965aed162cc0be9774da1def07f73f5f549c97937028d4b0f6fe75dc9.weights.h5",
+          "sha256": "90f444eb9fd90456040a38192ac8b42a0421917cf6c22efac51adc25b5e67be5"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead2.json": {
+      "sha256": "628455941a6f3850f17385821e25c03c1c8b7c464173f26f8549821d0761ba18",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/42076334273e42325b57aeb53d408c133717841b4f48cfac8542e4422b3f36b3.json",
+          "sha256": "628455941a6f3850f17385821e25c03c1c8b7c464173f26f8549821d0761ba18"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead2.npz": {
+      "sha256": "0240da5499c7edbef0cdc60e02f98a75811100f3bfc030d0a2fa77e0eff704de",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/42076334273e42325b57aeb53d408c133717841b4f48cfac8542e4422b3f36b3.npz",
+          "sha256": "0240da5499c7edbef0cdc60e02f98a75811100f3bfc030d0a2fa77e0eff704de"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead2.weights.h5": {
+      "sha256": "d735c8d68f8341b98cf0d70bcd1dbb9daae96f4174ceec52563a83f267199b91",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/42076334273e42325b57aeb53d408c133717841b4f48cfac8542e4422b3f36b3.weights.h5",
+          "sha256": "d735c8d68f8341b98cf0d70bcd1dbb9daae96f4174ceec52563a83f267199b91"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead3.json": {
+      "sha256": "f6149a45a6f7b342979c1c979d21db4d805f594d5e7f0e02c8182e303383e779",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/0a4d088b97b6bfce6c65c8257d65d541420dd6b81cf96ce9c92012445793d2df.json",
+          "sha256": "f6149a45a6f7b342979c1c979d21db4d805f594d5e7f0e02c8182e303383e779"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead3.npz": {
+      "sha256": "3799b9696856d632b51426d05ddda0e1ade4efe604e91de78d44b1d1fffbbd8d",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/0a4d088b97b6bfce6c65c8257d65d541420dd6b81cf96ce9c92012445793d2df.npz",
+          "sha256": "3799b9696856d632b51426d05ddda0e1ade4efe604e91de78d44b1d1fffbbd8d"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead3.weights.h5": {
+      "sha256": "68af6134dd8af3e6c5d1fd1f4c4bf8436e81658089107a09d7e31d1ee40b527c",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/0a4d088b97b6bfce6c65c8257d65d541420dd6b81cf96ce9c92012445793d2df.weights.h5",
+          "sha256": "68af6134dd8af3e6c5d1fd1f4c4bf8436e81658089107a09d7e31d1ee40b527c"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead4.json": {
+      "sha256": "3aca3fa983eed2f4fbda43dc04fd728faaeb1347cb7e98a32b0cc2b1c7bf95ab",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/e564752d2e8c5e39c1d62994e67287662c99907f51fabd8607154e4cbc63dfa5.json",
+          "sha256": "3aca3fa983eed2f4fbda43dc04fd728faaeb1347cb7e98a32b0cc2b1c7bf95ab"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead4.npz": {
+      "sha256": "9d71f9c6bbbc09abccf1d1261429adf5a3d37ab4d3c736dd337f3de37532c7cf",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/e564752d2e8c5e39c1d62994e67287662c99907f51fabd8607154e4cbc63dfa5.npz",
+          "sha256": "9d71f9c6bbbc09abccf1d1261429adf5a3d37ab4d3c736dd337f3de37532c7cf"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead4.weights.h5": {
+      "sha256": "f5cb50107311e23cfd2cf70b357f58b456d8669042ca88086f91c1bc56c6388a",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/e564752d2e8c5e39c1d62994e67287662c99907f51fabd8607154e4cbc63dfa5.weights.h5",
+          "sha256": "f5cb50107311e23cfd2cf70b357f58b456d8669042ca88086f91c1bc56c6388a"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead5.json": {
+      "sha256": "12924cb7068868af7cd9b78fdf7c5073d002f7c8ebd0e431bd74a2f1c9695c9f",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/1ecf98f737eb6f49f5de786ad893c71230a10e08c2cd25476bda10ab67d04d7d.json",
+          "sha256": "12924cb7068868af7cd9b78fdf7c5073d002f7c8ebd0e431bd74a2f1c9695c9f"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead5.npz": {
+      "sha256": "8dd23d5a916cc5c663d7c0ede746565df829943c3be725ee7ae0dc20c14a7f1e",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/1ecf98f737eb6f49f5de786ad893c71230a10e08c2cd25476bda10ab67d04d7d.npz",
+          "sha256": "8dd23d5a916cc5c663d7c0ede746565df829943c3be725ee7ae0dc20c14a7f1e"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead5.weights.h5": {
+      "sha256": "a287aba4d996198564e3eda4f9f9d39bb3aa50eba41e45c836b3103ecd307c6a",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/1ecf98f737eb6f49f5de786ad893c71230a10e08c2cd25476bda10ab67d04d7d.weights.h5",
+          "sha256": "a287aba4d996198564e3eda4f9f9d39bb3aa50eba41e45c836b3103ecd307c6a"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead6.json": {
+      "sha256": "273bd4dbbf270335d45d914d8ea0c98184e540a88fb68b69349b7df75f8b6e26",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/4bb4be0e6ee931240a09bfc3b17c9888505b28f076dcc73329da183e182139cf.json",
+          "sha256": "273bd4dbbf270335d45d914d8ea0c98184e540a88fb68b69349b7df75f8b6e26"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead6.npz": {
+      "sha256": "b15857ff2a4be2a4408b5ae6e4bc1155e2d152bfa715ff7b970a4acb4e5fd9fb",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/4bb4be0e6ee931240a09bfc3b17c9888505b28f076dcc73329da183e182139cf.npz",
+          "sha256": "b15857ff2a4be2a4408b5ae6e4bc1155e2d152bfa715ff7b970a4acb4e5fd9fb"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead6.weights.h5": {
+      "sha256": "e87c1c1ba1e064e40c35507b0b9c9c5f4b912905b01ed7b951ea5f008a733ebc",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/4bb4be0e6ee931240a09bfc3b17c9888505b28f076dcc73329da183e182139cf.weights.h5",
+          "sha256": "e87c1c1ba1e064e40c35507b0b9c9c5f4b912905b01ed7b951ea5f008a733ebc"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead7.json": {
+      "sha256": "a50efee05931ef8533b71e37191d5b90a6b0fe3d58468e58c6c23f65077e9612",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/c7ab58ec4b0dcdeda3404832010a1d72222bcfe2d6bc989f6bf2610c76b0ee50.json",
+          "sha256": "a50efee05931ef8533b71e37191d5b90a6b0fe3d58468e58c6c23f65077e9612"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead7.npz": {
+      "sha256": "629b24b4e1d2282f743a24e4a21e5f4e1ca6341204181cb0750a7d91e8c521c4",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/c7ab58ec4b0dcdeda3404832010a1d72222bcfe2d6bc989f6bf2610c76b0ee50.npz",
+          "sha256": "629b24b4e1d2282f743a24e4a21e5f4e1ca6341204181cb0750a7d91e8c521c4"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead7.weights.h5": {
+      "sha256": "638e0becc96f75d0c8684a72a08e0024420b3a03fc4e5d1cb1452b8add12f92e",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/c7ab58ec4b0dcdeda3404832010a1d72222bcfe2d6bc989f6bf2610c76b0ee50.weights.h5",
+          "sha256": "638e0becc96f75d0c8684a72a08e0024420b3a03fc4e5d1cb1452b8add12f92e"
+        }
+      ]
+    },
+    "models/B/MLP/lead1.json": {
+      "sha256": "f809706564c41feb2b499b83ea1b149767338d7e87bdb9b3bf9b75b57aba9844",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/85b43d98be8aa39189ab874dad2deef0dfbc669c7b25130511caa0f4120ef2d0.json",
+          "sha256": "f809706564c41feb2b499b83ea1b149767338d7e87bdb9b3bf9b75b57aba9844"
+        }
+      ]
+    },
+    "models/B/MLP/lead1.npz": {
+      "sha256": "9f6e29bdf24b6cd56b55dd17b03ce1c6d258fde023e014f522b39850bbea9268",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/85b43d98be8aa39189ab874dad2deef0dfbc669c7b25130511caa0f4120ef2d0.npz",
+          "sha256": "9f6e29bdf24b6cd56b55dd17b03ce1c6d258fde023e014f522b39850bbea9268"
+        }
+      ]
+    },
+    "models/B/MLP/lead1.weights.h5": {
+      "sha256": "df6509c2e9337b444809cfafc969321c5f5033cc6876703afe828723b0b4cca2",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/85b43d98be8aa39189ab874dad2deef0dfbc669c7b25130511caa0f4120ef2d0.weights.h5",
+          "sha256": "df6509c2e9337b444809cfafc969321c5f5033cc6876703afe828723b0b4cca2"
+        }
+      ]
+    },
+    "models/B/MLP/lead2.json": {
+      "sha256": "c9e1b005cf5b4c2b3e5d897f7cd1b02747f2cbe0ae996a2b999b60fd0cbbe62d",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/e60fa7c20a9362d318ef8d36e1da530e86e55d7be1b2a19979282fe57dceafcb.json",
+          "sha256": "c9e1b005cf5b4c2b3e5d897f7cd1b02747f2cbe0ae996a2b999b60fd0cbbe62d"
+        }
+      ]
+    },
+    "models/B/MLP/lead2.npz": {
+      "sha256": "8db88f54da136a68b6ce6273ef823b1bd9c1690da02beeac483e8c17044a28bf",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/e60fa7c20a9362d318ef8d36e1da530e86e55d7be1b2a19979282fe57dceafcb.npz",
+          "sha256": "8db88f54da136a68b6ce6273ef823b1bd9c1690da02beeac483e8c17044a28bf"
+        }
+      ]
+    },
+    "models/B/MLP/lead2.weights.h5": {
+      "sha256": "86e0954a524aaa6aa3f15b33ae765fb86f822d83c5d7b562d2056ea2d4b8feeb",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/e60fa7c20a9362d318ef8d36e1da530e86e55d7be1b2a19979282fe57dceafcb.weights.h5",
+          "sha256": "86e0954a524aaa6aa3f15b33ae765fb86f822d83c5d7b562d2056ea2d4b8feeb"
+        }
+      ]
+    },
+    "models/B/MLP/lead3.json": {
+      "sha256": "f7f90277469a667efeb0a68a947ba38b18c55c8ad396e43b20886e4cebcb1030",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/369651bf422cd02af35d81ff1a466bbb9e54397357dde68577f66d1fc2f13995.json",
+          "sha256": "f7f90277469a667efeb0a68a947ba38b18c55c8ad396e43b20886e4cebcb1030"
+        }
+      ]
+    },
+    "models/B/MLP/lead3.npz": {
+      "sha256": "c25ed2ddda1843d2804e3bdf5683d728d57f914d0669f9c86823d8b504503777",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/369651bf422cd02af35d81ff1a466bbb9e54397357dde68577f66d1fc2f13995.npz",
+          "sha256": "c25ed2ddda1843d2804e3bdf5683d728d57f914d0669f9c86823d8b504503777"
+        }
+      ]
+    },
+    "models/B/MLP/lead3.weights.h5": {
+      "sha256": "f7f5381c7bc993282476a696e36b5a068ce2c83e85ce6320e9cd5bc382d12101",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/369651bf422cd02af35d81ff1a466bbb9e54397357dde68577f66d1fc2f13995.weights.h5",
+          "sha256": "f7f5381c7bc993282476a696e36b5a068ce2c83e85ce6320e9cd5bc382d12101"
+        }
+      ]
+    },
+    "models/B/MLP/lead4.json": {
+      "sha256": "e8e0f46459dfda51e94f52d83bd9696e8e0177dc01731a65254875710b67b9c6",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/4bbbf7db876379803ac6af2943ee6f2a17120e1c09d2f5a9d1933ecbc9f1b831.json",
+          "sha256": "e8e0f46459dfda51e94f52d83bd9696e8e0177dc01731a65254875710b67b9c6"
+        }
+      ]
+    },
+    "models/B/MLP/lead4.npz": {
+      "sha256": "95fcbf036e20fb4ba77985a1c886690d463c26efb217ea8e9b7b3fb470ba2916",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/4bbbf7db876379803ac6af2943ee6f2a17120e1c09d2f5a9d1933ecbc9f1b831.npz",
+          "sha256": "95fcbf036e20fb4ba77985a1c886690d463c26efb217ea8e9b7b3fb470ba2916"
+        }
+      ]
+    },
+    "models/B/MLP/lead4.weights.h5": {
+      "sha256": "3aed93e1744a3c8b419a80f1391390ae32ac1ae67dd5879d6c6ef5d661f476d7",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/4bbbf7db876379803ac6af2943ee6f2a17120e1c09d2f5a9d1933ecbc9f1b831.weights.h5",
+          "sha256": "3aed93e1744a3c8b419a80f1391390ae32ac1ae67dd5879d6c6ef5d661f476d7"
+        }
+      ]
+    },
+    "models/B/MLP/lead5.json": {
+      "sha256": "b93a89b420bc3273706417840e5a002efe3633b3b42598f0af173e4de2e1b827",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/6208b48fec3c38a543e0bd22391b39d274d63455e0b0e42a4cd899c64002c996.json",
+          "sha256": "b93a89b420bc3273706417840e5a002efe3633b3b42598f0af173e4de2e1b827"
+        }
+      ]
+    },
+    "models/B/MLP/lead5.npz": {
+      "sha256": "c73c2a0fa241e83a71df9d7dc8c8ed01eeb2d27cd42d00ba8012b76b92d490df",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/6208b48fec3c38a543e0bd22391b39d274d63455e0b0e42a4cd899c64002c996.npz",
+          "sha256": "c73c2a0fa241e83a71df9d7dc8c8ed01eeb2d27cd42d00ba8012b76b92d490df"
+        }
+      ]
+    },
+    "models/B/MLP/lead5.weights.h5": {
+      "sha256": "56962ec4a100c8d838883812d91a6165abf3e9c82fcd202cfc640055c6c6ab16",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/6208b48fec3c38a543e0bd22391b39d274d63455e0b0e42a4cd899c64002c996.weights.h5",
+          "sha256": "56962ec4a100c8d838883812d91a6165abf3e9c82fcd202cfc640055c6c6ab16"
+        }
+      ]
+    },
+    "models/B/MLP/lead6.json": {
+      "sha256": "14d8e29f954d71223b8d9a7b9027b4c15c712ed8558bb68d716a43414c999e11",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/963c415ec448eb0b93a2100121e0fc0772770c9630d2354bfa733f487533f8f2.json",
+          "sha256": "14d8e29f954d71223b8d9a7b9027b4c15c712ed8558bb68d716a43414c999e11"
+        }
+      ]
+    },
+    "models/B/MLP/lead6.npz": {
+      "sha256": "5212e2adaba6291894487720418c7bdd498608fcc31443b7993eb8c2eace1946",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/963c415ec448eb0b93a2100121e0fc0772770c9630d2354bfa733f487533f8f2.npz",
+          "sha256": "5212e2adaba6291894487720418c7bdd498608fcc31443b7993eb8c2eace1946"
+        }
+      ]
+    },
+    "models/B/MLP/lead6.weights.h5": {
+      "sha256": "1d3d82b1045c3fb4d302fe276f28ffae24622a92830c6c23f89c28fd890b3aab",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/963c415ec448eb0b93a2100121e0fc0772770c9630d2354bfa733f487533f8f2.weights.h5",
+          "sha256": "1d3d82b1045c3fb4d302fe276f28ffae24622a92830c6c23f89c28fd890b3aab"
+        }
+      ]
+    },
+    "models/B/MLP/lead7.json": {
+      "sha256": "745e3e04739e88a9066c3e45d6f684edad6734ce618a613a79f2103f5528b975",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/814cf69903acab3b62d1f33254a9246a8feccc15319320848e3aaaf14a005f1e.json",
+          "sha256": "745e3e04739e88a9066c3e45d6f684edad6734ce618a613a79f2103f5528b975"
+        }
+      ]
+    },
+    "models/B/MLP/lead7.npz": {
+      "sha256": "0058e1fa54ee41dbcfa0368b97bdff81800ccd9035fc5a3463fd61f3da142355",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/814cf69903acab3b62d1f33254a9246a8feccc15319320848e3aaaf14a005f1e.npz",
+          "sha256": "0058e1fa54ee41dbcfa0368b97bdff81800ccd9035fc5a3463fd61f3da142355"
+        }
+      ]
+    },
+    "models/B/MLP/lead7.weights.h5": {
+      "sha256": "8887fe65c9a29ba4046dba5678e782993740c70c87ac2328cdce19bc737dcfc1",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/814cf69903acab3b62d1f33254a9246a8feccc15319320848e3aaaf14a005f1e.weights.h5",
+          "sha256": "8887fe65c9a29ba4046dba5678e782993740c70c87ac2328cdce19bc737dcfc1"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead1.json": {
+      "sha256": "9b15b9b9bf5162387d33e672730ebaeaabc22a849bdd2952d51d3153e0c82655",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/655aeabf9fdb70a4d6d05e38ca0c27b2cb2e6498a8518c6af0c6276585d1dba8.json",
+          "sha256": "9b15b9b9bf5162387d33e672730ebaeaabc22a849bdd2952d51d3153e0c82655"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead1.npz": {
+      "sha256": "9b2b3508b9ae4eea0e96e34e60a515226290e5553730386ebbe733aff276d504",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/655aeabf9fdb70a4d6d05e38ca0c27b2cb2e6498a8518c6af0c6276585d1dba8.npz",
+          "sha256": "9b2b3508b9ae4eea0e96e34e60a515226290e5553730386ebbe733aff276d504"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead1.weights.h5": {
+      "sha256": "beb375883f4e3411c4752821c59d9426d6da387b89636bda67c73c77224358ff",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/655aeabf9fdb70a4d6d05e38ca0c27b2cb2e6498a8518c6af0c6276585d1dba8.weights.h5",
+          "sha256": "beb375883f4e3411c4752821c59d9426d6da387b89636bda67c73c77224358ff"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead2.json": {
+      "sha256": "909096cab43338657b3262d1222b84cd02e921e31e175611c095689b7d6d2243",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/4df7f5e00bd60518a63d1838c7dd14b4d8d69ed4cbbefe8649308bd5cf9a8e55.json",
+          "sha256": "909096cab43338657b3262d1222b84cd02e921e31e175611c095689b7d6d2243"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead2.npz": {
+      "sha256": "8cda6ee9c56a4c0bc7ffa845258ad6149fe4ad262d3a96d02dc5e12dc7dc1182",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/4df7f5e00bd60518a63d1838c7dd14b4d8d69ed4cbbefe8649308bd5cf9a8e55.npz",
+          "sha256": "8cda6ee9c56a4c0bc7ffa845258ad6149fe4ad262d3a96d02dc5e12dc7dc1182"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead2.weights.h5": {
+      "sha256": "c50c227c6829212532df199e8db94d5d6b376519b8f05068767dbf109ff40396",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/4df7f5e00bd60518a63d1838c7dd14b4d8d69ed4cbbefe8649308bd5cf9a8e55.weights.h5",
+          "sha256": "c50c227c6829212532df199e8db94d5d6b376519b8f05068767dbf109ff40396"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead3.json": {
+      "sha256": "4df40180a70d89a000c74c51fa4ee760b7fcc8219579d0211c089812be1bf1cb",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/67841e280cf1d3090db5ee0cc7b011b06d632c558d7d6bce88aa8ac7c1b0b9f7.json",
+          "sha256": "4df40180a70d89a000c74c51fa4ee760b7fcc8219579d0211c089812be1bf1cb"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead3.npz": {
+      "sha256": "a7e7a9938a1e7ac1377cc24fee40fa83d79e3e4e665a457b44f106c49fec8f79",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/67841e280cf1d3090db5ee0cc7b011b06d632c558d7d6bce88aa8ac7c1b0b9f7.npz",
+          "sha256": "a7e7a9938a1e7ac1377cc24fee40fa83d79e3e4e665a457b44f106c49fec8f79"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead3.weights.h5": {
+      "sha256": "84206aa7b2b2323eb07ea8ba3681c84d1d2dbcf1f378f5d7c3ac2ded416b2e8d",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/67841e280cf1d3090db5ee0cc7b011b06d632c558d7d6bce88aa8ac7c1b0b9f7.weights.h5",
+          "sha256": "84206aa7b2b2323eb07ea8ba3681c84d1d2dbcf1f378f5d7c3ac2ded416b2e8d"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead4.json": {
+      "sha256": "c21963450da7e0207856c82e2505bebd798f0bb87ee1fed99162b85a4c9bd316",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/15428d6f611af1b50eacd940e1b43cb0b00d57f1f3ebd8a052164930b55956da.json",
+          "sha256": "c21963450da7e0207856c82e2505bebd798f0bb87ee1fed99162b85a4c9bd316"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead4.npz": {
+      "sha256": "a93acf71e67df4337f10cd93b0750014dcdf1f314b4ba68a751b0ef439df0b4f",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/15428d6f611af1b50eacd940e1b43cb0b00d57f1f3ebd8a052164930b55956da.npz",
+          "sha256": "a93acf71e67df4337f10cd93b0750014dcdf1f314b4ba68a751b0ef439df0b4f"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead4.weights.h5": {
+      "sha256": "513cc36fe2e2f6298b0088c1843657d5c33ef74f289a013f2dd8f3f6d08dbcb5",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/15428d6f611af1b50eacd940e1b43cb0b00d57f1f3ebd8a052164930b55956da.weights.h5",
+          "sha256": "513cc36fe2e2f6298b0088c1843657d5c33ef74f289a013f2dd8f3f6d08dbcb5"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead5.json": {
+      "sha256": "7a2d9477f7fd7c2200f35e6a028175e2e1ba4b630a85f98db2fbb49b061440fb",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/c8eb70025e002f0c3bc363dae513eb71d3ee792e56f1c6abaa69559f7dae8848.json",
+          "sha256": "7a2d9477f7fd7c2200f35e6a028175e2e1ba4b630a85f98db2fbb49b061440fb"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead5.npz": {
+      "sha256": "656ebc2bd5206ba132eb5f9eb19625426a48852fa11f4aed73d227ed9e0d65d4",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/c8eb70025e002f0c3bc363dae513eb71d3ee792e56f1c6abaa69559f7dae8848.npz",
+          "sha256": "656ebc2bd5206ba132eb5f9eb19625426a48852fa11f4aed73d227ed9e0d65d4"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead5.weights.h5": {
+      "sha256": "bfdbc74be14703d9741c1ce0dfd144ff5bd26d290fb9478e682e0b1acd256efd",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/c8eb70025e002f0c3bc363dae513eb71d3ee792e56f1c6abaa69559f7dae8848.weights.h5",
+          "sha256": "bfdbc74be14703d9741c1ce0dfd144ff5bd26d290fb9478e682e0b1acd256efd"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead6.json": {
+      "sha256": "caf920a3eb76209ba3c09cad69ba7f8e15eda9475ccfedd651ba8a2412e00434",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/d668bd6792b75ab8f1827cfef810504b28946efd7e012a5eb8ebcac5e33228b7.json",
+          "sha256": "caf920a3eb76209ba3c09cad69ba7f8e15eda9475ccfedd651ba8a2412e00434"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead6.npz": {
+      "sha256": "28276aaf66c45c138a86d924f4e2ccfda1241633d9b589d1dcdbb5b8fc96fd26",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/d668bd6792b75ab8f1827cfef810504b28946efd7e012a5eb8ebcac5e33228b7.npz",
+          "sha256": "28276aaf66c45c138a86d924f4e2ccfda1241633d9b589d1dcdbb5b8fc96fd26"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead6.weights.h5": {
+      "sha256": "804349bdf2ffab669bca5bdff3695e7c32f66e99b818ef93f7efb7484562feff",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/d668bd6792b75ab8f1827cfef810504b28946efd7e012a5eb8ebcac5e33228b7.weights.h5",
+          "sha256": "804349bdf2ffab669bca5bdff3695e7c32f66e99b818ef93f7efb7484562feff"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead7.json": {
+      "sha256": "26cb5e009462b81eb09904c4218aff67ea5c1d6ef54ef1179acfa79d003239b3",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/e053467cded0da265f910a5f2f3084c3e2538f13d2cca961faacd233fce0e228.json",
+          "sha256": "26cb5e009462b81eb09904c4218aff67ea5c1d6ef54ef1179acfa79d003239b3"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead7.npz": {
+      "sha256": "3556a6080a227531d5121f9a34a703b0c9683ffb7d9d1d53fe7eedab9b50b132",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/e053467cded0da265f910a5f2f3084c3e2538f13d2cca961faacd233fce0e228.npz",
+          "sha256": "3556a6080a227531d5121f9a34a703b0c9683ffb7d9d1d53fe7eedab9b50b132"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead7.weights.h5": {
+      "sha256": "eb5d69c24055a4f1d074b8fe47f3ee34531d7f2cfd73d0e9798d75c46aff6036",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/e053467cded0da265f910a5f2f3084c3e2538f13d2cca961faacd233fce0e228.weights.h5",
+          "sha256": "eb5d69c24055a4f1d074b8fe47f3ee34531d7f2cfd73d0e9798d75c46aff6036"
+        }
+      ]
+    },
+    "models/C/MLP/lead1.json": {
+      "sha256": "df57860bc01cb1886cec885d7d6a1749d65a1f8f1bc3269e8efd942703b53e84",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/6bc49401cd99a39c380baba7d97fd2b13ad2f0783caa1aa2e88ca8d802097aa9.json",
+          "sha256": "df57860bc01cb1886cec885d7d6a1749d65a1f8f1bc3269e8efd942703b53e84"
+        }
+      ]
+    },
+    "models/C/MLP/lead1.npz": {
+      "sha256": "add264277e3b15110fd35d358a068b2d565fcf678d9b5c07272bce5234fa3f9b",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/6bc49401cd99a39c380baba7d97fd2b13ad2f0783caa1aa2e88ca8d802097aa9.npz",
+          "sha256": "add264277e3b15110fd35d358a068b2d565fcf678d9b5c07272bce5234fa3f9b"
+        }
+      ]
+    },
+    "models/C/MLP/lead1.weights.h5": {
+      "sha256": "e6dc87867207f32b5644122874cfd556cbe1a4dd9c674e5b7a4be3c229cbd653",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/6bc49401cd99a39c380baba7d97fd2b13ad2f0783caa1aa2e88ca8d802097aa9.weights.h5",
+          "sha256": "e6dc87867207f32b5644122874cfd556cbe1a4dd9c674e5b7a4be3c229cbd653"
+        }
+      ]
+    },
+    "models/C/MLP/lead2.json": {
+      "sha256": "5617e6e428e7f71ae94581b47678fd1ef225d3a7dd236f290e0500b9d9a230c2",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/6fe5a792f1d6d54cb90643180987fa37fda3f5604b5c7933486e30bf4d388a0a.json",
+          "sha256": "5617e6e428e7f71ae94581b47678fd1ef225d3a7dd236f290e0500b9d9a230c2"
+        }
+      ]
+    },
+    "models/C/MLP/lead2.npz": {
+      "sha256": "6b6c9131e2ea7e555aa09376d19087c05804e2c63fae26609642e1e7a3e501df",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/6fe5a792f1d6d54cb90643180987fa37fda3f5604b5c7933486e30bf4d388a0a.npz",
+          "sha256": "6b6c9131e2ea7e555aa09376d19087c05804e2c63fae26609642e1e7a3e501df"
+        }
+      ]
+    },
+    "models/C/MLP/lead2.weights.h5": {
+      "sha256": "f09f4ff3cf4757aa455b3419cb6d589ab8060f3f3ee9a4e87056ebd04a9b22b8",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/6fe5a792f1d6d54cb90643180987fa37fda3f5604b5c7933486e30bf4d388a0a.weights.h5",
+          "sha256": "f09f4ff3cf4757aa455b3419cb6d589ab8060f3f3ee9a4e87056ebd04a9b22b8"
+        }
+      ]
+    },
+    "models/C/MLP/lead3.json": {
+      "sha256": "f2fa9860ed2f357f08b4e302d1d787ca142149748408e29cfa6e7194c729fa29",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/10340df50d4ebd421eed3ec0f200bae30cc9554dfa366776c8b954af038f5b5b.json",
+          "sha256": "f2fa9860ed2f357f08b4e302d1d787ca142149748408e29cfa6e7194c729fa29"
+        }
+      ]
+    },
+    "models/C/MLP/lead3.npz": {
+      "sha256": "d680663289bd9db038adab76e872515c0b6eab721a336fbda0dd7d84343646af",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/10340df50d4ebd421eed3ec0f200bae30cc9554dfa366776c8b954af038f5b5b.npz",
+          "sha256": "d680663289bd9db038adab76e872515c0b6eab721a336fbda0dd7d84343646af"
+        }
+      ]
+    },
+    "models/C/MLP/lead3.weights.h5": {
+      "sha256": "63b5129310747b0a0a34f384e458db6d0e78ca87f7b87ea085576c6302f7f48f",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/10340df50d4ebd421eed3ec0f200bae30cc9554dfa366776c8b954af038f5b5b.weights.h5",
+          "sha256": "63b5129310747b0a0a34f384e458db6d0e78ca87f7b87ea085576c6302f7f48f"
+        }
+      ]
+    },
+    "models/C/MLP/lead4.json": {
+      "sha256": "0aff82e3e38593c63c0b2e5f4a2940b35b745f7088515526b27b60490946feb4",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/504a69a39f83d53df113f9c2718ec63b41793587eb15f9221e06cfffa5de743b.json",
+          "sha256": "0aff82e3e38593c63c0b2e5f4a2940b35b745f7088515526b27b60490946feb4"
+        }
+      ]
+    },
+    "models/C/MLP/lead4.npz": {
+      "sha256": "f5701268f40d09ec5d7a203aafe3ceb2521a7ce0d6a431dc2c39bd7d66861d83",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/504a69a39f83d53df113f9c2718ec63b41793587eb15f9221e06cfffa5de743b.npz",
+          "sha256": "f5701268f40d09ec5d7a203aafe3ceb2521a7ce0d6a431dc2c39bd7d66861d83"
+        }
+      ]
+    },
+    "models/C/MLP/lead4.weights.h5": {
+      "sha256": "6c2a388b68fdfb28c3e506758f044ff51a0de55530068deef4b553ed0baeddd2",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/504a69a39f83d53df113f9c2718ec63b41793587eb15f9221e06cfffa5de743b.weights.h5",
+          "sha256": "6c2a388b68fdfb28c3e506758f044ff51a0de55530068deef4b553ed0baeddd2"
+        }
+      ]
+    },
+    "models/C/MLP/lead5.json": {
+      "sha256": "8abe8f50f617805dbcbc398e1e523239ccf18980f9f07fcf3d38719fded2efb4",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/17e09cd19f4e2ea454f690b2cd962e366cdb23b1d60e7058ff1d943fe4bea234.json",
+          "sha256": "8abe8f50f617805dbcbc398e1e523239ccf18980f9f07fcf3d38719fded2efb4"
+        }
+      ]
+    },
+    "models/C/MLP/lead5.npz": {
+      "sha256": "cac939c369fc126ae0abea20fedb6565fe73158ece968dbd9bcce5f65b6fd8d7",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/17e09cd19f4e2ea454f690b2cd962e366cdb23b1d60e7058ff1d943fe4bea234.npz",
+          "sha256": "cac939c369fc126ae0abea20fedb6565fe73158ece968dbd9bcce5f65b6fd8d7"
+        }
+      ]
+    },
+    "models/C/MLP/lead5.weights.h5": {
+      "sha256": "abfd9f7755286cc65f29ab92a612b131ce11bc7ce64dc9d4d5ec789e4e678766",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/17e09cd19f4e2ea454f690b2cd962e366cdb23b1d60e7058ff1d943fe4bea234.weights.h5",
+          "sha256": "abfd9f7755286cc65f29ab92a612b131ce11bc7ce64dc9d4d5ec789e4e678766"
+        }
+      ]
+    },
+    "models/C/MLP/lead6.json": {
+      "sha256": "66384d55749d57c16d4d1ca49231c10cbfdf89e998455b1113a26cfe8238fe3c",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/949a7dedc3a446e09f4a1f5d0a3889a68765adcc11d574af9c8e33b77335bf65.json",
+          "sha256": "66384d55749d57c16d4d1ca49231c10cbfdf89e998455b1113a26cfe8238fe3c"
+        }
+      ]
+    },
+    "models/C/MLP/lead6.npz": {
+      "sha256": "250655e0b081e7f9d3ab1af7d815aa8b6d75fcf7393a56e121d399195fa2bddc",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/949a7dedc3a446e09f4a1f5d0a3889a68765adcc11d574af9c8e33b77335bf65.npz",
+          "sha256": "250655e0b081e7f9d3ab1af7d815aa8b6d75fcf7393a56e121d399195fa2bddc"
+        }
+      ]
+    },
+    "models/C/MLP/lead6.weights.h5": {
+      "sha256": "032bc75eebf57b207ba006056a3309b79adb143b4665a707f3a1293894ba58f8",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/949a7dedc3a446e09f4a1f5d0a3889a68765adcc11d574af9c8e33b77335bf65.weights.h5",
+          "sha256": "032bc75eebf57b207ba006056a3309b79adb143b4665a707f3a1293894ba58f8"
+        }
+      ]
+    },
+    "models/C/MLP/lead7.json": {
+      "sha256": "4e50402635262f33ee709b4aa3525d6d7d0a6952d7690beb6d8734897ced79c4",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/22a95191ee47382a4b0bfb4d7141d4aee8e23896715650dc5f2c97d577950906.json",
+          "sha256": "4e50402635262f33ee709b4aa3525d6d7d0a6952d7690beb6d8734897ced79c4"
+        }
+      ]
+    },
+    "models/C/MLP/lead7.npz": {
+      "sha256": "21a2d6eca5893d83ea4513f0aca5092d4ea8d4d4ebc8e3a6a43a13522d9facfc",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/22a95191ee47382a4b0bfb4d7141d4aee8e23896715650dc5f2c97d577950906.npz",
+          "sha256": "21a2d6eca5893d83ea4513f0aca5092d4ea8d4d4ebc8e3a6a43a13522d9facfc"
+        }
+      ]
+    },
+    "models/C/MLP/lead7.weights.h5": {
+      "sha256": "7f6c6ed200572a1802af8e55412c7bf388cb171c363a13d01b6b6c9ef4e852dc",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/22a95191ee47382a4b0bfb4d7141d4aee8e23896715650dc5f2c97d577950906.weights.h5",
+          "sha256": "7f6c6ed200572a1802af8e55412c7bf388cb171c363a13d01b6b6c9ef4e852dc"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead1.json": {
+      "sha256": "128f4bf36520dce74c09e9e1717919263774d13206fd2612066473ae5154d5ef",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/c9743da3381fdaf6f013d7cdea3ad61d20ad17699ceb354d785089112b1ee133.json",
+          "sha256": "128f4bf36520dce74c09e9e1717919263774d13206fd2612066473ae5154d5ef"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead1.npz": {
+      "sha256": "03f10e1bc07df8bb1db39d9b876386f3ffae03fed5da58fb1531b41602effb9b",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/c9743da3381fdaf6f013d7cdea3ad61d20ad17699ceb354d785089112b1ee133.npz",
+          "sha256": "03f10e1bc07df8bb1db39d9b876386f3ffae03fed5da58fb1531b41602effb9b"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead1.weights.h5": {
+      "sha256": "71f65288272aac50e078b62978e3bc32a247a073a9ae7bb3f9f8fb50bd126999",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/c9743da3381fdaf6f013d7cdea3ad61d20ad17699ceb354d785089112b1ee133.weights.h5",
+          "sha256": "71f65288272aac50e078b62978e3bc32a247a073a9ae7bb3f9f8fb50bd126999"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead2.json": {
+      "sha256": "20e2f8af08b2b0591a6c0a79354b39310c8fe6047e2bba6289d23871cc13f82f",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/d1ccb0bf1a57add3c6c47f88259d7a9d25956cf6ea13c86eb92f38bfab9abe60.json",
+          "sha256": "20e2f8af08b2b0591a6c0a79354b39310c8fe6047e2bba6289d23871cc13f82f"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead2.npz": {
+      "sha256": "4ea819a246bd0774731c57c0b2e6c6dea1a937ae17715eb2f6e69e477ed2dd93",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/d1ccb0bf1a57add3c6c47f88259d7a9d25956cf6ea13c86eb92f38bfab9abe60.npz",
+          "sha256": "4ea819a246bd0774731c57c0b2e6c6dea1a937ae17715eb2f6e69e477ed2dd93"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead2.weights.h5": {
+      "sha256": "51f48d73af261514f5e507d0d8d360628b3e485e0757df1f79054d6030d0a0f6",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/d1ccb0bf1a57add3c6c47f88259d7a9d25956cf6ea13c86eb92f38bfab9abe60.weights.h5",
+          "sha256": "51f48d73af261514f5e507d0d8d360628b3e485e0757df1f79054d6030d0a0f6"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead3.json": {
+      "sha256": "9ec01d27fe4a3333d5d6869a23125831b59199041cb1cacb55cdca5a21c883bd",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/dae54c8934384d31b7718a4b0494321f467118e8965c7905c087b2d5e81d4625.json",
+          "sha256": "9ec01d27fe4a3333d5d6869a23125831b59199041cb1cacb55cdca5a21c883bd"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead3.npz": {
+      "sha256": "63fadf59082924883e0d24264480ee81c79382943d777e22f4a9a92ed32023f2",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/dae54c8934384d31b7718a4b0494321f467118e8965c7905c087b2d5e81d4625.npz",
+          "sha256": "63fadf59082924883e0d24264480ee81c79382943d777e22f4a9a92ed32023f2"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead3.weights.h5": {
+      "sha256": "b50bdd9a16afead67db7007c57f8ff38b41fb2448384ac45792723e146925211",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/dae54c8934384d31b7718a4b0494321f467118e8965c7905c087b2d5e81d4625.weights.h5",
+          "sha256": "b50bdd9a16afead67db7007c57f8ff38b41fb2448384ac45792723e146925211"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead4.json": {
+      "sha256": "bc9d3395ec41fb007ff4a4ec20178de8c257553eb332d7333126b64325d9b6e5",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/fcda5fdf2f3cdc1d9f744b4e928b1dcd3f72b5aa0360a9a8df813fc65299bf38.json",
+          "sha256": "bc9d3395ec41fb007ff4a4ec20178de8c257553eb332d7333126b64325d9b6e5"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead4.npz": {
+      "sha256": "4242f19f0d4ddc6c844217b6a211990ee3e70f0d9c0b18d5e6ff8ba9ec53f1ee",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/fcda5fdf2f3cdc1d9f744b4e928b1dcd3f72b5aa0360a9a8df813fc65299bf38.npz",
+          "sha256": "4242f19f0d4ddc6c844217b6a211990ee3e70f0d9c0b18d5e6ff8ba9ec53f1ee"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead4.weights.h5": {
+      "sha256": "cb3e0a2856a2a0096307c25095e7e377c8f4da8e399133fac8fb1d3f4be60f4c",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/fcda5fdf2f3cdc1d9f744b4e928b1dcd3f72b5aa0360a9a8df813fc65299bf38.weights.h5",
+          "sha256": "cb3e0a2856a2a0096307c25095e7e377c8f4da8e399133fac8fb1d3f4be60f4c"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead5.json": {
+      "sha256": "2b2293841f1b1bc5d757a6d3fa808a8c8058f867d628b29224edb54ead747e63",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/64612e5492545c54e2ec15ef65a56a163e996cae1c2631a378e626344212aff4.json",
+          "sha256": "2b2293841f1b1bc5d757a6d3fa808a8c8058f867d628b29224edb54ead747e63"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead5.npz": {
+      "sha256": "bcc1fca3099ef2aba81c64f187d7a2def15b1f376ab7328e09a6bca1593e84ff",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/64612e5492545c54e2ec15ef65a56a163e996cae1c2631a378e626344212aff4.npz",
+          "sha256": "bcc1fca3099ef2aba81c64f187d7a2def15b1f376ab7328e09a6bca1593e84ff"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead5.weights.h5": {
+      "sha256": "7e775c2150569e1dfd16b6cc02d2d218bbd1e49d6d722916bb73806206fdf100",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/64612e5492545c54e2ec15ef65a56a163e996cae1c2631a378e626344212aff4.weights.h5",
+          "sha256": "7e775c2150569e1dfd16b6cc02d2d218bbd1e49d6d722916bb73806206fdf100"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead6.json": {
+      "sha256": "7cac62279e0409c7ca8dfe2b5d42f2161c39ba9dbe96d12c8a7705a98b7e402e",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/b9cba6c006d08ba36ed58f40f5dcbf54e6c831732f45ea352aebf637f985cde2.json",
+          "sha256": "7cac62279e0409c7ca8dfe2b5d42f2161c39ba9dbe96d12c8a7705a98b7e402e"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead6.npz": {
+      "sha256": "4f123c708ef6912aabb28c7eeda8fd874aaca699b7467b90a93a378dec5e2f44",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/b9cba6c006d08ba36ed58f40f5dcbf54e6c831732f45ea352aebf637f985cde2.npz",
+          "sha256": "4f123c708ef6912aabb28c7eeda8fd874aaca699b7467b90a93a378dec5e2f44"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead6.weights.h5": {
+      "sha256": "19e7e90f7794b7692131233f6774d6c01f1a16d3c2b32c00635f90306e96ce3e",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/b9cba6c006d08ba36ed58f40f5dcbf54e6c831732f45ea352aebf637f985cde2.weights.h5",
+          "sha256": "19e7e90f7794b7692131233f6774d6c01f1a16d3c2b32c00635f90306e96ce3e"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead7.json": {
+      "sha256": "977a456e93ba22205e268d7dc17fe8e60c7e142f3dae8478506d6e8fac85e24b",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/ff6fc8407a0ae4f8b6073e050c192c1a7abdeec17726809d4a8c50c655784a53.json",
+          "sha256": "977a456e93ba22205e268d7dc17fe8e60c7e142f3dae8478506d6e8fac85e24b"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead7.npz": {
+      "sha256": "771deac09adf4907c4a4bff8ed46bf7234d31b71fbed761941939f589f49ec42",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/ff6fc8407a0ae4f8b6073e050c192c1a7abdeec17726809d4a8c50c655784a53.npz",
+          "sha256": "771deac09adf4907c4a4bff8ed46bf7234d31b71fbed761941939f589f49ec42"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead7.weights.h5": {
+      "sha256": "498f8239176f8cfbcddeed117edfb2749feae8b329191d7413b3290209902bfc",
+      "sources": [
+        {
+          "path": "reports/revised/20261215_final/fit_cache/ff6fc8407a0ae4f8b6073e050c192c1a7abdeec17726809d4a8c50c655784a53.weights.h5",
+          "sha256": "498f8239176f8cfbcddeed117edfb2749feae8b329191d7413b3290209902bfc"
+        }
+      ]
+    },
+    "scripts/download_snirh.py": {
+      "sha256": "e0716d0afd527054790f211e5fdbe9b2417d9b77724335cfbb164f563ae461f2",
+      "sources": [
+        {
+          "path": "scripts/download_snirh.py",
+          "sha256": "e0716d0afd527054790f211e5fdbe9b2417d9b77724335cfbb164f563ae461f2"
+        }
+      ]
+    },
+    "stations_meteorologica.csv": {
+      "sha256": "eb434c44bee9e2c189012887b02d004ad60430dc8a66b13f841712cb8ef92b8c",
+      "sources": [
+        {
+          "path": "stations_meteorologica.csv",
+          "sha256": "eb434c44bee9e2c189012887b02d004ad60430dc8a66b13f841712cb8ef92b8c"
+        }
+      ]
+    },
+    "stations_meteorologica_in_use.csv": {
+      "sha256": "f86cf3fa6e3a277fe38b560eaab0e331ca9f51072563de5ce6202c9d9aa04a37",
+      "sources": [
+        {
+          "path": "stations_meteorologica_in_use.csv",
+          "sha256": "f86cf3fa6e3a277fe38b560eaab0e331ca9f51072563de5ce6202c9d9aa04a37"
+        }
+      ]
+    },
+    "study.json": {
+      "sha256": "11975ada3974b644ed03e952811f3644ea59f48cc4159ba8a6f364684d583c9e",
+      "sources": [
+        {
+          "path": "configs/agro_rain_final.json",
+          "sha256": "766339d2bb0eb78d9bf995dcf77cb84f92ce6f6a81422471f62a76ec130232e2"
+        },
+        {
+          "path": "reports/revised/20261215_final/run_manifest.json",
+          "sha256": "63f928cc280ecfdbe0eb2a1ed011a40cec98ab0de571fdfd73eb7fec6855bbc1"
+        }
+      ]
+    }
+  }
+}

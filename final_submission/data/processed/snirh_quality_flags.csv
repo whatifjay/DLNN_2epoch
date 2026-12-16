@@ -1,0 +1,61 @@
+station_code,variable,start,end,reason,severity
+16L/01UG,precip_mm,2026-02-01 00:00:00,2026-02-28 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+17L/02UG,precip_mm,2025-04-01 00:00:00,2025-04-30 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+17L/02UG,precip_mm,2025-05-01 00:00:00,2025-05-31 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+17L/02UG,precip_mm,2026-05-01 00:00:00,2026-05-31 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+17L/03UG,precip_mm,2024-03-01 00:00:00,2024-03-31 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+17L/03UG,precip_mm,2024-11-01 00:00:00,2024-11-30 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+17M/01G,precip_mm,2025-12-01 00:00:00,2025-12-31 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+17M/01G,precip_mm,2026-01-01 00:00:00,2026-01-31 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+17M/01G,precip_mm,2026-02-01 00:00:00,2026-02-28 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+19H/02C,temp_c,2025-05-05 14:00:00,2025-05-05 14:00:00,single-hour spike > 6 °C,exclude
+19J/04C,precip_mm,2026-05-01 00:00:00,2026-05-31 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+19K/01UG,precip_mm,2025-10-01 00:00:00,2025-10-31 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+20K/01UG,precip_mm,2024-02-01 00:00:00,2024-02-29 23:00:00,over-reading gauge: >= 4x nearest stations in a month,exclude
+20K/01UG,precip_mm,2024-02-13 01:00:00,2024-02-14 00:00:00,"phantom rain: ≥30 mm/day, ≥10× forecast, ≥10× any other station",exclude
+20K/01UG,precip_mm,2024-02-15 01:00:00,2024-02-16 00:00:00,"phantom rain: ≥30 mm/day, ≥10× forecast, ≥10× any other station",exclude
+21G/01UG,precip_mm,2024-02-01 00:00:00,2024-02-29 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+21J/02UG,precip_mm,2025-10-01 00:00:00,2025-10-31 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+21K/01UG,precip_mm,2024-06-01 00:00:00,2024-06-30 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+21K/01UG,precip_mm,2025-10-01 00:00:00,2025-10-31 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+21K/02UG,precip_mm,2024-03-01 00:00:00,2024-03-31 23:00:00,over-reading gauge: >= 4x nearest stations in a month,exclude
+21K/02UG,precip_mm,2024-03-16 01:00:00,2024-03-17 00:00:00,"phantom rain: ≥30 mm/day, ≥10× forecast, ≥10× any other station",exclude
+21K/02UG,precip_mm,2024-03-17 01:00:00,2024-03-18 00:00:00,"phantom rain: ≥30 mm/day, ≥10× forecast, ≥10× any other station",exclude
+21K/02UG,precip_mm,2024-03-18 01:00:00,2024-03-19 00:00:00,"phantom rain: ≥30 mm/day, ≥10× forecast, ≥10× any other station",exclude
+21K/02UG,precip_mm,2024-03-21 01:00:00,2024-03-22 00:00:00,"phantom rain: ≥30 mm/day, ≥10× forecast, ≥10× any other station",exclude
+21K/02UG,precip_mm,2024-03-22 01:00:00,2024-03-23 00:00:00,"phantom rain: ≥30 mm/day, ≥10× forecast, ≥10× any other station",exclude
+21K/02UG,precip_mm,2024-03-23 01:00:00,2024-03-24 00:00:00,"phantom rain: ≥30 mm/day, ≥10× forecast, ≥10× any other station",exclude
+21K/02UG,precip_mm,2024-04-01 00:00:00,2024-04-30 23:00:00,over-reading gauge: >= 4x nearest stations in a month,exclude
+21K/03UG,precip_mm,2026-01-01 00:00:00,2026-01-31 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+21K/03UG,precip_mm,2026-02-01 00:00:00,2026-02-28 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+21K/03UG,precip_mm,2026-03-01 00:00:00,2026-03-31 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+22F/03C,temp_c,2024-01-24 09:00:00,2024-01-24 09:00:00,> 46 °C,exclude
+22F/03C,temp_c,2024-01-24 10:00:00,2024-01-24 10:00:00,> 46 °C,exclude
+22F/03C,temp_c,2024-01-24 11:00:00,2024-01-24 11:00:00,"hour after a > 46 °C value, still > 8 °C off the day before",exclude
+22G/01UG,precip_mm,2024-04-01 00:00:00,2024-04-30 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+22G/01UG,precip_mm,2024-11-01 00:00:00,2024-11-30 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+22G/01UG,precip_mm,2025-04-01 00:00:00,2025-04-30 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+22H/01UG,precip_mm,2026-03-01 00:00:00,2026-03-31 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+22H/02UG,precip_mm,2025-04-01 00:00:00,2025-04-30 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+23F/01UG,precip_mm,2026-05-01 00:00:00,2026-05-31 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+23K/01UG,precip_mm,2025-12-01 00:00:00,2025-12-31 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+24H/01UG,precip_mm,2024-11-01 00:00:00,2024-11-30 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+24H/02C,temp_c,2024-07-10 09:00:00,2024-07-10 09:00:00,single-hour spike > 6 °C,exclude
+24I/03C,precip_mm,2025-04-01 00:00:00,2025-04-30 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+24K/02UG,precip_mm,2024-11-01 00:00:00,2024-11-30 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+26J/01UG,precip_mm,2025-02-01 00:00:00,2025-02-28 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+26M/01C,precip_mm,2025-04-01 00:00:00,2025-04-30 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+28G/01C,precip_mm,2025-11-01 00:00:00,2025-11-30 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+29G/01UG,precip_mm,2025-10-01 00:00:00,2025-10-31 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+29G/01UG,precip_mm,2025-11-01 00:00:00,2025-11-30 23:00:00,"dead gauge: month total <= 10% of neighbours (same hours), rain confirmed by forecast or every neighbour",exclude
+17M/01G,precip_mm,2024-10-09 01:00:00,2024-10-10 00:00:00,"phantom rain: ≥30 mm/day, ≥10× forecast, 4–10× any other station",review
+19O/03UG,precip_mm,2024-06-01 00:00:00,2024-06-30 23:00:00,"possible dead gauge: month total <= 15% of neighbours, not confirmed",review
+20L/01G,precip_mm,2024-06-01 00:00:00,2024-06-30 23:00:00,"possible dead gauge: month total <= 15% of neighbours, not confirmed",review
+21G/01UG,all,2024-01-01 00:00:00,2026-09-30 23:00:00,catalogue status SUSPENSA,review
+21K/03UG,precip_mm,2026-04-01 00:00:00,2026-04-30 23:00:00,"possible dead gauge: month total <= 15% of neighbours, not confirmed",review
+22M/01UG,all,2024-01-01 00:00:00,2026-09-30 23:00:00,catalogue status SUSPENSA,review
+24I/03C,precip_mm,2026-02-01 00:00:00,2026-02-28 23:00:00,"possible dead gauge: month total <= 15% of neighbours, not confirmed",review
+24K/02UG,precip_mm,2024-10-01 00:00:00,2024-10-31 23:00:00,"possible dead gauge: month total <= 15% of neighbours, not confirmed",review
+26L/02UG,precip_mm,2024-06-01 00:00:00,2024-06-30 23:00:00,"possible dead gauge: month total <= 15% of neighbours, not confirmed",review
+27K/01UG,all,2024-01-01 00:00:00,2026-09-30 23:00:00,catalogue status DESATIVADA,review
+28K/01UG,all,2024-01-01 00:00:00,2026-09-30 23:00:00,catalogue status DESATIVADA,review

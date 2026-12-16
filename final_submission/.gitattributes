@@ -1,0 +1,9 @@
+# Numerical provenance hashes refer to the supplied file bytes.
+data/** -text
+evidence/** -text
+models/** -text
+study.json -text
+config.json -text
+stations_meteorologica*.csv -text
+extract_open_meteo.py -text
+scripts/download_snirh.py -text
