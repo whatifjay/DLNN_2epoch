@@ -1,0 +1,11 @@
+# Checkpoints hash exact file bytes, including original/mixed line endings.
+# Preserve these files on every platform; do not normalize them during add/checkout.
+data/** -text
+reports/revised/** -text
+notebooks/revised/** -text
+src/dlnn/*.py -text
+configs/*.json -text
+AgroRain_Master_Implementation_Plan.md -text
+requirements-lock.txt -text
+stations_meteorologica.csv -text
+stations_meteorologica_in_use.csv -text

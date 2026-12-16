@@ -129,3 +129,12 @@ The user subsequently clarified that computation is taking too long and that the
 - Quantile training, extra seeds/members, renewed hyperparameter searches and loss/learning-rate robustness sweeps are optional for this immediate presentation objective. Preserve completed/partial artifacts and distinguish incomplete studies from actual findings.
 - First simplify the narrative and visible analysis around the research question, data quality, A/B/C methods, baseline versus MLP/RNN performance, selected evidence and limitations. Preserve historical notebooks, code, data and caches.
 - Numerical execution remains user-only. The user's active S07 run was observed on15December2026; this clarification does not mean Codex stopped that process or that the remaining S07 workload is required for the presentation notebook. Do not change hashed numerical source while a run is active.
+
+## 10. Finish planned delivery; defer notebook assembly
+
+The user subsequently requested completion of the remaining planned work, then explicitly instructed: **"Don't assemble the notebook just yet. Simply finish the work planned."**
+
+- Complete S08 technical handover, saved-result exports, reproducibility/data-access documentation and relevant checks; complete S09 dedicated-branch delivery and PR where authorized.
+- Do not create or assemble the proposed new presentation notebook. Preserve all existing notebooks and their accepted executions.
+- Reuse accepted provisional S06/S07 outputs. No additional training, experimental reruns or full-budget computation is required or authorized for this delivery. Exclude real-fit unit cases from the new regression pass and retain the prior full-suite evidence with this limitation stated.
+- Keep full scientific acceptance pending and full budgets deferred. Academic report, group-named packaging, evaluator access and submission remain team actions.

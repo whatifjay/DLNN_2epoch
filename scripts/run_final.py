@@ -106,16 +106,66 @@ def verify_inputs(reports, root=ROOT):
             raise RuntimeError(f'Original input changed or missing: {path}; inspect before resuming')
 
 
+def verify_only(config):
+    """Require accepted checkpoints before entering any stage's cache-reuse path."""
+    from dlnn.evaluation import stage_marker
+
+    if s06_controls(config)['profile'] != 'proof_of_concept':
+        raise RuntimeError('Verification-only delivery currently requires the accepted provisional profile')
+    reports, processed = revision_paths(config['run_id'])
+    out, _ = s06_outputs(config, reports, processed)
+    markers = {f'S{i:02}': reports / f'S{i:02}_verified.json' for i in range(1, 6)}
+    markers.update(S06=out / s06_marker(config), S07=out / stage_marker(config))
+    required = list(markers.values()) + [out / f'{stage}_{suffix}.json'
+                for stage in ('S06', 'S07') for suffix in ('ACCEPTANCE', 'notebooks')]
+    missing = [str(path) for path in required if not path.is_file()]
+    if missing:
+        raise RuntimeError(f'Verification cannot compute missing work: {missing}')
+    notebooks = {}
+    for stage in ('S06', 'S07'):
+        accepted = json.loads((out / f'{stage}_ACCEPTANCE.json').read_text(encoding='utf-8'))
+        presentation_path = out / f'{stage}_notebooks.json'
+        presentation = json.loads(presentation_path.read_text(encoding='utf-8'))
+        if (accepted['status'] != 'accepted_provisional' or accepted['full_scientific_acceptance']
+                or accepted['computational_checkpoint_sha256'] != sha256(markers[stage])
+                or accepted['notebook_marker_sha256'] != sha256(presentation_path)
+                or presentation['computational_checkpoint'] != sha256(markers[stage])):
+            raise RuntimeError(f'{stage} acceptance no longer matches the saved checkpoints')
+        for path, digest in presentation['notebooks'].items():
+            notebook_path = ROOT / path
+            if not notebook_path.is_file() or sha256(notebook_path) != digest:
+                raise RuntimeError(f'Executed notebook changed or missing: {path}')
+            notebook = json.loads(notebook_path.read_text(encoding='utf-8'))
+            cells = [c for c in notebook['cells'] if c['cell_type'] == 'code']
+            if any(c.get('execution_count') is None or any(o.get('output_type') == 'error'
+                   for o in c.get('outputs', [])) for c in cells):
+                raise RuntimeError(f'Executed notebook incomplete: {path}')
+            notebooks[path] = len(cells)
+    verify_environment(reports)
+    verify_inputs(reports)
+    for stage in markers:
+        run_stage(stage, config)  # all seven checkpoints are mandatory above; incompatible caches raise
+    return dict(status='verified_provisional', full_scientific_acceptance=False,
+                checkpoints={stage: sha256(path) for stage, path in markers.items()},
+                executed_notebook_code_cells=notebooks)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--config', default=ROOT / 'configs/agro_rain_final.json')
     parser.add_argument('--through', choices=[f'S{i:02}' for i in range(1, 8)], default='S06')
-    parser.add_argument('--plan-s07', action='store_true', help='Read-only fit inventory; no training or inference')
+    read_only = parser.add_mutually_exclusive_group()
+    read_only.add_argument('--plan-s07', action='store_true', help='Read-only fit inventory; no training or inference')
+    read_only.add_argument('--verify-only', action='store_true',
+                           help='Verify accepted provisional S01-S07 outputs; refuse missing work, no execution')
     args = parser.parse_args()
     config_path = Path(args.config).resolve()
     with config_path.open(encoding='utf-8') as stream:
         config = json.load(stream)
     reports, processed = revision_paths(config['run_id'])
+    if args.verify_only:
+        print(json.dumps(verify_only(config), indent=2))
+        return
     if args.plan_s07:
         from dlnn.evaluation import fit_plan
         print(json.dumps(fit_plan(config), indent=2))

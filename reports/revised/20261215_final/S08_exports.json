@@ -1,0 +1,43 @@
+{
+  "generated_utc": "2026-12-15T23:51:30.960613+00:00",
+  "status": "provisional_exports",
+  "full_scientific_acceptance": false,
+  "verification": {
+    "status": "verified_provisional",
+    "full_scientific_acceptance": false,
+    "checkpoints": {
+      "S01": "1bb315e04a0cf4a2bbc412ca1f9f1fa7892beffd4ba5c3cc10ce9157b1fbd571",
+      "S02": "593320c9fd190e03b57096b936fe3f064df4d7c4dce5dc9bd3a4f9a09f3724dd",
+      "S03": "6db42e99bfa1d209ec0bddc1a85e4ffe2d8d36fd30635ed851fc594037283fd3",
+      "S04": "d59f8375704cac4848b881d9cb9ed01e82e8912795463be528b4b4e887e5f747",
+      "S05": "7120e476b67da97553d883b50162775d83062a3754f6dd1d8b07d1e90d86d666",
+      "S06": "d9fda93318a0a3519afeb7fbc7e060eab0c26b590a31d3b290474f2dcfe228a8",
+      "S07": "561e7005ffe6b9351cbb132541982ca6f51ace0cd2305d7065153e34cc518b39"
+    },
+    "executed_notebook_code_cells": {
+      "notebooks/revised/20261215_final/05_rain_baselines.ipynb": 4,
+      "notebooks/revised/20261215_final/06_rain_mlp.ipynb": 6,
+      "notebooks/revised/20261215_final/07_rain_rnn.ipynb": 7,
+      "notebooks/revised/20261215_final/11_quantile_mlp.ipynb": 6,
+      "notebooks/revised/20261215_final/08_dry_window_backtest.ipynb": 6,
+      "notebooks/revised/20261215_final/10_robustness.ipynb": 11
+    }
+  },
+  "source_hashes": {
+    "reports/revised/20261215_final/proof_of_concept/point_validation_scores.csv": "0fdb74574a8cc6f3c977ef014d346074774074ea346f01210653895830001ecf",
+    "reports/revised/20261215_final/proof_of_concept/point_test_scores.csv": "865f11b11b3d2ec5d9512c4fb1491134ecd9b30f34228efbd73abc984a5ab0c7",
+    "reports/revised/20261215_final/A_screening.csv": "3d0fce1e12b026c2700763d67f943c498f84c55ef5692ea5dedd96f8cf3e8ccd",
+    "reports/revised/20261215_final/proof_of_concept/probabilistic_scores.csv": "1544ed0577044eef9a6693fefd2155f76fecdde49df80e5bd3af0709df0e99fe"
+  },
+  "artifacts": {
+    "reports/revised/20261215_final/handover/A_screening.csv": "3d0fce1e12b026c2700763d67f943c498f84c55ef5692ea5dedd96f8cf3e8ccd",
+    "reports/revised/20261215_final/handover/point_scores.csv": "077368c494e6ab3ff11e04096124412e39432b20c769fd45ca07cfbb29497541",
+    "reports/revised/20261215_final/handover/point_test_tradeoff.png": "b9528815cba4f2d8134d06f4a960804437e016ebccfbffb408c6599756c28b3b",
+    "reports/revised/20261215_final/handover/point_test_tradeoff.svg": "d4a97fab44579d96b86bb52a8d0632fb04253fb8ae67685713b35641b8dfd856",
+    "reports/revised/20261215_final/handover/probabilistic_scores.csv": "1544ed0577044eef9a6693fefd2155f76fecdde49df80e5bd3af0709df0e99fe"
+  },
+  "limits": [
+    "Saved scores only; no training, inference, new notebook or scientific rerun.",
+    "NaN and reason columns retained; no new model selection from test results."
+  ]
+}

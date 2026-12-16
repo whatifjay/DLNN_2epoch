@@ -1,0 +1,173 @@
+{
+  "recorded_utc": "2026-12-15T23:57:32.938596+00:00",
+  "status": "verified_provisional_delivery",
+  "full_scientific_acceptance": false,
+  "notebook_assembly": "deferred_by_user",
+  "tests": {
+    "command": ".venv/Scripts/python -m pytest -q -k 'not test_quantile_mlp_outputs_do_not_cross_and_learn_the_spread and not test_actual_selected_fit_cache_weights_and_failure and not test_actual_tiny_quantile_and_schedule_cache and not test_actual_point_fit_isolation_and_verified_cache'",
+    "passed": 112,
+    "failed": 0,
+    "deselected": 5,
+    "warnings": 18,
+    "seconds": 273.56,
+    "log": "S08_tests.log",
+    "logs_utf8_with_repository_path_normalized": true,
+    "reason": "No new model training; five real-fit parameterized cases deliberately excluded."
+  },
+  "prior_full_tests": {
+    "evidence": "S07_READINESS.json",
+    "log": "S07_tests_full.log",
+    "passed": 109,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 111.93,
+    "includes_real_neural_fits": true,
+    "rerun": false
+  },
+  "lint": {
+    "command": ".venv/Scripts/python -m ruff check src scripts tests",
+    "status": "passed",
+    "log": "S08_lint.log"
+  },
+  "saved_artifacts": {
+    "status": "verified_provisional",
+    "full_scientific_acceptance": false,
+    "checkpoints": {
+      "S01": "1bb315e04a0cf4a2bbc412ca1f9f1fa7892beffd4ba5c3cc10ce9157b1fbd571",
+      "S02": "593320c9fd190e03b57096b936fe3f064df4d7c4dce5dc9bd3a4f9a09f3724dd",
+      "S03": "6db42e99bfa1d209ec0bddc1a85e4ffe2d8d36fd30635ed851fc594037283fd3",
+      "S04": "d59f8375704cac4848b881d9cb9ed01e82e8912795463be528b4b4e887e5f747",
+      "S05": "7120e476b67da97553d883b50162775d83062a3754f6dd1d8b07d1e90d86d666",
+      "S06": "d9fda93318a0a3519afeb7fbc7e060eab0c26b590a31d3b290474f2dcfe228a8",
+      "S07": "561e7005ffe6b9351cbb132541982ca6f51ace0cd2305d7065153e34cc518b39"
+    },
+    "executed_notebook_code_cells": {
+      "notebooks/revised/20261215_final/05_rain_baselines.ipynb": 4,
+      "notebooks/revised/20261215_final/06_rain_mlp.ipynb": 6,
+      "notebooks/revised/20261215_final/07_rain_rnn.ipynb": 7,
+      "notebooks/revised/20261215_final/11_quantile_mlp.ipynb": 6,
+      "notebooks/revised/20261215_final/08_dry_window_backtest.ipynb": 6,
+      "notebooks/revised/20261215_final/10_robustness.ipynb": 11
+    }
+  },
+  "prior_notebooks": {
+    "schema_compile_and_execution_records": "passed",
+    "new_execution": false,
+    "files": [
+      {
+        "path": "notebooks/revised/20261215_final/01_eda.ipynb",
+        "sha256": "588506847563b9289edfff8d97b707f79fbfccf4740e39df6ba77dd9f0cab122",
+        "code_cells": 8,
+        "errors": 0
+      },
+      {
+        "path": "notebooks/revised/20261215_final/02_outliers.ipynb",
+        "sha256": "28e2371575047224addf808aebf08e29838533378ba0e3c04f059af2ffc8a50a",
+        "code_cells": 5,
+        "errors": 0
+      },
+      {
+        "path": "notebooks/revised/20261215_final/03_forecast_vs_reality.ipynb",
+        "sha256": "0954d78bf8a1be5e318d2646de37e599f8c8d7a1a092a4dba42e0a8006466571",
+        "code_cells": 6,
+        "errors": 0
+      },
+      {
+        "path": "notebooks/revised/20261215_final/04_rain_verification.ipynb",
+        "sha256": "45af472e082eb5b40ff6be28f0ad7d6fcb51f68643b79f8c00260a7bb8b7d70f",
+        "code_cells": 4,
+        "errors": 0
+      },
+      {
+        "path": "notebooks/revised/20261215_final/05_rain_baselines.ipynb",
+        "sha256": "ff7bdfaf885e5546232c33b7c416f362d739932ec8588c2862958847339405fa",
+        "code_cells": 4,
+        "errors": 0
+      },
+      {
+        "path": "notebooks/revised/20261215_final/06_rain_mlp.ipynb",
+        "sha256": "60cbd9d68e1e468a9633883ac42ba4951177af105cd4ccecb4deef20bfb6ad11",
+        "code_cells": 6,
+        "errors": 0
+      },
+      {
+        "path": "notebooks/revised/20261215_final/07_rain_rnn.ipynb",
+        "sha256": "f98f8269ebfa376c8af1ff2a086e428bc9148e4f232fcab49fd3d627b61d2792",
+        "code_cells": 7,
+        "errors": 0
+      },
+      {
+        "path": "notebooks/revised/20261215_final/08_dry_window_backtest.ipynb",
+        "sha256": "3ca4d40f83c4da31c9d4c26b283edd2c20c3a30ec3334b069d3a679373ae1b40",
+        "code_cells": 6,
+        "errors": 0
+      },
+      {
+        "path": "notebooks/revised/20261215_final/10_robustness.ipynb",
+        "sha256": "ed226838cf227074d3c12940892bf9e6c5e5ed8256771985c271fb985cccf13e",
+        "code_cells": 11,
+        "errors": 0
+      },
+      {
+        "path": "notebooks/revised/20261215_final/11_quantile_mlp.ipynb",
+        "sha256": "31ffc4713227cd3829d8559bec437217b08d615c4761ed492cfb4d74adcce9f9",
+        "code_cells": 6,
+        "errors": 0
+      }
+    ]
+  },
+  "exported_artifacts": "S08_exports.json",
+  "figure_visually_inspected": true,
+  "links": {
+    "local_links_checked": 83,
+    "broken": [],
+    "delivery_record": "S08/S09 records checked after creation"
+  },
+  "preservation": {
+    "original_input_inventory_verified": true,
+    "user_configuration_backup": {
+      "path": "configs/agro_rain_final copy.json",
+      "sha256": "85fae165201d3523a11214eb33516e95901ba0491517d5254635c8e89029b4ad",
+      "staged": false
+    },
+    "scientific_computation_repeated": false,
+    "inference_repeated": false,
+    "scientific_working_files_unchanged": true,
+    "git_line_endings": "Byte-preserving .gitattributes and re-storage of existing actual bytes; no scientific algorithm/value/working-file conversion.",
+    "git_index_roundtrip": {
+      "checked_files": 4808,
+      "MiB": 1854.52,
+      "byte_mismatches": 0,
+      "method": "Exact Git-blob SHA-1 vs current working bytes, with -text checkout rules; final edited metadata restaged separately.",
+      "fresh_environment_retraining": false
+    }
+  },
+  "user_compatible_restart": {
+    "pid": 18572,
+    "through": "S07",
+    "started_utc": "2026-12-15T23:40:04.694106+00:00",
+    "state": "complete",
+    "profile": "proof_of_concept",
+    "stage": "S07",
+    "finished_utc": "2026-12-15T23:40:10.684483+00:00"
+  },
+  "external_delivery": {
+    "repository": "whatifjay/DLNN_2epoch",
+    "visibility": "private",
+    "authenticated_cli_permission": "WRITE",
+    "github_connector_access": "404; existing authenticated CLI used",
+    "actions_workflows": 0,
+    "evaluator_dataset_access": "unverified; team action"
+  },
+  "limits": [
+    "Full scientific acceptance remains pending; full budgets deferred.",
+    "Known tail-overflow warnings are covered by existing finite-probability checks; scientific code unchanged.",
+    "Prior bootstrap endpoints were not independently regenerated.",
+    "Academic report, group/deadline confirmation, dataset rights/access and submission remain team actions."
+  ],
+  "whitespace_check": {
+    "status": "passed",
+    "scope": "new documentation, helpers/tests and S08 exported artifacts",
+    "original_hashed_files": "existing byte content deliberately preserved, including mixed/CRLF endings"
+  }
+}

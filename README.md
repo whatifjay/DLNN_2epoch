@@ -1,10 +1,67 @@
 # AgroRain: can deep learning correct rainfall forecasts in the Alentejo?
 
+## Current provisional revision
+
+The December 2026 revision compares the original rainfall baselines, MLP and SimpleRNN on **nine selected SNIRH stations / eight ECMWF cells**, with leads 1–7 and the full 3 February 2024–29 September 2026 UTC calendar. There are 8,339 common eligible station-days on 957 dates. The revised features exclude temperature, observed rainfall lags and historical cross-lead forecast fills. Original data, notebooks, temperature investigation and results remain preserved.
+
+**S06 and S07 provisional results are independently accepted. Full scientific acceptance remains pending; full grids and seed/member budgets are deferred. No further training is required to review this work.** A new presentation notebook is deferred. The report author's starting point is the [technical handover](reports/revised/20261215_final/TECHNICAL_HANDOVER.md), with actual results, all 16 A screening candidates, uncertainty, limitations and submission dependencies.
+
+### Review and verify saved results
+
+From the repository root in PowerShell, use the existing environment:
+
+```powershell
+& .\.venv\Scripts\python.exe .\scripts\run_final.py --config .\configs\agro_rain_final.json --verify-only
+```
+
+This command requires all accepted S01–S07 checkpoints, checks input hashes, environment, scientific fingerprints/caches and executed notebook hashes, and refuses missing or incompatible work. It performs no training, model inference, notebook execution, extraction or output rewriting. It does not create an environment or install dependencies. Use this command for verification; the ordinary runner can compute missing stages.
+
+Checkpoint hashes include file bytes and line endings. The delivery's `.gitattributes` preserves recorded inputs, scientific source, configurations, revised artifacts and notebooks byte for byte during Git add/checkout. Keep those rules when copying/cloning this revision; editor-wide line-ending conversion would invalidate verification even when CSV values or Python logic look identical. Earlier commits predate this byte-preserving delivery correction.
+
+Optional saved-score export, with the same verification first:
+
+```powershell
+& .\.venv\Scripts\python.exe .\scripts\export_handover.py --config .\configs\agro_rain_final.json
+```
+
+This refreshes the compact CSVs and PNG/SVG under `reports/revised/20261215_final/handover/` without fitting models. [Point scores](reports/revised/20261215_final/handover/point_scores.csv) retain all seven leads, validation/test, category counts, NaNs and reasons; [probability scores](reports/revised/20261215_final/handover/probabilistic_scores.csv) retain CRPS, interval coverage and Brier skill.
+
+| Current artifact | Location |
+|---|---|
+| Frozen provisional / deferred full configurations | `configs/agro_rain_final.json` / `configs/agro_rain_full.json` |
+| QC, imputation, forecasts, splits, screening and manifest | `reports/revised/20261215_final/` |
+| Accepted point, probability, agriculture and robustness evidence | `reports/revised/20261215_final/proof_of_concept/` |
+| Revised model table and keyed predictions | `data/processed/revised/20261215_final/` and its `proof_of_concept/` subfolder |
+| Executed revised notebooks | `notebooks/revised/20261215_final/` |
+| Check results and Git delivery | `reports/revised/20261215_final/S08_VERIFICATION.json`, `S09_DELIVERY.json` |
+
+Scientific dependency order is QC/coverage → imputation/selection → aligned rain features → frozen A/B/C splits → 16-candidate screening → point models (05/06/07) → probability (11) → agriculture (08) → robustness (10). The accepted revised notebooks are already executed; open them with the `agro-rain-final` kernel to inspect their outputs. Their S06/S07 cells consume verified saved artifacts. Historical root notebooks have separate inputs and may train models. The acquisition-only [PROJECT_CONTEXT](docs/PROJECT_CONTEXT.md) and extraction manuals describe historical data collection; the modelling specification and latest user scope are tracked in the [plan](AgroRain_Master_Implementation_Plan.md), [amendment](AgroRain_Orchestration_Amendment.md) and [status](IMPLEMENTATION_STATUS.md).
+
+The recorded revised environment is Python 3.12.2, TensorFlow 2.22.0, Keras 3.16.0, NumPy 2.5.5 and pandas 3.1.2. Exact installed packages are in [requirements-resolved.txt](reports/revised/20261215_final/requirements-resolved.txt) and [environment.json](reports/revised/20261215_final/environment.json). Reuse `.venv`; the historical lock below describes a different Python/platform snapshot. A fresh Windows checkout can create a Python-3.12 environment, install that resolved requirements file, install this package with `python -m pip install -e . --no-deps`, and register the kernel with `python -m ipykernel install --sys-prefix --name agro-rain-final --display-name "AgroRain final"`. Do not replace an existing environment to inspect saved results.
+
+For any explicitly requested future full computation, the standalone command is:
+
+```powershell
+& .\.venv\Scripts\python.exe -u .\scripts\run_final.py --config .\configs\agro_rain_full.json --through S07
+```
+
+**This is an expensive, user-run command; it has not been executed for this delivery.** It is not needed for the provisional scope. [Training contract](reports/revised/20261215_final/TRAINING_CONTRACT.md) and [execution guidance](reports/revised/20261215_final/S07_EXECUTION.md) record the original budgets and guards. Do not select later full-run settings using the provisional holdout results or remove caches to force a run.
+
+### Interpretation and dataset access
+
+The MLP reduces provisional test MAE, but gains are largely associated with dry-day correction; wet-day amounts, RMSE, category skill and total rainfall do not improve consistently. A's retrospective blocks and B's chronological windows answer different questions; compare methods on matched keys within a protocol. C revised controls the historical split with revised safeguards, while C original remains historical. Repeated historical/provisional test exposure, all-period station selection, rare extremes, gaps, limited geography and archived issuance semantics constrain claims. Agricultural backtests show retrospective decision-support associations, not proven operational benefit. See the handover for negative results and exact counts.
+
+The repository is **private**. [Data pinned to accepted scientific commit 7e7dd53](https://github.com/whatifjay/DLNN_2epoch/tree/7e7dd53/data) are available to authorized repository users; evaluator access and redistribution rights still need team confirmation. No public dataset link or academic submission is claimed. The team must supply an approved evaluator-accessible link, confirm the group/deadline and course policies, finish the five-page report and assemble the actual group-named submission archive.
+
+## Historical study and execution reference
+
+**Everything below describes the preserved pre-revision study at baseline `751feed`; its station counts, metrics, environment and training instructions are historical. Use the current provisional guidance above for this delivery.**
+
 Deep Learning Neural Networks project (NOVA IMS). Archived **ECMWF IFS 0.25°** forecasts (Open-Meteo Previous Runs, leads 0–7 days; the correction models cover leads 1–7) are compared with **SNIRH** rain-gauge observations at 95 Alentejo stations, 2024-01-01 → 2026-09-30 (UTC). All 95 are in training; the test year (Oct 2025 – Sep 2026) has data at 40 of them (23 grid cells, 58% of test days at telemetry stations). The project verifies the daily rainfall forecast, tests whether an **MLP** and a **SimpleRNN** (over the forecast's revision history) can correct its errors better than mean-bias correction and linear regression, and backtests dry-weather working-window decisions (< 1 mm/day, < 5 mm sensitivity). Temperature was explored but is outside the project scope (appendix).
 
-## Dataset
+## Historical dataset
 
-- **Dataset link for the report: TODO.** Add the public link before submission: a Zenodo or Drive copy of `data/`, or this repository's `data/` folder if the repository is public.
+- The historical dataset is preserved under `data/`; evaluator access must be resolved through the approved access process described above.
 - Everything the notebooks need is committed under `data/`: raw downloads, interim files, the processed model table `data/processed/rain_daily_model.csv.gz`, and the model predictions.
 - Sources: SNIRH rain-gauge observations (<https://snirh.apambiente.pt>), ECMWF IFS 0.25° forecasts from the Open-Meteo Previous Runs API (<https://open-meteo.com/en/docs/previous-runs-api>).
 
@@ -58,7 +115,7 @@ DLNN_2epoch/
 
 The extractor, `config.json`, `logs/`, `reports/`, `tests/output/`, `data/open_meteo/`, `Test_Évora.csv` and the station catalogues stay at the repository root because the extractor resolves its paths from there. Its manual is [docs/open_meteo_extraction.md](docs/open_meteo_extraction.md).
 
-## Setup
+## Historical setup
 
 Python 3.9 or newer for the package (pandas ≥ 2.2 is installed automatically); the results were produced with Python 3.13, which `requirements-lock.txt` needs. Create a virtual environment and install the package in editable mode, so code, notebooks and scripts can `import dlnn`:
 
@@ -84,7 +141,7 @@ python -m pip install -e ".[notebooks,dev,dl]"
 
 If PowerShell refuses to run `Activate.ps1`, run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once. The extras are optional: `notebooks` adds matplotlib and Jupyter, `dev` adds pytest and ruff, `dl` adds TensorFlow/Keras for the neural networks (notebook 06 onwards). `pip install -e .` alone is enough for the scripts and the extractor. `requirements.txt` is kept for the extractor's original setup. `requirements-lock.txt` pins the exact versions the results were produced with (Python 3.13, TensorFlow 2.22, Keras 3.16, numpy 2.5.5, pandas 3.1.2); install it with `pip install -r requirements-lock.txt` followed by `pip install -e . --no-deps` to reproduce them exactly. In VS Code or Jupyter, select the `.venv` interpreter as the notebook kernel, otherwise `import dlnn` fails.
 
-## Pipeline
+## Historical pipeline
 
 All commands work from any folder once the environment is active, because paths come from `dlnn.paths`.
 
@@ -111,6 +168,8 @@ All commands work from any folder once the environment is active, because paths 
 Steps 3–16 make no network requests. All derived data is committed, so you can open the notebooks without running steps 1–4 or 8. To re-run a notebook from the command line: `jupyter nbconvert --to notebook --execute --inplace notebooks/01_eda.ipynb`.
 
 ## Tests and linting
+
+The full suite includes actual neural fits. For the no-new-training delivery, the verification record lists the regression command that deselects those five cases and links the earlier full-suite evidence.
 
 ```bash
 pytest          # unit tests for rain categories, SNIRH parsing and quality flags

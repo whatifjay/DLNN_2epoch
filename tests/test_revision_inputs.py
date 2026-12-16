@@ -111,3 +111,73 @@ print('finished')
     assert result.returncode == 0, result.stderr
     assert 'finished' in result.stdout and 'shutdown regression check' in path.read_text()
     assert 'Exception ignored' not in result.stderr and 'AttributeError' not in result.stderr
+
+
+@pytest.fixture
+def accepted_delivery(tmp_path, monkeypatch):
+    config = json.loads((ROOT / 'configs/agro_rain_final.json').read_text(encoding='utf-8'))
+    reports = tmp_path / 'reports'
+    out = reports / 'proof_of_concept'
+    out.mkdir(parents=True)
+    for i in range(1, 6):
+        (reports / f'S{i:02}_verified.json').write_text('{}')
+    for stage in ('S06', 'S07'):
+        marker = out / f'{stage}_proof_of_concept.json'
+        marker.write_text('{}')
+        notebook = tmp_path / f'{stage}.ipynb'
+        notebook.write_text(json.dumps({'cells': [dict(cell_type='code', execution_count=1, outputs=[])]}))
+        presentation = out / f'{stage}_notebooks.json'
+        presentation.write_text(json.dumps(dict(computational_checkpoint=sha256(marker),
+                                               notebooks={notebook.name: sha256(notebook)})))
+        (out / f'{stage}_ACCEPTANCE.json').write_text(json.dumps(dict(
+            status='accepted_provisional', full_scientific_acceptance=False,
+            computational_checkpoint_sha256=sha256(marker), notebook_marker_sha256=sha256(presentation))))
+    called = []
+    monkeypatch.setattr(runner, 'ROOT', tmp_path)
+    monkeypatch.setattr(runner, 'revision_paths', lambda run_id: (reports, tmp_path / 'processed'))
+    monkeypatch.setattr(runner, 'verify_environment', lambda path: None)
+    monkeypatch.setattr(runner, 'verify_inputs', lambda path: None)
+    monkeypatch.setattr(runner, 'run_stage', lambda stage, config: called.append(stage))
+    return config, out, called
+
+
+def test_verification_only_requires_all_checkpoints_before_any_stage(accepted_delivery):
+    config, out, called = accepted_delivery
+    (out / 'S07_proof_of_concept.json').unlink()
+    with pytest.raises(RuntimeError, match='cannot compute missing work'):
+        runner.verify_only(config)
+    assert called == []
+
+
+@pytest.mark.parametrize('changed', ['S06_ACCEPTANCE.json', 'S07_proof_of_concept.json', 'S07_notebooks.json'])
+def test_verification_only_rejects_stale_acceptance_before_any_stage(accepted_delivery, changed):
+    config, out, called = accepted_delivery
+    path = out / changed
+    value = json.loads(path.read_text())
+    if changed.endswith('ACCEPTANCE.json'):
+        value['full_scientific_acceptance'] = True
+    else:
+        value['changed'] = True
+    path.write_text(json.dumps(value))
+    with pytest.raises(RuntimeError, match='acceptance no longer matches'):
+        runner.verify_only(config)
+    assert called == []
+
+
+def test_verification_only_rejects_changed_executed_notebook(accepted_delivery):
+    config, out, called = accepted_delivery
+    (out.parent.parent / 'S06.ipynb').write_text('{}')
+    with pytest.raises(RuntimeError, match='notebook changed'):
+        runner.verify_only(config)
+    assert called == []
+
+
+def test_verification_only_preserves_every_saved_file(accepted_delivery):
+    config, out, called = accepted_delivery
+    root = out.parent.parent
+    before = {p: p.read_bytes() for p in root.rglob('*') if p.is_file()}
+    result = runner.verify_only(config)
+    assert result['status'] == 'verified_provisional' and result['full_scientific_acceptance'] is False
+    assert called == [f'S{i:02}' for i in range(1, 8)]
+    assert result['executed_notebook_code_cells'] == {'S06.ipynb': 1, 'S07.ipynb': 1}
+    assert before == {p: p.read_bytes() for p in root.rglob('*') if p.is_file()}
