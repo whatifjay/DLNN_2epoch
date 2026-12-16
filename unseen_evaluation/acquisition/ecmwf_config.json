@@ -1,0 +1,109 @@
+{
+  "start_date": "2026-09-23",
+  "end_date": "2026-12-15",
+  "station_file": "forecast_stations.csv",
+  "active_only": false,
+  "models": [
+    "ecmwf_ifs025"
+  ],
+  "historical_models": [
+    "era5",
+    "ecmwf_ifs"
+  ],
+  "target_forecast_models": 6,
+  "accept_partial_forecast_portfolio": false,
+  "category_policy": "flexible; prioritize distinct viable families (user confirmed)",
+  "snirh_time_convention": "GMT+0 (fixed UTC+00:00; user confirmed)",
+  "observation_interval_semantics": "deferred; acquisition only",
+  "candidate_models": {
+    "global_comparison": [
+      "jma_gsm",
+      "cmc_gem_gdps",
+      "cma_grapes_global"
+    ],
+    "seamless": [
+      "ncep_gfs_seamless",
+      "icon_seamless"
+    ],
+    "portugal_suitability": [
+      "ecmwf_ifs025",
+      "icon_global",
+      "meteofrance_arpege_world"
+    ],
+    "archive_screening": [
+      "ecmwf_aifs025_single"
+    ]
+  },
+  "min_coverage_pct": 95,
+  "min_coverage_per_year_pct": 89,
+  "variables": {
+    "precipitation": true,
+    "temperature_2m": true,
+    "relative_humidity_2m": false,
+    "dew_point_2m": false,
+    "rain": false,
+    "showers": false,
+    "snowfall": false,
+    "cloud_cover": false,
+    "wind_speed_10m": false,
+    "wind_direction_10m": false,
+    "wind_gusts_10m": false,
+    "shortwave_radiation": false
+  },
+  "lead_days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "model_lead_days": {
+    "icon_global": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "icon_seamless": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "meteofrance_arpege_world": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "timezone": "GMT",
+  "max_workers": 1,
+  "extended_leads_enabled": false,
+  "historical_candidate_models": [
+    "era5",
+    "ecmwf_ifs"
+  ],
+  "timeout_seconds": [
+    15,
+    180
+  ],
+  "max_attempts": 3,
+  "fallback_chunk_days": 30,
+  "quota": {
+    "minute": 480,
+    "hour": 4000,
+    "day": 8000,
+    "month": 240000
+  },
+  "known_external_usage": []
+}

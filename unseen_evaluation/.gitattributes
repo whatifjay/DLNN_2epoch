@@ -1,0 +1,3 @@
+# Archive and checkpoint proofs record SHA-256 over exact file bytes.
+raw/ecmwf/** -text
+acquisition/extract_open_meteo.py -text
