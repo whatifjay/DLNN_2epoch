@@ -386,8 +386,8 @@
       "sha256": "f80489fde11c29480953c7d166c3e0ea88966cbd1894708e1b96d746581e1a01",
       "sources": [
         {
-          "path": "data/processed/revised/20261215_final/proof_of_concept/point_oof.csv.gz",
-          "sha256": "02110c06817bc64d80132a627126792c6f915c860934161581d994c042acf398"
+          "path": "evidence/input_selection.csv",
+          "note": "Out-of-fold forecasts from the five-member ensembles with ECMWF temperature and wind. The linked table summarises the input comparison on the same validation dates."
         }
       ]
     },
@@ -395,8 +395,8 @@
       "sha256": "fc5142d0bd681f836ceba317eaf15419a7b7881ef5abfc2bc5d5031e89960806",
       "sources": [
         {
-          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
+          "path": "data/processed/revised/20261215_final/proof_of_concept/point_oof.csv.gz",
+          "sha256": "02110c06817bc64d80132a627126792c6f915c860934161581d994c042acf398"
         }
       ]
     },
