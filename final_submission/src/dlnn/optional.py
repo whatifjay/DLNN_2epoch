@@ -12,20 +12,25 @@ from dlnn.rain import amount_scores
 from dlnn.revision import write_csv
 from dlnn.scoring import paired_interval
 from dlnn.training import build_point, fold_data
+from dlnn.weather import attach_wind
 
 
-@lru_cache(maxsize=1)
-def frozen_inputs():
-    return (pd.read_csv(PROCESSED / 'rain_model.csv.gz', parse_dates=['day'], low_memory=False),
-            pd.read_csv(PROCESSED / 'split_dates.csv.gz', parse_dates=['day']))
+@lru_cache(maxsize=2)
+def frozen_inputs(weather=False):
+    data = pd.read_csv(PROCESSED / 'rain_model.csv.gz', parse_dates=['day'], low_memory=False)
+    if weather:
+        data = attach_wind(data, pd.read_csv(PROCESSED / 'wind_daily.csv.gz', parse_dates=['day']))
+    return data, pd.read_csv(PROCESSED / 'split_dates.csv.gz', parse_dates=['day'])
 
 
 def validation_fit(job):
-    """Original internal probe and fresh refit, with the original optional LR trajectory."""
+    """Original internal probe and fresh refit, with the original optional LR trajectory. An 'inputs' entry adds
+    weather input groups (input selection); without it the inputs are the original rain-only ones."""
     configure_cpu()
     import keras
 
-    full, splits = frozen_inputs()
+    inputs = tuple(job.get('inputs', ()))
+    full, splits = frozen_inputs(bool(inputs))
     data, masks = fold_data(full, splits, job['identifier'], job['fold'])
     family, lead, training = job['family'], job['lead'], job['training']
     raw = data[f'rain_lead{lead}']
@@ -37,7 +42,7 @@ def validation_fit(job):
     if job.get('exclude_extremes'):
         for label in ('train', 'inner_fit'):
             masks[label] = masks[label] & data.obs_mm.lt(job['cutoff']).to_numpy()
-    values = point_arrays(data, family, lead)
+    values = point_arrays(data, family, lead, weather=inputs)
 
     def build(mask):
         return build_point(take_rows(values, mask), family, job['architecture'], training)
@@ -71,7 +76,8 @@ def validation_fit(job):
     assert np.isfinite(prediction).all()
     return data.loc[score, ['sample_id', 'day', 'obs_mm']].rename(columns={'obs_mm': 'observed'}).assign(
         raw=raw[score].to_numpy(), predicted=prediction, config_id=job['identifier'], protocol=job['protocol'],
-        family=family, lead=lead, fold=job['fold'], partition='validation', analysis=job['analysis'])
+        family=family, lead=lead, fold=job['fold'], partition='validation', analysis=job['analysis'],
+        seed=job['seed'], best_epoch=best)
 
 
 def repeat_jobs(jobs, workers):

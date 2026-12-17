@@ -96,7 +96,7 @@ def read_model_records(final, protocol_ids, config, manifest):
                     assert sha256(stem.parent / member['weights']) == member['weights_sha256']
                 assert sha256(stem.with_suffix('.npz')) == meta['prediction_sha256']
                 records[protocol, family, lead] = meta
-    assert len(records) == 42
+    assert len(records) == len(protocol_ids) * 2 * len(config['leads'])
     return records
 
 

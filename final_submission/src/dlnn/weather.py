@@ -51,7 +51,17 @@ def attach_wind(data, wind):
     return merged
 
 
-def extra_inputs(data, lead):
-    temp, wind = data[f'temp_lead{lead}_mean'], data[f'wind_lead{lead}_mean']
-    return pd.DataFrame({'temp_mean': temp, 'temp_range': data[f'temp_lead{lead}_max'] - temp,
-                         'wind_mean': wind, 'wind_range': data[f'wind_lead{lead}_max'] - wind}, index=data.index)
+WEATHER_GROUPS = ('temperature', 'wind')
+
+
+def extra_inputs(data, lead, groups=WEATHER_GROUPS):
+    """Lead-k weather inputs, in the fixed order temperature then wind, for the chosen groups."""
+    columns = {}
+    if 'temperature' in groups:
+        temp = data[f'temp_lead{lead}_mean']
+        columns.update(temp_mean=temp, temp_range=data[f'temp_lead{lead}_max'] - temp)
+    if 'wind' in groups:
+        wind = data[f'wind_lead{lead}_mean']
+        columns.update(wind_mean=wind, wind_range=data[f'wind_lead{lead}_max'] - wind)
+    assert set(groups) <= set(WEATHER_GROUPS), groups
+    return pd.DataFrame(columns, index=data.index)

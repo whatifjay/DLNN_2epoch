@@ -1,0 +1,17 @@
+{
+  "rule": "Keep an input set only if, with predictions averaged over 5 seeds, validation MAE is lower than with rain-only inputs beyond chance at one or more leads (95% calendar-week interval of the paired difference below 0), no lead is worse beyond chance, mean MAE over leads 1-7 is lower and mean RMSE over leads 1-7 is not higher. Applied separately to each protocol and family; protocol B was named in advance as the reported one.",
+  "reported_protocol": "B",
+  "input_sets": [
+    "rain only",
+    "+ temperature",
+    "+ wind",
+    "+ temperature + wind"
+  ],
+  "written_before_first_fit": {
+    "+ temperature": "2026-12-17 00:45:37 WET",
+    "+ wind": "2026-12-17 01:24:51 WET",
+    "+ temperature + wind": "2026-12-17 01:37:30 WET"
+  },
+  "combined_run_trigger": "run temperature + wind only if wind helped the MLP on validation: passing the rule in at least one protocol, or lowering mean validation MAE in all three; fixed before the wind results were seen",
+  "test_year": "each MLP candidate was fitted once on all development dates and scored on the test year after its validation decision, before the final input set was adopted"
+}

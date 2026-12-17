@@ -6,7 +6,7 @@ import pandas as pd
 
 from dlnn.features import rain_class
 from dlnn.rain import amount_scores, category_scores, model_inputs, run_sequence, static_inputs
-from dlnn.weather import extra_inputs
+from dlnn.weather import WEATHER_GROUPS, extra_inputs
 
 
 def configure_cpu():
@@ -17,9 +17,11 @@ def configure_cpu():
 
 
 def point_arrays(data, family, lead, weather=False):
-    """Model inputs. weather=True adds the forecast temperature and wind inputs used by the final models;
-    the default keeps the rain-only inputs of the historical tuning and robustness experiments."""
-    extra = [extra_inputs(data, lead)] if weather else []
+    """Model inputs. weather=True adds the forecast temperature and wind inputs used by the final models, and a
+    tuple such as ('wind',) adds only those groups (input selection). The default keeps the rain-only inputs of
+    the historical tuning and robustness experiments."""
+    groups = WEATHER_GROUPS if weather is True else tuple(weather or ())
+    extra = [extra_inputs(data, lead, groups)] if groups else []
     if family == 'MLP':
         return pd.concat([model_inputs(data, lead), *extra], axis=1).to_numpy('float32')
     if family == 'SimpleRNN':

@@ -395,8 +395,8 @@
       "sha256": "fc5142d0bd681f836ceba317eaf15419a7b7881ef5abfc2bc5d5031e89960806",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -404,8 +404,8 @@
       "sha256": "b397a271f2775ea6c7f324bdc5de50a223111cf32904710163f1090cece5ae29",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -436,11 +436,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALCÁÇOVAS_23I_01C.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALC\u00c1\u00c7OVAS_23I_01C.csv": {
       "sha256": "9f600a7d986ebd556476387f51d815346bd2c5de07c2769e3afa67d3d978dd3b",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALCÁÇOVAS_23I_01C.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALC\u00c1\u00c7OVAS_23I_01C.csv",
           "sha256": "9f600a7d986ebd556476387f51d815346bd2c5de07c2769e3afa67d3d978dd3b"
         }
       ]
@@ -472,38 +472,38 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALGODÔR_27K_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALGOD\u00d4R_27K_01UG.csv": {
       "sha256": "aae7bb5168b6bc095b6df91eda4f4305dabdafdf62da6328234178dc4553d242",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALGODÔR_27K_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALGOD\u00d4R_27K_01UG.csv",
           "sha256": "aae7bb5168b6bc095b6df91eda4f4305dabdafdf62da6328234178dc4553d242"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALMODÔVAR_28I_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALMOD\u00d4VAR_28I_01UG.csv": {
       "sha256": "563f8fb3fdefdd2ae5f703c05c1269c81013aba99721d9bbb27837cc6719bcae",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALMODÔVAR_28I_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALMOD\u00d4VAR_28I_01UG.csv",
           "sha256": "563f8fb3fdefdd2ae5f703c05c1269c81013aba99721d9bbb27837cc6719bcae"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALPALHÃO_17L_03UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALPALH\u00c3O_17L_03UG.csv": {
       "sha256": "a61d7ca1bb90314fe2c1aaecb3e572abe39758953a98e65bc3200d38d9e3813b",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALPALHÃO_17L_03UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALPALH\u00c3O_17L_03UG.csv",
           "sha256": "a61d7ca1bb90314fe2c1aaecb3e572abe39758953a98e65bc3200d38d9e3813b"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALTER DO CHÃO_18L_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALTER DO CH\u00c3O_18L_01UG.csv": {
       "sha256": "486de51e915148d56a1283a6123268bf97b8381d5e9dea6891675e55cb06fbfe",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALTER DO CHÃO_18L_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ALTER DO CH\u00c3O_18L_01UG.csv",
           "sha256": "486de51e915148d56a1283a6123268bf97b8381d5e9dea6891675e55cb06fbfe"
         }
       ]
@@ -634,11 +634,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DO MARANHÃO_19J_04C.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DO MARANH\u00c3O_19J_04C.csv": {
       "sha256": "16dece7e70d290bfa2278dbf72b9bf816850cd76a92446f14ad74cb22f7928e3",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DO MARANHÃO_19J_04C.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BARRAGEM DO MARANH\u00c3O_19J_04C.csv",
           "sha256": "16dece7e70d290bfa2278dbf72b9bf816850cd76a92446f14ad74cb22f7928e3"
         }
       ]
@@ -652,11 +652,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BEIRÃ_17M_03UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BEIR\u00c3_17M_03UG.csv": {
       "sha256": "2192af7b37da2e6485b80601a4e4ca82aeb90fcdee7fd5494197205ba18fc03f",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BEIRÃ_17M_03UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/BEIR\u00c3_17M_03UG.csv",
           "sha256": "2192af7b37da2e6485b80601a4e4ca82aeb90fcdee7fd5494197205ba18fc03f"
         }
       ]
@@ -670,11 +670,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CABEÇO DE VIDE_19L_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CABE\u00c7O DE VIDE_19L_01UG.csv": {
       "sha256": "74dd432b36ce8c0ea13ee1b5f545d1227f86ff985fc2c4f577208de2ad72fddc",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CABEÇO DE VIDE_19L_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CABE\u00c7O DE VIDE_19L_01UG.csv",
           "sha256": "74dd432b36ce8c0ea13ee1b5f545d1227f86ff985fc2c4f577208de2ad72fddc"
         }
       ]
@@ -688,11 +688,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CAMPO EXPERIMENTAL CRATO (CHANÇA)_18K_01C.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CAMPO EXPERIMENTAL CRATO (CHAN\u00c7A)_18K_01C.csv": {
       "sha256": "a43077923ff04a3c1c2f4fcba2605fbe9e55d0660716e393d4f66399f20766aa",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CAMPO EXPERIMENTAL CRATO (CHANÇA)_18K_01C.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/CAMPO EXPERIMENTAL CRATO (CHAN\u00c7A)_18K_01C.csv",
           "sha256": "a43077923ff04a3c1c2f4fcba2605fbe9e55d0660716e393d4f66399f20766aa"
         }
       ]
@@ -778,11 +778,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ESPERANÇA_19N_03UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ESPERAN\u00c7A_19N_03UG.csv": {
       "sha256": "86f8ebf23aa876bbb5784dc8054e81fa15481a6565bde71e605485c1b43d2c1b",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ESPERANÇA_19N_03UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ESPERAN\u00c7A_19N_03UG.csv",
           "sha256": "86f8ebf23aa876bbb5784dc8054e81fa15481a6565bde71e605485c1b43d2c1b"
         }
       ]
@@ -796,11 +796,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/GRÂNDOLA_24F_01C.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/GR\u00c2NDOLA_24F_01C.csv": {
       "sha256": "93f129838081c185171964fc0f34b9f11f78f6957478fd61a83c3c61bc85f62f",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/GRÂNDOLA_24F_01C.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/GR\u00c2NDOLA_24F_01C.csv",
           "sha256": "93f129838081c185171964fc0f34b9f11f78f6957478fd61a83c3c61bc85f62f"
         }
       ]
@@ -859,11 +859,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MONTALVÃO_16L_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MONTALV\u00c3O_16L_01UG.csv": {
       "sha256": "0aaab7ed36c5b2678128f36868bfdd8698aaf112f4569c1a2a6e89269eb7bd81",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MONTALVÃO_16L_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MONTALV\u00c3O_16L_01UG.csv",
           "sha256": "0aaab7ed36c5b2678128f36868bfdd8698aaf112f4569c1a2a6e89269eb7bd81"
         }
       ]
@@ -904,20 +904,20 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MÉRTOLA_28L_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/M\u00c9RTOLA_28L_01UG.csv": {
       "sha256": "ee5a57455d8a0a19dfa0964700f37826a8b5ac868caadc27f5613c96cf969cb7",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/MÉRTOLA_28L_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/M\u00c9RTOLA_28L_01UG.csv",
           "sha256": "ee5a57455d8a0a19dfa0964700f37826a8b5ac868caadc27f5613c96cf969cb7"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PANÓIAS_27H_01CG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PAN\u00d3IAS_27H_01CG.csv": {
       "sha256": "86fc3b9c158fd0270c4eca13ff431978dd39936ca98c8971b90927e2ec03b949",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PANÓIAS_27H_01CG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PAN\u00d3IAS_27H_01CG.csv",
           "sha256": "86fc3b9c158fd0270c4eca13ff431978dd39936ca98c8971b90927e2ec03b949"
         }
       ]
@@ -931,11 +931,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PEDROGÃO DO ALENTEJO_25L_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PEDROG\u00c3O DO ALENTEJO_25L_01UG.csv": {
       "sha256": "dcd22f1f6ce965e8fea8b55ff9bc8e47f9c71c3ca65223ab18bd870c5ab7b9d2",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PEDROGÃO DO ALENTEJO_25L_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PEDROG\u00c3O DO ALENTEJO_25L_01UG.csv",
           "sha256": "dcd22f1f6ce965e8fea8b55ff9bc8e47f9c71c3ca65223ab18bd870c5ab7b9d2"
         }
       ]
@@ -967,11 +967,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PÓVOA E MEADAS_16L_04UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/P\u00d3VOA E MEADAS_16L_04UG.csv": {
       "sha256": "5eaf6749448af6347eb87a79202d8feaa7028e53d7f770f2ad90ae06d70db8da",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/PÓVOA E MEADAS_16L_04UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/P\u00d3VOA E MEADAS_16L_04UG.csv",
           "sha256": "5eaf6749448af6347eb87a79202d8feaa7028e53d7f770f2ad90ae06d70db8da"
         }
       ]
@@ -985,11 +985,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/RELÍQUIAS_27G_01G.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/REL\u00cdQUIAS_27G_01G.csv": {
       "sha256": "9c76a0be998cb2fc0abe75c00b6d0d63a0f34d5fa82904767b7dd96c50a4cff7",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/RELÍQUIAS_27G_01G.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/REL\u00cdQUIAS_27G_01G.csv",
           "sha256": "9c76a0be998cb2fc0abe75c00b6d0d63a0f34d5fa82904767b7dd96c50a4cff7"
         }
       ]
@@ -1003,20 +1003,20 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ROSÁRIO (CAPELINS)_22M_03UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ROS\u00c1RIO (CAPELINS)_22M_03UG.csv": {
       "sha256": "1c396232ec8085a38fa2bda360165cb1f6fbea6c35bf9435a6d50eb0e4105e41",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ROSÁRIO (CAPELINS)_22M_03UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ROS\u00c1RIO (CAPELINS)_22M_03UG.csv",
           "sha256": "1c396232ec8085a38fa2bda360165cb1f6fbea6c35bf9435a6d50eb0e4105e41"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SABÓIA_29G_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SAB\u00d3IA_29G_01UG.csv": {
       "sha256": "00c12c11c380ba94da49486b389fc55a63c9723d6d6f276cf7da2a0f66977ff6",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SABÓIA_29G_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SAB\u00d3IA_29G_01UG.csv",
           "sha256": "00c12c11c380ba94da49486b389fc55a63c9723d6d6f276cf7da2a0f66977ff6"
         }
       ]
@@ -1030,11 +1030,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTA BARBARA DE PADRÕES_28J_03UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTA BARBARA DE PADR\u00d5ES_28J_03UG.csv": {
       "sha256": "65edf7dba00c3fdfd43bc830b1428ab509e75d40da4e18e156187e37e94e907d",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTA BARBARA DE PADRÕES_28J_03UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTA BARBARA DE PADR\u00d5ES_28J_03UG.csv",
           "sha256": "65edf7dba00c3fdfd43bc830b1428ab509e75d40da4e18e156187e37e94e907d"
         }
       ]
@@ -1066,11 +1066,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTA VITÓRIA_26I_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTA VIT\u00d3RIA_26I_01UG.csv": {
       "sha256": "df2818e1313afde643cc60524c532e7364eecd002290e5610e38601c1bc830e5",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTA VITÓRIA_26I_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTA VIT\u00d3RIA_26I_01UG.csv",
           "sha256": "df2818e1313afde643cc60524c532e7364eecd002290e5610e38601c1bc830e5"
         }
       ]
@@ -1111,11 +1111,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTO ALEIXO DA RESTAURAÇÃO_25O_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTO ALEIXO DA RESTAURA\u00c7\u00c3O_25O_01UG.csv": {
       "sha256": "10d4535f33b2690b8f226a1fb3f85eb8e820b84dab9a8bc9d5be5012442b98c8",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTO ALEIXO DA RESTAURAÇÃO_25O_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SANTO ALEIXO DA RESTAURA\u00c7\u00c3O_25O_01UG.csv",
           "sha256": "10d4535f33b2690b8f226a1fb3f85eb8e820b84dab9a8bc9d5be5012442b98c8"
         }
       ]
@@ -1138,11 +1138,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SOBRAL DA ADIÇA_25N_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SOBRAL DA ADI\u00c7A_25N_01UG.csv": {
       "sha256": "326d67ae7181116f2806ab1274edaa59712f1ce534dd46eb066fa081351d4c7b",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SOBRAL DA ADIÇA_25N_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SOBRAL DA ADI\u00c7A_25N_01UG.csv",
           "sha256": "326d67ae7181116f2806ab1274edaa59712f1ce534dd46eb066fa081351d4c7b"
         }
       ]
@@ -1156,74 +1156,74 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO BARNABÉ_29I_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/S\u00c3O BARNAB\u00c9_29I_01UG.csv": {
       "sha256": "69b71fb3bd452af8d3d4d6a1b8da10b3d48b03131dbeb1349707f0dac915869f",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO BARNABÉ_29I_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/S\u00c3O BARNAB\u00c9_29I_01UG.csv",
           "sha256": "69b71fb3bd452af8d3d4d6a1b8da10b3d48b03131dbeb1349707f0dac915869f"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO DOMINGOS_26F_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/S\u00c3O DOMINGOS_26F_01UG.csv": {
       "sha256": "29560158b4969c224a5c74605ead301b6581654e972572837d990d36d5480ed0",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO DOMINGOS_26F_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/S\u00c3O DOMINGOS_26F_01UG.csv",
           "sha256": "29560158b4969c224a5c74605ead301b6581654e972572837d990d36d5480ed0"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO GERALDO_21H_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/S\u00c3O GERALDO_21H_01UG.csv": {
       "sha256": "4484da1aa95ec8d037fca08b244bc861fee8719b835f773dcd30b82c470cfd40",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO GERALDO_21H_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/S\u00c3O GERALDO_21H_01UG.csv",
           "sha256": "4484da1aa95ec8d037fca08b244bc861fee8719b835f773dcd30b82c470cfd40"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO JOÃO DOS CALDEIREIROS_28K_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/S\u00c3O JO\u00c3O DOS CALDEIREIROS_28K_01UG.csv": {
       "sha256": "7d563e21dec5866d295e23911f2afaf7f84a3e9724206f57a43d55a29ba73af7",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO JOÃO DOS CALDEIREIROS_28K_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/S\u00c3O JO\u00c3O DOS CALDEIREIROS_28K_01UG.csv",
           "sha256": "7d563e21dec5866d295e23911f2afaf7f84a3e9724206f57a43d55a29ba73af7"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO JULIÃO_18N_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/S\u00c3O JULI\u00c3O_18N_01UG.csv": {
       "sha256": "e04462fdf90a2cdf93493424b677ae699c688fbf41705c2eaa92d13df3d47c66",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO JULIÃO_18N_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/S\u00c3O JULI\u00c3O_18N_01UG.csv",
           "sha256": "e04462fdf90a2cdf93493424b677ae699c688fbf41705c2eaa92d13df3d47c66"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO MANÇOS_23K_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/S\u00c3O MAN\u00c7OS_23K_01UG.csv": {
       "sha256": "600f37bd624d9415c4701fbae8951e9a61e0b9a399e044fccbe604fb0c2fb3ae",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO MANÇOS_23K_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/S\u00c3O MAN\u00c7OS_23K_01UG.csv",
           "sha256": "600f37bd624d9415c4701fbae8951e9a61e0b9a399e044fccbe604fb0c2fb3ae"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO MARTINHO DE CASEBRES_22G_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/S\u00c3O MARTINHO DE CASEBRES_22G_01UG.csv": {
       "sha256": "be3c60ebe3d04be12788a58d5520e18aeae0f6359c1f2f6872b3f2941106c46d",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/SÃO MARTINHO DE CASEBRES_22G_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/S\u00c3O MARTINHO DE CASEBRES_22G_01UG.csv",
           "sha256": "be3c60ebe3d04be12788a58d5520e18aeae0f6359c1f2f6872b3f2941106c46d"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/TORRÃO_24H_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/TORR\u00c3O_24H_01UG.csv": {
       "sha256": "3a70dbf1cdb4867b241813f65c31037216a09c6366d0e930160ec837bf307c83",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/TORRÃO_24H_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/TORR\u00c3O_24H_01UG.csv",
           "sha256": "3a70dbf1cdb4867b241813f65c31037216a09c6366d0e930160ec837bf307c83"
         }
       ]
@@ -1291,11 +1291,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VILA VIÇOSA_21M_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VILA VI\u00c7OSA_21M_01UG.csv": {
       "sha256": "a27ce7c99740fa8dd9f1b0ada6f0d377c67daaa35c7b21d96c060bdb905d5e47",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VILA VIÇOSA_21M_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/VILA VI\u00c7OSA_21M_01UG.csv",
           "sha256": "a27ce7c99740fa8dd9f1b0ada6f0d377c67daaa35c7b21d96c060bdb905d5e47"
         }
       ]
@@ -1309,20 +1309,20 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ÁLAMO_28K_02UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/\u00c1LAMO_28K_02UG.csv": {
       "sha256": "a4d5524d62caa26035016c161902a96162dca3cc2751e03dbc9d6bb682315098",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ÁLAMO_28K_02UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/\u00c1LAMO_28K_02UG.csv",
           "sha256": "a4d5524d62caa26035016c161902a96162dca3cc2751e03dbc9d6bb682315098"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ÉVORA-MONTE_21K_02UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/\u00c9VORA-MONTE_21K_02UG.csv": {
       "sha256": "9651483cc653327698d4a3eed84e6ac78a6204e873dccea8ffef84a271bb348f",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/ÉVORA-MONTE_21K_02UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2024/\u00c9VORA-MONTE_21K_02UG.csv",
           "sha256": "9651483cc653327698d4a3eed84e6ac78a6204e873dccea8ffef84a271bb348f"
         }
       ]
@@ -1345,11 +1345,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALCÁÇOVAS_23I_01C.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALC\u00c1\u00c7OVAS_23I_01C.csv": {
       "sha256": "13c3a6f32c58f6c33aadbade43f1bde6309f0dc630859929c41852047d24e924",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALCÁÇOVAS_23I_01C.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALC\u00c1\u00c7OVAS_23I_01C.csv",
           "sha256": "13c3a6f32c58f6c33aadbade43f1bde6309f0dc630859929c41852047d24e924"
         }
       ]
@@ -1381,20 +1381,20 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALPALHÃO_17L_03UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALPALH\u00c3O_17L_03UG.csv": {
       "sha256": "8e20716abae0ed98dcb94cfcc2c35002e93f12116717d3303b25b925a06e79bc",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALPALHÃO_17L_03UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALPALH\u00c3O_17L_03UG.csv",
           "sha256": "8e20716abae0ed98dcb94cfcc2c35002e93f12116717d3303b25b925a06e79bc"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALTER DO CHÃO_18L_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALTER DO CH\u00c3O_18L_01UG.csv": {
       "sha256": "a3759aba77906350bde26428ddd8d057fd0ffa4a3b7d6bbd63ccd4f92ba104d7",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALTER DO CHÃO_18L_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ALTER DO CH\u00c3O_18L_01UG.csv",
           "sha256": "a3759aba77906350bde26428ddd8d057fd0ffa4a3b7d6bbd63ccd4f92ba104d7"
         }
       ]
@@ -1516,11 +1516,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DO MARANHÃO_19J_04C.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DO MARANH\u00c3O_19J_04C.csv": {
       "sha256": "7e5dd1ea37a9ad2032abe66c407bbbfaad081e4dbdc6371e8fcd9f2e5173b7cc",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DO MARANHÃO_19J_04C.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BARRAGEM DO MARANH\u00c3O_19J_04C.csv",
           "sha256": "7e5dd1ea37a9ad2032abe66c407bbbfaad081e4dbdc6371e8fcd9f2e5173b7cc"
         }
       ]
@@ -1534,11 +1534,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BEIRÃ_17M_03UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BEIR\u00c3_17M_03UG.csv": {
       "sha256": "c13eacd6194909c994b4f143b36cdfbe13a97170b4e174d86a3691696cea6b14",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BEIRÃ_17M_03UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/BEIR\u00c3_17M_03UG.csv",
           "sha256": "c13eacd6194909c994b4f143b36cdfbe13a97170b4e174d86a3691696cea6b14"
         }
       ]
@@ -1552,11 +1552,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CABEÇO DE VIDE_19L_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CABE\u00c7O DE VIDE_19L_01UG.csv": {
       "sha256": "c8c2f032e509b44a21ec96a4425eff762ebd88e523e97656d632b473aefe449b",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CABEÇO DE VIDE_19L_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CABE\u00c7O DE VIDE_19L_01UG.csv",
           "sha256": "c8c2f032e509b44a21ec96a4425eff762ebd88e523e97656d632b473aefe449b"
         }
       ]
@@ -1570,11 +1570,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CAMPO EXPERIMENTAL CRATO (CHANÇA)_18K_01C.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CAMPO EXPERIMENTAL CRATO (CHAN\u00c7A)_18K_01C.csv": {
       "sha256": "06d57f949cf888c2540bd6e5dce9876334361565e20a5d1fdd07bb5c1e0e4e22",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CAMPO EXPERIMENTAL CRATO (CHANÇA)_18K_01C.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/CAMPO EXPERIMENTAL CRATO (CHAN\u00c7A)_18K_01C.csv",
           "sha256": "06d57f949cf888c2540bd6e5dce9876334361565e20a5d1fdd07bb5c1e0e4e22"
         }
       ]
@@ -1642,11 +1642,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ESPERANÇA_19N_03UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ESPERAN\u00c7A_19N_03UG.csv": {
       "sha256": "ff359bbc18b2ca243f02a91af95368bc4b969505d3eb3be271da57e2a46e9f5c",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ESPERANÇA_19N_03UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ESPERAN\u00c7A_19N_03UG.csv",
           "sha256": "ff359bbc18b2ca243f02a91af95368bc4b969505d3eb3be271da57e2a46e9f5c"
         }
       ]
@@ -1660,11 +1660,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/GRÂNDOLA_24F_01C.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/GR\u00c2NDOLA_24F_01C.csv": {
       "sha256": "3237032e8f2d1f8c6104f0e13bbf439b17ee86aca9addc84bcbab4a32074f905",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/GRÂNDOLA_24F_01C.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/GR\u00c2NDOLA_24F_01C.csv",
           "sha256": "3237032e8f2d1f8c6104f0e13bbf439b17ee86aca9addc84bcbab4a32074f905"
         }
       ]
@@ -1714,11 +1714,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/MONTALVÃO_16L_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/MONTALV\u00c3O_16L_01UG.csv": {
       "sha256": "257d7c2d9d21ed86880522040f6400b9b4a7d77328a5a2130702fb3cdc2174c6",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/MONTALVÃO_16L_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/MONTALV\u00c3O_16L_01UG.csv",
           "sha256": "257d7c2d9d21ed86880522040f6400b9b4a7d77328a5a2130702fb3cdc2174c6"
         }
       ]
@@ -1759,11 +1759,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/PANÓIAS_27H_01CG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/PAN\u00d3IAS_27H_01CG.csv": {
       "sha256": "8c7131d1aa7dc510ef2b792dd970ac45e45cc5f73165935fb70ee10cc6d64259",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/PANÓIAS_27H_01CG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/PAN\u00d3IAS_27H_01CG.csv",
           "sha256": "8c7131d1aa7dc510ef2b792dd970ac45e45cc5f73165935fb70ee10cc6d64259"
         }
       ]
@@ -1786,11 +1786,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/PÓVOA E MEADAS_16L_04UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/P\u00d3VOA E MEADAS_16L_04UG.csv": {
       "sha256": "63f93cb457d961930148b3e5e3ef5a383f43718fff3af80faca7e407ae9ed23a",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/PÓVOA E MEADAS_16L_04UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/P\u00d3VOA E MEADAS_16L_04UG.csv",
           "sha256": "63f93cb457d961930148b3e5e3ef5a383f43718fff3af80faca7e407ae9ed23a"
         }
       ]
@@ -1804,11 +1804,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/RELÍQUIAS_27G_01G.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/REL\u00cdQUIAS_27G_01G.csv": {
       "sha256": "3b06947a7bcec06bcdad6f38a8a965237a64c432c4c4ada976470177fe226b88",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/RELÍQUIAS_27G_01G.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/REL\u00cdQUIAS_27G_01G.csv",
           "sha256": "3b06947a7bcec06bcdad6f38a8a965237a64c432c4c4ada976470177fe226b88"
         }
       ]
@@ -1822,20 +1822,20 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ROSÁRIO (CAPELINS)_22M_03UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ROS\u00c1RIO (CAPELINS)_22M_03UG.csv": {
       "sha256": "3fab1ab6c9971e7aab2ba1512ef77de115f3659c6913102b2105b3803ab88d61",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ROSÁRIO (CAPELINS)_22M_03UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ROS\u00c1RIO (CAPELINS)_22M_03UG.csv",
           "sha256": "3fab1ab6c9971e7aab2ba1512ef77de115f3659c6913102b2105b3803ab88d61"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SABÓIA_29G_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SAB\u00d3IA_29G_01UG.csv": {
       "sha256": "a7d74f605a5e1e947148cac52383587ef4d3bc7ae5fc93dec21c072823c33bf2",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SABÓIA_29G_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SAB\u00d3IA_29G_01UG.csv",
           "sha256": "a7d74f605a5e1e947148cac52383587ef4d3bc7ae5fc93dec21c072823c33bf2"
         }
       ]
@@ -1858,11 +1858,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTA VITÓRIA_26I_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTA VIT\u00d3RIA_26I_01UG.csv": {
       "sha256": "0853d65178664a4a761e1d418ca80bbb381fe2e509dde08c0183180f08b93a91",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTA VITÓRIA_26I_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTA VIT\u00d3RIA_26I_01UG.csv",
           "sha256": "0853d65178664a4a761e1d418ca80bbb381fe2e509dde08c0183180f08b93a91"
         }
       ]
@@ -1903,11 +1903,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTO ALEIXO DA RESTAURAÇÃO_25O_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTO ALEIXO DA RESTAURA\u00c7\u00c3O_25O_01UG.csv": {
       "sha256": "ee79fff91bbba662535bdb986e0e840f7ef170fd26da1df28dadcfdb54e38f7e",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTO ALEIXO DA RESTAURAÇÃO_25O_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SANTO ALEIXO DA RESTAURA\u00c7\u00c3O_25O_01UG.csv",
           "sha256": "ee79fff91bbba662535bdb986e0e840f7ef170fd26da1df28dadcfdb54e38f7e"
         }
       ]
@@ -1930,74 +1930,74 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SOBRAL DA ADIÇA_25N_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SOBRAL DA ADI\u00c7A_25N_01UG.csv": {
       "sha256": "7a4aea8b4f864758d847973ade508880b5b7477b44c589ae883984eff5ce857c",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SOBRAL DA ADIÇA_25N_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SOBRAL DA ADI\u00c7A_25N_01UG.csv",
           "sha256": "7a4aea8b4f864758d847973ade508880b5b7477b44c589ae883984eff5ce857c"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO BARNABÉ_29I_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/S\u00c3O BARNAB\u00c9_29I_01UG.csv": {
       "sha256": "367819f823c7edf1f75d0fc3465f7f35f330f5131ef325ff5efb786d680d710b",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO BARNABÉ_29I_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/S\u00c3O BARNAB\u00c9_29I_01UG.csv",
           "sha256": "367819f823c7edf1f75d0fc3465f7f35f330f5131ef325ff5efb786d680d710b"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO DOMINGOS_26F_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/S\u00c3O DOMINGOS_26F_01UG.csv": {
       "sha256": "d88c5f8b561f069d6dcd916d8f05c577cb69238db0fc44e56189acf557a9d761",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO DOMINGOS_26F_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/S\u00c3O DOMINGOS_26F_01UG.csv",
           "sha256": "d88c5f8b561f069d6dcd916d8f05c577cb69238db0fc44e56189acf557a9d761"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO GERALDO_21H_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/S\u00c3O GERALDO_21H_01UG.csv": {
       "sha256": "600ae849c5f18c33932a7be1d80edb460d323320508ad46d4e0f62225b43b77c",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO GERALDO_21H_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/S\u00c3O GERALDO_21H_01UG.csv",
           "sha256": "600ae849c5f18c33932a7be1d80edb460d323320508ad46d4e0f62225b43b77c"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO JULIÃO_18N_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/S\u00c3O JULI\u00c3O_18N_01UG.csv": {
       "sha256": "0d88b9a3e8a368a19af3bb2cafb80af8173e79ac58d1177f3a59e5c392ce51fd",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO JULIÃO_18N_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/S\u00c3O JULI\u00c3O_18N_01UG.csv",
           "sha256": "0d88b9a3e8a368a19af3bb2cafb80af8173e79ac58d1177f3a59e5c392ce51fd"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO MANÇOS_23K_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/S\u00c3O MAN\u00c7OS_23K_01UG.csv": {
       "sha256": "2191b7375cf1f5db1f96116a13d1ee0dade7deccb4fe364a8e13b3bf461bf010",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO MANÇOS_23K_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/S\u00c3O MAN\u00c7OS_23K_01UG.csv",
           "sha256": "2191b7375cf1f5db1f96116a13d1ee0dade7deccb4fe364a8e13b3bf461bf010"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO MARTINHO DE CASEBRES_22G_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/S\u00c3O MARTINHO DE CASEBRES_22G_01UG.csv": {
       "sha256": "49ef55058b0efe5d7277a8f6ad00b908382823b1f598887b0f199f738b3caea3",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/SÃO MARTINHO DE CASEBRES_22G_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/S\u00c3O MARTINHO DE CASEBRES_22G_01UG.csv",
           "sha256": "49ef55058b0efe5d7277a8f6ad00b908382823b1f598887b0f199f738b3caea3"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/TORRÃO_24H_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/TORR\u00c3O_24H_01UG.csv": {
       "sha256": "eee47637380444227c1bdf4175fecd85760e4efb2f2c9af06fa4c21fe5baae4a",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/TORRÃO_24H_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/TORR\u00c3O_24H_01UG.csv",
           "sha256": "eee47637380444227c1bdf4175fecd85760e4efb2f2c9af06fa4c21fe5baae4a"
         }
       ]
@@ -2056,20 +2056,20 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/VILA VIÇOSA_21M_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/VILA VI\u00c7OSA_21M_01UG.csv": {
       "sha256": "a10011459d4046b5ee88cae1eba67dbf4813048b7f27b0099026e83518b16c34",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/VILA VIÇOSA_21M_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/VILA VI\u00c7OSA_21M_01UG.csv",
           "sha256": "a10011459d4046b5ee88cae1eba67dbf4813048b7f27b0099026e83518b16c34"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ÉVORA-MONTE_21K_02UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/\u00c9VORA-MONTE_21K_02UG.csv": {
       "sha256": "e7c16ca57897697552475bf7f99ce482978441eda751a524defd1ce208f4f5df",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/ÉVORA-MONTE_21K_02UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2025/\u00c9VORA-MONTE_21K_02UG.csv",
           "sha256": "e7c16ca57897697552475bf7f99ce482978441eda751a524defd1ce208f4f5df"
         }
       ]
@@ -2083,11 +2083,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/ALCÁÇOVAS_23I_01C.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/ALC\u00c1\u00c7OVAS_23I_01C.csv": {
       "sha256": "1812b2ca0b5798be9c59fd05b65a8ba7c4079c2220d242ade7e20651098fa238",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/ALCÁÇOVAS_23I_01C.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/ALC\u00c1\u00c7OVAS_23I_01C.csv",
           "sha256": "1812b2ca0b5798be9c59fd05b65a8ba7c4079c2220d242ade7e20651098fa238"
         }
       ]
@@ -2182,11 +2182,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/BARRAGEM DO MARANHÃO_19J_04C.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/BARRAGEM DO MARANH\u00c3O_19J_04C.csv": {
       "sha256": "d63d46b99298413c29eab48c1c273c4f5006c82886688a7027efd6c96c3bcc33",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/BARRAGEM DO MARANHÃO_19J_04C.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/BARRAGEM DO MARANH\u00c3O_19J_04C.csv",
           "sha256": "d63d46b99298413c29eab48c1c273c4f5006c82886688a7027efd6c96c3bcc33"
         }
       ]
@@ -2227,11 +2227,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/GRÂNDOLA_24F_01C.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/GR\u00c2NDOLA_24F_01C.csv": {
       "sha256": "9728b3d5023319baa81041c76535d3dcceb60a49ac4f0996409ab06ff1b621f0",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/GRÂNDOLA_24F_01C.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/GR\u00c2NDOLA_24F_01C.csv",
           "sha256": "9728b3d5023319baa81041c76535d3dcceb60a49ac4f0996409ab06ff1b621f0"
         }
       ]
@@ -2254,11 +2254,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/MONTALVÃO_16L_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/MONTALV\u00c3O_16L_01UG.csv": {
       "sha256": "00c384ccaee389fb69740813d3c3a5cf0dc1040bb672814ccb6e89b6e72393d7",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/MONTALVÃO_16L_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/MONTALV\u00c3O_16L_01UG.csv",
           "sha256": "00c384ccaee389fb69740813d3c3a5cf0dc1040bb672814ccb6e89b6e72393d7"
         }
       ]
@@ -2299,11 +2299,11 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/RELÍQUIAS_27G_01G.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/REL\u00cdQUIAS_27G_01G.csv": {
       "sha256": "a0bad14ac707b10ff9a7e46d927188c06b6fcca0aaa237d71b9ebb16de82c8d8",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/RELÍQUIAS_27G_01G.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/REL\u00cdQUIAS_27G_01G.csv",
           "sha256": "a0bad14ac707b10ff9a7e46d927188c06b6fcca0aaa237d71b9ebb16de82c8d8"
         }
       ]
@@ -2353,38 +2353,38 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SÃO BARNABÉ_29I_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/S\u00c3O BARNAB\u00c9_29I_01UG.csv": {
       "sha256": "5359f25196bcce87aadcd896c06f7897c6917cc1fb9ab5ddc308958c205fab42",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SÃO BARNABÉ_29I_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/S\u00c3O BARNAB\u00c9_29I_01UG.csv",
           "sha256": "5359f25196bcce87aadcd896c06f7897c6917cc1fb9ab5ddc308958c205fab42"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SÃO GERALDO_21H_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/S\u00c3O GERALDO_21H_01UG.csv": {
       "sha256": "0431447490c375e7e0c53a2484489e84a8ccee60cac94635fcda1c1fdaa663c5",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SÃO GERALDO_21H_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/S\u00c3O GERALDO_21H_01UG.csv",
           "sha256": "0431447490c375e7e0c53a2484489e84a8ccee60cac94635fcda1c1fdaa663c5"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SÃO MANÇOS_23K_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/S\u00c3O MAN\u00c7OS_23K_01UG.csv": {
       "sha256": "25945f371df1b96ca9bcba79479724aa34c20fbe8f090065ca175b4bd6b9d496",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SÃO MANÇOS_23K_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/S\u00c3O MAN\u00c7OS_23K_01UG.csv",
           "sha256": "25945f371df1b96ca9bcba79479724aa34c20fbe8f090065ca175b4bd6b9d496"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SÃO MARTINHO DE CASEBRES_22G_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/S\u00c3O MARTINHO DE CASEBRES_22G_01UG.csv": {
       "sha256": "4d2152e5f0f208b2ac176f990bc0ff7450d870badcfa189ae4b7e6915bebd297",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/SÃO MARTINHO DE CASEBRES_22G_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/S\u00c3O MARTINHO DE CASEBRES_22G_01UG.csv",
           "sha256": "4d2152e5f0f208b2ac176f990bc0ff7450d870badcfa189ae4b7e6915bebd297"
         }
       ]
@@ -2425,20 +2425,20 @@
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/VILA VIÇOSA_21M_01UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/VILA VI\u00c7OSA_21M_01UG.csv": {
       "sha256": "ee4862012159a6538b12140433a028e77e849ec5adb43b14235bc5fd3d1be85e",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/VILA VIÇOSA_21M_01UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/VILA VI\u00c7OSA_21M_01UG.csv",
           "sha256": "ee4862012159a6538b12140433a028e77e849ec5adb43b14235bc5fd3d1be85e"
         }
       ]
     },
-    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/ÉVORA-MONTE_21K_02UG.csv": {
+    "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/\u00c9VORA-MONTE_21K_02UG.csv": {
       "sha256": "141c84e27cd4702c9e8e1b951e610360cad09bc7612751880fae69e4bd534e92",
       "sources": [
         {
-          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/ÉVORA-MONTE_21K_02UG.csv",
+          "path": "data/raw/snirh/CCDR-ALENTEJO/2024-01-01_to_2026-11-27/2026/\u00c9VORA-MONTE_21K_02UG.csv",
           "sha256": "141c84e27cd4702c9e8e1b951e610360cad09bc7612751880fae69e4bd534e92"
         }
       ]
@@ -2498,11 +2498,11 @@
       ]
     },
     "evidence/final_models.json": {
-      "sha256": "503dbf450ec7f15ae1b8849815b5b762d1569bee549892eaa034e1f61833d2e5",
+      "sha256": "3d290a3159a36c33326bf5df490b9c0f7fc6373fc5ed2d966d6e4067b7ec888d",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2573,8 +2573,8 @@
       "sha256": "f762a2fbfee3a1fcbd764a9d37541c731437b0123be5f8bec2d5625b7eb597bf",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2582,8 +2582,8 @@
       "sha256": "b27df6628363ea01ad7c95544acbe4138c31d9c2cfd7cadabdab509a00f0bcf6",
       "sources": [
         {
-          "path": "scripts/wind_seeds/summarise_test.py",
-          "note": "test-year MAE of the input-selection candidates (2026-12-17)"
+          "path": "src/dlnn/inputs.py",
+          "note": "input selection: temperature and wind experiment (2026-12-17)"
         }
       ]
     },
@@ -2717,8 +2717,8 @@
       "sha256": "133656ed64ab6f366e14112258ec57b5174810630f524f36e24697e06cc21eb0",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2726,8 +2726,8 @@
       "sha256": "b598f3d3598c70a09d55d20133589e2c4fcc17b061c5f9440999e2de6c566c69",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2735,8 +2735,8 @@
       "sha256": "fc91825b4563f2e7b789be0017e384df006bcd56f7bf862d90a1a5292fe5e25b",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2744,8 +2744,8 @@
       "sha256": "688758a21ea23f3eec4bf23a5ae8ab6271266ec0a7a9a49511d44d9186d06df7",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2753,8 +2753,8 @@
       "sha256": "438da25d79c337f272d0e8fe5e293b9107fdb42c786a28486050e621f5ff0217",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2780,8 +2780,8 @@
       "sha256": "9b1aa86d24c733354cf4bb711588739d4a139849eb7337f1bd4bfbe8df99e54f",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2789,8 +2789,8 @@
       "sha256": "342b261a703cf259b5b0b28086b16d3753c6df003ba9004e27d2e60d7fb895af",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2798,8 +2798,8 @@
       "sha256": "4f0c49d1e759c99303d9505f44c3007bfeaee26e216df6da915614c9ec862b6d",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2807,8 +2807,8 @@
       "sha256": "39d66951ec80a9bda2096878905a88b47b07ef9530d36f7151916b362741d0d9",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2816,8 +2816,8 @@
       "sha256": "6411854065c18b75585b7fd1b6bab6a3e2ca19e6077ec558f3a4913883a62e0a",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2843,8 +2843,8 @@
       "sha256": "bf247516efbdcaa925ade278cb15ec2ead9a27b8b375463757efd5db6ff262b9",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2852,8 +2852,8 @@
       "sha256": "f2bb7a141550bc725e4814f8266945aab18851f7e293e91bd8eefeaebebc8896",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2861,8 +2861,8 @@
       "sha256": "13b4bf4c2acf99b9a1943acfc5e08407ed846d6a00ccbd295c6e9d256af5f0ed",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2870,8 +2870,8 @@
       "sha256": "24c6e413b43e6a65a4572d2e5308dd9475ae6210b921a83778177a5315d60411",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2879,8 +2879,8 @@
       "sha256": "0dd27143b55694a50fed732c853ac1d6f5f4c19f712bc810bb524388ccc9577e",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2906,8 +2906,8 @@
       "sha256": "6e25d8272f9133972149e38e4b7defd0cbef56fe0c70ac267621dc0f0484175c",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2915,8 +2915,8 @@
       "sha256": "a4820b0b71112eb6d6d1c766a8e3d03b6f647834f5b7302c2a0899f15e4d661a",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2924,8 +2924,8 @@
       "sha256": "7a9cacdc59c51d04cf179d32610dd377b15f202b5ea89df783d2576ca1a92fe8",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2933,8 +2933,8 @@
       "sha256": "9096d1b6f109eb748c50282aadf69efb7813f21bb73e0a77476d58bdaab05e5f",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2942,8 +2942,8 @@
       "sha256": "eed52504c0579950267992f8859e354fac59149a9514c942fb1edd7e83a53c7e",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2969,8 +2969,8 @@
       "sha256": "2afd2710ebd27d4e48c012d9d8c1f8eb3642dce8f9b3316c5f14026c13a8e450",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2978,8 +2978,8 @@
       "sha256": "46efc8bad54d3fff300b1c08de3557383ec81e191d763102fe28e8e1e8909153",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2987,8 +2987,8 @@
       "sha256": "e596ca6f478fcfe19bd12f6ea275abcb9c3540224ae99a75f5dc7dd679303df3",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -2996,8 +2996,8 @@
       "sha256": "6a6272d39c2aa1a79014d60d7e7871b6305b28055e12fd35516bafbffa3d5680",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3005,8 +3005,8 @@
       "sha256": "5f33cc2f270132e95e4a6e9f686b3142746906290b1968e8ddd20b204eaa4cab",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3032,8 +3032,8 @@
       "sha256": "1d53c84f57ed656bd1f4138dc8ba43c0893b82899448eb7419ec965ca8576137",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3041,8 +3041,8 @@
       "sha256": "5e2ad29c134862cfbf15728abb96db24b17ed802067db36a80db5f6dfdc66849",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3050,8 +3050,8 @@
       "sha256": "7d6ce7e77f7636536841508e516be6fec66d806c62f5e6f402c6a91863b9d18c",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3059,8 +3059,8 @@
       "sha256": "71163d1d31318fc9ba90dc048f8bbda25af2af5ec68d3b9966d06930f55ed1e4",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3068,8 +3068,8 @@
       "sha256": "326c0021d7f6e756ebf0ba893a1e4fda2500bbe9dadad1312247282bc894a185",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3095,8 +3095,8 @@
       "sha256": "2d4e4a6fbcbe8d428c43bfdd2bd317ba03fd64cd63f71c024cdec5e8f21adc3d",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3104,8 +3104,8 @@
       "sha256": "25adf02c8c70f30446f8578b6c7635bae06c9effb722b413eff9081ff078c74a",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3113,8 +3113,8 @@
       "sha256": "a59d340f75457402275cdf8d574ea205254d61384ad2e753285b7a3a885985fb",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3122,8 +3122,8 @@
       "sha256": "27cd691283715545d28bd89639e1bdf561491c1a0dc84d94f992924063eeed9f",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3131,8 +3131,8 @@
       "sha256": "a7ccfdfb6f57613be700e9929be6e611c78680c9cbc327c397449d0b2dd61bdd",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3158,8 +3158,8 @@
       "sha256": "2a6ba76dba016d4b62ff845ab5fa2e7421675e54506243f25b50dae85c8be637",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3167,8 +3167,8 @@
       "sha256": "10422d03e5ba4bf25bd5d566e251c40f2137de445d96342d3e6e8a08a284fa53",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3176,8 +3176,8 @@
       "sha256": "7898bd300620bcfa22b0a51c47403fda0e219a53a7b6fa84e51f6663c1b2ad28",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3185,8 +3185,8 @@
       "sha256": "7cc93c7d1eefc3fd8bcbfa6cc355fc3487b6b8d65800552d8a211f12fdc5b138",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3194,8 +3194,8 @@
       "sha256": "3926618168b3b534d992a34c78e36a0f0d8b9181439d5213633c322568f65931",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3221,8 +3221,8 @@
       "sha256": "e856cc02305f7a10144ed06bcebdff929be381dd763efbae163b6063f35909f5",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3230,8 +3230,8 @@
       "sha256": "937c13149ce1b3a720c52967556bfab599cf25559f0244604a3dcca0853d2963",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3239,8 +3239,8 @@
       "sha256": "4f9b64e992229c3458c438bfa9033e1091b91d8deccd80b5595ce9ce2e64e433",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3248,8 +3248,8 @@
       "sha256": "76846ebe355d47494fa564f596e56329a77a50957e81fa3ad94e855089fb969b",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3257,8 +3257,8 @@
       "sha256": "d60e735c721da29a90019187da499d0d5c1a70ab4de2b4bca92ec66a21100e78",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3284,8 +3284,8 @@
       "sha256": "afbb29d52b5a0d0cdf8888cae49b2bbb72dfb3b9e530e291389f6dcecba7ac20",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3293,8 +3293,8 @@
       "sha256": "de4194819deab271ba639482fc4242041bd51a92d02ffc11e0254d15e8302f01",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3302,8 +3302,8 @@
       "sha256": "607285563f09822bf7ec7681843364626d5f4be40e490ef6d998a14b133d04f1",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3311,8 +3311,8 @@
       "sha256": "b16b83fc8d99d2771643983ae2e680ec84b5ae939af193a7bd33cec652e57215",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3320,8 +3320,8 @@
       "sha256": "e4da5bef4aff935b3c5e9d5942d4858ef8d6a3a34c80fa4a030bfe2cf52f9640",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3347,8 +3347,8 @@
       "sha256": "65d5c4c59c30812a4eb9cfbac8494bd52fe61584d250c21699d5bd93103a85d7",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3356,8 +3356,8 @@
       "sha256": "d8a39358f83423cc74bb103e4f5d6b81ee39c2a73602347c5dac56e0f7b1599f",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3365,8 +3365,8 @@
       "sha256": "f53187be55e19fc77f6a189b5c44ac3ff55a94f1d31ac479bb9cbcdc42c2f3a1",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3374,8 +3374,8 @@
       "sha256": "9456dfffeb9cf39fbced82e43bc10330c255b7e09556987d3962286a4147cbad",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3383,8 +3383,8 @@
       "sha256": "396029dcbbbdd557ae28bfcfbcada5e00cf2f43c26d941679640ca5ab001501f",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3410,8 +3410,8 @@
       "sha256": "7b78c60547d4ea8722626cd05ee81facbb2de9ac8b8fe77a717062f79f4590e3",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3419,8 +3419,8 @@
       "sha256": "9fe1b823865bf6166e57cbbe5e7cdbb0396a20a64f2da8db085fa3a53828b9cf",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3428,8 +3428,8 @@
       "sha256": "79209edb776251f47debd795b793613c3fdf54867dea502c257277102b54c87d",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3437,8 +3437,8 @@
       "sha256": "bf85a7a34fecf18d4e8c0d9fc31a36f6b829136b1d459e391d3acfe96968bd1b",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3446,8 +3446,8 @@
       "sha256": "3bb11c4c65240d8a5f4f4aff3f2c3bdc9d81f63cc3e9a76989854b2db90acc80",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3473,8 +3473,8 @@
       "sha256": "fe6dbfc162183a2734635c68d1fde076f3f86429bf9313fbb1b02216677ccde6",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3482,8 +3482,8 @@
       "sha256": "b49b8e718a8d24eedd70127f84ef7fc79c81547ea420d1670fefde73e2f8b86a",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3491,8 +3491,8 @@
       "sha256": "665e3cfb228803422508f36afb112caafedc468d4af90d7ebbfb350000cbc916",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3500,8 +3500,8 @@
       "sha256": "6cb1745707b64c3b0499c4206e81e18dc39b98f18076e4c8073720c6abaa7a04",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3509,8 +3509,8 @@
       "sha256": "ee3e54bb9c1fca75e3f70355b33478425596364415196c2f2cc2db28f58c8cc6",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3536,8 +3536,8 @@
       "sha256": "48bd152a76ddd2723793bab2f091ed41ae78823efb35c590b006bb3d71618d41",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3545,8 +3545,8 @@
       "sha256": "0a698834102de6d033807fcdd4b4dde1ac8220c329c09ea6ca595af0f66adf65",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3554,8 +3554,8 @@
       "sha256": "1bd87d695e284045ad6312fb42d3b7c14af4f26b93f6dec1262c18ce8738e85e",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3563,8 +3563,8 @@
       "sha256": "e11c7b4e66340b2a915d0c0b8d2447ce1eafaa3dfff52cfad0a51cd1943f2c8c",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3572,8 +3572,8 @@
       "sha256": "0d62f1b363c3847fea5dfcfc0e231fec3779b45757c1b529db05200b082d0e53",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3599,8 +3599,8 @@
       "sha256": "db98d11032049195a251f6f9ecd3251e8f304635d8e5305a97881ed9ddcbc911",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3608,8 +3608,8 @@
       "sha256": "3a75c05311b55ec82df0527ce291c96f315d35e5a64de335a867d8ac93a958c7",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3617,8 +3617,8 @@
       "sha256": "3cc7e91411a6eb201765f901800bbf67e0e57e41a7f25d87d769ad33ac1d0955",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3626,8 +3626,8 @@
       "sha256": "d81452260cb3665859a7265b5440ca78232793bec8f8784b1f9b3223f8da738d",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3635,8 +3635,8 @@
       "sha256": "ee1b94ee22d2ea29720e4cfc9f91a6486ccbf70f51b142bc567f8847990c8ca8",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3662,8 +3662,8 @@
       "sha256": "79263e3c0535d107c4eb6dade98786cab63de396f6ea5dc49be1ccd0d4082381",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3671,8 +3671,8 @@
       "sha256": "d4a61927cd3aa2adfad4910a30247831dd0ea90ec40b9142c28ff5999b2c0f21",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3680,8 +3680,8 @@
       "sha256": "55e4d39fd5c9626abfab7a730c785e0d77d9fed86d2e8c56d402596061f71de4",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3689,8 +3689,8 @@
       "sha256": "9748ac81a0cf6a6109ec19d380caadcf38e647625262f9b0233f51cb9b2aab8a",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3698,8 +3698,8 @@
       "sha256": "2d184e02341ee43dcbe287b26621fc936e39ff2cf2dfc84bdc497896b182bd37",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3725,8 +3725,8 @@
       "sha256": "2aed71420bed490ab3dfaba76cda8d67f4547a16e3640b6c87990b0c93f00d14",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3734,8 +3734,8 @@
       "sha256": "7f6ca9058e62fe0ef5a268c8426ca38da3a0a5c5523d47b9f90cc78649f26c35",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3743,8 +3743,8 @@
       "sha256": "f40cb720c050d4834f7ceb89aea61ddd5b3d9dc88343ef2e63b5667e9c99acfe",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3752,8 +3752,8 @@
       "sha256": "779cc2e9dd17481700fea13dddd27bc7df483ccf1b0b2e11263f51a23ef6eef6",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3761,8 +3761,8 @@
       "sha256": "00e09f31ae0262e54bcfd83032ebbcc14473ee169f9f10f602dd386a99221572",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3788,8 +3788,8 @@
       "sha256": "fca7d3405d0a620fc0d2d7ae7b1b86b9eec8f4c515c63f525313602e26ce744e",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3797,8 +3797,8 @@
       "sha256": "a00980dcd3d61a53fc3d2d03d458ec5dd9ab9c3cf29f9441226861e323a4b764",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3806,8 +3806,8 @@
       "sha256": "20ad5c801f2eae92f86bef2577019a11f1ebb2e9a732fd38dbfd41ca3a2d5050",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3815,8 +3815,8 @@
       "sha256": "33fed73c8a8ea1969136e316f806b0a39ed22ce364ded4399d9475126e2b5b5c",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3824,8 +3824,8 @@
       "sha256": "26dd0d64c6f986d9cf615892bb1d04d0e46583935a9f9e8529e373f3b2cfd78a",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3851,8 +3851,8 @@
       "sha256": "9626b8531ff164372101b481bce3823c8b603e10498efacf57c41f03e7d3c895",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3860,8 +3860,8 @@
       "sha256": "fc232242fb6b4ea909337c4b38796cc308750fe82b9fd725849d0d8e05f37729",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3869,8 +3869,8 @@
       "sha256": "ad8e61f6642a4389a36752dbd291559ababcac66775a7b9691917d38fd11bf44",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3878,8 +3878,8 @@
       "sha256": "a406da590a4f136c426729c31a9d601653c4b0e30e500acccfaee3007b99bc3d",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3887,8 +3887,8 @@
       "sha256": "e077490a2fa37f098ab9e3121b04d6d753e4c5ea6c00569763bd5b55dba5a3e6",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3914,8 +3914,8 @@
       "sha256": "77d2a95a539fb9c852e4db14aa5b00b3eaca30bd30b01ec317340f957d480ade",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3923,8 +3923,8 @@
       "sha256": "fc03441f63f3a4393a1a72bcb1e6310b6067e714767d007c6dbb3877614bbc7d",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3932,8 +3932,8 @@
       "sha256": "d19bf0c7d2c2038608493e3c8a534f3cbe6ed684087b91bbe30a8fdb212b9337",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3941,8 +3941,8 @@
       "sha256": "2256b5148ac750d5d3e4ade9e157573b45b80ae03db3ed0c5bd5bfaacd25cd3c",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3950,8 +3950,8 @@
       "sha256": "fb3890cdd72eb6d8056def92967376bca27e0fbbaf1b1018379945082a6457ab",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3977,8 +3977,8 @@
       "sha256": "a4892746be605819c0172abbe1bafa656c07b9baa670febe63de872f3657a5a4",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3986,8 +3986,8 @@
       "sha256": "aa1ae6452c1ffe596f0fe270f539f6246e5021c4855e414c13eb8dda2f7f9726",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -3995,8 +3995,8 @@
       "sha256": "3ed504953bea4e3bc8e931ccc2a667d1ba9204ce4bb10be35dc1cc96aeaf468a",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4004,8 +4004,8 @@
       "sha256": "d4ac8c72bef643c14530a0984a0b4dcb1bcbb33506b9e34895a5d3b6016eec28",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4013,8 +4013,8 @@
       "sha256": "8ab159c9878132d6306644c77b439ff5a160d5440ff4bad838041da94d1c7684",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4040,8 +4040,8 @@
       "sha256": "4e79f5ba1681cb8e5538182b8da4daa172e339255b227ede09c5bb8a2f150896",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4049,8 +4049,8 @@
       "sha256": "6af496ab8ae887459074c4761be25532758a66f5a62cd3f38eaf8139afc5a0dc",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4058,8 +4058,8 @@
       "sha256": "4cc3123317830063626ab42248090f75998357b9d5cdf2152181843df96845ad",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4067,8 +4067,8 @@
       "sha256": "72fa6177e3dc4113f6000e55124a8106b0cea8b5a56b49bcbae655454a32fffd",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4076,8 +4076,8 @@
       "sha256": "d6e4bcc38c85f2451ee084407645b841cc1316911f2fec554f74038bb577b581",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4103,8 +4103,8 @@
       "sha256": "905ea893d426a411efcaab8e289934f5273ce598200359a0a5fc4bdc46e1a543",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4112,8 +4112,8 @@
       "sha256": "3e973d6e0d4332a3a7f9be643c2d9bb04d202553384d76272aed3a71a547c3db",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4121,8 +4121,8 @@
       "sha256": "fbfa3af1479cad29a37225e0a5a77b8a74044b2b0b0b8b90029e9c9255f000e3",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4130,8 +4130,8 @@
       "sha256": "d50440b1c1c88234d37ea5f30d9e79d0b0bae6475ec93d53e5dfed5473eb64e4",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4139,8 +4139,8 @@
       "sha256": "2510e713e0a2f02bedade8684bb138527a0b30b71b051b8e61bdb9cf397a6146",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4166,8 +4166,8 @@
       "sha256": "44a528ec4f5b98206502a80a4954f57a4e22fa5d8b86658067488ef3653b254c",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4175,8 +4175,8 @@
       "sha256": "13ba06563715baa86125361d83be9bf906c03bf8ab1ffdda976d05ae8f173806",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4184,8 +4184,8 @@
       "sha256": "49af20e4f4fcc370bfa6d3de4edf5d8df91d3f6234dc742be342c2462a8ea4ac",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4193,8 +4193,8 @@
       "sha256": "8a4e9d482c26c33a36c3991669e54608326c898b25d40aac0a71e59b2d8c3928",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4202,8 +4202,8 @@
       "sha256": "ccd5cec3c8261881782e378fc3a3b288e4c95a9a990ab735649544edac8ca095",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4229,8 +4229,8 @@
       "sha256": "5b76ec51ddddb5d79d1bfde0f5a72b41729096fb78f667b4e1610f93c0afe084",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4238,8 +4238,8 @@
       "sha256": "158ca583eb0dc7ab91a64b52ecc02ca3843f8cbdbdd83270c9aaca33c926347b",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4247,8 +4247,8 @@
       "sha256": "ebd841034faf67d969cf23f7e82bfb90e30e3334c57b211eabf4d94754c33749",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4256,8 +4256,8 @@
       "sha256": "0fd496e8761e738e699374fe8fac326d871fe445fa99b74a2232cac754d08d37",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4265,8 +4265,8 @@
       "sha256": "c7a2b7d964e98047aff3d0f7963e7ff6b3c17ea14dacb4a184885156274ff587",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4292,8 +4292,8 @@
       "sha256": "3a5a650ba3bb62d687e67280974d921bb5665c185963797a02acd1ed9fb69b8f",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4301,8 +4301,8 @@
       "sha256": "c749fc09696ac3b1bbe829f8c8e2cc0d9a802fb1bb0157bfb7d427dd3f871547",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4310,8 +4310,8 @@
       "sha256": "4b2cff4227147cbd957320ff517ab662462595b68c183942497c96e1ba6d152f",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4319,8 +4319,8 @@
       "sha256": "2ee3c720e323202f79ced2585af6cf1e5fd4b97c41c1d4f4a318051c21a8b4dd",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4328,8 +4328,8 @@
       "sha256": "a8ca1346e84a0f2403806b3ad9ed449d85a86fdef2ced788eef5529a97ac0a2b",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4355,8 +4355,8 @@
       "sha256": "7bce22946bc8beee478978f44039ff02e734c05a189193adc8610dbb4a45a066",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4364,8 +4364,8 @@
       "sha256": "5285f31bb72a17d194a42634a5db146562539cf998e4f2b6f7c52a711af69383",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4373,8 +4373,8 @@
       "sha256": "a6afd102ffba1d6763cabf812cd58808cdcce4eea3a029c974e48232a419373c",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4382,8 +4382,8 @@
       "sha256": "7175c2128e3d707e25db114d00637fd14f39d92e2fb598f5cd82acbeb2481bed",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4391,8 +4391,8 @@
       "sha256": "73a135bb806279a6dd896a858552338365f187119dc8ffba05cb19da5ec68f8a",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4418,8 +4418,8 @@
       "sha256": "eac4f0ec7b639c26adf677c85c653ba8115910b2814e8740d9edc1e905a58ffa",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4427,8 +4427,8 @@
       "sha256": "f6e732419b2a6a0cf10b3e09b3beafa7343e4bd0c2e88556f755146bf72ad3ed",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4436,8 +4436,8 @@
       "sha256": "5c7221f27f033632253a99ef4c2920fabbc53be793b7015cf584fc8f4964fe4b",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4445,8 +4445,8 @@
       "sha256": "541d85f1c27e752ac0f5d04c36a5c2c6671f19293cd6dc3952ef7902808fed3d",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4454,8 +4454,8 @@
       "sha256": "5f3fa8b01ea1ca7afde0c7f246e3488edea368b01d46147e7490c4d7e32b78bf",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4481,8 +4481,8 @@
       "sha256": "f106feca1ee4b36cbffd385247416ae81f2675bafa8aee00229c53ec2251d529",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4490,8 +4490,8 @@
       "sha256": "775a271df5fe6a2e962c3f21457f49af743c3c11a3773a86dca1b8a4d897548f",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4499,8 +4499,8 @@
       "sha256": "f004af3d7d859ed682cd87006afd55653f5e444e0fad69260bef946b0527687e",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4508,8 +4508,8 @@
       "sha256": "7af768a090ba5454e5921af3fdfb906cf7d1e726ddced5f02dee01120e668b2c",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4517,8 +4517,8 @@
       "sha256": "a21b057b0413ccef72479353eb7d765899983c0eaac19c475b235b55dfeb357d",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4544,8 +4544,8 @@
       "sha256": "bb1c38bb901e43ae7de2caa325412e70b285bde55e64c8976f697638dcf04486",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4553,8 +4553,8 @@
       "sha256": "0dcc971576d3a3d37f4ee775b3e91f1890e3c5b447b84a79cebf1eae0e0cc4ae",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4562,8 +4562,8 @@
       "sha256": "8b7fb031059a34844096868809bd51ce7dfd3a84f1769996976e5312500cd931",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4571,8 +4571,8 @@
       "sha256": "1dad594df48e36317f9e8ba46876e3b4dc29051f07145326a108683e003e49b9",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4580,8 +4580,8 @@
       "sha256": "08555924505d823492039e4e4c52991f8a6eefb6e9b086064e095d4c5817fe56",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4607,8 +4607,8 @@
       "sha256": "5298a028d653d1c5f99c1e86a2988e3c173c6581c381d9ddf98b877a91ed3fbf",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4616,8 +4616,8 @@
       "sha256": "87076b86f1ae4ed61b59f352bbcf64bff7995ab93acb066312cf1631ca02d7b0",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4625,8 +4625,8 @@
       "sha256": "2d3c98d56719d46ea88642b37c4250ea6041c095e1eb7821c6e625f7d517bd73",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4634,8 +4634,8 @@
       "sha256": "b3ce91179c904c65e94e77d13c9c9acd4d887b9d5d1bbd874d568c34651bb7c6",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4643,8 +4643,8 @@
       "sha256": "2cf0df986ea51e034635f33c3f89b3df170e6ee06045530f1af59c4194e8e2c5",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4670,8 +4670,8 @@
       "sha256": "58026bf8c4cae10deb8d18fbc6e366b77d99003686ed5b6929303e8ef326bf46",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4679,8 +4679,8 @@
       "sha256": "4283eba525ac27f6d6d1bf5a176c50dd8c3608abfdace3a3c02b9426fdadb8d4",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4688,8 +4688,8 @@
       "sha256": "aee2e303d894424a966e6555ebe9b7ac8374b4c5f6f82c5b594166e694bffddf",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4697,8 +4697,8 @@
       "sha256": "44e56c6d2685875856d28834a17e37dc7668d26da5a004f31d50c7351930b2e0",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4706,8 +4706,8 @@
       "sha256": "163311903c96fe6ff2acd72062a84d44161c40d706d6c62da8102abbd5a2e953",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4733,8 +4733,8 @@
       "sha256": "defeb1c6910c439876de380ed40697a4392dac9126eaa0340a63a2dbfff34164",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4742,8 +4742,8 @@
       "sha256": "d45e2da7c044a35888e079ae3e745c05684867102cc4ea84c3b49dc077ab6582",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4751,8 +4751,8 @@
       "sha256": "2decf4a043dfa54ddc09948b04e6f5d211dae90ccdb7a88e79648aa553f4a815",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4760,8 +4760,8 @@
       "sha256": "a4a6292628e081283a3defa58b59d781403942949e98d1b34803a42a796d1a20",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4769,8 +4769,8 @@
       "sha256": "3c1e4ca2dd1dcc62af777850d75f53930d1a64f99c3d3c9f9bbf4eee183109d9",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4796,8 +4796,8 @@
       "sha256": "86568740b664f08db09efddd0adbce21814b85b7bf03019ab288ab973e10b22e",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4805,8 +4805,8 @@
       "sha256": "6d96947d862cfee443d3b8a66b62e9993ebaf9ce8fd3115f52999034e246b9fd",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4814,8 +4814,8 @@
       "sha256": "c408ef463b86f49f7be849dcecedb71b191ee4065325918f5e27a85bf6a7d5f8",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4823,8 +4823,8 @@
       "sha256": "810d108b51efd1c5680fe674aad631107ff7ffdf4e3878aea8587b4bfa1184bc",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4832,8 +4832,8 @@
       "sha256": "6c9b41f7f6315b1859b39767d820878790b8db1664d92e5da24a78caa8fc7d1a",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4859,8 +4859,8 @@
       "sha256": "adf500fc39a882017eda10914ab2e252d04098ded9681784158745c51de3c7ad",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4868,8 +4868,8 @@
       "sha256": "a7e8af4e7aafc476f458b9e1b3b0ab5b8f916831156be7d955310d61bc19170e",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4877,8 +4877,8 @@
       "sha256": "b4ff3106332cbe3f44c9bafbdbdf1d91c188f76458a59dcf7c94370cb491f21c",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4886,8 +4886,8 @@
       "sha256": "e2f8b99db5d3841c129fb6a30337f9dac60004add1a75844448bd1b5f06f24f8",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4895,8 +4895,8 @@
       "sha256": "205f4436bbc74131837b6a4583a0286c93804e157fb01879eca3ca797824c5b1",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4922,8 +4922,8 @@
       "sha256": "1cb2b1210cbe371f1cce5ba3a31b825562a4f8f33eb57c00ba75a1483de8473a",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4931,8 +4931,8 @@
       "sha256": "24040cc0ef23bd44df48ef2bd4d67032ada94c2ee8222fb335b39dff4c9e870e",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4940,8 +4940,8 @@
       "sha256": "12acf0ff2e9bbc9eacf2ea0b29c8c44bb0bde99437cb43bc9662084fcaadabfb",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4949,8 +4949,8 @@
       "sha256": "1e695852667478b9b5322c0bdbfe9250037b3f04a6a00ffa8d1cecc8263a0975",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4958,8 +4958,8 @@
       "sha256": "fa7a672e65edb3e51cb776dec0b36ae32a8484156d62041e76b2160dc9867c67",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4985,8 +4985,8 @@
       "sha256": "7e553d15581c5c218b06fdc1e8fd37ae0f59cfbceab14210f97efab36ed0e0f8",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -4994,8 +4994,8 @@
       "sha256": "6076c71582e55727ded8b6f254321359616cf141f56311849a5bc71555e3cd10",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5003,8 +5003,8 @@
       "sha256": "2e61e1d66eba30f4438980d55f9823877012f7dcffa1e4c67bb529cf02251cd3",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5012,8 +5012,8 @@
       "sha256": "2247b650cf6519edee13908acdce07225b9b2b5749aa0208413dbb41f891db83",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5021,8 +5021,8 @@
       "sha256": "6ed71d91fc67e213afafdc3c14d5cb3df7f620e626f22a3f4fae2674674ff080",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5048,8 +5048,8 @@
       "sha256": "8ce610cd3ff7b4b8ee8c3dbdd33c10fc69cc30be837dc225d89e4e12740a85c9",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5057,8 +5057,8 @@
       "sha256": "d0cb8b5c61b34c01e07467c74c1ae457facec78cc5b2988ec2fe7480d82190a6",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5066,8 +5066,8 @@
       "sha256": "a25c272f5505a0edd0df07b2f784d748e5fa1b13249e5a79019fe9cf4d9819d9",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5075,8 +5075,8 @@
       "sha256": "1eb977a3c036fafe99f1cf77e54b983f9d4a7f07d8e6f4d2d34a21fda59b7a25",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5084,8 +5084,8 @@
       "sha256": "4f885d92ddc0a3aa25525cafd3d7610dc39c28c3e18dec71ebcc4a3ff97b932b",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5111,8 +5111,8 @@
       "sha256": "ba4fae24fec70022e91ae6d97a30dee3386db923b85d2351bf8746df5a822f63",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5120,8 +5120,8 @@
       "sha256": "158ca583eb0dc7ab91a64b52ecc02ca3843f8cbdbdd83270c9aaca33c926347b",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5129,8 +5129,8 @@
       "sha256": "96c8fd530969baa7b07baf667bee98c62d1829e931d04a012963e27eeffad764",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5138,8 +5138,8 @@
       "sha256": "a5727a1d77cf00f55dcebec0f7dc6db89767fa9fd43ba672b363c67901fa22c2",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5147,8 +5147,8 @@
       "sha256": "c7a2b7d964e98047aff3d0f7963e7ff6b3c17ea14dacb4a184885156274ff587",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5174,8 +5174,8 @@
       "sha256": "1a2072d272a3687f8604f6db758353d040827e0d5c182005e1d40c04bd8e0ec7",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5183,8 +5183,8 @@
       "sha256": "7aeabae05f1ddf478007c1d0e3c2a70c848c66212f557fbf20a6185090d11f0e",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5192,8 +5192,8 @@
       "sha256": "25b367c0c9e53613654b268bb233ca5db864eb9b27f62c98c5ac1075a7c5794a",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5201,8 +5201,8 @@
       "sha256": "4695047833131dcb310925b561d5f996011b450e07d41fe06580df978d354f3d",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5210,8 +5210,8 @@
       "sha256": "29b781abe30f89804b4dfeb858ea0e3c7ef9e1a15229ccb5ef68335ca333e7c3",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5237,8 +5237,8 @@
       "sha256": "a0be0b6a76dd116d4521478af3335d58ec9599a00e71a7da6520435169f66f70",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5246,8 +5246,8 @@
       "sha256": "3857ca52258f391b9cd9db40410f1780aa9d2b5a35f8c2941e144e27a09bab6f",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5255,8 +5255,8 @@
       "sha256": "f013529031498a024bc12721d4f5afe9901a5b9583f435742334f47d0cae09f2",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5264,8 +5264,8 @@
       "sha256": "7175c2128e3d707e25db114d00637fd14f39d92e2fb598f5cd82acbeb2481bed",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5273,8 +5273,8 @@
       "sha256": "754696613cab6d80759bbc2c1ec6d7026eacbdeda4820de50b81b73debb860c1",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5300,8 +5300,8 @@
       "sha256": "4078053193ca4fd9399e0660d5fc24003b91baec37aefb3b850a75be650ce7ed",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5309,8 +5309,8 @@
       "sha256": "96b1c54a5e3e41966eb0eb1e910a291dc324d634c9f628c2e738c27853b382ff",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5318,8 +5318,8 @@
       "sha256": "9ce443834208ab82a08d39dc5308ea4f47ebcab7af79b8e65eab90e6ee665fa7",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5327,8 +5327,8 @@
       "sha256": "b6211e9b0802af229f524aa7f24f2e7e37f8fe34b50f51a5fb5cdd26593ad210",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5336,17 +5336,8 @@
       "sha256": "9d0685c5ba39312d989b60894c7ff19dd0a506a05015113897b402f873a0b4ae",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
-        }
-      ]
-    },
-    "scripts/build_final_models.py": {
-      "sha256": "c2135a26d80be786b0a84fb8e2115dd30d16dd2458fd8fe84bd629c9bca7cdfc",
-      "sources": [
-        {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5354,8 +5345,8 @@
       "sha256": "fb445a0d07e6cad3ecc068ae30c59073dd4859b02bfa33f5091457a4042aa5c6",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5368,30 +5359,12 @@
         }
       ]
     },
-    "scripts/update_provenance.py": {
-      "sha256": "c74744381014fb88d80a51eacc9e409deb23b5c502bf733fea2c56a0f0657de6",
-      "sources": [
-        {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
-        }
-      ]
-    },
-    "scripts/wind_seeds/summarise_test.py": {
-      "sha256": "84d63bded412209b64f3cda6cb10fca69254c7e1593794426819045ba53f46df",
-      "sources": [
-        {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
-        }
-      ]
-    },
     "src/dlnn/weather.py": {
-      "sha256": "b238a0ae5c3f6a67f28107e5ddb7dd208c252a263511dc16beb842e1f7aeb23f",
+      "sha256": "10d3249e1e9c74910ac648908931c6e15e9c9b5a284e0090ff146e7108a0da9d",
       "sources": [
         {
-          "path": "scripts/build_final_models.py",
-          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+          "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)"
         }
       ]
     },
@@ -5425,11 +5398,38 @@
           "sha256": "63f928cc280ecfdbe0eb2a1ed011a40cec98ab0de571fdfd73eb7fec6855bbc1"
         }
       ]
+    },
+    "src/dlnn/inputs.py": {
+      "sha256": "4f94780f395687e292dd2cecbbbbd53d5feccb53ce9e80c93e4aaab836649b0c",
+      "sources": [
+        {
+          "path": "src/dlnn/inputs.py",
+          "note": "input selection: temperature and wind experiment (2026-12-17)"
+        }
+      ]
+    },
+    "evidence/input_selection_rule.json": {
+      "sha256": "fdd318ffb4dc4e844a21a4a01abdb6a33927737a208e73d0fb5cd0c342171283",
+      "sources": [
+        {
+          "path": "src/dlnn/inputs.py",
+          "note": "input selection: temperature and wind experiment (2026-12-17)"
+        }
+      ]
+    },
+    "evidence/input_selection_test_by_seed.csv": {
+      "sha256": "32bc4854e3311c4ab954ce530985b7e0cd67028b378710a77b1ad81174e01934",
+      "sources": [
+        {
+          "path": "src/dlnn/inputs.py",
+          "note": "input selection: temperature and wind experiment (2026-12-17)"
+        }
+      ]
     }
   },
   "revision": {
-    "path": "scripts/build_final_models.py",
-    "note": "temperature + wind revision: five-member final ensembles (2026-12-17)",
+    "path": "AgroRain.ipynb (TRAIN_FINAL_MODELS, RUN_INPUT_SELECTION)",
+    "note": "temperature + wind revision: five-member final ensembles (2026-12-17); built with a one-off script kept in git history (commit 198b190)",
     "removed_files": 42
   }
 }

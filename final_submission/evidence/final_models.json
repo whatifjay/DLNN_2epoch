@@ -381,8 +381,8 @@
    "+ wind",
    "+ temperature + wind"
   ],
-  "rule": "scripts/temperature_seeds/README.md; written before each experiment's first fit",
-  "outcome": "temperature + wind ranked first on 5-seed validation MAE in A, B and C for the MLP; the strict rule passed only in C (B: RMSE +0.0065 mm/day). Adopted for both networks by team decision.",
+  "rule": "evidence/input_selection_rule.json; written before each experiment's first fit",
+  "outcome": "temperature + wind ranked first on 5-seed validation MAE in A, B and C for the MLP. Protocol B was named in advance as the reported one; there the combined set failed the rule (mean RMSE +0.0065 mm/day) while temperature alone passed. Wind alone and the combined set passed in C; nothing passed for the MLP in A. Adopted for both networks by team decision.",
   "holdout_scores_accessed_before_adoption": true
  },
  "architecture_and_split_selection": "rain-only inputs (evidence/point_selection.json, evidence/A_selection.json)"
