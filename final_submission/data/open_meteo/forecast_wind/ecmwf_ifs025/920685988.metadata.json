@@ -1,0 +1,42 @@
+{
+  "station": {
+    "uid": "920685988",
+    "code": "25G/01UG",
+    "name": "AZINHEIRA BARROS",
+    "latitude": "38.0697028",
+    "longitude": "-8.412872"
+  },
+  "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+  "query": {
+    "latitude": 38.0697028,
+    "longitude": -8.412872,
+    "start_date": "2024-01-01",
+    "end_date": "2026-09-30",
+    "models": "ecmwf_ifs025",
+    "timezone": "GMT",
+    "temperature_unit": "celsius",
+    "precipitation_unit": "mm",
+    "wind_speed_unit": "ms",
+    "cell_selection": "land",
+    "hourly": "wind_speed_10m,wind_speed_10m_previous_day1,wind_speed_10m_previous_day2,wind_speed_10m_previous_day3,wind_speed_10m_previous_day4,wind_speed_10m_previous_day5,wind_speed_10m_previous_day6,wind_speed_10m_previous_day7",
+    "elevation": 56.0
+  },
+  "retrieved_utc": "2026-12-17T01:23:21.972084+00:00",
+  "response_latitude": 38.0,
+  "response_longitude": -8.5,
+  "response_elevation": 56.0,
+  "units": {
+    "time": "iso8601",
+    "wind_speed_10m": "m/s",
+    "wind_speed_10m_previous_day1": "m/s",
+    "wind_speed_10m_previous_day2": "m/s",
+    "wind_speed_10m_previous_day3": "m/s",
+    "wind_speed_10m_previous_day4": "m/s",
+    "wind_speed_10m_previous_day5": "m/s",
+    "wind_speed_10m_previous_day6": "m/s",
+    "wind_speed_10m_previous_day7": "m/s"
+  },
+  "original_rain_request_latitude": null,
+  "csv_sha256": "825010e4494e2994b51bdea3d51c642851d6d9fb904aced7f9c00e128dd3af95",
+  "rows": 24096
+}

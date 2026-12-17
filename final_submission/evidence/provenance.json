@@ -184,6 +184,168 @@
         }
       ]
     },
+    "data/open_meteo/forecast_wind/ecmwf_ifs025/920685082.csv": {
+      "sha256": "45211158dc3b6362248535b9f37411633b9d00e4976b6cda5c4a6105ec85be5d",
+      "sources": [
+        {
+          "path": "scripts/download_open_meteo_wind.py",
+          "note": "Open-Meteo Previous Runs, ECMWF IFS 0.25, wind_speed_10m leads 0-7 (2026-12-17)"
+        }
+      ]
+    },
+    "data/open_meteo/forecast_wind/ecmwf_ifs025/920685082.metadata.json": {
+      "sha256": "b756538ed12e68d5a18caa0e822c65e86ab7d4bfe5cf73543f3348c6636648fa",
+      "sources": [
+        {
+          "path": "scripts/download_open_meteo_wind.py",
+          "note": "Open-Meteo Previous Runs, ECMWF IFS 0.25, wind_speed_10m leads 0-7 (2026-12-17)"
+        }
+      ]
+    },
+    "data/open_meteo/forecast_wind/ecmwf_ifs025/920685218.csv": {
+      "sha256": "5a80b678caf1aea09d7b1ccfcae6276a8792d7fc070693b6caba0a4c144bd4d6",
+      "sources": [
+        {
+          "path": "scripts/download_open_meteo_wind.py",
+          "note": "Open-Meteo Previous Runs, ECMWF IFS 0.25, wind_speed_10m leads 0-7 (2026-12-17)"
+        }
+      ]
+    },
+    "data/open_meteo/forecast_wind/ecmwf_ifs025/920685218.metadata.json": {
+      "sha256": "35438e74372fa2fbf60c565abfe7708b75ebd80f094f63d43a6fa93eba7a7850",
+      "sources": [
+        {
+          "path": "scripts/download_open_meteo_wind.py",
+          "note": "Open-Meteo Previous Runs, ECMWF IFS 0.25, wind_speed_10m leads 0-7 (2026-12-17)"
+        }
+      ]
+    },
+    "data/open_meteo/forecast_wind/ecmwf_ifs025/920685494.csv": {
+      "sha256": "c58cc4f36932dee9641b1c3b2fedb1dc4d1b91a196ed878d8f898c195bb30ad3",
+      "sources": [
+        {
+          "path": "scripts/download_open_meteo_wind.py",
+          "note": "Open-Meteo Previous Runs, ECMWF IFS 0.25, wind_speed_10m leads 0-7 (2026-12-17)"
+        }
+      ]
+    },
+    "data/open_meteo/forecast_wind/ecmwf_ifs025/920685494.metadata.json": {
+      "sha256": "6d336e5950a0e7d8cc866f74874e5282a12ecc7034d539bbae4729b43175ce86",
+      "sources": [
+        {
+          "path": "scripts/download_open_meteo_wind.py",
+          "note": "Open-Meteo Previous Runs, ECMWF IFS 0.25, wind_speed_10m leads 0-7 (2026-12-17)"
+        }
+      ]
+    },
+    "data/open_meteo/forecast_wind/ecmwf_ifs025/920685514.csv": {
+      "sha256": "c58cc4f36932dee9641b1c3b2fedb1dc4d1b91a196ed878d8f898c195bb30ad3",
+      "sources": [
+        {
+          "path": "scripts/download_open_meteo_wind.py",
+          "note": "Open-Meteo Previous Runs, ECMWF IFS 0.25, wind_speed_10m leads 0-7 (2026-12-17)"
+        }
+      ]
+    },
+    "data/open_meteo/forecast_wind/ecmwf_ifs025/920685514.metadata.json": {
+      "sha256": "5543c5f8eee28a39b59ca978789893c1f88a12593d5f70d06a7e1b80e1c9682c",
+      "sources": [
+        {
+          "path": "scripts/download_open_meteo_wind.py",
+          "note": "Open-Meteo Previous Runs, ECMWF IFS 0.25, wind_speed_10m leads 0-7 (2026-12-17)"
+        }
+      ]
+    },
+    "data/open_meteo/forecast_wind/ecmwf_ifs025/920685652.csv": {
+      "sha256": "dbfee831423b4de2edb1ed96b8c7a8db2fa24544c1003685292047d3afe7fa6d",
+      "sources": [
+        {
+          "path": "scripts/download_open_meteo_wind.py",
+          "note": "Open-Meteo Previous Runs, ECMWF IFS 0.25, wind_speed_10m leads 0-7 (2026-12-17)"
+        }
+      ]
+    },
+    "data/open_meteo/forecast_wind/ecmwf_ifs025/920685652.metadata.json": {
+      "sha256": "4292e913c58813a6b8fa9c266fa708bacd0687a8d4965b4b6f3a65a42df1d33d",
+      "sources": [
+        {
+          "path": "scripts/download_open_meteo_wind.py",
+          "note": "Open-Meteo Previous Runs, ECMWF IFS 0.25, wind_speed_10m leads 0-7 (2026-12-17)"
+        }
+      ]
+    },
+    "data/open_meteo/forecast_wind/ecmwf_ifs025/920685654.csv": {
+      "sha256": "9e78cfe1838191bc4f2fd4cbd698c4fc968510bdb9e0399e7481f996079d84e8",
+      "sources": [
+        {
+          "path": "scripts/download_open_meteo_wind.py",
+          "note": "Open-Meteo Previous Runs, ECMWF IFS 0.25, wind_speed_10m leads 0-7 (2026-12-17)"
+        }
+      ]
+    },
+    "data/open_meteo/forecast_wind/ecmwf_ifs025/920685654.metadata.json": {
+      "sha256": "2e64888dd2caceb42b4204211fcce24e27204ac162a6a1f628086bbb8e47071e",
+      "sources": [
+        {
+          "path": "scripts/download_open_meteo_wind.py",
+          "note": "Open-Meteo Previous Runs, ECMWF IFS 0.25, wind_speed_10m leads 0-7 (2026-12-17)"
+        }
+      ]
+    },
+    "data/open_meteo/forecast_wind/ecmwf_ifs025/920685910.csv": {
+      "sha256": "7aa61c09b63af3903d806be0de160fb9b7a62db58b4c92392fde0e0bfc073dd8",
+      "sources": [
+        {
+          "path": "scripts/download_open_meteo_wind.py",
+          "note": "Open-Meteo Previous Runs, ECMWF IFS 0.25, wind_speed_10m leads 0-7 (2026-12-17)"
+        }
+      ]
+    },
+    "data/open_meteo/forecast_wind/ecmwf_ifs025/920685910.metadata.json": {
+      "sha256": "34382530b0abb8c015a5091764cf36f30f42b4fe504e6a4ba98ef425d3720d53",
+      "sources": [
+        {
+          "path": "scripts/download_open_meteo_wind.py",
+          "note": "Open-Meteo Previous Runs, ECMWF IFS 0.25, wind_speed_10m leads 0-7 (2026-12-17)"
+        }
+      ]
+    },
+    "data/open_meteo/forecast_wind/ecmwf_ifs025/920685956.csv": {
+      "sha256": "c554247658baef0cf0a0977a6c975116a97df960de7db2006eba6cf51efd0447",
+      "sources": [
+        {
+          "path": "scripts/download_open_meteo_wind.py",
+          "note": "Open-Meteo Previous Runs, ECMWF IFS 0.25, wind_speed_10m leads 0-7 (2026-12-17)"
+        }
+      ]
+    },
+    "data/open_meteo/forecast_wind/ecmwf_ifs025/920685956.metadata.json": {
+      "sha256": "854de305d8bab17f744c7634bb6f9c60a8ff3c322cf572c08ddf3da39c5fbcbb",
+      "sources": [
+        {
+          "path": "scripts/download_open_meteo_wind.py",
+          "note": "Open-Meteo Previous Runs, ECMWF IFS 0.25, wind_speed_10m leads 0-7 (2026-12-17)"
+        }
+      ]
+    },
+    "data/open_meteo/forecast_wind/ecmwf_ifs025/920685988.csv": {
+      "sha256": "825010e4494e2994b51bdea3d51c642851d6d9fb904aced7f9c00e128dd3af95",
+      "sources": [
+        {
+          "path": "scripts/download_open_meteo_wind.py",
+          "note": "Open-Meteo Previous Runs, ECMWF IFS 0.25, wind_speed_10m leads 0-7 (2026-12-17)"
+        }
+      ]
+    },
+    "data/open_meteo/forecast_wind/ecmwf_ifs025/920685988.metadata.json": {
+      "sha256": "c8c9305ee61012676b504e5ca0dea3d8ff1cddf84fdc7101da5f4763638e5cb0",
+      "sources": [
+        {
+          "path": "scripts/download_open_meteo_wind.py",
+          "note": "Open-Meteo Previous Runs, ECMWF IFS 0.25, wind_speed_10m leads 0-7 (2026-12-17)"
+        }
+      ]
+    },
     "data/processed/rain_daily_audit.csv.gz": {
       "sha256": "cc0d36dfdc71d888b68b88804351fca747f07f7f4b783e49f6b7f03081ba6b3b",
       "sources": [
@@ -221,11 +383,29 @@
       ]
     },
     "data/processed/validation_predictions.csv.gz": {
-      "sha256": "fc5142d0bd681f836ceba317eaf15419a7b7881ef5abfc2bc5d5031e89960806",
+      "sha256": "f80489fde11c29480953c7d166c3e0ea88966cbd1894708e1b96d746581e1a01",
       "sources": [
         {
           "path": "data/processed/revised/20261215_final/proof_of_concept/point_oof.csv.gz",
           "sha256": "02110c06817bc64d80132a627126792c6f915c860934161581d994c042acf398"
+        }
+      ]
+    },
+    "data/processed/validation_predictions_rain_only.csv.gz": {
+      "sha256": "fc5142d0bd681f836ceba317eaf15419a7b7881ef5abfc2bc5d5031e89960806",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "data/processed/wind_daily.csv.gz": {
+      "sha256": "b397a271f2775ea6c7f324bdc5de50a223111cf32904710163f1090cece5ae29",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
@@ -2300,7 +2480,7 @@
       ]
     },
     "evidence/dry_window_reference.csv": {
-      "sha256": "7bbb2216467bbe1e90fd47e8dc454b2ab99ad70c9cc580ca53fc06c323fc7b5c",
+      "sha256": "6931eeb2b9e0dc5f3273a3fd0b13dc0a9102102f9e5ba961f850353ee8209886",
       "sources": [
         {
           "path": "reports/revised/20261215_final/proof_of_concept/agriculture_windows.csv",
@@ -2317,8 +2497,17 @@
         }
       ]
     },
+    "evidence/final_models.json": {
+      "sha256": "503dbf450ec7f15ae1b8849815b5b762d1569bee549892eaa034e1f61833d2e5",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
     "evidence/fit_cost.csv": {
-      "sha256": "94a9e61762ce144ca8bfdb5156665ec5dc780f31750b99d7bf848ca3e4ebae8a",
+      "sha256": "252ce0ec28f4c8099ecda11361f3788811cbeed8d4b278e5240597da47aa8dad",
       "sources": [
         {
           "path": "reports/revised/20261215_final/proof_of_concept/robustness_cost.csv",
@@ -2380,8 +2569,26 @@
         }
       ]
     },
+    "evidence/input_selection.csv": {
+      "sha256": "f762a2fbfee3a1fcbd764a9d37541c731437b0123be5f8bec2d5625b7eb597bf",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "evidence/input_selection_test.csv": {
+      "sha256": "b27df6628363ea01ad7c95544acbe4138c31d9c2cfd7cadabdab509a00f0bcf6",
+      "sources": [
+        {
+          "path": "scripts/wind_seeds/summarise_test.py",
+          "note": "test-year MAE of the input-selection candidates (2026-12-17)"
+        }
+      ]
+    },
     "evidence/learning_curves.csv": {
-      "sha256": "d53652f5a81fe88e9164455d1b10dbe9fb26975f795031b9f7528add46b7b77e",
+      "sha256": "bd9331af6a4fb98a5ee0ac0838e1437a3af79fe74e84be2c8fa4fe940a1ff295",
       "sources": [
         {
           "path": "reports/revised/20261215_final/proof_of_concept/point_fit_log.csv",
@@ -2399,7 +2606,7 @@
       ]
     },
     "evidence/paired_test_mae.csv": {
-      "sha256": "8b4679b9ac782371f253bc59d3cee4136b6bb90b4e2b6bafb2fac0634b3125da",
+      "sha256": "f8fabac244c9e81d827c696c39bf98ac0127ad52d5b4526dfa2a7bb0f92d3dfe",
       "sources": [
         {
           "path": "reports/revised/20261215_final/proof_of_concept/point_comparisons.csv",
@@ -2453,7 +2660,7 @@
       ]
     },
     "evidence/seeps_reference.csv": {
-      "sha256": "6342c2c30a73ed58fb5558282857f8a87fb0577108eafce4871c729ad706d295",
+      "sha256": "e7b626bd9fe52db30f5f15512b518f1e1315f832dbd3f4777cf2dc1f7b35dcfa",
       "sources": [
         {
           "path": "reports/revised/20261215_final/proof_of_concept/robustness_seeps.csv",
@@ -2462,7 +2669,7 @@
       ]
     },
     "evidence/selected_fold_epochs.csv": {
-      "sha256": "7deb29ce2ce239984a7dfae3002c5a92d6fdf10868642c19219e18b81cf5b4a4",
+      "sha256": "f183030f20d6fd435a4d54b18920c9bfb8528cf2f864867201d7610e79a3a124",
       "sources": [
         {
           "path": "reports/revised/20261215_final/proof_of_concept/point_fit_log.csv",
@@ -2489,7 +2696,7 @@
       ]
     },
     "models/A/MLP/lead1.json": {
-      "sha256": "27b059178f95c3fb26c88df8bdb2306bd1957fa93946f9a7eaf9dfd4719708c8",
+      "sha256": "686f5d0c271270c4c258e82936807b445c4bbd8f6ab2bb7fd08b60500b7922f3",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/edfbeed51995a35dca2893012d028e183030428a474bdf57442b6332f94150a3.json",
@@ -2498,7 +2705,7 @@
       ]
     },
     "models/A/MLP/lead1.npz": {
-      "sha256": "832f6b955c50be2ad263a7c2091ca2625a1a340205e3cba7e03e6356e8c1af96",
+      "sha256": "9c242e6889c9cda76f50f490e6b0e738358a531da2bd407addfb1a3a90a7a7ef",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/edfbeed51995a35dca2893012d028e183030428a474bdf57442b6332f94150a3.npz",
@@ -2506,17 +2713,53 @@
         }
       ]
     },
-    "models/A/MLP/lead1.weights.h5": {
-      "sha256": "59430e30235881dea8e5492536643bdbffc0d4785d5e5395e0a2844c2befd800",
+    "models/A/MLP/lead1_m0.weights.h5": {
+      "sha256": "133656ed64ab6f366e14112258ec57b5174810630f524f36e24697e06cc21eb0",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/edfbeed51995a35dca2893012d028e183030428a474bdf57442b6332f94150a3.weights.h5",
-          "sha256": "59430e30235881dea8e5492536643bdbffc0d4785d5e5395e0a2844c2befd800"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead1_m1.weights.h5": {
+      "sha256": "b598f3d3598c70a09d55d20133589e2c4fcc17b061c5f9440999e2de6c566c69",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead1_m2.weights.h5": {
+      "sha256": "fc91825b4563f2e7b789be0017e384df006bcd56f7bf862d90a1a5292fe5e25b",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead1_m3.weights.h5": {
+      "sha256": "688758a21ea23f3eec4bf23a5ae8ab6271266ec0a7a9a49511d44d9186d06df7",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead1_m4.weights.h5": {
+      "sha256": "438da25d79c337f272d0e8fe5e293b9107fdb42c786a28486050e621f5ff0217",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/A/MLP/lead2.json": {
-      "sha256": "bb69a04ce6390ac80e5f4a2e07ffa913a8c465ba8f5e8c4e573fb335d7797e2f",
+      "sha256": "df29d6e07efec0dfa109a6dbad030d5c8fac46af6ed053a5115cefdc6fe55a43",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/0185ce03e4476c9b5fa323031f75087844e49d99355dc0abad132f1271dbee45.json",
@@ -2525,7 +2768,7 @@
       ]
     },
     "models/A/MLP/lead2.npz": {
-      "sha256": "117b475d392e9d1944e0ea909df13ddd50ada228c760dc73e244244fc0d2fd83",
+      "sha256": "07ae712c3a39f1c39415e37f9abe467ea14a50a9e2833ebfa3cfd98a8e8d4fc4",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/0185ce03e4476c9b5fa323031f75087844e49d99355dc0abad132f1271dbee45.npz",
@@ -2533,17 +2776,53 @@
         }
       ]
     },
-    "models/A/MLP/lead2.weights.h5": {
-      "sha256": "d613fd0a810bfbc0e2fa9f69a21c16ceb87553f55d09fa8f267053ddfc63f0df",
+    "models/A/MLP/lead2_m0.weights.h5": {
+      "sha256": "9b1aa86d24c733354cf4bb711588739d4a139849eb7337f1bd4bfbe8df99e54f",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/0185ce03e4476c9b5fa323031f75087844e49d99355dc0abad132f1271dbee45.weights.h5",
-          "sha256": "d613fd0a810bfbc0e2fa9f69a21c16ceb87553f55d09fa8f267053ddfc63f0df"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead2_m1.weights.h5": {
+      "sha256": "342b261a703cf259b5b0b28086b16d3753c6df003ba9004e27d2e60d7fb895af",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead2_m2.weights.h5": {
+      "sha256": "4f0c49d1e759c99303d9505f44c3007bfeaee26e216df6da915614c9ec862b6d",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead2_m3.weights.h5": {
+      "sha256": "39d66951ec80a9bda2096878905a88b47b07ef9530d36f7151916b362741d0d9",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead2_m4.weights.h5": {
+      "sha256": "6411854065c18b75585b7fd1b6bab6a3e2ca19e6077ec558f3a4913883a62e0a",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/A/MLP/lead3.json": {
-      "sha256": "45be4d9a5a9772464c5caaa09610d66e6a579655b7d750fd035dc7b46d6a4983",
+      "sha256": "d367b7162dfcdd8d8cfa558e456573bd1be4d91fdcac4f55b155999ca4623eaf",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/9c8e943f0c3483564c5d177513bc3fd08b44b9b56c6eb72e30c33cbb7db6c321.json",
@@ -2552,7 +2831,7 @@
       ]
     },
     "models/A/MLP/lead3.npz": {
-      "sha256": "910a6b0cfeff333c7b256cc91730fc8a3af2a7904a7f2b714e9e40989dc6bfba",
+      "sha256": "78b375d6142ec4a60664cf52eb019d45b2d3d98d98253e7d876e0302f0ed9b93",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/9c8e943f0c3483564c5d177513bc3fd08b44b9b56c6eb72e30c33cbb7db6c321.npz",
@@ -2560,17 +2839,53 @@
         }
       ]
     },
-    "models/A/MLP/lead3.weights.h5": {
-      "sha256": "641c11b23a7df464703cb92b15af3f61261c9b1eddabc8835219199bb474723f",
+    "models/A/MLP/lead3_m0.weights.h5": {
+      "sha256": "bf247516efbdcaa925ade278cb15ec2ead9a27b8b375463757efd5db6ff262b9",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/9c8e943f0c3483564c5d177513bc3fd08b44b9b56c6eb72e30c33cbb7db6c321.weights.h5",
-          "sha256": "641c11b23a7df464703cb92b15af3f61261c9b1eddabc8835219199bb474723f"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead3_m1.weights.h5": {
+      "sha256": "f2bb7a141550bc725e4814f8266945aab18851f7e293e91bd8eefeaebebc8896",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead3_m2.weights.h5": {
+      "sha256": "13b4bf4c2acf99b9a1943acfc5e08407ed846d6a00ccbd295c6e9d256af5f0ed",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead3_m3.weights.h5": {
+      "sha256": "24c6e413b43e6a65a4572d2e5308dd9475ae6210b921a83778177a5315d60411",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead3_m4.weights.h5": {
+      "sha256": "0dd27143b55694a50fed732c853ac1d6f5f4c19f712bc810bb524388ccc9577e",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/A/MLP/lead4.json": {
-      "sha256": "51c2973dbb9392549f5b9d323e2abbf650d70ad86a0907c26b8d0051d22f4567",
+      "sha256": "f370b46eee550796e1f99fada0bb6d9311dd4de9a10d56bcaf03961619a9ef91",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/ce79597b62e54c9db17357dcebd05e426f4fa46abbe08670e42dac69fbb2b55d.json",
@@ -2579,7 +2894,7 @@
       ]
     },
     "models/A/MLP/lead4.npz": {
-      "sha256": "16fee60d062d40434c4f361283880b13fa196e5a1967826ea2771ae68abb56b1",
+      "sha256": "a0a285c3bd7e9e6498d8cb8723432a8fc65f8b81a8b53ed54e2b7e8306af03c8",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/ce79597b62e54c9db17357dcebd05e426f4fa46abbe08670e42dac69fbb2b55d.npz",
@@ -2587,17 +2902,53 @@
         }
       ]
     },
-    "models/A/MLP/lead4.weights.h5": {
-      "sha256": "b61d3c229aa52c8aa665aa48daa998b2d7f6112cc16cf2b3467dff0458c72cab",
+    "models/A/MLP/lead4_m0.weights.h5": {
+      "sha256": "6e25d8272f9133972149e38e4b7defd0cbef56fe0c70ac267621dc0f0484175c",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/ce79597b62e54c9db17357dcebd05e426f4fa46abbe08670e42dac69fbb2b55d.weights.h5",
-          "sha256": "b61d3c229aa52c8aa665aa48daa998b2d7f6112cc16cf2b3467dff0458c72cab"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead4_m1.weights.h5": {
+      "sha256": "a4820b0b71112eb6d6d1c766a8e3d03b6f647834f5b7302c2a0899f15e4d661a",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead4_m2.weights.h5": {
+      "sha256": "7a9cacdc59c51d04cf179d32610dd377b15f202b5ea89df783d2576ca1a92fe8",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead4_m3.weights.h5": {
+      "sha256": "9096d1b6f109eb748c50282aadf69efb7813f21bb73e0a77476d58bdaab05e5f",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead4_m4.weights.h5": {
+      "sha256": "eed52504c0579950267992f8859e354fac59149a9514c942fb1edd7e83a53c7e",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/A/MLP/lead5.json": {
-      "sha256": "6c85c24eb70f703adbeeb4fc8db00bcbd5b8a0c2703c06a36513e59d9cfa002e",
+      "sha256": "cb6b93a980b3b25e9f0fa81610bf94dc069f2125275095a52aeef66c6cc8b186",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/c484de954a7e1793768909183ecaab071f0360798f22fae6beda9f0d60b9b2b2.json",
@@ -2606,7 +2957,7 @@
       ]
     },
     "models/A/MLP/lead5.npz": {
-      "sha256": "89806edb4c2f6685f511efa3f0161142b4495d5c29833827eb1b4e6cadf33bff",
+      "sha256": "67f1e8f82f0ec2aaa8e2f0876b6b2779e91e9018a27c2b1a017bd6b09955fcc0",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/c484de954a7e1793768909183ecaab071f0360798f22fae6beda9f0d60b9b2b2.npz",
@@ -2614,17 +2965,53 @@
         }
       ]
     },
-    "models/A/MLP/lead5.weights.h5": {
-      "sha256": "4a4d18643c2951eecdd996ac9c791f0c7f5397c5dab74a46cc740042ae2069f1",
+    "models/A/MLP/lead5_m0.weights.h5": {
+      "sha256": "2afd2710ebd27d4e48c012d9d8c1f8eb3642dce8f9b3316c5f14026c13a8e450",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/c484de954a7e1793768909183ecaab071f0360798f22fae6beda9f0d60b9b2b2.weights.h5",
-          "sha256": "4a4d18643c2951eecdd996ac9c791f0c7f5397c5dab74a46cc740042ae2069f1"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead5_m1.weights.h5": {
+      "sha256": "46efc8bad54d3fff300b1c08de3557383ec81e191d763102fe28e8e1e8909153",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead5_m2.weights.h5": {
+      "sha256": "e596ca6f478fcfe19bd12f6ea275abcb9c3540224ae99a75f5dc7dd679303df3",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead5_m3.weights.h5": {
+      "sha256": "6a6272d39c2aa1a79014d60d7e7871b6305b28055e12fd35516bafbffa3d5680",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead5_m4.weights.h5": {
+      "sha256": "5f33cc2f270132e95e4a6e9f686b3142746906290b1968e8ddd20b204eaa4cab",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/A/MLP/lead6.json": {
-      "sha256": "3a4666c58b5319975ac29b4008df4dd0c3334f197dbb942e90508a76dafd5f52",
+      "sha256": "5d980b213c74fb681c610f222a5dea5eb922d59ff53c852e37f44aa2836303a4",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/17aa26793809c0d48f7001505503ab59ad712585acd494cf0b346e04b54e1641.json",
@@ -2633,7 +3020,7 @@
       ]
     },
     "models/A/MLP/lead6.npz": {
-      "sha256": "7a5bf5d172116cdfecec325079bd1fd749779354ce323c35d988a38c7237f91f",
+      "sha256": "c60121e15d1ea2ff9cc3b728e1767d8ab31a1e27f49a20042f2799f37f244ea3",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/17aa26793809c0d48f7001505503ab59ad712585acd494cf0b346e04b54e1641.npz",
@@ -2641,17 +3028,53 @@
         }
       ]
     },
-    "models/A/MLP/lead6.weights.h5": {
-      "sha256": "bb1629f3ce3d338add327d7f228115694cab76bfb6fb9f3058fd8249912b8a7b",
+    "models/A/MLP/lead6_m0.weights.h5": {
+      "sha256": "1d53c84f57ed656bd1f4138dc8ba43c0893b82899448eb7419ec965ca8576137",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/17aa26793809c0d48f7001505503ab59ad712585acd494cf0b346e04b54e1641.weights.h5",
-          "sha256": "bb1629f3ce3d338add327d7f228115694cab76bfb6fb9f3058fd8249912b8a7b"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead6_m1.weights.h5": {
+      "sha256": "5e2ad29c134862cfbf15728abb96db24b17ed802067db36a80db5f6dfdc66849",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead6_m2.weights.h5": {
+      "sha256": "7d6ce7e77f7636536841508e516be6fec66d806c62f5e6f402c6a91863b9d18c",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead6_m3.weights.h5": {
+      "sha256": "71163d1d31318fc9ba90dc048f8bbda25af2af5ec68d3b9966d06930f55ed1e4",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead6_m4.weights.h5": {
+      "sha256": "326c0021d7f6e756ebf0ba893a1e4fda2500bbe9dadad1312247282bc894a185",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/A/MLP/lead7.json": {
-      "sha256": "ced2a7db1be12eaa52b21e8fb695c9a6b47bbdabfe30861e2fac50b1966b7d4f",
+      "sha256": "962ffa89bc33fad3e84bc92544b74686b43ff4448f43d41abe2b16daa74f59dc",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/9b23c44734a477c68f0c9b955467212e0b4bfab2de8d71227779b4fe398dcb97.json",
@@ -2660,7 +3083,7 @@
       ]
     },
     "models/A/MLP/lead7.npz": {
-      "sha256": "25d05f43446318150557b4d5aae22958def39f896979400f85c7aa7a454ae096",
+      "sha256": "d034172038583a6bd730bb4afa64df84da664e374e6cce6cccb98a1ccb764dd9",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/9b23c44734a477c68f0c9b955467212e0b4bfab2de8d71227779b4fe398dcb97.npz",
@@ -2668,17 +3091,53 @@
         }
       ]
     },
-    "models/A/MLP/lead7.weights.h5": {
-      "sha256": "f061048fa92a1ff034103ac88aaf17fbeca6a61539e14a16f22c9cf5eb8f0b81",
+    "models/A/MLP/lead7_m0.weights.h5": {
+      "sha256": "2d4e4a6fbcbe8d428c43bfdd2bd317ba03fd64cd63f71c024cdec5e8f21adc3d",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/9b23c44734a477c68f0c9b955467212e0b4bfab2de8d71227779b4fe398dcb97.weights.h5",
-          "sha256": "f061048fa92a1ff034103ac88aaf17fbeca6a61539e14a16f22c9cf5eb8f0b81"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead7_m1.weights.h5": {
+      "sha256": "25adf02c8c70f30446f8578b6c7635bae06c9effb722b413eff9081ff078c74a",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead7_m2.weights.h5": {
+      "sha256": "a59d340f75457402275cdf8d574ea205254d61384ad2e753285b7a3a885985fb",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead7_m3.weights.h5": {
+      "sha256": "27cd691283715545d28bd89639e1bdf561491c1a0dc84d94f992924063eeed9f",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/MLP/lead7_m4.weights.h5": {
+      "sha256": "a7ccfdfb6f57613be700e9929be6e611c78680c9cbc327c397449d0b2dd61bdd",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/A/SimpleRNN/lead1.json": {
-      "sha256": "4a97465d216c98d462c2911decd668d7d5363dba12f6ca86d8488ce5b06d643e",
+      "sha256": "6dc83f7d1185b83962c4cbcd37ff371852cc56d98a4d56b2315df877e7500dd6",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/98c7752965aed162cc0be9774da1def07f73f5f549c97937028d4b0f6fe75dc9.json",
@@ -2687,7 +3146,7 @@
       ]
     },
     "models/A/SimpleRNN/lead1.npz": {
-      "sha256": "c440db8c7d0fb01c5620573a680308b38689b85bf318383d4644ef37e64843f1",
+      "sha256": "44f82c3d051b141636de1d96bf31dc529c397986a128d5fd213a965123b48e6c",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/98c7752965aed162cc0be9774da1def07f73f5f549c97937028d4b0f6fe75dc9.npz",
@@ -2695,17 +3154,53 @@
         }
       ]
     },
-    "models/A/SimpleRNN/lead1.weights.h5": {
-      "sha256": "90f444eb9fd90456040a38192ac8b42a0421917cf6c22efac51adc25b5e67be5",
+    "models/A/SimpleRNN/lead1_m0.weights.h5": {
+      "sha256": "2a6ba76dba016d4b62ff845ab5fa2e7421675e54506243f25b50dae85c8be637",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/98c7752965aed162cc0be9774da1def07f73f5f549c97937028d4b0f6fe75dc9.weights.h5",
-          "sha256": "90f444eb9fd90456040a38192ac8b42a0421917cf6c22efac51adc25b5e67be5"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead1_m1.weights.h5": {
+      "sha256": "10422d03e5ba4bf25bd5d566e251c40f2137de445d96342d3e6e8a08a284fa53",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead1_m2.weights.h5": {
+      "sha256": "7898bd300620bcfa22b0a51c47403fda0e219a53a7b6fa84e51f6663c1b2ad28",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead1_m3.weights.h5": {
+      "sha256": "7cc93c7d1eefc3fd8bcbfa6cc355fc3487b6b8d65800552d8a211f12fdc5b138",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead1_m4.weights.h5": {
+      "sha256": "3926618168b3b534d992a34c78e36a0f0d8b9181439d5213633c322568f65931",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/A/SimpleRNN/lead2.json": {
-      "sha256": "628455941a6f3850f17385821e25c03c1c8b7c464173f26f8549821d0761ba18",
+      "sha256": "7f51089c57a916c14b3d9e839cfb87a1c379687a070fba354d95c64903aa6deb",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/42076334273e42325b57aeb53d408c133717841b4f48cfac8542e4422b3f36b3.json",
@@ -2714,7 +3209,7 @@
       ]
     },
     "models/A/SimpleRNN/lead2.npz": {
-      "sha256": "0240da5499c7edbef0cdc60e02f98a75811100f3bfc030d0a2fa77e0eff704de",
+      "sha256": "b5f147ff163313976b96e4394a0e23d935fd00180443a117981f80cf15139387",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/42076334273e42325b57aeb53d408c133717841b4f48cfac8542e4422b3f36b3.npz",
@@ -2722,17 +3217,53 @@
         }
       ]
     },
-    "models/A/SimpleRNN/lead2.weights.h5": {
-      "sha256": "d735c8d68f8341b98cf0d70bcd1dbb9daae96f4174ceec52563a83f267199b91",
+    "models/A/SimpleRNN/lead2_m0.weights.h5": {
+      "sha256": "e856cc02305f7a10144ed06bcebdff929be381dd763efbae163b6063f35909f5",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/42076334273e42325b57aeb53d408c133717841b4f48cfac8542e4422b3f36b3.weights.h5",
-          "sha256": "d735c8d68f8341b98cf0d70bcd1dbb9daae96f4174ceec52563a83f267199b91"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead2_m1.weights.h5": {
+      "sha256": "937c13149ce1b3a720c52967556bfab599cf25559f0244604a3dcca0853d2963",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead2_m2.weights.h5": {
+      "sha256": "4f9b64e992229c3458c438bfa9033e1091b91d8deccd80b5595ce9ce2e64e433",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead2_m3.weights.h5": {
+      "sha256": "76846ebe355d47494fa564f596e56329a77a50957e81fa3ad94e855089fb969b",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead2_m4.weights.h5": {
+      "sha256": "d60e735c721da29a90019187da499d0d5c1a70ab4de2b4bca92ec66a21100e78",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/A/SimpleRNN/lead3.json": {
-      "sha256": "f6149a45a6f7b342979c1c979d21db4d805f594d5e7f0e02c8182e303383e779",
+      "sha256": "4aa46b7747a11f48becb6380c425b9dad1c6ec8dd27378b6efe62d7731153a4b",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/0a4d088b97b6bfce6c65c8257d65d541420dd6b81cf96ce9c92012445793d2df.json",
@@ -2741,7 +3272,7 @@
       ]
     },
     "models/A/SimpleRNN/lead3.npz": {
-      "sha256": "3799b9696856d632b51426d05ddda0e1ade4efe604e91de78d44b1d1fffbbd8d",
+      "sha256": "333514e46cac99f4d418c7ef1c53cd0a58a791eeaaa471d5c72cc1e5e7cc858a",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/0a4d088b97b6bfce6c65c8257d65d541420dd6b81cf96ce9c92012445793d2df.npz",
@@ -2749,17 +3280,53 @@
         }
       ]
     },
-    "models/A/SimpleRNN/lead3.weights.h5": {
-      "sha256": "68af6134dd8af3e6c5d1fd1f4c4bf8436e81658089107a09d7e31d1ee40b527c",
+    "models/A/SimpleRNN/lead3_m0.weights.h5": {
+      "sha256": "afbb29d52b5a0d0cdf8888cae49b2bbb72dfb3b9e530e291389f6dcecba7ac20",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/0a4d088b97b6bfce6c65c8257d65d541420dd6b81cf96ce9c92012445793d2df.weights.h5",
-          "sha256": "68af6134dd8af3e6c5d1fd1f4c4bf8436e81658089107a09d7e31d1ee40b527c"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead3_m1.weights.h5": {
+      "sha256": "de4194819deab271ba639482fc4242041bd51a92d02ffc11e0254d15e8302f01",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead3_m2.weights.h5": {
+      "sha256": "607285563f09822bf7ec7681843364626d5f4be40e490ef6d998a14b133d04f1",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead3_m3.weights.h5": {
+      "sha256": "b16b83fc8d99d2771643983ae2e680ec84b5ae939af193a7bd33cec652e57215",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead3_m4.weights.h5": {
+      "sha256": "e4da5bef4aff935b3c5e9d5942d4858ef8d6a3a34c80fa4a030bfe2cf52f9640",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/A/SimpleRNN/lead4.json": {
-      "sha256": "3aca3fa983eed2f4fbda43dc04fd728faaeb1347cb7e98a32b0cc2b1c7bf95ab",
+      "sha256": "b397b1cf868434fa24d6df6d72e5e01155261d5eef1b1d0c6ee33ba9302dcc38",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/e564752d2e8c5e39c1d62994e67287662c99907f51fabd8607154e4cbc63dfa5.json",
@@ -2768,7 +3335,7 @@
       ]
     },
     "models/A/SimpleRNN/lead4.npz": {
-      "sha256": "9d71f9c6bbbc09abccf1d1261429adf5a3d37ab4d3c736dd337f3de37532c7cf",
+      "sha256": "38ece3ea42dc5735c1cb723e3fd5c084b9edd7a94435ec6a9078ca2ceeb54e63",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/e564752d2e8c5e39c1d62994e67287662c99907f51fabd8607154e4cbc63dfa5.npz",
@@ -2776,17 +3343,53 @@
         }
       ]
     },
-    "models/A/SimpleRNN/lead4.weights.h5": {
-      "sha256": "f5cb50107311e23cfd2cf70b357f58b456d8669042ca88086f91c1bc56c6388a",
+    "models/A/SimpleRNN/lead4_m0.weights.h5": {
+      "sha256": "65d5c4c59c30812a4eb9cfbac8494bd52fe61584d250c21699d5bd93103a85d7",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/e564752d2e8c5e39c1d62994e67287662c99907f51fabd8607154e4cbc63dfa5.weights.h5",
-          "sha256": "f5cb50107311e23cfd2cf70b357f58b456d8669042ca88086f91c1bc56c6388a"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead4_m1.weights.h5": {
+      "sha256": "d8a39358f83423cc74bb103e4f5d6b81ee39c2a73602347c5dac56e0f7b1599f",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead4_m2.weights.h5": {
+      "sha256": "f53187be55e19fc77f6a189b5c44ac3ff55a94f1d31ac479bb9cbcdc42c2f3a1",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead4_m3.weights.h5": {
+      "sha256": "9456dfffeb9cf39fbced82e43bc10330c255b7e09556987d3962286a4147cbad",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead4_m4.weights.h5": {
+      "sha256": "396029dcbbbdd557ae28bfcfbcada5e00cf2f43c26d941679640ca5ab001501f",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/A/SimpleRNN/lead5.json": {
-      "sha256": "12924cb7068868af7cd9b78fdf7c5073d002f7c8ebd0e431bd74a2f1c9695c9f",
+      "sha256": "8669b92b8aed1eba5b8961a0ce12259ff2208c7d037e6ffe95eb22aebcc9ac8c",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/1ecf98f737eb6f49f5de786ad893c71230a10e08c2cd25476bda10ab67d04d7d.json",
@@ -2795,7 +3398,7 @@
       ]
     },
     "models/A/SimpleRNN/lead5.npz": {
-      "sha256": "8dd23d5a916cc5c663d7c0ede746565df829943c3be725ee7ae0dc20c14a7f1e",
+      "sha256": "842e33f11714f8b17e139e12c0374c7e78538707d7960d66348831aede8e6d2d",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/1ecf98f737eb6f49f5de786ad893c71230a10e08c2cd25476bda10ab67d04d7d.npz",
@@ -2803,17 +3406,53 @@
         }
       ]
     },
-    "models/A/SimpleRNN/lead5.weights.h5": {
-      "sha256": "a287aba4d996198564e3eda4f9f9d39bb3aa50eba41e45c836b3103ecd307c6a",
+    "models/A/SimpleRNN/lead5_m0.weights.h5": {
+      "sha256": "7b78c60547d4ea8722626cd05ee81facbb2de9ac8b8fe77a717062f79f4590e3",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/1ecf98f737eb6f49f5de786ad893c71230a10e08c2cd25476bda10ab67d04d7d.weights.h5",
-          "sha256": "a287aba4d996198564e3eda4f9f9d39bb3aa50eba41e45c836b3103ecd307c6a"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead5_m1.weights.h5": {
+      "sha256": "9fe1b823865bf6166e57cbbe5e7cdbb0396a20a64f2da8db085fa3a53828b9cf",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead5_m2.weights.h5": {
+      "sha256": "79209edb776251f47debd795b793613c3fdf54867dea502c257277102b54c87d",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead5_m3.weights.h5": {
+      "sha256": "bf85a7a34fecf18d4e8c0d9fc31a36f6b829136b1d459e391d3acfe96968bd1b",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead5_m4.weights.h5": {
+      "sha256": "3bb11c4c65240d8a5f4f4aff3f2c3bdc9d81f63cc3e9a76989854b2db90acc80",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/A/SimpleRNN/lead6.json": {
-      "sha256": "273bd4dbbf270335d45d914d8ea0c98184e540a88fb68b69349b7df75f8b6e26",
+      "sha256": "ebf90f7b78772165d9e03662ffb294df4c6e54814293bcd29a123b671241c9ff",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/4bb4be0e6ee931240a09bfc3b17c9888505b28f076dcc73329da183e182139cf.json",
@@ -2822,7 +3461,7 @@
       ]
     },
     "models/A/SimpleRNN/lead6.npz": {
-      "sha256": "b15857ff2a4be2a4408b5ae6e4bc1155e2d152bfa715ff7b970a4acb4e5fd9fb",
+      "sha256": "c7351896fa6426fcec9e681a8208a641effa4819f88b59ef0ca25f87ca2c9bbc",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/4bb4be0e6ee931240a09bfc3b17c9888505b28f076dcc73329da183e182139cf.npz",
@@ -2830,17 +3469,53 @@
         }
       ]
     },
-    "models/A/SimpleRNN/lead6.weights.h5": {
-      "sha256": "e87c1c1ba1e064e40c35507b0b9c9c5f4b912905b01ed7b951ea5f008a733ebc",
+    "models/A/SimpleRNN/lead6_m0.weights.h5": {
+      "sha256": "fe6dbfc162183a2734635c68d1fde076f3f86429bf9313fbb1b02216677ccde6",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/4bb4be0e6ee931240a09bfc3b17c9888505b28f076dcc73329da183e182139cf.weights.h5",
-          "sha256": "e87c1c1ba1e064e40c35507b0b9c9c5f4b912905b01ed7b951ea5f008a733ebc"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead6_m1.weights.h5": {
+      "sha256": "b49b8e718a8d24eedd70127f84ef7fc79c81547ea420d1670fefde73e2f8b86a",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead6_m2.weights.h5": {
+      "sha256": "665e3cfb228803422508f36afb112caafedc468d4af90d7ebbfb350000cbc916",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead6_m3.weights.h5": {
+      "sha256": "6cb1745707b64c3b0499c4206e81e18dc39b98f18076e4c8073720c6abaa7a04",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead6_m4.weights.h5": {
+      "sha256": "ee3e54bb9c1fca75e3f70355b33478425596364415196c2f2cc2db28f58c8cc6",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/A/SimpleRNN/lead7.json": {
-      "sha256": "a50efee05931ef8533b71e37191d5b90a6b0fe3d58468e58c6c23f65077e9612",
+      "sha256": "26810cd7d7ed81394e1bed41050aaf347fc258c6567b9ffed02e357f4681578f",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/c7ab58ec4b0dcdeda3404832010a1d72222bcfe2d6bc989f6bf2610c76b0ee50.json",
@@ -2849,7 +3524,7 @@
       ]
     },
     "models/A/SimpleRNN/lead7.npz": {
-      "sha256": "629b24b4e1d2282f743a24e4a21e5f4e1ca6341204181cb0750a7d91e8c521c4",
+      "sha256": "1a62906b13aadf26be7d75224e3f5a0dd0c8dee7b5c3b7d767d897dbd38d9f42",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/c7ab58ec4b0dcdeda3404832010a1d72222bcfe2d6bc989f6bf2610c76b0ee50.npz",
@@ -2857,17 +3532,53 @@
         }
       ]
     },
-    "models/A/SimpleRNN/lead7.weights.h5": {
-      "sha256": "638e0becc96f75d0c8684a72a08e0024420b3a03fc4e5d1cb1452b8add12f92e",
+    "models/A/SimpleRNN/lead7_m0.weights.h5": {
+      "sha256": "48bd152a76ddd2723793bab2f091ed41ae78823efb35c590b006bb3d71618d41",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/c7ab58ec4b0dcdeda3404832010a1d72222bcfe2d6bc989f6bf2610c76b0ee50.weights.h5",
-          "sha256": "638e0becc96f75d0c8684a72a08e0024420b3a03fc4e5d1cb1452b8add12f92e"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead7_m1.weights.h5": {
+      "sha256": "0a698834102de6d033807fcdd4b4dde1ac8220c329c09ea6ca595af0f66adf65",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead7_m2.weights.h5": {
+      "sha256": "1bd87d695e284045ad6312fb42d3b7c14af4f26b93f6dec1262c18ce8738e85e",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead7_m3.weights.h5": {
+      "sha256": "e11c7b4e66340b2a915d0c0b8d2447ce1eafaa3dfff52cfad0a51cd1943f2c8c",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/A/SimpleRNN/lead7_m4.weights.h5": {
+      "sha256": "0d62f1b363c3847fea5dfcfc0e231fec3779b45757c1b529db05200b082d0e53",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/B/MLP/lead1.json": {
-      "sha256": "f809706564c41feb2b499b83ea1b149767338d7e87bdb9b3bf9b75b57aba9844",
+      "sha256": "d67eaed71aa75eeb88e8cad8e33146d4bd98c9833c4f5a112aeb18af81b317c1",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/85b43d98be8aa39189ab874dad2deef0dfbc669c7b25130511caa0f4120ef2d0.json",
@@ -2876,7 +3587,7 @@
       ]
     },
     "models/B/MLP/lead1.npz": {
-      "sha256": "9f6e29bdf24b6cd56b55dd17b03ce1c6d258fde023e014f522b39850bbea9268",
+      "sha256": "c192e58959115ad5b57eecc098e9e2eb99c7b6167994526c4f267b047305efb7",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/85b43d98be8aa39189ab874dad2deef0dfbc669c7b25130511caa0f4120ef2d0.npz",
@@ -2884,17 +3595,53 @@
         }
       ]
     },
-    "models/B/MLP/lead1.weights.h5": {
-      "sha256": "df6509c2e9337b444809cfafc969321c5f5033cc6876703afe828723b0b4cca2",
+    "models/B/MLP/lead1_m0.weights.h5": {
+      "sha256": "db98d11032049195a251f6f9ecd3251e8f304635d8e5305a97881ed9ddcbc911",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/85b43d98be8aa39189ab874dad2deef0dfbc669c7b25130511caa0f4120ef2d0.weights.h5",
-          "sha256": "df6509c2e9337b444809cfafc969321c5f5033cc6876703afe828723b0b4cca2"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead1_m1.weights.h5": {
+      "sha256": "3a75c05311b55ec82df0527ce291c96f315d35e5a64de335a867d8ac93a958c7",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead1_m2.weights.h5": {
+      "sha256": "3cc7e91411a6eb201765f901800bbf67e0e57e41a7f25d87d769ad33ac1d0955",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead1_m3.weights.h5": {
+      "sha256": "d81452260cb3665859a7265b5440ca78232793bec8f8784b1f9b3223f8da738d",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead1_m4.weights.h5": {
+      "sha256": "ee1b94ee22d2ea29720e4cfc9f91a6486ccbf70f51b142bc567f8847990c8ca8",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/B/MLP/lead2.json": {
-      "sha256": "c9e1b005cf5b4c2b3e5d897f7cd1b02747f2cbe0ae996a2b999b60fd0cbbe62d",
+      "sha256": "82c888ab55ebffb8b12e0d99e2ca8adb68934b805771e104d5d57a5cfe9eed55",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/e60fa7c20a9362d318ef8d36e1da530e86e55d7be1b2a19979282fe57dceafcb.json",
@@ -2903,7 +3650,7 @@
       ]
     },
     "models/B/MLP/lead2.npz": {
-      "sha256": "8db88f54da136a68b6ce6273ef823b1bd9c1690da02beeac483e8c17044a28bf",
+      "sha256": "1c409a65a02791b09333f9a29d1edcd59703d0148252065bc5dae94c4477b822",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/e60fa7c20a9362d318ef8d36e1da530e86e55d7be1b2a19979282fe57dceafcb.npz",
@@ -2911,17 +3658,53 @@
         }
       ]
     },
-    "models/B/MLP/lead2.weights.h5": {
-      "sha256": "86e0954a524aaa6aa3f15b33ae765fb86f822d83c5d7b562d2056ea2d4b8feeb",
+    "models/B/MLP/lead2_m0.weights.h5": {
+      "sha256": "79263e3c0535d107c4eb6dade98786cab63de396f6ea5dc49be1ccd0d4082381",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/e60fa7c20a9362d318ef8d36e1da530e86e55d7be1b2a19979282fe57dceafcb.weights.h5",
-          "sha256": "86e0954a524aaa6aa3f15b33ae765fb86f822d83c5d7b562d2056ea2d4b8feeb"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead2_m1.weights.h5": {
+      "sha256": "d4a61927cd3aa2adfad4910a30247831dd0ea90ec40b9142c28ff5999b2c0f21",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead2_m2.weights.h5": {
+      "sha256": "55e4d39fd5c9626abfab7a730c785e0d77d9fed86d2e8c56d402596061f71de4",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead2_m3.weights.h5": {
+      "sha256": "9748ac81a0cf6a6109ec19d380caadcf38e647625262f9b0233f51cb9b2aab8a",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead2_m4.weights.h5": {
+      "sha256": "2d184e02341ee43dcbe287b26621fc936e39ff2cf2dfc84bdc497896b182bd37",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/B/MLP/lead3.json": {
-      "sha256": "f7f90277469a667efeb0a68a947ba38b18c55c8ad396e43b20886e4cebcb1030",
+      "sha256": "ed5b0800655e89d929013435af589cf1b720db3ad3f763c2de93dd03e74e6ac6",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/369651bf422cd02af35d81ff1a466bbb9e54397357dde68577f66d1fc2f13995.json",
@@ -2930,7 +3713,7 @@
       ]
     },
     "models/B/MLP/lead3.npz": {
-      "sha256": "c25ed2ddda1843d2804e3bdf5683d728d57f914d0669f9c86823d8b504503777",
+      "sha256": "10c0295f0cdd03f8a9a313257a29656ca8b910e09cd28f132e6e2eede5c3297b",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/369651bf422cd02af35d81ff1a466bbb9e54397357dde68577f66d1fc2f13995.npz",
@@ -2938,17 +3721,53 @@
         }
       ]
     },
-    "models/B/MLP/lead3.weights.h5": {
-      "sha256": "f7f5381c7bc993282476a696e36b5a068ce2c83e85ce6320e9cd5bc382d12101",
+    "models/B/MLP/lead3_m0.weights.h5": {
+      "sha256": "2aed71420bed490ab3dfaba76cda8d67f4547a16e3640b6c87990b0c93f00d14",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/369651bf422cd02af35d81ff1a466bbb9e54397357dde68577f66d1fc2f13995.weights.h5",
-          "sha256": "f7f5381c7bc993282476a696e36b5a068ce2c83e85ce6320e9cd5bc382d12101"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead3_m1.weights.h5": {
+      "sha256": "7f6ca9058e62fe0ef5a268c8426ca38da3a0a5c5523d47b9f90cc78649f26c35",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead3_m2.weights.h5": {
+      "sha256": "f40cb720c050d4834f7ceb89aea61ddd5b3d9dc88343ef2e63b5667e9c99acfe",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead3_m3.weights.h5": {
+      "sha256": "779cc2e9dd17481700fea13dddd27bc7df483ccf1b0b2e11263f51a23ef6eef6",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead3_m4.weights.h5": {
+      "sha256": "00e09f31ae0262e54bcfd83032ebbcc14473ee169f9f10f602dd386a99221572",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/B/MLP/lead4.json": {
-      "sha256": "e8e0f46459dfda51e94f52d83bd9696e8e0177dc01731a65254875710b67b9c6",
+      "sha256": "0b0581e179d33de28b6b236e90a122967e44996dae493883a018bc580f47b18c",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/4bbbf7db876379803ac6af2943ee6f2a17120e1c09d2f5a9d1933ecbc9f1b831.json",
@@ -2957,7 +3776,7 @@
       ]
     },
     "models/B/MLP/lead4.npz": {
-      "sha256": "95fcbf036e20fb4ba77985a1c886690d463c26efb217ea8e9b7b3fb470ba2916",
+      "sha256": "c492de1755bddbd6ef4613de388b25d0c24db0994eb4c6650df26be91f709f75",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/4bbbf7db876379803ac6af2943ee6f2a17120e1c09d2f5a9d1933ecbc9f1b831.npz",
@@ -2965,17 +3784,53 @@
         }
       ]
     },
-    "models/B/MLP/lead4.weights.h5": {
-      "sha256": "3aed93e1744a3c8b419a80f1391390ae32ac1ae67dd5879d6c6ef5d661f476d7",
+    "models/B/MLP/lead4_m0.weights.h5": {
+      "sha256": "fca7d3405d0a620fc0d2d7ae7b1b86b9eec8f4c515c63f525313602e26ce744e",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/4bbbf7db876379803ac6af2943ee6f2a17120e1c09d2f5a9d1933ecbc9f1b831.weights.h5",
-          "sha256": "3aed93e1744a3c8b419a80f1391390ae32ac1ae67dd5879d6c6ef5d661f476d7"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead4_m1.weights.h5": {
+      "sha256": "a00980dcd3d61a53fc3d2d03d458ec5dd9ab9c3cf29f9441226861e323a4b764",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead4_m2.weights.h5": {
+      "sha256": "20ad5c801f2eae92f86bef2577019a11f1ebb2e9a732fd38dbfd41ca3a2d5050",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead4_m3.weights.h5": {
+      "sha256": "33fed73c8a8ea1969136e316f806b0a39ed22ce364ded4399d9475126e2b5b5c",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead4_m4.weights.h5": {
+      "sha256": "26dd0d64c6f986d9cf615892bb1d04d0e46583935a9f9e8529e373f3b2cfd78a",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/B/MLP/lead5.json": {
-      "sha256": "b93a89b420bc3273706417840e5a002efe3633b3b42598f0af173e4de2e1b827",
+      "sha256": "e9f5a4a3efb468a36bd675313628c71a303c3cc273df1b4e0b47e0d15868b899",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/6208b48fec3c38a543e0bd22391b39d274d63455e0b0e42a4cd899c64002c996.json",
@@ -2984,7 +3839,7 @@
       ]
     },
     "models/B/MLP/lead5.npz": {
-      "sha256": "c73c2a0fa241e83a71df9d7dc8c8ed01eeb2d27cd42d00ba8012b76b92d490df",
+      "sha256": "16b29fb90c406e42d7e27573f786d659978b3dea3f2a0055a487e339d1145de6",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/6208b48fec3c38a543e0bd22391b39d274d63455e0b0e42a4cd899c64002c996.npz",
@@ -2992,17 +3847,53 @@
         }
       ]
     },
-    "models/B/MLP/lead5.weights.h5": {
-      "sha256": "56962ec4a100c8d838883812d91a6165abf3e9c82fcd202cfc640055c6c6ab16",
+    "models/B/MLP/lead5_m0.weights.h5": {
+      "sha256": "9626b8531ff164372101b481bce3823c8b603e10498efacf57c41f03e7d3c895",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/6208b48fec3c38a543e0bd22391b39d274d63455e0b0e42a4cd899c64002c996.weights.h5",
-          "sha256": "56962ec4a100c8d838883812d91a6165abf3e9c82fcd202cfc640055c6c6ab16"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead5_m1.weights.h5": {
+      "sha256": "fc232242fb6b4ea909337c4b38796cc308750fe82b9fd725849d0d8e05f37729",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead5_m2.weights.h5": {
+      "sha256": "ad8e61f6642a4389a36752dbd291559ababcac66775a7b9691917d38fd11bf44",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead5_m3.weights.h5": {
+      "sha256": "a406da590a4f136c426729c31a9d601653c4b0e30e500acccfaee3007b99bc3d",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead5_m4.weights.h5": {
+      "sha256": "e077490a2fa37f098ab9e3121b04d6d753e4c5ea6c00569763bd5b55dba5a3e6",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/B/MLP/lead6.json": {
-      "sha256": "14d8e29f954d71223b8d9a7b9027b4c15c712ed8558bb68d716a43414c999e11",
+      "sha256": "fe5e2c91bd4d55e0f61de60de374a39fc011a67a835e120be7b7286c0679831b",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/963c415ec448eb0b93a2100121e0fc0772770c9630d2354bfa733f487533f8f2.json",
@@ -3011,7 +3902,7 @@
       ]
     },
     "models/B/MLP/lead6.npz": {
-      "sha256": "5212e2adaba6291894487720418c7bdd498608fcc31443b7993eb8c2eace1946",
+      "sha256": "ad6f88e53f32f7b8ad0dc5032f41cfd17f4687d082801c5eb55dc0bfe89139e7",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/963c415ec448eb0b93a2100121e0fc0772770c9630d2354bfa733f487533f8f2.npz",
@@ -3019,17 +3910,53 @@
         }
       ]
     },
-    "models/B/MLP/lead6.weights.h5": {
-      "sha256": "1d3d82b1045c3fb4d302fe276f28ffae24622a92830c6c23f89c28fd890b3aab",
+    "models/B/MLP/lead6_m0.weights.h5": {
+      "sha256": "77d2a95a539fb9c852e4db14aa5b00b3eaca30bd30b01ec317340f957d480ade",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/963c415ec448eb0b93a2100121e0fc0772770c9630d2354bfa733f487533f8f2.weights.h5",
-          "sha256": "1d3d82b1045c3fb4d302fe276f28ffae24622a92830c6c23f89c28fd890b3aab"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead6_m1.weights.h5": {
+      "sha256": "fc03441f63f3a4393a1a72bcb1e6310b6067e714767d007c6dbb3877614bbc7d",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead6_m2.weights.h5": {
+      "sha256": "d19bf0c7d2c2038608493e3c8a534f3cbe6ed684087b91bbe30a8fdb212b9337",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead6_m3.weights.h5": {
+      "sha256": "2256b5148ac750d5d3e4ade9e157573b45b80ae03db3ed0c5bd5bfaacd25cd3c",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead6_m4.weights.h5": {
+      "sha256": "fb3890cdd72eb6d8056def92967376bca27e0fbbaf1b1018379945082a6457ab",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/B/MLP/lead7.json": {
-      "sha256": "745e3e04739e88a9066c3e45d6f684edad6734ce618a613a79f2103f5528b975",
+      "sha256": "c4352b9651670491d794e4e341ba75bb905b8530fcf7c77d48d1b41b126f643c",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/814cf69903acab3b62d1f33254a9246a8feccc15319320848e3aaaf14a005f1e.json",
@@ -3038,7 +3965,7 @@
       ]
     },
     "models/B/MLP/lead7.npz": {
-      "sha256": "0058e1fa54ee41dbcfa0368b97bdff81800ccd9035fc5a3463fd61f3da142355",
+      "sha256": "4fe05a0f9c28f9ec0353f7d11a88a99e2855759ef32e937ca14ba5f1df4d1a3f",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/814cf69903acab3b62d1f33254a9246a8feccc15319320848e3aaaf14a005f1e.npz",
@@ -3046,17 +3973,53 @@
         }
       ]
     },
-    "models/B/MLP/lead7.weights.h5": {
-      "sha256": "8887fe65c9a29ba4046dba5678e782993740c70c87ac2328cdce19bc737dcfc1",
+    "models/B/MLP/lead7_m0.weights.h5": {
+      "sha256": "a4892746be605819c0172abbe1bafa656c07b9baa670febe63de872f3657a5a4",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/814cf69903acab3b62d1f33254a9246a8feccc15319320848e3aaaf14a005f1e.weights.h5",
-          "sha256": "8887fe65c9a29ba4046dba5678e782993740c70c87ac2328cdce19bc737dcfc1"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead7_m1.weights.h5": {
+      "sha256": "aa1ae6452c1ffe596f0fe270f539f6246e5021c4855e414c13eb8dda2f7f9726",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead7_m2.weights.h5": {
+      "sha256": "3ed504953bea4e3bc8e931ccc2a667d1ba9204ce4bb10be35dc1cc96aeaf468a",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead7_m3.weights.h5": {
+      "sha256": "d4ac8c72bef643c14530a0984a0b4dcb1bcbb33506b9e34895a5d3b6016eec28",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/MLP/lead7_m4.weights.h5": {
+      "sha256": "8ab159c9878132d6306644c77b439ff5a160d5440ff4bad838041da94d1c7684",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/B/SimpleRNN/lead1.json": {
-      "sha256": "9b15b9b9bf5162387d33e672730ebaeaabc22a849bdd2952d51d3153e0c82655",
+      "sha256": "01f065a0dc8c9559f40cf9d3d638a004df11978d140b9fa8c6c46094d62bfd7f",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/655aeabf9fdb70a4d6d05e38ca0c27b2cb2e6498a8518c6af0c6276585d1dba8.json",
@@ -3065,7 +4028,7 @@
       ]
     },
     "models/B/SimpleRNN/lead1.npz": {
-      "sha256": "9b2b3508b9ae4eea0e96e34e60a515226290e5553730386ebbe733aff276d504",
+      "sha256": "d8118ad210409c4b7919dba8c54c7d5e5a893c7648e1da4fa72ec8e316d6b53e",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/655aeabf9fdb70a4d6d05e38ca0c27b2cb2e6498a8518c6af0c6276585d1dba8.npz",
@@ -3073,17 +4036,53 @@
         }
       ]
     },
-    "models/B/SimpleRNN/lead1.weights.h5": {
-      "sha256": "beb375883f4e3411c4752821c59d9426d6da387b89636bda67c73c77224358ff",
+    "models/B/SimpleRNN/lead1_m0.weights.h5": {
+      "sha256": "4e79f5ba1681cb8e5538182b8da4daa172e339255b227ede09c5bb8a2f150896",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/655aeabf9fdb70a4d6d05e38ca0c27b2cb2e6498a8518c6af0c6276585d1dba8.weights.h5",
-          "sha256": "beb375883f4e3411c4752821c59d9426d6da387b89636bda67c73c77224358ff"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead1_m1.weights.h5": {
+      "sha256": "6af496ab8ae887459074c4761be25532758a66f5a62cd3f38eaf8139afc5a0dc",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead1_m2.weights.h5": {
+      "sha256": "4cc3123317830063626ab42248090f75998357b9d5cdf2152181843df96845ad",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead1_m3.weights.h5": {
+      "sha256": "72fa6177e3dc4113f6000e55124a8106b0cea8b5a56b49bcbae655454a32fffd",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead1_m4.weights.h5": {
+      "sha256": "d6e4bcc38c85f2451ee084407645b841cc1316911f2fec554f74038bb577b581",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/B/SimpleRNN/lead2.json": {
-      "sha256": "909096cab43338657b3262d1222b84cd02e921e31e175611c095689b7d6d2243",
+      "sha256": "acbc35d90b5c19dc3feccfcf0abce03f9f44d9ab793e7b6225d101859ad68d1b",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/4df7f5e00bd60518a63d1838c7dd14b4d8d69ed4cbbefe8649308bd5cf9a8e55.json",
@@ -3092,7 +4091,7 @@
       ]
     },
     "models/B/SimpleRNN/lead2.npz": {
-      "sha256": "8cda6ee9c56a4c0bc7ffa845258ad6149fe4ad262d3a96d02dc5e12dc7dc1182",
+      "sha256": "b07c7b5584a194d7ccd258ce9293532f96a7c57e844af6c89660ecdab7cd446f",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/4df7f5e00bd60518a63d1838c7dd14b4d8d69ed4cbbefe8649308bd5cf9a8e55.npz",
@@ -3100,17 +4099,53 @@
         }
       ]
     },
-    "models/B/SimpleRNN/lead2.weights.h5": {
-      "sha256": "c50c227c6829212532df199e8db94d5d6b376519b8f05068767dbf109ff40396",
+    "models/B/SimpleRNN/lead2_m0.weights.h5": {
+      "sha256": "905ea893d426a411efcaab8e289934f5273ce598200359a0a5fc4bdc46e1a543",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/4df7f5e00bd60518a63d1838c7dd14b4d8d69ed4cbbefe8649308bd5cf9a8e55.weights.h5",
-          "sha256": "c50c227c6829212532df199e8db94d5d6b376519b8f05068767dbf109ff40396"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead2_m1.weights.h5": {
+      "sha256": "3e973d6e0d4332a3a7f9be643c2d9bb04d202553384d76272aed3a71a547c3db",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead2_m2.weights.h5": {
+      "sha256": "fbfa3af1479cad29a37225e0a5a77b8a74044b2b0b0b8b90029e9c9255f000e3",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead2_m3.weights.h5": {
+      "sha256": "d50440b1c1c88234d37ea5f30d9e79d0b0bae6475ec93d53e5dfed5473eb64e4",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead2_m4.weights.h5": {
+      "sha256": "2510e713e0a2f02bedade8684bb138527a0b30b71b051b8e61bdb9cf397a6146",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/B/SimpleRNN/lead3.json": {
-      "sha256": "4df40180a70d89a000c74c51fa4ee760b7fcc8219579d0211c089812be1bf1cb",
+      "sha256": "c7d260dcb1a8dc0f4f74587fc721f7f8e2b27eccc25ce20da3b3ef54013930fc",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/67841e280cf1d3090db5ee0cc7b011b06d632c558d7d6bce88aa8ac7c1b0b9f7.json",
@@ -3119,7 +4154,7 @@
       ]
     },
     "models/B/SimpleRNN/lead3.npz": {
-      "sha256": "a7e7a9938a1e7ac1377cc24fee40fa83d79e3e4e665a457b44f106c49fec8f79",
+      "sha256": "3c15865970cc3009a22effc4f3cf85460eeb14b4ab6467a8abe50e5734266ebd",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/67841e280cf1d3090db5ee0cc7b011b06d632c558d7d6bce88aa8ac7c1b0b9f7.npz",
@@ -3127,17 +4162,53 @@
         }
       ]
     },
-    "models/B/SimpleRNN/lead3.weights.h5": {
-      "sha256": "84206aa7b2b2323eb07ea8ba3681c84d1d2dbcf1f378f5d7c3ac2ded416b2e8d",
+    "models/B/SimpleRNN/lead3_m0.weights.h5": {
+      "sha256": "44a528ec4f5b98206502a80a4954f57a4e22fa5d8b86658067488ef3653b254c",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/67841e280cf1d3090db5ee0cc7b011b06d632c558d7d6bce88aa8ac7c1b0b9f7.weights.h5",
-          "sha256": "84206aa7b2b2323eb07ea8ba3681c84d1d2dbcf1f378f5d7c3ac2ded416b2e8d"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead3_m1.weights.h5": {
+      "sha256": "13ba06563715baa86125361d83be9bf906c03bf8ab1ffdda976d05ae8f173806",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead3_m2.weights.h5": {
+      "sha256": "49af20e4f4fcc370bfa6d3de4edf5d8df91d3f6234dc742be342c2462a8ea4ac",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead3_m3.weights.h5": {
+      "sha256": "8a4e9d482c26c33a36c3991669e54608326c898b25d40aac0a71e59b2d8c3928",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead3_m4.weights.h5": {
+      "sha256": "ccd5cec3c8261881782e378fc3a3b288e4c95a9a990ab735649544edac8ca095",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/B/SimpleRNN/lead4.json": {
-      "sha256": "c21963450da7e0207856c82e2505bebd798f0bb87ee1fed99162b85a4c9bd316",
+      "sha256": "8caeb5d6d016c8793e68a0a8cec1f3f9ce30a3ca4af6a00cefd745a0c3671bdf",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/15428d6f611af1b50eacd940e1b43cb0b00d57f1f3ebd8a052164930b55956da.json",
@@ -3146,7 +4217,7 @@
       ]
     },
     "models/B/SimpleRNN/lead4.npz": {
-      "sha256": "a93acf71e67df4337f10cd93b0750014dcdf1f314b4ba68a751b0ef439df0b4f",
+      "sha256": "97256440c3f13734184e4162118e4a0d22728e6bf369db8678304ea367707d28",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/15428d6f611af1b50eacd940e1b43cb0b00d57f1f3ebd8a052164930b55956da.npz",
@@ -3154,17 +4225,53 @@
         }
       ]
     },
-    "models/B/SimpleRNN/lead4.weights.h5": {
-      "sha256": "513cc36fe2e2f6298b0088c1843657d5c33ef74f289a013f2dd8f3f6d08dbcb5",
+    "models/B/SimpleRNN/lead4_m0.weights.h5": {
+      "sha256": "5b76ec51ddddb5d79d1bfde0f5a72b41729096fb78f667b4e1610f93c0afe084",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/15428d6f611af1b50eacd940e1b43cb0b00d57f1f3ebd8a052164930b55956da.weights.h5",
-          "sha256": "513cc36fe2e2f6298b0088c1843657d5c33ef74f289a013f2dd8f3f6d08dbcb5"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead4_m1.weights.h5": {
+      "sha256": "158ca583eb0dc7ab91a64b52ecc02ca3843f8cbdbdd83270c9aaca33c926347b",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead4_m2.weights.h5": {
+      "sha256": "ebd841034faf67d969cf23f7e82bfb90e30e3334c57b211eabf4d94754c33749",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead4_m3.weights.h5": {
+      "sha256": "0fd496e8761e738e699374fe8fac326d871fe445fa99b74a2232cac754d08d37",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead4_m4.weights.h5": {
+      "sha256": "c7a2b7d964e98047aff3d0f7963e7ff6b3c17ea14dacb4a184885156274ff587",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/B/SimpleRNN/lead5.json": {
-      "sha256": "7a2d9477f7fd7c2200f35e6a028175e2e1ba4b630a85f98db2fbb49b061440fb",
+      "sha256": "1cd808a6b7a9afe480ef28276d09c3b437ae06f7ebbc12b41576a11df6e1288f",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/c8eb70025e002f0c3bc363dae513eb71d3ee792e56f1c6abaa69559f7dae8848.json",
@@ -3173,7 +4280,7 @@
       ]
     },
     "models/B/SimpleRNN/lead5.npz": {
-      "sha256": "656ebc2bd5206ba132eb5f9eb19625426a48852fa11f4aed73d227ed9e0d65d4",
+      "sha256": "74b0079bff28e12996315b44d4118ae04a44370c21e722a815bf52947b087167",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/c8eb70025e002f0c3bc363dae513eb71d3ee792e56f1c6abaa69559f7dae8848.npz",
@@ -3181,17 +4288,53 @@
         }
       ]
     },
-    "models/B/SimpleRNN/lead5.weights.h5": {
-      "sha256": "bfdbc74be14703d9741c1ce0dfd144ff5bd26d290fb9478e682e0b1acd256efd",
+    "models/B/SimpleRNN/lead5_m0.weights.h5": {
+      "sha256": "3a5a650ba3bb62d687e67280974d921bb5665c185963797a02acd1ed9fb69b8f",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/c8eb70025e002f0c3bc363dae513eb71d3ee792e56f1c6abaa69559f7dae8848.weights.h5",
-          "sha256": "bfdbc74be14703d9741c1ce0dfd144ff5bd26d290fb9478e682e0b1acd256efd"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead5_m1.weights.h5": {
+      "sha256": "c749fc09696ac3b1bbe829f8c8e2cc0d9a802fb1bb0157bfb7d427dd3f871547",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead5_m2.weights.h5": {
+      "sha256": "4b2cff4227147cbd957320ff517ab662462595b68c183942497c96e1ba6d152f",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead5_m3.weights.h5": {
+      "sha256": "2ee3c720e323202f79ced2585af6cf1e5fd4b97c41c1d4f4a318051c21a8b4dd",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead5_m4.weights.h5": {
+      "sha256": "a8ca1346e84a0f2403806b3ad9ed449d85a86fdef2ced788eef5529a97ac0a2b",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/B/SimpleRNN/lead6.json": {
-      "sha256": "caf920a3eb76209ba3c09cad69ba7f8e15eda9475ccfedd651ba8a2412e00434",
+      "sha256": "5a027e015a0ea5b84e22e8838ece92346967cb573bb27ee0368e12d5c4052fd4",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/d668bd6792b75ab8f1827cfef810504b28946efd7e012a5eb8ebcac5e33228b7.json",
@@ -3200,7 +4343,7 @@
       ]
     },
     "models/B/SimpleRNN/lead6.npz": {
-      "sha256": "28276aaf66c45c138a86d924f4e2ccfda1241633d9b589d1dcdbb5b8fc96fd26",
+      "sha256": "ef709e9fc6a523f7a00709c020a25be4b833ed0fc81c4519e8c6d5098f15f8f9",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/d668bd6792b75ab8f1827cfef810504b28946efd7e012a5eb8ebcac5e33228b7.npz",
@@ -3208,17 +4351,53 @@
         }
       ]
     },
-    "models/B/SimpleRNN/lead6.weights.h5": {
-      "sha256": "804349bdf2ffab669bca5bdff3695e7c32f66e99b818ef93f7efb7484562feff",
+    "models/B/SimpleRNN/lead6_m0.weights.h5": {
+      "sha256": "7bce22946bc8beee478978f44039ff02e734c05a189193adc8610dbb4a45a066",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/d668bd6792b75ab8f1827cfef810504b28946efd7e012a5eb8ebcac5e33228b7.weights.h5",
-          "sha256": "804349bdf2ffab669bca5bdff3695e7c32f66e99b818ef93f7efb7484562feff"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead6_m1.weights.h5": {
+      "sha256": "5285f31bb72a17d194a42634a5db146562539cf998e4f2b6f7c52a711af69383",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead6_m2.weights.h5": {
+      "sha256": "a6afd102ffba1d6763cabf812cd58808cdcce4eea3a029c974e48232a419373c",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead6_m3.weights.h5": {
+      "sha256": "7175c2128e3d707e25db114d00637fd14f39d92e2fb598f5cd82acbeb2481bed",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead6_m4.weights.h5": {
+      "sha256": "73a135bb806279a6dd896a858552338365f187119dc8ffba05cb19da5ec68f8a",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/B/SimpleRNN/lead7.json": {
-      "sha256": "26cb5e009462b81eb09904c4218aff67ea5c1d6ef54ef1179acfa79d003239b3",
+      "sha256": "50a882db2056eefc9aeacae9290603803d89abc84396d45a11670735f499a3ad",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/e053467cded0da265f910a5f2f3084c3e2538f13d2cca961faacd233fce0e228.json",
@@ -3227,7 +4406,7 @@
       ]
     },
     "models/B/SimpleRNN/lead7.npz": {
-      "sha256": "3556a6080a227531d5121f9a34a703b0c9683ffb7d9d1d53fe7eedab9b50b132",
+      "sha256": "f1007621e2ac6d12a1965e567be92597e239d0eee2c5575d2adc738b836fe1ac",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/e053467cded0da265f910a5f2f3084c3e2538f13d2cca961faacd233fce0e228.npz",
@@ -3235,17 +4414,53 @@
         }
       ]
     },
-    "models/B/SimpleRNN/lead7.weights.h5": {
-      "sha256": "eb5d69c24055a4f1d074b8fe47f3ee34531d7f2cfd73d0e9798d75c46aff6036",
+    "models/B/SimpleRNN/lead7_m0.weights.h5": {
+      "sha256": "eac4f0ec7b639c26adf677c85c653ba8115910b2814e8740d9edc1e905a58ffa",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/e053467cded0da265f910a5f2f3084c3e2538f13d2cca961faacd233fce0e228.weights.h5",
-          "sha256": "eb5d69c24055a4f1d074b8fe47f3ee34531d7f2cfd73d0e9798d75c46aff6036"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead7_m1.weights.h5": {
+      "sha256": "f6e732419b2a6a0cf10b3e09b3beafa7343e4bd0c2e88556f755146bf72ad3ed",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead7_m2.weights.h5": {
+      "sha256": "5c7221f27f033632253a99ef4c2920fabbc53be793b7015cf584fc8f4964fe4b",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead7_m3.weights.h5": {
+      "sha256": "541d85f1c27e752ac0f5d04c36a5c2c6671f19293cd6dc3952ef7902808fed3d",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/B/SimpleRNN/lead7_m4.weights.h5": {
+      "sha256": "5f3fa8b01ea1ca7afde0c7f246e3488edea368b01d46147e7490c4d7e32b78bf",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/C/MLP/lead1.json": {
-      "sha256": "df57860bc01cb1886cec885d7d6a1749d65a1f8f1bc3269e8efd942703b53e84",
+      "sha256": "6a95f2502c9f61d03d7ddd254516264fe0cc8d6f84572569bfc659df32420039",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/6bc49401cd99a39c380baba7d97fd2b13ad2f0783caa1aa2e88ca8d802097aa9.json",
@@ -3254,7 +4469,7 @@
       ]
     },
     "models/C/MLP/lead1.npz": {
-      "sha256": "add264277e3b15110fd35d358a068b2d565fcf678d9b5c07272bce5234fa3f9b",
+      "sha256": "659819cdbd6a0479accc786a619f67b31f7ed6fb7aae4612e76f0580be6e349f",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/6bc49401cd99a39c380baba7d97fd2b13ad2f0783caa1aa2e88ca8d802097aa9.npz",
@@ -3262,17 +4477,53 @@
         }
       ]
     },
-    "models/C/MLP/lead1.weights.h5": {
-      "sha256": "e6dc87867207f32b5644122874cfd556cbe1a4dd9c674e5b7a4be3c229cbd653",
+    "models/C/MLP/lead1_m0.weights.h5": {
+      "sha256": "f106feca1ee4b36cbffd385247416ae81f2675bafa8aee00229c53ec2251d529",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/6bc49401cd99a39c380baba7d97fd2b13ad2f0783caa1aa2e88ca8d802097aa9.weights.h5",
-          "sha256": "e6dc87867207f32b5644122874cfd556cbe1a4dd9c674e5b7a4be3c229cbd653"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead1_m1.weights.h5": {
+      "sha256": "775a271df5fe6a2e962c3f21457f49af743c3c11a3773a86dca1b8a4d897548f",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead1_m2.weights.h5": {
+      "sha256": "f004af3d7d859ed682cd87006afd55653f5e444e0fad69260bef946b0527687e",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead1_m3.weights.h5": {
+      "sha256": "7af768a090ba5454e5921af3fdfb906cf7d1e726ddced5f02dee01120e668b2c",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead1_m4.weights.h5": {
+      "sha256": "a21b057b0413ccef72479353eb7d765899983c0eaac19c475b235b55dfeb357d",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/C/MLP/lead2.json": {
-      "sha256": "5617e6e428e7f71ae94581b47678fd1ef225d3a7dd236f290e0500b9d9a230c2",
+      "sha256": "03b4bc2eda8a595fad2fafdab785e456e9030ef19d73855dc389be94ee68e463",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/6fe5a792f1d6d54cb90643180987fa37fda3f5604b5c7933486e30bf4d388a0a.json",
@@ -3281,7 +4532,7 @@
       ]
     },
     "models/C/MLP/lead2.npz": {
-      "sha256": "6b6c9131e2ea7e555aa09376d19087c05804e2c63fae26609642e1e7a3e501df",
+      "sha256": "42073907f2e017c52ca707643ec8abcee6b105a5f5f3619a91df9a61b2a698db",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/6fe5a792f1d6d54cb90643180987fa37fda3f5604b5c7933486e30bf4d388a0a.npz",
@@ -3289,17 +4540,53 @@
         }
       ]
     },
-    "models/C/MLP/lead2.weights.h5": {
-      "sha256": "f09f4ff3cf4757aa455b3419cb6d589ab8060f3f3ee9a4e87056ebd04a9b22b8",
+    "models/C/MLP/lead2_m0.weights.h5": {
+      "sha256": "bb1c38bb901e43ae7de2caa325412e70b285bde55e64c8976f697638dcf04486",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/6fe5a792f1d6d54cb90643180987fa37fda3f5604b5c7933486e30bf4d388a0a.weights.h5",
-          "sha256": "f09f4ff3cf4757aa455b3419cb6d589ab8060f3f3ee9a4e87056ebd04a9b22b8"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead2_m1.weights.h5": {
+      "sha256": "0dcc971576d3a3d37f4ee775b3e91f1890e3c5b447b84a79cebf1eae0e0cc4ae",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead2_m2.weights.h5": {
+      "sha256": "8b7fb031059a34844096868809bd51ce7dfd3a84f1769996976e5312500cd931",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead2_m3.weights.h5": {
+      "sha256": "1dad594df48e36317f9e8ba46876e3b4dc29051f07145326a108683e003e49b9",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead2_m4.weights.h5": {
+      "sha256": "08555924505d823492039e4e4c52991f8a6eefb6e9b086064e095d4c5817fe56",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/C/MLP/lead3.json": {
-      "sha256": "f2fa9860ed2f357f08b4e302d1d787ca142149748408e29cfa6e7194c729fa29",
+      "sha256": "c5e995a9053e53ad678afbe20e18dc29d3553eeb3c356e57c6450dabbe2d3cde",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/10340df50d4ebd421eed3ec0f200bae30cc9554dfa366776c8b954af038f5b5b.json",
@@ -3308,7 +4595,7 @@
       ]
     },
     "models/C/MLP/lead3.npz": {
-      "sha256": "d680663289bd9db038adab76e872515c0b6eab721a336fbda0dd7d84343646af",
+      "sha256": "53d50e484d6cbaffc6b7f7a5531e6a4591c12f6725889b284ce7b63b13a8cb35",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/10340df50d4ebd421eed3ec0f200bae30cc9554dfa366776c8b954af038f5b5b.npz",
@@ -3316,17 +4603,53 @@
         }
       ]
     },
-    "models/C/MLP/lead3.weights.h5": {
-      "sha256": "63b5129310747b0a0a34f384e458db6d0e78ca87f7b87ea085576c6302f7f48f",
+    "models/C/MLP/lead3_m0.weights.h5": {
+      "sha256": "5298a028d653d1c5f99c1e86a2988e3c173c6581c381d9ddf98b877a91ed3fbf",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/10340df50d4ebd421eed3ec0f200bae30cc9554dfa366776c8b954af038f5b5b.weights.h5",
-          "sha256": "63b5129310747b0a0a34f384e458db6d0e78ca87f7b87ea085576c6302f7f48f"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead3_m1.weights.h5": {
+      "sha256": "87076b86f1ae4ed61b59f352bbcf64bff7995ab93acb066312cf1631ca02d7b0",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead3_m2.weights.h5": {
+      "sha256": "2d3c98d56719d46ea88642b37c4250ea6041c095e1eb7821c6e625f7d517bd73",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead3_m3.weights.h5": {
+      "sha256": "b3ce91179c904c65e94e77d13c9c9acd4d887b9d5d1bbd874d568c34651bb7c6",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead3_m4.weights.h5": {
+      "sha256": "2cf0df986ea51e034635f33c3f89b3df170e6ee06045530f1af59c4194e8e2c5",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/C/MLP/lead4.json": {
-      "sha256": "0aff82e3e38593c63c0b2e5f4a2940b35b745f7088515526b27b60490946feb4",
+      "sha256": "49048b5fe20e47d91898f888a53ccf1643ec711b8bbfe8a4d8bdef6c7d087855",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/504a69a39f83d53df113f9c2718ec63b41793587eb15f9221e06cfffa5de743b.json",
@@ -3335,7 +4658,7 @@
       ]
     },
     "models/C/MLP/lead4.npz": {
-      "sha256": "f5701268f40d09ec5d7a203aafe3ceb2521a7ce0d6a431dc2c39bd7d66861d83",
+      "sha256": "131464493f573d0b974b9218ab73f82ed9157b24b9ad10bd60b0a6199600eea0",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/504a69a39f83d53df113f9c2718ec63b41793587eb15f9221e06cfffa5de743b.npz",
@@ -3343,17 +4666,53 @@
         }
       ]
     },
-    "models/C/MLP/lead4.weights.h5": {
-      "sha256": "6c2a388b68fdfb28c3e506758f044ff51a0de55530068deef4b553ed0baeddd2",
+    "models/C/MLP/lead4_m0.weights.h5": {
+      "sha256": "58026bf8c4cae10deb8d18fbc6e366b77d99003686ed5b6929303e8ef326bf46",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/504a69a39f83d53df113f9c2718ec63b41793587eb15f9221e06cfffa5de743b.weights.h5",
-          "sha256": "6c2a388b68fdfb28c3e506758f044ff51a0de55530068deef4b553ed0baeddd2"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead4_m1.weights.h5": {
+      "sha256": "4283eba525ac27f6d6d1bf5a176c50dd8c3608abfdace3a3c02b9426fdadb8d4",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead4_m2.weights.h5": {
+      "sha256": "aee2e303d894424a966e6555ebe9b7ac8374b4c5f6f82c5b594166e694bffddf",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead4_m3.weights.h5": {
+      "sha256": "44e56c6d2685875856d28834a17e37dc7668d26da5a004f31d50c7351930b2e0",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead4_m4.weights.h5": {
+      "sha256": "163311903c96fe6ff2acd72062a84d44161c40d706d6c62da8102abbd5a2e953",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/C/MLP/lead5.json": {
-      "sha256": "8abe8f50f617805dbcbc398e1e523239ccf18980f9f07fcf3d38719fded2efb4",
+      "sha256": "9fa400aa31b1e29257e1b88e3e98997b378f9e6eca2fa8f9a4fc9d5e7393c6f8",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/17e09cd19f4e2ea454f690b2cd962e366cdb23b1d60e7058ff1d943fe4bea234.json",
@@ -3362,7 +4721,7 @@
       ]
     },
     "models/C/MLP/lead5.npz": {
-      "sha256": "cac939c369fc126ae0abea20fedb6565fe73158ece968dbd9bcce5f65b6fd8d7",
+      "sha256": "ab806bb4a7b2d9c1c88d8905992e4e432930e0f36d617b59caedc3db494d3653",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/17e09cd19f4e2ea454f690b2cd962e366cdb23b1d60e7058ff1d943fe4bea234.npz",
@@ -3370,17 +4729,53 @@
         }
       ]
     },
-    "models/C/MLP/lead5.weights.h5": {
-      "sha256": "abfd9f7755286cc65f29ab92a612b131ce11bc7ce64dc9d4d5ec789e4e678766",
+    "models/C/MLP/lead5_m0.weights.h5": {
+      "sha256": "defeb1c6910c439876de380ed40697a4392dac9126eaa0340a63a2dbfff34164",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/17e09cd19f4e2ea454f690b2cd962e366cdb23b1d60e7058ff1d943fe4bea234.weights.h5",
-          "sha256": "abfd9f7755286cc65f29ab92a612b131ce11bc7ce64dc9d4d5ec789e4e678766"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead5_m1.weights.h5": {
+      "sha256": "d45e2da7c044a35888e079ae3e745c05684867102cc4ea84c3b49dc077ab6582",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead5_m2.weights.h5": {
+      "sha256": "2decf4a043dfa54ddc09948b04e6f5d211dae90ccdb7a88e79648aa553f4a815",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead5_m3.weights.h5": {
+      "sha256": "a4a6292628e081283a3defa58b59d781403942949e98d1b34803a42a796d1a20",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead5_m4.weights.h5": {
+      "sha256": "3c1e4ca2dd1dcc62af777850d75f53930d1a64f99c3d3c9f9bbf4eee183109d9",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/C/MLP/lead6.json": {
-      "sha256": "66384d55749d57c16d4d1ca49231c10cbfdf89e998455b1113a26cfe8238fe3c",
+      "sha256": "6a1afabf5406ffe1ae8ca1f20b651931a61a5e08bd12314bc9982623d2861a79",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/949a7dedc3a446e09f4a1f5d0a3889a68765adcc11d574af9c8e33b77335bf65.json",
@@ -3389,7 +4784,7 @@
       ]
     },
     "models/C/MLP/lead6.npz": {
-      "sha256": "250655e0b081e7f9d3ab1af7d815aa8b6d75fcf7393a56e121d399195fa2bddc",
+      "sha256": "54303df92a3188a8b90b1ecdf777c642734535baa6a218c8acd88ad7c7ac7cc7",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/949a7dedc3a446e09f4a1f5d0a3889a68765adcc11d574af9c8e33b77335bf65.npz",
@@ -3397,17 +4792,53 @@
         }
       ]
     },
-    "models/C/MLP/lead6.weights.h5": {
-      "sha256": "032bc75eebf57b207ba006056a3309b79adb143b4665a707f3a1293894ba58f8",
+    "models/C/MLP/lead6_m0.weights.h5": {
+      "sha256": "86568740b664f08db09efddd0adbce21814b85b7bf03019ab288ab973e10b22e",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/949a7dedc3a446e09f4a1f5d0a3889a68765adcc11d574af9c8e33b77335bf65.weights.h5",
-          "sha256": "032bc75eebf57b207ba006056a3309b79adb143b4665a707f3a1293894ba58f8"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead6_m1.weights.h5": {
+      "sha256": "6d96947d862cfee443d3b8a66b62e9993ebaf9ce8fd3115f52999034e246b9fd",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead6_m2.weights.h5": {
+      "sha256": "c408ef463b86f49f7be849dcecedb71b191ee4065325918f5e27a85bf6a7d5f8",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead6_m3.weights.h5": {
+      "sha256": "810d108b51efd1c5680fe674aad631107ff7ffdf4e3878aea8587b4bfa1184bc",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead6_m4.weights.h5": {
+      "sha256": "6c9b41f7f6315b1859b39767d820878790b8db1664d92e5da24a78caa8fc7d1a",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/C/MLP/lead7.json": {
-      "sha256": "4e50402635262f33ee709b4aa3525d6d7d0a6952d7690beb6d8734897ced79c4",
+      "sha256": "65171a6430e6866775e8a67eec0295ca15c77b27ffdf5d70e7c4ac0994eb40f8",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/22a95191ee47382a4b0bfb4d7141d4aee8e23896715650dc5f2c97d577950906.json",
@@ -3416,7 +4847,7 @@
       ]
     },
     "models/C/MLP/lead7.npz": {
-      "sha256": "21a2d6eca5893d83ea4513f0aca5092d4ea8d4d4ebc8e3a6a43a13522d9facfc",
+      "sha256": "431844d3bc03d95e5c2ac2827c1809d11871edee83bbbfdb5f0afd0297fbe727",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/22a95191ee47382a4b0bfb4d7141d4aee8e23896715650dc5f2c97d577950906.npz",
@@ -3424,17 +4855,53 @@
         }
       ]
     },
-    "models/C/MLP/lead7.weights.h5": {
-      "sha256": "7f6c6ed200572a1802af8e55412c7bf388cb171c363a13d01b6b6c9ef4e852dc",
+    "models/C/MLP/lead7_m0.weights.h5": {
+      "sha256": "adf500fc39a882017eda10914ab2e252d04098ded9681784158745c51de3c7ad",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/22a95191ee47382a4b0bfb4d7141d4aee8e23896715650dc5f2c97d577950906.weights.h5",
-          "sha256": "7f6c6ed200572a1802af8e55412c7bf388cb171c363a13d01b6b6c9ef4e852dc"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead7_m1.weights.h5": {
+      "sha256": "a7e8af4e7aafc476f458b9e1b3b0ab5b8f916831156be7d955310d61bc19170e",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead7_m2.weights.h5": {
+      "sha256": "b4ff3106332cbe3f44c9bafbdbdf1d91c188f76458a59dcf7c94370cb491f21c",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead7_m3.weights.h5": {
+      "sha256": "e2f8b99db5d3841c129fb6a30337f9dac60004add1a75844448bd1b5f06f24f8",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/MLP/lead7_m4.weights.h5": {
+      "sha256": "205f4436bbc74131837b6a4583a0286c93804e157fb01879eca3ca797824c5b1",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/C/SimpleRNN/lead1.json": {
-      "sha256": "128f4bf36520dce74c09e9e1717919263774d13206fd2612066473ae5154d5ef",
+      "sha256": "74e71e53c438edf5b1d1182973edd58ca8582fa0a44eab33e766c545d182e3ec",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/c9743da3381fdaf6f013d7cdea3ad61d20ad17699ceb354d785089112b1ee133.json",
@@ -3443,7 +4910,7 @@
       ]
     },
     "models/C/SimpleRNN/lead1.npz": {
-      "sha256": "03f10e1bc07df8bb1db39d9b876386f3ffae03fed5da58fb1531b41602effb9b",
+      "sha256": "57de21acde104e892caa8d497baf01f89ebe87c44e3178e725a5147c4a2af9e0",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/c9743da3381fdaf6f013d7cdea3ad61d20ad17699ceb354d785089112b1ee133.npz",
@@ -3451,17 +4918,53 @@
         }
       ]
     },
-    "models/C/SimpleRNN/lead1.weights.h5": {
-      "sha256": "71f65288272aac50e078b62978e3bc32a247a073a9ae7bb3f9f8fb50bd126999",
+    "models/C/SimpleRNN/lead1_m0.weights.h5": {
+      "sha256": "1cb2b1210cbe371f1cce5ba3a31b825562a4f8f33eb57c00ba75a1483de8473a",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/c9743da3381fdaf6f013d7cdea3ad61d20ad17699ceb354d785089112b1ee133.weights.h5",
-          "sha256": "71f65288272aac50e078b62978e3bc32a247a073a9ae7bb3f9f8fb50bd126999"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead1_m1.weights.h5": {
+      "sha256": "24040cc0ef23bd44df48ef2bd4d67032ada94c2ee8222fb335b39dff4c9e870e",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead1_m2.weights.h5": {
+      "sha256": "12acf0ff2e9bbc9eacf2ea0b29c8c44bb0bde99437cb43bc9662084fcaadabfb",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead1_m3.weights.h5": {
+      "sha256": "1e695852667478b9b5322c0bdbfe9250037b3f04a6a00ffa8d1cecc8263a0975",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead1_m4.weights.h5": {
+      "sha256": "fa7a672e65edb3e51cb776dec0b36ae32a8484156d62041e76b2160dc9867c67",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/C/SimpleRNN/lead2.json": {
-      "sha256": "20e2f8af08b2b0591a6c0a79354b39310c8fe6047e2bba6289d23871cc13f82f",
+      "sha256": "b316ac2006f7915916a8198bd742142232e0ee696babef7dc34cd3cf83a7be42",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/d1ccb0bf1a57add3c6c47f88259d7a9d25956cf6ea13c86eb92f38bfab9abe60.json",
@@ -3470,7 +4973,7 @@
       ]
     },
     "models/C/SimpleRNN/lead2.npz": {
-      "sha256": "4ea819a246bd0774731c57c0b2e6c6dea1a937ae17715eb2f6e69e477ed2dd93",
+      "sha256": "cf2822b5cef7551a4e8b08d0a5bbb5e7635a46942369056b82624a10901bb6fb",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/d1ccb0bf1a57add3c6c47f88259d7a9d25956cf6ea13c86eb92f38bfab9abe60.npz",
@@ -3478,17 +4981,53 @@
         }
       ]
     },
-    "models/C/SimpleRNN/lead2.weights.h5": {
-      "sha256": "51f48d73af261514f5e507d0d8d360628b3e485e0757df1f79054d6030d0a0f6",
+    "models/C/SimpleRNN/lead2_m0.weights.h5": {
+      "sha256": "7e553d15581c5c218b06fdc1e8fd37ae0f59cfbceab14210f97efab36ed0e0f8",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/d1ccb0bf1a57add3c6c47f88259d7a9d25956cf6ea13c86eb92f38bfab9abe60.weights.h5",
-          "sha256": "51f48d73af261514f5e507d0d8d360628b3e485e0757df1f79054d6030d0a0f6"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead2_m1.weights.h5": {
+      "sha256": "6076c71582e55727ded8b6f254321359616cf141f56311849a5bc71555e3cd10",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead2_m2.weights.h5": {
+      "sha256": "2e61e1d66eba30f4438980d55f9823877012f7dcffa1e4c67bb529cf02251cd3",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead2_m3.weights.h5": {
+      "sha256": "2247b650cf6519edee13908acdce07225b9b2b5749aa0208413dbb41f891db83",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead2_m4.weights.h5": {
+      "sha256": "6ed71d91fc67e213afafdc3c14d5cb3df7f620e626f22a3f4fae2674674ff080",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/C/SimpleRNN/lead3.json": {
-      "sha256": "9ec01d27fe4a3333d5d6869a23125831b59199041cb1cacb55cdca5a21c883bd",
+      "sha256": "0a3ecf9d32df9c852fea1b2785d69487299aaf2628e46ab5fb84338bdab2eaa0",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/dae54c8934384d31b7718a4b0494321f467118e8965c7905c087b2d5e81d4625.json",
@@ -3497,7 +5036,7 @@
       ]
     },
     "models/C/SimpleRNN/lead3.npz": {
-      "sha256": "63fadf59082924883e0d24264480ee81c79382943d777e22f4a9a92ed32023f2",
+      "sha256": "0f159df06a5830286593aa3d247193dcabcc1165857998d8a6aba5efda070ac0",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/dae54c8934384d31b7718a4b0494321f467118e8965c7905c087b2d5e81d4625.npz",
@@ -3505,17 +5044,53 @@
         }
       ]
     },
-    "models/C/SimpleRNN/lead3.weights.h5": {
-      "sha256": "b50bdd9a16afead67db7007c57f8ff38b41fb2448384ac45792723e146925211",
+    "models/C/SimpleRNN/lead3_m0.weights.h5": {
+      "sha256": "8ce610cd3ff7b4b8ee8c3dbdd33c10fc69cc30be837dc225d89e4e12740a85c9",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/dae54c8934384d31b7718a4b0494321f467118e8965c7905c087b2d5e81d4625.weights.h5",
-          "sha256": "b50bdd9a16afead67db7007c57f8ff38b41fb2448384ac45792723e146925211"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead3_m1.weights.h5": {
+      "sha256": "d0cb8b5c61b34c01e07467c74c1ae457facec78cc5b2988ec2fe7480d82190a6",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead3_m2.weights.h5": {
+      "sha256": "a25c272f5505a0edd0df07b2f784d748e5fa1b13249e5a79019fe9cf4d9819d9",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead3_m3.weights.h5": {
+      "sha256": "1eb977a3c036fafe99f1cf77e54b983f9d4a7f07d8e6f4d2d34a21fda59b7a25",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead3_m4.weights.h5": {
+      "sha256": "4f885d92ddc0a3aa25525cafd3d7610dc39c28c3e18dec71ebcc4a3ff97b932b",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/C/SimpleRNN/lead4.json": {
-      "sha256": "bc9d3395ec41fb007ff4a4ec20178de8c257553eb332d7333126b64325d9b6e5",
+      "sha256": "7164fbf2b9093c980e9770bfe3f2fdcb8c3628d0acb098d674e57a6cbe835d19",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/fcda5fdf2f3cdc1d9f744b4e928b1dcd3f72b5aa0360a9a8df813fc65299bf38.json",
@@ -3524,7 +5099,7 @@
       ]
     },
     "models/C/SimpleRNN/lead4.npz": {
-      "sha256": "4242f19f0d4ddc6c844217b6a211990ee3e70f0d9c0b18d5e6ff8ba9ec53f1ee",
+      "sha256": "7bf07aab5162b7359720e88339b9a1e7092888e38e1a70cce29b30a5e4c0b8c9",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/fcda5fdf2f3cdc1d9f744b4e928b1dcd3f72b5aa0360a9a8df813fc65299bf38.npz",
@@ -3532,17 +5107,53 @@
         }
       ]
     },
-    "models/C/SimpleRNN/lead4.weights.h5": {
-      "sha256": "cb3e0a2856a2a0096307c25095e7e377c8f4da8e399133fac8fb1d3f4be60f4c",
+    "models/C/SimpleRNN/lead4_m0.weights.h5": {
+      "sha256": "ba4fae24fec70022e91ae6d97a30dee3386db923b85d2351bf8746df5a822f63",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/fcda5fdf2f3cdc1d9f744b4e928b1dcd3f72b5aa0360a9a8df813fc65299bf38.weights.h5",
-          "sha256": "cb3e0a2856a2a0096307c25095e7e377c8f4da8e399133fac8fb1d3f4be60f4c"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead4_m1.weights.h5": {
+      "sha256": "158ca583eb0dc7ab91a64b52ecc02ca3843f8cbdbdd83270c9aaca33c926347b",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead4_m2.weights.h5": {
+      "sha256": "96c8fd530969baa7b07baf667bee98c62d1829e931d04a012963e27eeffad764",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead4_m3.weights.h5": {
+      "sha256": "a5727a1d77cf00f55dcebec0f7dc6db89767fa9fd43ba672b363c67901fa22c2",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead4_m4.weights.h5": {
+      "sha256": "c7a2b7d964e98047aff3d0f7963e7ff6b3c17ea14dacb4a184885156274ff587",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/C/SimpleRNN/lead5.json": {
-      "sha256": "2b2293841f1b1bc5d757a6d3fa808a8c8058f867d628b29224edb54ead747e63",
+      "sha256": "66fb14f3be9d7f4ea294ffc0dadd5e64273334086f6485a506450e29821ac143",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/64612e5492545c54e2ec15ef65a56a163e996cae1c2631a378e626344212aff4.json",
@@ -3551,7 +5162,7 @@
       ]
     },
     "models/C/SimpleRNN/lead5.npz": {
-      "sha256": "bcc1fca3099ef2aba81c64f187d7a2def15b1f376ab7328e09a6bca1593e84ff",
+      "sha256": "5dc51a065daefb3cbfa238a263b97d365232eab4149d1e6601deda7d7fbeb09f",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/64612e5492545c54e2ec15ef65a56a163e996cae1c2631a378e626344212aff4.npz",
@@ -3559,17 +5170,53 @@
         }
       ]
     },
-    "models/C/SimpleRNN/lead5.weights.h5": {
-      "sha256": "7e775c2150569e1dfd16b6cc02d2d218bbd1e49d6d722916bb73806206fdf100",
+    "models/C/SimpleRNN/lead5_m0.weights.h5": {
+      "sha256": "1a2072d272a3687f8604f6db758353d040827e0d5c182005e1d40c04bd8e0ec7",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/64612e5492545c54e2ec15ef65a56a163e996cae1c2631a378e626344212aff4.weights.h5",
-          "sha256": "7e775c2150569e1dfd16b6cc02d2d218bbd1e49d6d722916bb73806206fdf100"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead5_m1.weights.h5": {
+      "sha256": "7aeabae05f1ddf478007c1d0e3c2a70c848c66212f557fbf20a6185090d11f0e",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead5_m2.weights.h5": {
+      "sha256": "25b367c0c9e53613654b268bb233ca5db864eb9b27f62c98c5ac1075a7c5794a",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead5_m3.weights.h5": {
+      "sha256": "4695047833131dcb310925b561d5f996011b450e07d41fe06580df978d354f3d",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead5_m4.weights.h5": {
+      "sha256": "29b781abe30f89804b4dfeb858ea0e3c7ef9e1a15229ccb5ef68335ca333e7c3",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/C/SimpleRNN/lead6.json": {
-      "sha256": "7cac62279e0409c7ca8dfe2b5d42f2161c39ba9dbe96d12c8a7705a98b7e402e",
+      "sha256": "4cd8e401c58bd426fc7d1965e4a6968b6f6d1e57e4c4f49ddd1dfe6226872bab",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/b9cba6c006d08ba36ed58f40f5dcbf54e6c831732f45ea352aebf637f985cde2.json",
@@ -3578,7 +5225,7 @@
       ]
     },
     "models/C/SimpleRNN/lead6.npz": {
-      "sha256": "4f123c708ef6912aabb28c7eeda8fd874aaca699b7467b90a93a378dec5e2f44",
+      "sha256": "1e40e01827677e03d5049965c5881d763aa66274aa019bf7687f97b0b8e24556",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/b9cba6c006d08ba36ed58f40f5dcbf54e6c831732f45ea352aebf637f985cde2.npz",
@@ -3586,17 +5233,53 @@
         }
       ]
     },
-    "models/C/SimpleRNN/lead6.weights.h5": {
-      "sha256": "19e7e90f7794b7692131233f6774d6c01f1a16d3c2b32c00635f90306e96ce3e",
+    "models/C/SimpleRNN/lead6_m0.weights.h5": {
+      "sha256": "a0be0b6a76dd116d4521478af3335d58ec9599a00e71a7da6520435169f66f70",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/b9cba6c006d08ba36ed58f40f5dcbf54e6c831732f45ea352aebf637f985cde2.weights.h5",
-          "sha256": "19e7e90f7794b7692131233f6774d6c01f1a16d3c2b32c00635f90306e96ce3e"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead6_m1.weights.h5": {
+      "sha256": "3857ca52258f391b9cd9db40410f1780aa9d2b5a35f8c2941e144e27a09bab6f",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead6_m2.weights.h5": {
+      "sha256": "f013529031498a024bc12721d4f5afe9901a5b9583f435742334f47d0cae09f2",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead6_m3.weights.h5": {
+      "sha256": "7175c2128e3d707e25db114d00637fd14f39d92e2fb598f5cd82acbeb2481bed",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead6_m4.weights.h5": {
+      "sha256": "754696613cab6d80759bbc2c1ec6d7026eacbdeda4820de50b81b73debb860c1",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
     "models/C/SimpleRNN/lead7.json": {
-      "sha256": "977a456e93ba22205e268d7dc17fe8e60c7e142f3dae8478506d6e8fac85e24b",
+      "sha256": "59e2e54c24f2a55fdb2f8e8c9c2421587962e742838028eeb80e41beb1addac3",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/ff6fc8407a0ae4f8b6073e050c192c1a7abdeec17726809d4a8c50c655784a53.json",
@@ -3605,7 +5288,7 @@
       ]
     },
     "models/C/SimpleRNN/lead7.npz": {
-      "sha256": "771deac09adf4907c4a4bff8ed46bf7234d31b71fbed761941939f589f49ec42",
+      "sha256": "022edce0e347178c28ffdac9eab16fd86b8dfbcb30bf12e337d2d211d2e8cae9",
       "sources": [
         {
           "path": "reports/revised/20261215_final/fit_cache/ff6fc8407a0ae4f8b6073e050c192c1a7abdeec17726809d4a8c50c655784a53.npz",
@@ -3613,12 +5296,66 @@
         }
       ]
     },
-    "models/C/SimpleRNN/lead7.weights.h5": {
-      "sha256": "498f8239176f8cfbcddeed117edfb2749feae8b329191d7413b3290209902bfc",
+    "models/C/SimpleRNN/lead7_m0.weights.h5": {
+      "sha256": "4078053193ca4fd9399e0660d5fc24003b91baec37aefb3b850a75be650ce7ed",
       "sources": [
         {
-          "path": "reports/revised/20261215_final/fit_cache/ff6fc8407a0ae4f8b6073e050c192c1a7abdeec17726809d4a8c50c655784a53.weights.h5",
-          "sha256": "498f8239176f8cfbcddeed117edfb2749feae8b329191d7413b3290209902bfc"
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead7_m1.weights.h5": {
+      "sha256": "96b1c54a5e3e41966eb0eb1e910a291dc324d634c9f628c2e738c27853b382ff",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead7_m2.weights.h5": {
+      "sha256": "9ce443834208ab82a08d39dc5308ea4f47ebcab7af79b8e65eab90e6ee665fa7",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead7_m3.weights.h5": {
+      "sha256": "b6211e9b0802af229f524aa7f24f2e7e37f8fe34b50f51a5fb5cdd26593ad210",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "models/C/SimpleRNN/lead7_m4.weights.h5": {
+      "sha256": "9d0685c5ba39312d989b60894c7ff19dd0a506a05015113897b402f873a0b4ae",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "scripts/build_final_models.py": {
+      "sha256": "c2135a26d80be786b0a84fb8e2115dd30d16dd2458fd8fe84bd629c9bca7cdfc",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "scripts/download_open_meteo_wind.py": {
+      "sha256": "fb445a0d07e6cad3ecc068ae30c59073dd4859b02bfa33f5091457a4042aa5c6",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
@@ -3628,6 +5365,33 @@
         {
           "path": "scripts/download_snirh.py",
           "sha256": "e0716d0afd527054790f211e5fdbe9b2417d9b77724335cfbb164f563ae461f2"
+        }
+      ]
+    },
+    "scripts/update_provenance.py": {
+      "sha256": "c74744381014fb88d80a51eacc9e409deb23b5c502bf733fea2c56a0f0657de6",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "scripts/wind_seeds/summarise_test.py": {
+      "sha256": "84d63bded412209b64f3cda6cb10fca69254c7e1593794426819045ba53f46df",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
+        }
+      ]
+    },
+    "src/dlnn/weather.py": {
+      "sha256": "b238a0ae5c3f6a67f28107e5ddb7dd208c252a263511dc16beb842e1f7aeb23f",
+      "sources": [
+        {
+          "path": "scripts/build_final_models.py",
+          "note": "temperature + wind revision: five-member final ensembles (2026-12-17)"
         }
       ]
     },
@@ -3662,5 +5426,10 @@
         }
       ]
     }
+  },
+  "revision": {
+    "path": "scripts/build_final_models.py",
+    "note": "temperature + wind revision: five-member final ensembles (2026-12-17)",
+    "removed_files": 42
   }
 }

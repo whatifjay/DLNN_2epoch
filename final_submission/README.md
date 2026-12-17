@@ -1,6 +1,6 @@
 # AgroRain
 
-Open [AgroRain.ipynb](AgroRain.ipynb) to read the investigation with its figures and tables. It compares MLP and SimpleRNN rainfall corrections for seven ECMWF lead times at nine SNIRH gauges in Alentejo. The 42 original fits use the completed reduced-budget run. Protocol C preserves the original month folds and uses the revised data and shared refit policy.
+Open [AgroRain.ipynb](AgroRain.ipynb) to read the investigation with its figures and tables. It compares MLP and SimpleRNN rainfall corrections for seven ECMWF lead times at nine SNIRH gauges in Alentejo. Both networks use the forecast rain features plus the same run's forecast temperature and wind speed. Each of the 42 final models is a five-member ensemble (210 saved members). Architectures and splits come from the completed reduced-budget run with rain-only inputs. Protocol C preserves the original month folds and uses the revised data and shared refit policy.
 
 ## Run the notebook
 
@@ -23,11 +23,21 @@ Keep all four switches `False` to verify the archived weights and normalisation,
 Each enabled option creates its own directory below `outputs/`.
 
 - **`REBUILD_DATASET`** repeats QC, imputation selection and forecast alignment offline. It verifies the rebuilt audit and final CSVs against the supplied tables.
-- **`TRAIN_FINAL_MODELS`** refits the 42 models using frozen hyperparameters, epoch counts, seeds and date masks. It checks the resulting predictions against the archive and saves the new weights separately.
+- **`TRAIN_FINAL_MODELS`** refits the 210 ensemble members using frozen hyperparameters, epoch counts, seeds and date masks. It reports the largest difference from the archived forecasts and saves the new weights separately. TensorFlow training differs slightly between processors, so a refit on another machine is expected to differ by a small amount.
 - **`RUN_HYPERPARAMETER_TUNING`** repeats the 540 revised screen fits for the 16 A splits and B/C controls. The original, wider architecture grids are reported from the historical experiments.
-- **`RUN_ROBUSTNESS_EXPERIMENTS`** repeats the MLP loss and learning-rate checks, reusing the matching fixed Huber validation predictions. Allow several CPU hours for either optional validation switch. Their results are descriptive and the fitted selection remains frozen.
+- **`RUN_ROBUSTNESS_EXPERIMENTS`** repeats the MLP loss and learning-rate checks, reusing the matching fixed Huber validation predictions. These checks, like the tuning screen, use the rain-only inputs on which the architectures were selected. On slower laptops, allow an hour or more for either optional validation switch. Their results are descriptive and the fitted selection remains frozen.
 
-The default notebook completed in about 41 s, including kernel startup, in an isolated offline copy. The two rainfall tables were reproduced from local sources in 1 min 43 s. Running all 42 final refits and their inference checks took 4 min 24 s on an Intel Core i7-1255U CPU with Python 3.12.2 and TensorFlow 2.22.0. All fitted and refitted forecasts matched the archived values exactly on this setup. TensorFlow results may vary slightly across platforms.
+The final models were built on an Apple M5 (10 cores) with Python 3.13 and TensorFlow 2.22.0. Measured notebook times on that machine:
+
+| Run | Time |
+|---|---|
+| Default (load and check the 210 members, recompute all results) | about 21 s |
+| `REBUILD_DATASET` (rain, temperature and wind tables) | 0.3 min |
+| `TRAIN_FINAL_MODELS` (210 refits and inference) | 3.5 min |
+| `RUN_ROBUSTNESS_EXPERIMENTS` (270 fits) | 5.6 min |
+| `RUN_HYPERPARAMETER_TUNING` (540 fits) | 13.9 min |
+
+The earlier rain-only models were built on an Intel Core i7-1255U, where a final refit took about six times longer (42 refits in 4 min 24 s). On the M5, refitted members matched the archived forecasts exactly, and the tuning screen reproduced the rain-only winner, A_b03_g00. TensorFlow training is not bit-identical across processors: the robustness rerun on the M5 differed from the Intel archive by at most 0.004 in the summary criterion, with the same conclusions. A refit on another machine should be expected to differ by a small amount.
 
 ## Dataset and provenance
 

@@ -1,0 +1,389 @@
+{
+ "inputs": [
+  "submitted rain features",
+  "temp_mean",
+  "temp_range",
+  "wind_mean",
+  "wind_range"
+ ],
+ "members": 5,
+ "seeds_by_member": [
+  "100 x lead + 0",
+  "100 x lead + 10000",
+  "100 x lead + 20000",
+  "100 x lead + 30000",
+  "100 x lead + 40000"
+ ],
+ "architectures": {
+  "A": {
+   "MLP": {
+    "dropout": 0.2,
+    "layers": 2,
+    "loss": "huber",
+    "units": 32
+   },
+   "SimpleRNN": {
+    "dense": 32,
+    "dropout": 0.0,
+    "loss": "huber",
+    "units": 16
+   }
+  },
+  "B": {
+   "MLP": {
+    "dropout": 0.2,
+    "layers": 2,
+    "loss": "huber",
+    "units": 32
+   },
+   "SimpleRNN": {
+    "dense": 32,
+    "dropout": 0.0,
+    "loss": "huber",
+    "units": 16
+   }
+  },
+  "C": {
+   "MLP": {
+    "dropout": 0.2,
+    "layers": 2,
+    "loss": "huber",
+    "units": 32
+   },
+   "SimpleRNN": {
+    "dense": 32,
+    "dropout": 0.0,
+    "loss": "huber",
+    "units": 16
+   }
+  }
+ },
+ "epochs": {
+  "A": {
+   "MLP": {
+    "1": [
+     65,
+     42,
+     47,
+     41,
+     41
+    ],
+    "2": [
+     53,
+     29,
+     49,
+     26,
+     35
+    ],
+    "3": [
+     48,
+     46,
+     58,
+     52,
+     51
+    ],
+    "4": [
+     39,
+     38,
+     28,
+     41,
+     36
+    ],
+    "5": [
+     23,
+     41,
+     39,
+     35,
+     39
+    ],
+    "6": [
+     41,
+     39,
+     35,
+     51,
+     42
+    ],
+    "7": [
+     38,
+     50,
+     41,
+     54,
+     50
+    ]
+   },
+   "SimpleRNN": {
+    "1": [
+     51,
+     43,
+     64,
+     32,
+     62
+    ],
+    "2": [
+     74,
+     50,
+     69,
+     34,
+     46
+    ],
+    "3": [
+     49,
+     56,
+     58,
+     59,
+     52
+    ],
+    "4": [
+     42,
+     50,
+     44,
+     59,
+     42
+    ],
+    "5": [
+     59,
+     60,
+     49,
+     40,
+     42
+    ],
+    "6": [
+     62,
+     59,
+     73,
+     58,
+     66
+    ],
+    "7": [
+     75,
+     71,
+     82,
+     83,
+     79
+    ]
+   }
+  },
+  "B": {
+   "MLP": {
+    "1": [
+     38,
+     35,
+     41,
+     38,
+     41
+    ],
+    "2": [
+     24,
+     36,
+     19,
+     19,
+     22
+    ],
+    "3": [
+     25,
+     35,
+     27,
+     39,
+     34
+    ],
+    "4": [
+     26,
+     29,
+     23,
+     22,
+     23
+    ],
+    "5": [
+     46,
+     53,
+     43,
+     43,
+     42
+    ],
+    "6": [
+     33,
+     53,
+     52,
+     48,
+     38
+    ],
+    "7": [
+     43,
+     40,
+     26,
+     19,
+     41
+    ]
+   },
+   "SimpleRNN": {
+    "1": [
+     39,
+     37,
+     32,
+     39,
+     38
+    ],
+    "2": [
+     19,
+     21,
+     20,
+     21,
+     20
+    ],
+    "3": [
+     26,
+     38,
+     37,
+     23,
+     32
+    ],
+    "4": [
+     35,
+     32,
+     25,
+     35,
+     29
+    ],
+    "5": [
+     57,
+     43,
+     51,
+     55,
+     44
+    ],
+    "6": [
+     69,
+     41,
+     79,
+     62,
+     64
+    ],
+    "7": [
+     27,
+     26,
+     26,
+     45,
+     31
+    ]
+   }
+  },
+  "C": {
+   "MLP": {
+    "1": [
+     66,
+     79,
+     63,
+     67,
+     72
+    ],
+    "2": [
+     58,
+     61,
+     56,
+     44,
+     54
+    ],
+    "3": [
+     32,
+     51,
+     50,
+     56,
+     43
+    ],
+    "4": [
+     35,
+     27,
+     21,
+     27,
+     26
+    ],
+    "5": [
+     19,
+     27,
+     32,
+     25,
+     25
+    ],
+    "6": [
+     45,
+     55,
+     45,
+     36,
+     71
+    ],
+    "7": [
+     40,
+     59,
+     50,
+     49,
+     48
+    ]
+   },
+   "SimpleRNN": {
+    "1": [
+     88,
+     62,
+     74,
+     57,
+     85
+    ],
+    "2": [
+     73,
+     83,
+     50,
+     89,
+     64
+    ],
+    "3": [
+     47,
+     49,
+     52,
+     49,
+     50
+    ],
+    "4": [
+     15,
+     32,
+     27,
+     28,
+     29
+    ],
+    "5": [
+     25,
+     30,
+     33,
+     26,
+     30
+    ],
+    "6": [
+     60,
+     57,
+     63,
+     62,
+     58
+    ],
+    "7": [
+     68,
+     49,
+     69,
+     54,
+     59
+    ]
+   }
+  }
+ },
+ "epoch_rule": "integer median of the five validation-fold best epochs of the same member",
+ "ensemble_rule": "mean of the five members' corrected amounts, each floored at 0 mm/day",
+ "input_selection": {
+  "candidates": [
+   "rain only (submitted features)",
+   "+ temperature",
+   "+ wind",
+   "+ temperature + wind"
+  ],
+  "rule": "scripts/temperature_seeds/README.md; written before each experiment's first fit",
+  "outcome": "temperature + wind ranked first on 5-seed validation MAE in A, B and C for the MLP; the strict rule passed only in C (B: RMSE +0.0065 mm/day). Adopted for both networks by team decision.",
+  "holdout_scores_accessed_before_adoption": true
+ },
+ "architecture_and_split_selection": "rain-only inputs (evidence/point_selection.json, evidence/A_selection.json)"
+}

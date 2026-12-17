@@ -1,0 +1,13 @@
+protocol,family,inputs,test_MAE_mean_of_seeds,change_vs_rain_only_pct,note
+A,MLP,rain only,1.007257,0.0,single-model test MAE averaged over 5 seeds and leads 1-7; scored once per candidate after its validation decision
+B,MLP,rain only,1.296544,0.0,single-model test MAE averaged over 5 seeds and leads 1-7; scored once per candidate after its validation decision
+C,MLP,rain only,1.292156,0.0,single-model test MAE averaged over 5 seeds and leads 1-7; scored once per candidate after its validation decision
+A,MLP,+ temperature,0.999863,-0.73,single-model test MAE averaged over 5 seeds and leads 1-7; scored once per candidate after its validation decision
+B,MLP,+ temperature,1.288648,-0.61,single-model test MAE averaged over 5 seeds and leads 1-7; scored once per candidate after its validation decision
+C,MLP,+ temperature,1.282947,-0.71,single-model test MAE averaged over 5 seeds and leads 1-7; scored once per candidate after its validation decision
+A,MLP,+ wind,0.991615,-1.55,single-model test MAE averaged over 5 seeds and leads 1-7; scored once per candidate after its validation decision
+B,MLP,+ wind,1.285628,-0.84,single-model test MAE averaged over 5 seeds and leads 1-7; scored once per candidate after its validation decision
+C,MLP,+ wind,1.283563,-0.67,single-model test MAE averaged over 5 seeds and leads 1-7; scored once per candidate after its validation decision
+A,MLP,+ temperature + wind,0.981429,-2.56,single-model test MAE averaged over 5 seeds and leads 1-7; scored once per candidate after its validation decision
+B,MLP,+ temperature + wind,1.278766,-1.37,single-model test MAE averaged over 5 seeds and leads 1-7; scored once per candidate after its validation decision
+C,MLP,+ temperature + wind,1.274134,-1.39,single-model test MAE averaged over 5 seeds and leads 1-7; scored once per candidate after its validation decision

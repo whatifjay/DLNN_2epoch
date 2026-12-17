@@ -1,0 +1,42 @@
+{
+  "station": {
+    "uid": "920685082",
+    "code": "21K/01UG",
+    "name": "AZARUJA",
+    "latitude": "38.702644",
+    "longitude": "-7.774686"
+  },
+  "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+  "query": {
+    "latitude": 38.702644,
+    "longitude": -7.774686,
+    "start_date": "2024-01-01",
+    "end_date": "2026-09-30",
+    "models": "ecmwf_ifs025",
+    "timezone": "GMT",
+    "temperature_unit": "celsius",
+    "precipitation_unit": "mm",
+    "wind_speed_unit": "ms",
+    "cell_selection": "land",
+    "hourly": "wind_speed_10m,wind_speed_10m_previous_day1,wind_speed_10m_previous_day2,wind_speed_10m_previous_day3,wind_speed_10m_previous_day4,wind_speed_10m_previous_day5,wind_speed_10m_previous_day6,wind_speed_10m_previous_day7",
+    "elevation": 270.0
+  },
+  "retrieved_utc": "2026-12-17T01:18:48.881523+00:00",
+  "response_latitude": 38.75,
+  "response_longitude": -7.75,
+  "response_elevation": 270.0,
+  "units": {
+    "time": "iso8601",
+    "wind_speed_10m": "m/s",
+    "wind_speed_10m_previous_day1": "m/s",
+    "wind_speed_10m_previous_day2": "m/s",
+    "wind_speed_10m_previous_day3": "m/s",
+    "wind_speed_10m_previous_day4": "m/s",
+    "wind_speed_10m_previous_day5": "m/s",
+    "wind_speed_10m_previous_day6": "m/s",
+    "wind_speed_10m_previous_day7": "m/s"
+  },
+  "original_rain_request_latitude": null,
+  "csv_sha256": "45211158dc3b6362248535b9f37411633b9d00e4976b6cda5c4a6105ec85be5d",
+  "rows": 24096
+}

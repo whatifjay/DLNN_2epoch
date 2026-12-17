@@ -6,6 +6,7 @@ import pandas as pd
 
 from dlnn.features import rain_class
 from dlnn.rain import amount_scores, category_scores, model_inputs, run_sequence, static_inputs
+from dlnn.weather import extra_inputs
 
 
 def configure_cpu():
@@ -15,12 +16,15 @@ def configure_cpu():
     os.environ.setdefault('OMP_NUM_THREADS', '2')
 
 
-def point_arrays(data, family, lead):
+def point_arrays(data, family, lead, weather=False):
+    """Model inputs. weather=True adds the forecast temperature and wind inputs used by the final models;
+    the default keeps the rain-only inputs of the historical tuning and robustness experiments."""
+    extra = [extra_inputs(data, lead)] if weather else []
     if family == 'MLP':
-        return model_inputs(data, lead).to_numpy('float32')
+        return pd.concat([model_inputs(data, lead), *extra], axis=1).to_numpy('float32')
     if family == 'SimpleRNN':
         return [run_sequence(data, lead).astype('float32'),
-                static_inputs(data, lead).to_numpy('float32')]
+                pd.concat([static_inputs(data, lead), *extra], axis=1).to_numpy('float32')]
     raise ValueError(f'Unsupported point family: {family}')
 
 
