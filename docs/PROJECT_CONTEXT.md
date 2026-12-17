@@ -1,5 +1,21 @@
 # Project context
 
+## Daily rainfall categories for agricultural backtesting
+
+Recorded 17 December 2026 for the forthcoming agricultural backtest review. Use the daily rainfall total `r` in mm. At 1, 5 and 20 mm, assign the higher category.
+
+| Category | Daily rainfall |
+|---|---:|
+| Dry | r = 0 |
+| Drizzle | 0 < r < 1 |
+| Wet | 1 ≤ r < 5 |
+| Rainy | 5 ≤ r < 20 |
+| Stormy | r ≥ 20 |
+
+Missing daily totals remain unclassified. These proposed categories describe daily rainfall amount. Assess their use in workday and work-window rules during the agricultural backtest review. The archived score and backtest definitions continue to apply to their existing results.
+
+## Historical Open-Meteo acquisition decisions
+
 Updated 2026-11-29. These are the user's latest decisions for the Open-Meteo gathering workload. Read this file together with `open_meteo_extraction_plan_v2.md`; these later decisions take precedence where they change that plan.
 
 - **Scope:** data acquisition and its structural/completeness validation only. Comparing forecasts or Open-Meteo historical products against SNIRH, assessing forecast accuracy, modelling and feature engineering are outside this workload.

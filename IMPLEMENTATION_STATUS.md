@@ -2,6 +2,12 @@
 
 Approved specification: [AgroRain_Master_Implementation_Plan.md](AgroRain_Master_Implementation_Plan.md), version 1.0, 15 December 2026. Read this entire specification and this status file before resuming after interruption. Never repeat a verified compatible experiment.
 
+## Academic notebook review
+
+- The presentation notebook explains the nominal timing of the Linear + revisions inputs and the limits of the archive at a specific planning hour. Chapter 6 introduces the baselines, architectures and metrics. Chapter 7 presents the rainfall-focused neural validation and temperature/wind outcomes after the corresponding fitting and selection methods. The moved plots use their existing saved results and reproducible cells. Chapter 8 retains the final holdout evaluation.
+- Chapter 6 describes the enriched ensembles and their rainfall-focused counterparts. The earlier submission snapshot at `8e78937` holds 42 rainfall-only single-member checkpoints with holdout predictions. The bundled `validation_predictions_rain_only.csv.gz` matches the snapshot's validation table byte for byte. Commit `198b190` copied that table and wrote new enriched out-of-fold predictions to `validation_predictions.csv.gz`. Reconcile their source notes in `final_submission/evidence/provenance.json` when aligning the model and results after the remaining chapter reviews. The five-channel S06 detailed RNN has a distinct method record from the two-channel SimpleRNN. The supplementary test table reports mean MAE across individual MLP fits. Keep these records tied to their prediction sources.
+- The [agricultural backtesting context](docs/PROJECT_CONTEXT.md#daily-rainfall-categories-for-agricultural-backtesting) records the proposed five-category daily rainfall scale. It is pending application to the backtest. The current score and backtest artifacts retain their original definitions.
+
 ## Baseline and preservation
 
 - Baseline: `751feed631b2a94bd10d820dc93ba7e231095f2f` (original C results, source, notebooks and data remain recoverable here).
