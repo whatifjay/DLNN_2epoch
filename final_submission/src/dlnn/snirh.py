@@ -13,7 +13,7 @@ COLUMNS = {'Precipitação horária (mm)': 'precip_mm', 'Temperatura do ar horá
 DATE = re.compile(r'\d\d/\d\d/\d{4} \d\d:\d\d')
 
 
-def parse_file(path):
+def parse_file(path, columns=COLUMNS):
     """One SNIRH export (one station, one year) -> tidy DataFrame."""
     lines = path.read_bytes().decode('latin-1').splitlines()
     head = next(i for i, line in enumerate(lines) if line.startswith('DATA,'))
@@ -22,7 +22,7 @@ def parse_file(path):
     header = lines[head + 1].split(',')
     rows = [line.split(',') for line in lines[head + 2:] if DATE.match(line)]
     frame = {'timestamp_utc': pd.to_datetime([r[0] for r in rows], format='%d/%m/%Y %H:%M')}
-    for source_name, name in COLUMNS.items():
+    for source_name, name in columns.items():
         if source_name in header:
             i = header.index(source_name)  # the value column is followed by its FLAG column
             frame[name] = pd.to_numeric(pd.Series([r[i] if len(r) > i else '' for r in rows]).str.strip(),
