@@ -7,3 +7,6 @@ config.json -text
 stations_meteorologica*.csv -text
 extract_open_meteo.py -text
 scripts/download_snirh.py -text
+scripts/download_open_meteo_wind.py -text
+src/dlnn/weather.py -text
+src/dlnn/inputs.py -text

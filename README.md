@@ -1,10 +1,14 @@
 # AgroRain: can deep learning correct rainfall forecasts in the Alentejo?
 
-## Current provisional revision
+## Final academic model
+
+Open [AgroRain_B.ipynb](final_submission/AgroRain_B.ipynb) for the final temperature-and-wind agricultural backtest and [execution instructions](final_submission/README.md). Protocol B uses expanding-window validation and is the protocol for future model updates. The [A/B/C development comparison](final_submission/AgroRain.ipynb) retains the evidence behind that choice.
+
+## Previous rain-only revision
 
 The December 2026 revision compares the original rainfall baselines, MLP and SimpleRNN on **nine selected SNIRH stations / eight ECMWF cells**, with leads 1–7 and the full 3 February 2024–29 September 2026 UTC calendar. There are 8,339 common eligible station-days on 957 dates. The revised features exclude temperature, observed rainfall lags and historical cross-lead forecast fills. Original data, notebooks, temperature investigation and results remain preserved.
 
-**S06 and S07 provisional results are independently accepted. Full scientific acceptance remains pending; full grids and seed/member budgets are deferred. No further training is required to review this work.** A new presentation notebook is deferred. The report author's starting point is the [technical handover](reports/revised/20261215_final/TECHNICAL_HANDOVER.md), with actual results, all 16 A screening candidates, uncertainty, limitations and submission dependencies.
+**S06 and S07 provisional results are independently accepted. Full scientific acceptance remains pending; full grids and seed/member budgets are deferred. No further training is required to review this work.** The report author's starting point is the [technical handover](reports/revised/20261215_final/TECHNICAL_HANDOVER.md), with actual results, all 16 A screening candidates, uncertainty, limitations and submission dependencies.
 
 ### Review and verify saved results
 
