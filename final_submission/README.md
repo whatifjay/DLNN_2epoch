@@ -1,20 +1,40 @@
 # AgroRain
 
-[**AgroRain_B.ipynb**](AgroRain_B.ipynb) is the final notebook for the agricultural backtest. The primary model is the temperature-and-wind MLP ensemble trained under protocol B, with SimpleRNN and statistical benchmarks. The [A/B/C development comparison](AgroRain.ipynb) gives the full split, input-selection and robustness evidence. B uses expanding-window validation because future observations cannot inform earlier forecast updates. B and C have very similar errors on their shared test set.
+[**AgroRain.ipynb**](AgroRain.ipynb) runs the rainfall evaluation and agricultural backtest. The submitted model is the Protocol B MLP with forecast temperature and wind. The notebook compares it with SimpleRNN and statistical benchmarks, and includes the A/B/C split, input-selection and robustness evidence.
+
+**`AgroRain.ipynb` is the only notebook that forms part of the final submission.** The other notebooks in this folder (`AgroRain_B.ipynb` and `AgroRain_B_Observed_Wind.ipynb`) are intermediate work kept for experimental purposes. They are not part of the submitted results.
 
 ## Run the final notebook
 
-From this directory, use Python 3.12 and the packages in [requirements.txt](requirements.txt).
+Extract the full submission and open a terminal in the `final_submission` folder, where `AgroRain.ipynb` and `requirements.txt` are located. Keep `data/`, `evidence/`, `models/` and `src/` alongside the notebook. Create the local `.venv` on each computer and exclude it from the shared archive.
+
+Use 64-bit [Python 3.12](https://www.python.org/downloads/) and an internet connection for the first setup. The notebook runs on CPU. The pinned TensorFlow release provides Python 3.12 packages for Windows x86-64, Linux x86-64 and ARM64 with glibc 2.27 or newer, and Apple Silicon Macs with macOS 12 or newer. Intel Macs, native Windows ARM64 Python and 32-bit Python are outside this setup. If TensorFlow reports a missing DLL on Windows, check the Visual C++ Redistributable described in the installation guide. [TensorFlow release files](https://pypi.org/project/tensorflow/2.22.0/#files) · [TensorFlow installation guide](https://www.tensorflow.org/install/pip)
+
+### Windows PowerShell
 
 ```powershell
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m jupyterlab AgroRain_B.ipynb
+.\.venv\Scripts\python.exe -m jupyterlab AgroRain.ipynb
 ```
 
-On macOS or Linux, use `python3.12` to create the environment and `.venv/bin/python` to launch it. Select the matching Python kernel and choose **Restart Kernel and Run All Cells**. Leave all four switches `False` for the default offline run, verified in 108 seconds on Windows.
+### macOS or Linux
 
-The default evaluates 14 B ensembles across the two architectures and seven leads, with 70 saved members. `TRAIN_FINAL_MODELS` refits those 70 members and writes new weights to `outputs/`. `REBUILD_DATASET` checks the local rain, temperature and wind data pipeline. `RUN_INPUT_SELECTION` and `RUN_ROBUSTNESS_EXPERIMENTS` repeat the historical tests for B and can take several hours. Future final fits use B. The comparison notebook can reproduce earlier A/B/C experiments when explicitly enabled.
+```bash
+python3.12 -m venv .venv
+./.venv/bin/python -m pip install -r requirements.txt
+./.venv/bin/python -m jupyterlab AgroRain.ipynb
+```
+
+### In the notebook
+
+Select the Python kernel from this folder’s `.venv` and choose **Restart Kernel and Run All Cells**. The first code cell checks `requirements.txt` and runs the installation in the selected kernel if any pinned version is missing or different. When all versions match, it skips the installation.
+
+If you see `_ARRAY_API not found` while importing pandas or PyArrow, check the selected kernel. A shared Python installation can contain older compiled packages that conflict with the pinned NumPy version. Select the AgroRain virtual environment and restart the kernel.
+
+If you already use VS Code with its Jupyter extension, you can create the Python 3.12 environment using the first command for your platform, install just the kernel with that environment’s Python using `-m pip install ipykernel==7.4.0`, then let the first notebook cell install the remaining packages. Choose **Select Kernel → Python Environments** and select this folder’s `.venv`. If an import fails immediately after installation, restart the kernel and run all cells again.
+
+Leave all five switches `False` for the standard offline run after installation. The notebook checks the bundled files, runs the 42 saved five-member ensembles across protocols A/B/C, and regenerates the evaluation tables and plots. Allow several minutes, depending on the machine. Enable the optional switches only to rebuild the data, repeat tuning, input selection or robustness experiments, or refit the networks. These modes can take much longer and write results under `outputs/`.
 
 ## Dataset and provenance
 
