@@ -2,7 +2,7 @@
 
 [**AgroRain.ipynb**](AgroRain.ipynb) runs the rainfall evaluation and agricultural backtest. The submitted model is the Protocol B MLP with forecast temperature and wind. The notebook compares it with SimpleRNN and statistical benchmarks, and includes the A/B/C split, input-selection and robustness evidence.
 
-**`AgroRain.ipynb` is the only notebook that forms part of the final submission.** The other notebooks in this folder (`AgroRain_B.ipynb` and `AgroRain_B_Observed_Wind.ipynb`) are intermediate work kept for experimental purposes. They are not part of the submitted results.
+**`AgroRain.ipynb` is the only notebook that forms part of the final submission.** The notebooks in [`notebooks/`](notebooks/) are intermediate work kept for experimental purposes. They are not part of the submitted results.
 
 ## Run the final notebook
 
